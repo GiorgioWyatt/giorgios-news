@@ -240,7 +240,7 @@
     // and shows on the lock screen like a podcast.
     const audioUrl = typeof rd.audio === "string" && /^rundown\/[A-Za-z0-9._-]+\.mp3(\?v=\d+)?$/.test(rd.audio) ? rd.audio : null;
     if (audioUrl) {
-      const au = new Audio(); au.preload = "metadata"; au.src = audioUrl;
+      const au = new Audio(); au.preload = "auto"; au.setAttribute("playsinline", ""); au.src = audioUrl;
       status.textContent = "Tap to listen. It keeps playing with your screen locked.";
       const timeEl = el("span", "rd-time", "");
       status.after(timeEl);
