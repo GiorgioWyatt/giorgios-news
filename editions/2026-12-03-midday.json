@@ -461,7 +461,13 @@
                                      "science",
                                      "materials",
                                      "inventions"
-                                 ]
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/super-ice-2.jpg",
+                                       "caption":  "Pykrete, the frozen mix of water and wood pulp proposed in the Second World War.",
+                                       "credit":  "CyranoDeWikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A sample of pykrete"
+                                   }
                     },
                     {
                         "id":  "petrol-prices",
@@ -714,7 +720,13 @@
                         "tags":  [
                                      "archaeology",
                                      "ancient greece"
-                                 ]
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/greek-tomb-2.jpg",
+                                       "caption":  "A Hellenistic sarcophagus found at Mangalia, ancient Callatis.",
+                                       "credit":  "Willy Pragher, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Ancient stone sarcophagus"
+                                   }
                     },
                     {
                         "id":  "paraquat-ban",
@@ -861,7 +873,13 @@
                                      "energy",
                                      "climate",
                                      "spain"
-                                 ]
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/majorca-coal-2.jpg",
+                                       "caption":  "The Es Murterar power station near Alcúdia.",
+                                       "credit":  "Chixoy, public domain, via Wikimedia Commons",
+                                       "alt":  "Power station with tall chimney on Majorca"
+                                   }
                     },
                     {
                         "id":  "markets-yields",
