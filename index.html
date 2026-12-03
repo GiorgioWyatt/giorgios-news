@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A personal newspaper, refreshed three times a day with balanced, concise stories.">
+<meta name="theme-color" content="#ebe3cf" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1a15" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Giorgio's News">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>Giorgio's News</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: a broadsheet front page — boxed masthead with ears, section rail, lead story, then three ruled columns; each story opens as a full report. */
+:root {
+  --paper: #ebe3cf;
+  --paper-deep: #e0d6bd;
+  --ink: #1c1a16;
+  --ink-soft: #4a443a;
+  --rule: #2b271f;
+  --accent: #8b1d13;
+  --good: #2f5f2a;
+  --bad: #8b1d13;
+  --even: #5a5346;
+  --scrim: rgba(28,26,22,.55);
+  --mount: #f4efe2;
+  --shadow: rgba(40,30,15,.45);
+  --f-mast: "UnifrakturMaguntia", "Old English Text MT", Georgia, serif;
+  --f-head: "Playfair Display", "Times New Roman", Georgia, serif;
+  --f-body: "Old Standard TT", "Times New Roman", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #1d1a15; --paper-deep: #26221b; --ink: #e9e0cb; --ink-soft: #b9ae97; --rule: #8f8571;
+  --accent: #e07a62; --good: #8fc07f; --bad: #e07a62; --even: #b2a891; --scrim: rgba(0,0,0,.65); --mount: #2b271f; --shadow: rgba(0,0,0,.7); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --paper: #1d1a15; --paper-deep: #26221b; --ink: #e9e0cb; --ink-soft: #b9ae97; --rule: #8f8571;
+  --accent: #e07a62; --good: #8fc07f; --bad: #e07a62; --even: #b2a891; --scrim: rgba(0,0,0,.65); --mount: #2b271f; --shadow: rgba(0,0,0,.7); color-scheme: dark }
+
+* { box-sizing: border-box; }
+body {
+  background: var(--paper);
+  background-image:
+    radial-gradient(ellipse at 20% 10%, transparent 60%, color-mix(in srgb, var(--paper-deep) 70%, transparent) 100%),
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--ink) 2%, transparent) 0 1px, transparent 1px 3px);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 17px;
+  line-height: 1.5;
+}
+.sheet {
+  max-width: 1180px; margin: 0 auto;
+  padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ── Masthead ───────────────────────────────── */
+.mast { display: grid; grid-template-columns: 170px 1fr 170px; gap: 16px; align-items: center; }
+.ear { border: 1.5px solid var(--rule); padding: 8px 10px; text-align: center; font-size: 12px; line-height: 1.35; }
+.ear b { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; border-bottom: 1px solid var(--rule); margin-bottom: 4px; padding-bottom: 3px; }
+.title { text-align: center; font-family: var(--f-mast); font-weight: 400; font-size: clamp(44px, 9vw, 104px); line-height: 1; margin: 0; letter-spacing: .01em; }
+.dateline {
+  margin-top: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  border-top: 3px double var(--rule); border-bottom: 3px double var(--rule);
+  padding: 6px 2px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700;
+}
+.dateline select {
+  font: inherit; letter-spacing: .06em; background: transparent; color: var(--ink);
+  border: 1px solid var(--rule); padding: 3px 6px; border-radius: 0; max-width: 100%;
+}
+
+/* ── Sections rail ──────────────────────────── */
+.rail { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; padding: 12px 0 10px; border-bottom: 1px solid var(--rule); }
+.rail-label { font-family: var(--f-head); font-style: italic; font-weight: 700; margin-right: 4px; }
+.chip {
+  font: 700 12px/1 var(--f-body); letter-spacing: .1em; text-transform: uppercase;
+  padding: 7px 10px; border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; border-radius: 0;
+}
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.chip.good[aria-pressed="true"] { background: var(--good); border-color: var(--good); color: var(--paper); }
+.chip-all { border-style: dashed; }
+.balance { margin-left: auto; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.scale { display: inline-flex; height: 8px; width: 120px; border: 1px solid var(--rule); }
+.scale span { display: block; height: 100%; }
+
+/* ── Stories ────────────────────────────────── */
+.notice { padding: 40px 0; text-align: center; font-style: italic; color: var(--ink-soft); }
+.notice h2 { font-family: var(--f-head); font-style: normal; font-size: 30px; color: var(--ink); margin: 0 0 6px; }
+
+/* Lead: headline across the top, photo directly beneath it on the left, text beside it. */
+.lead { display: grid; grid-template-columns: 1.25fr 1fr; column-gap: 28px; padding: 20px 0; border-bottom: 3px double var(--rule); }
+.lead .lead-head { grid-column: 1 / -1; }
+.lead .hl { font-size: clamp(30px, 4.2vw, 50px); line-height: 1.04; margin-bottom: 12px; }
+.lead figure.ph { margin: 0; }
+
+.columns { column-count: 3; column-gap: 32px; column-rule: 1px solid var(--rule); padding-top: 20px; }
+.columns .story { break-inside: avoid; margin-bottom: 26px; padding-bottom: 22px; border-bottom: 1px solid color-mix(in srgb, var(--rule) 45%, transparent); }
+
+.story { min-width: 0; cursor: pointer; }
+.story:hover .hl { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.kicker { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.tone { color: var(--even); font-weight: 400; font-style: italic; letter-spacing: .06em; text-transform: none; font-size: 12px; }
+.tone.positive { color: var(--good); }
+.tone.negative { color: var(--bad); }
+.hl { font-family: var(--f-head); font-weight: 900; font-size: 25px; line-height: 1.1; margin: 0 0 6px; text-wrap: balance; }
+.deck { font-family: var(--f-head); font-style: italic; font-weight: 700; font-size: 16px; line-height: 1.3; color: var(--ink-soft); margin: 0 0 10px; text-wrap: balance; }
+/* Left-aligned, unhyphenated text: even word spacing in narrow columns. */
+.story p, .report p { margin: 0 0 10px; text-align: left; hyphens: none; word-spacing: normal; letter-spacing: normal; }
+.body p:first-child::first-letter { font-family: var(--f-head); font-weight: 900; float: left; font-size: 3.1em; line-height: .82; padding: 4px 6px 0 0; }
+figure.ph { margin: 2px 0 12px; }
+.lead-text .deck { margin-top: 0; }
+@media (max-width: 960px) { .lead figure.ph { margin-bottom: 12px; } }
+/* Photo plate: a pale mount inside a double rule with a lifted shadow, like a print pasted onto the page.
+   Whole photo always shown at its own proportions; never cropped. */
+figure.ph .mount {
+  position: relative; padding: 8px; background: var(--mount);
+  border: 1px solid var(--rule);
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--rule), 0 6px 14px -6px var(--shadow);
+  margin: 4px;
+}
+figure.ph img { display: block; width: 100%; max-width: 100%; height: auto; max-height: 520px; object-fit: contain; margin: 0 auto;
+  outline: 1px solid color-mix(in srgb, var(--rule) 55%, transparent); filter: saturate(.9) contrast(1.03); }
+figure.ph figcaption { font-size: 12px; line-height: 1.35; color: var(--ink-soft); padding: 8px 4px 0; font-style: italic; }
+figure.ph figcaption small { font-style: normal; opacity: .85; }
+
+.box { border: 1px solid var(--rule); padding: 10px 12px; margin: 10px 0; font-size: 15px; line-height: 1.45; background: color-mix(in srgb, var(--paper-deep) 55%, transparent); }
+.box b { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 3px; }
+.more { display: inline-block; margin-top: 4px; font: 700 12px var(--f-body); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); background: none; border: 0; border-bottom: 1px solid currentColor; padding: 0 0 1px; cursor: pointer; }
+.sources { font-size: 13px; color: var(--ink-soft); }
+.sources a { text-underline-offset: 2px; }
+
+.foot { margin-top: 28px; border-top: 3px double var(--rule); padding-top: 10px; font-size: 13px; color: var(--ink-soft); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+
+/* ── Full report ────────────────────────────── */
+.overlay { position: fixed; inset: 0; z-index: 20; overflow-y: auto; overscroll-behavior: contain; background: var(--scrim);
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.overlay .sheet { max-width: 860px; margin: 24px auto; background: var(--paper); border: 1px solid var(--rule); box-shadow: 0 10px 40px rgba(0,0,0,.35); padding-block: 18px 36px; }
+.report-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border-bottom: 3px double var(--rule); padding-bottom: 8px; margin-bottom: 16px; }
+.report-top .mini { font-family: var(--f-mast); font-size: 28px; }
+.back { font: 700 12px var(--f-body); letter-spacing: .1em; text-transform: uppercase; background: transparent; color: var(--ink); border: 1px solid var(--rule); padding: 7px 10px; cursor: pointer; }
+.report .hl { font-size: clamp(28px, 4vw, 44px); line-height: 1.06; }
+.report .deck { font-size: 19px; }
+.report figure.ph img { max-height: 560px; }
+.report .body { font-size: 18px; line-height: 1.6; }
+.report .body p { margin-bottom: 14px; }
+
+@media (max-width: 960px) {
+  .columns { column-count: 2; }
+  .lead { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .mast { grid-template-columns: 1fr; }
+  .ear { display: none; }
+  .columns { column-count: 1; column-rule: none; }
+  .dateline { justify-content: center; text-align: center; }
+  .balance { margin-left: 0; width: 100%; }
+  .overlay .sheet { margin: 0; border: 0; min-height: 100%; }
+  .report .body { font-size: 17px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .story { animation: ink .5s ease-out both; }
+  @keyframes ink { from { opacity: .35; } to { opacity: 1; } }
+}
+
+/* Base reset for the standalone site. */
+html { -webkit-text-size-adjust: 100%; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; min-height: 100vh; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+  <header>
+    <div class="mast">
+      <div class="ear"><b>This Edition</b><span id="earEd">Awaiting the presses</span></div>
+      <h1 class="title">Giorgio's News</h1>
+      <div class="ear"><b>Our Pledge</b>Fair. Brief. The good with the grim.</div>
+    </div>
+    <div class="dateline">
+      <span id="dateText">Gathered from many sources</span>
+      <label><span style="position:absolute;left:-9999px">Choose edition</span>
+        <select id="editionPick" aria-label="Choose edition"><option>Latest edition</option></select></label>
+      <span>Price: Free to the Reader</span>
+    </div>
+    <nav class="rail" aria-label="Sections">
+      <span class="rail-label">Sections:</span>
+      <div id="chips" style="display:contents"></div>
+      <div class="balance" title="How this edition's stories lean in tone">
+        <span>Tone of the day</span>
+        <span class="scale" id="scale"></span>
+        <span id="scaleText"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main id="front">
+    <div class="notice"><h2>The presses are warming up</h2>Today's edition is on its way. Stories appear here as soon as they are filed.</div>
+  </main>
+
+  <footer class="foot">
+    <span>Compiled three times daily from multiple outlets across the spectrum. Photographs from open-licence collections, credited beneath each.</span>
+    <span id="stale"></span>
+  </footer>
+</div>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="repHed">
+    <div class="report-top">
+      <button class="back" id="backBtn" type="button">&larr; Back to front page</button>
+      <span class="mini">Giorgio's News</span>
+    </div>
+    <article class="report" id="report"></article>
+  </div>
+</div>
+
+<script>
+const TOPICS = ["World","UK","Politics","Business","Science & Tech","Health","Environment","Sport","Culture"];
+const PREF_KEY = "gn-sections";
+let selected = loadPrefs();
+let editions = [];
+let current = null;
+
+function loadPrefs() {
+  try { const v = JSON.parse(localStorage.getItem(PREF_KEY)); if (v && Array.isArray(v.topics)) return { topics: new Set(v.topics), goodOnly: !!v.goodOnly }; } catch (e) {}
+  return { topics: new Set(TOPICS), goodOnly: false };
+}
+function savePrefs() {
+  try { localStorage.setItem(PREF_KEY, JSON.stringify({ topics: [...selected.topics], goodOnly: selected.goodOnly })); } catch (e) {}
+}
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function safeUrl(u) { return typeof u === "string" && (u.startsWith("https://") || /^images\/[A-Za-z0-9._\/-]+$/.test(u)) ? u : null; }
+function storyId(s, i) { return (typeof s.id === "string" && /^[A-Za-z0-9-]{1,40}$/.test(s.id)) ? s.id : "s" + (i + 1); }
+
+function renderChips() {
+  const box = document.getElementById("chips");
+  box.replaceChildren();
+  const all = el("button", "chip chip-all", selected.topics.size === TOPICS.length ? "Clear all" : "All sections");
+  all.type = "button";
+  all.onclick = () => { selected.topics = selected.topics.size === TOPICS.length ? new Set() : new Set(TOPICS); savePrefs(); renderChips(); renderFront(); };
+  box.append(all);
+  for (const t of TOPICS) {
+    const b = el("button", "chip", t); b.type = "button";
+    b.setAttribute("aria-pressed", selected.topics.has(t));
+    b.onclick = () => { selected.topics.has(t) ? selected.topics.delete(t) : selected.topics.add(t); savePrefs(); renderChips(); renderFront(); };
+    box.append(b);
+  }
+  const g = el("button", "chip good", "Good News Only"); g.type = "button";
+  g.setAttribute("aria-pressed", selected.goodOnly);
+  g.onclick = () => { selected.goodOnly = !selected.goodOnly; savePrefs(); renderChips(); renderFront(); };
+  box.append(g);
+}
+
+function toneLabel(t) { return t === "positive" ? "Good news" : t === "negative" ? "Troubling" : "Mixed / developing"; }
+function kicker(s) { const k = el("div", "kicker"); k.append(el("span", null, s.topic || "News"), el("span", "tone " + (s.tone || "neutral"), toneLabel(s.tone))); return k; }
+function figure(img, eager) {
+  const u = img && safeUrl(img.url); if (!u) return null;
+  const f = el("figure", "ph");
+  const i = el("img"); i.src = u; i.alt = img.alt || img.caption || ""; i.loading = eager ? "eager" : "lazy"; i.decoding = "async";
+  const m = el("div", "mount"); m.append(i); f.append(m);
+  const cap = el("figcaption", null, (img.caption || "") + " ");
+  if (img.credit) cap.append(el("small", null, "Photo: " + img.credit));
+  f.append(cap);
+  return f;
+}
+function bodyOf(list) { const b = el("div", "body"); (list || []).forEach(p => b.append(el("p", null, p))); return b; }
+function openStory(id) { if (location.hash !== "#" + id) location.hash = id; else showReport(); }
+
+function storyEl(s, i, isLead) {
+  const id = storyId(s, i);
+  const a = el("article", "story"); a.tabIndex = 0;
+  const head = el("div", "lead-head");
+  head.append(kicker(s), el("h2", "hl", s.headline || ""));
+  const fig = figure(s.image, isLead);
+  const text = el("div", "lead-text");
+  if (s.deck) text.append(el("p", "deck", s.deck));
+  text.append(bodyOf(s.body));
+  if (s.context) { const b = el("div", "box"); b.append(el("b", null, "Context"), el("span", null, s.context)); text.append(b); }
+  const more = el("button", "more", "Read the full report →"); more.type = "button"; text.append(more);
+
+  // Photo always sits directly beneath the headline.
+  a.append(head);
+  if (fig) a.append(fig);
+  a.append(text);
+  a.onclick = () => openStory(id);
+  a.onkeydown = e => { if (e.key === "Enter") openStory(id); };
+  return a;
+}
+
+function renderBalance(stories) {
+  const c = { positive: 0, neutral: 0, negative: 0 };
+  stories.forEach(s => c[s.tone in c ? s.tone : "neutral"]++);
+  const n = stories.length || 1;
+  const sc = document.getElementById("scale"); sc.replaceChildren();
+  [["positive","var(--good)"],["neutral","var(--even)"],["negative","var(--bad)"]].forEach(([k, col]) => {
+    const sp = el("span"); sp.style.width = (c[k] / n * 100) + "%"; sp.style.background = col; sc.append(sp);
+  });
+  document.getElementById("scaleText").textContent = `${c.positive} good · ${c.neutral} mixed · ${c.negative} troubling`;
+}
+
+function renderFront() {
+  const front = document.getElementById("front");
+  if (!current) return;
+  const all = (current.stories || []).map((s, i) => ({ s, i }));
+  renderBalance(current.stories || []);
+  const shown = all.filter(({ s }) => (selected.topics.has(s.topic) || !TOPICS.includes(s.topic)) && (!selected.goodOnly || s.tone === "positive"));
+  front.replaceChildren();
+  if (!shown.length) {
+    const n = el("div", "notice"); n.append(el("h2", null, "Nothing in these sections today"), "Choose more sections above to see the rest of this edition.");
+    front.append(n); return;
+  }
+  const li = Math.max(0, shown.findIndex(x => x.s.lead));
+  const lead = storyEl(shown[li].s, shown[li].i, true); lead.classList.add("lead");
+  const cols = el("div", "columns");
+  shown.forEach(({ s, i }, k) => { if (k !== li) cols.append(storyEl(s, i, false)); });
+  front.append(lead, cols);
+}
+
+function showReport() {
+  const ov = document.getElementById("overlay");
+  const id = location.hash.slice(1);
+  const list = current ? (current.stories || []) : [];
+  const idx = list.findIndex((s, i) => storyId(s, i) === id);
+  if (!id || idx < 0) { if (!ov.hidden) { ov.hidden = true; document.body.style.overflow = ""; } return; }
+  const s = list[idx];
+  const r = document.getElementById("report"); r.replaceChildren();
+  r.append(kicker(s));
+  const h = el("h2", "hl", s.headline || ""); h.id = "repHed"; r.append(h);
+  const fig = figure(s.image, true); if (fig) r.append(fig);
+  if (s.deck) r.append(el("p", "deck", s.deck));
+  r.append(bodyOf(s.article && s.article.length ? s.article : s.body));
+  if (s.context) { const b = el("div", "box"); b.append(el("b", null, "Context"), el("span", null, s.context)); r.append(b); }
+  if (s.perspectives) { const b = el("div", "box"); b.append(el("b", null, "Differing views"), el("span", null, s.perspectives)); r.append(b); }
+  if (s.sources && s.sources.length) {
+    const src = el("p", "sources"); src.append("Sources: ");
+    s.sources.forEach((x, n) => {
+      const u = safeUrl(x.url);
+      if (u) { const l = el("a", null, x.name || "link"); l.href = u; l.target = "_blank"; l.rel = "noopener"; src.append(l); }
+      else src.append(x.name || "");
+      if (n < s.sources.length - 1) src.append(" · ");
+    });
+    r.append(src);
+  }
+  const wasHidden = ov.hidden;
+  ov.hidden = false; document.body.style.overflow = "hidden"; ov.scrollTop = 0;
+  if (wasHidden) document.getElementById("backBtn").focus({ preventScroll: true });
+}
+function closeReport() { if (location.hash) history.replaceState(null, "", location.pathname + location.search); showReport(); }
+document.getElementById("backBtn").onclick = closeReport;
+document.getElementById("overlay").addEventListener("click", e => { if (e.target.id === "overlay") closeReport(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !document.getElementById("overlay").hidden) closeReport(); });
+window.addEventListener("hashchange", showReport);
+
+function fmtDate(iso) {
+  const d = new Date(iso);
+  return isNaN(d) ? "" : d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+}
+function fmtTime(iso) { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }); }
+
+function showEdition(ed) {
+  current = ed;
+  document.getElementById("dateText").textContent = `${fmtDate(ed.publishedAt)} · ${ed.label || "Edition"}`;
+  document.getElementById("earEd").textContent = `${ed.label || "Edition"}, filed ${fmtTime(ed.publishedAt)}. ${(ed.stories || []).length} stories.`;
+  renderFront(); showReport();
+}
+
+function renderPicker() {
+  const sel = document.getElementById("editionPick");
+  sel.replaceChildren();
+  editions.forEach((e, i) => {
+    const o = el("option", null, (i === 0 ? "Latest: " : "") + `${e.label || "Edition"}, ${new Date(e.publishedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short" })} ${fmtTime(e.publishedAt)}`);
+    o.value = e._id; if (current && current._id === e._id) o.selected = true; sel.append(o);
+  });
+}
+
+
+renderChips();
+
+(async () => {
+  const front = document.getElementById("front");
+  const stale = document.getElementById("stale");
+  async function getJson(path) {
+    const r = await fetch(path, { cache: "no-cache" });
+    if (!r.ok) throw new Error(path + " " + r.status);
+    return r.json();
+  }
+  // Show which edition you have and when it was filed; the service worker keeps the last one for offline reading.
+  try {
+    const index = await getJson("editions/index.json");
+    editions = (index.editions || []).map(e => Object.assign({ _id: e.id }, e));
+    if (!editions.length) return;
+    const latest = await getJson("editions/" + encodeURIComponent(editions[0]._id) + ".json");
+    Object.assign(editions[0], latest);
+    showEdition(editions[0]);
+    renderPicker();
+  } catch (e) {
+    const n = el("div", "notice");
+    n.append(el("h2", null, "The presses have stopped"), "This edition couldn't be loaded. Check your connection and pull down to try again.");
+    front.replaceChildren(n);
+    stale.textContent = navigator.onLine ? "" : "You are offline.";
+  }
+})();
+
+// Load an older edition on demand when it is chosen in the picker.
+document.getElementById("editionPick").addEventListener("change", async ev => {
+  const e = editions.find(x => x._id === ev.target.value);
+  if (!e) return;
+  if (!e.stories) {
+    try {
+      const r = await fetch("editions/" + encodeURIComponent(e._id) + ".json", { cache: "no-cache" });
+      Object.assign(e, await r.json());
+    } catch (err) { document.getElementById("stale").textContent = "That edition couldn't be loaded."; return; }
+  }
+  closeReport(); showEdition(e); window.scrollTo({ top: 0 });
+}, true);
+
+// Refresh when the app comes back to the foreground, so a new edition appears without reinstalling.
+document.addEventListener("visibilitychange", async () => {
+  if (document.visibilityState !== "visible" || !editions.length) return;
+  try {
+    const r = await fetch("editions/index.json", { cache: "no-cache" });
+    const idx = await r.json();
+    if (idx.editions && idx.editions[0] && idx.editions[0].id !== editions[0]._id) location.reload();
+  } catch (e) {}
+});
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
+</script>
+</body>
+</html>

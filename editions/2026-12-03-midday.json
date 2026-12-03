@@ -1,0 +1,1102 @@
+{
+    "label":  "Midday Edition",
+    "number":  1,
+    "publishedAt":  "2026-12-03T14:32:43+00:00",
+    "stories":  [
+                    {
+                        "id":  "hera-dimorphos",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "headline":  "First Close-Up of the Asteroid Humanity Hit Reveals a Huge Crater",
+                        "deck":  "Europe\u0027s Hera probe finds Dimorphos flattened, tumbling and trailed by hundreds of boulders",
+                        "body":  [
+                                     "Four years after NASA deliberately crashed a spacecraft into a small asteroid to test planetary defence, Europe\u0027s Hera probe has arrived to inspect the damage.",
+                                     "Its first images show a stadium-sized crater spanning almost the whole of one face of Dimorphos, an asteroid now tumbling chaotically and surrounded by hundreds of boulders."
+                                 ],
+                        "article":  [
+                                        "In September 2022, NASA\u0027s DART spacecraft flew deliberately into Dimorphos, a 160-metre moonlet orbiting a larger asteroid called Didymos, about 11 million kilometres from Earth. It was humanity\u0027s first test of whether an asteroid could be nudged off course. The collision shortened Dimorphos\u0027s orbit by around half an hour, far more than expected.",
+                                        "Now the European Space Agency\u0027s Hera spacecraft has arrived to do what DART could not: look at the aftermath up close. Its first images, taken from about 30 kilometres away at a resolution of roughly three metres per pixel, have been released by ESA and its partners.",
+                                        "They show that the face of Dimorphos that took the hit now looks flattened. A crater spans nearly its full width, with a mound at its centre. Live Science described it as stadium-sized.",
+                                        "Long-exposure images revealed something scientists had only suspected: hundreds of boulders, from tens of centimetres to about 10 metres across, orbiting the Didymos-Dimorphos pair. They are thought to be debris blasted off by the impact, and are visible only when several exposures are combined.",
+                                        "Hera also found that the collision has left Dimorphos rotating irregularly. One ESA scientist said the asteroid is \"tumbling in a chaotic way\". Before the impact, like most moons, it is thought to have kept the same face towards its partner.",
+                                        "Reports differ slightly on dates: ESA\u0027s image release is reported as 25 November, while one ESA-linked account says the pictures were taken around Hera\u0027s arrival in early November.",
+                                        "Over the coming months Hera will map both asteroids in detail, measure Dimorphos\u0027s mass and release two shoebox-sized satellites to fly closer still. The results will tell scientists how much force is needed to deflect a dangerous asteroid, and how a rubble-pile body responds when hit."
+                                    ],
+                        "context":  "Neither Didymos nor Dimorphos poses any threat to Earth. The pair were chosen because they offered a safe, measurable test. DART and Hera together form the first full experiment in asteroid deflection, a technique that could one day protect the planet.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/hera-dimorphos.jpg",
+                                      "caption":  "The Didymos asteroid system photographed by Hera during its approach. Dimorphos orbits the larger Didymos.",
+                                      "credit":  "ESA Operations, CC BY-SA 3.0 IGO, via Wikimedia Commons",
+                                      "alt":  "A grey, rocky asteroid against black space"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+                                        },
+                                        {
+                                            "name":  "Universe Today",
+                                            "url":  "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos"
+                                        },
+                                        {
+                                            "name":  "Instituto de Astrofisica de Canarias",
+                                            "url":  "https://www.iac.es/en/outreach/news/esas-hera-mission-reveals-first-images-asteroid-dimorphos-after-dart-impact"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wegovy-liver",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "headline":  "NHS Set to Offer Wegovy for Serious Fatty Liver Disease",
+                        "deck":  "England becomes the first in Europe to back the drug for MASH",
+                        "body":  [
+                                     "NICE has recommended semaglutide (Wegovy) for adults in England with MASH, a serious fatty liver disease, who have moderate to advanced scarring.",
+                                     "In trials, the condition resolved in about 63% of patients after 72 weeks, against 34% on placebo."
+                                 ],
+                        "article":  [
+                                        "The health watchdog NICE has published final draft guidance recommending semaglutide, sold as Wegovy, for adults in England with metabolic dysfunction-associated steatohepatitis, known as MASH, who have moderate to advanced liver scarring but not cirrhosis.",
+                                        "It is the first medicine recommended for the condition in England. Eligibility will depend on the severity of liver disease, measured as fibrosis stages F2 and F3, rather than on body mass index.",
+                                        "In the clinical trial considered by NICE, around 63% of people taking semaglutide saw their MASH resolve without their liver scarring getting worse after 72 weeks, compared with 34% of those on a placebo. The trial is continuing for a total of 240 weeks to establish whether the improvements reduce deaths, liver transplants and other serious outcomes.",
+                                        "Estimates of how many people will benefit vary. The Guardian reports the NHS could offer the drug to more than 60,000 patients a year. NICE-based reporting says more than 600,000 people in England could be eligible, though most have not been diagnosed.",
+                                        "The drug is expected to be available on the NHS by mid-2027. England becomes one of the first countries, after the US and Japan, and the first in Europe, to approve semaglutide for MASH.",
+                                        "Because the guidance is a final draft, it could still change before it is formally published."
+                                    ],
+                        "context":  "MASH is an advanced form of fatty liver disease, linked to obesity and type 2 diabetes. It can progress to cirrhosis, liver failure and liver cancer, and liver disease is one of the leading causes of death in younger adults in the UK.",
+                        "perspectives":  "Liver charities have welcomed the decision. Some clinicians have raised concerns about the cost of long-term treatment and about how the NHS will identify the many undiagnosed patients who could benefit.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/wegovy-liver.jpg",
+                                      "caption":  "A semaglutide injection pen. The same drug is sold as Wegovy for weight and liver use.",
+                                      "credit":  "HualinXMN, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Blue injection pen on a grey surface"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "NICE",
+                                            "url":  "https://www.nice.org.uk/news/articles/nice-recommends-first-medicine-for-serious-form-of-fatty-liver-disease"
+                                        },
+                                        {
+                                            "name":  "AOL / The Guardian",
+                                            "url":  "https://www.aol.co.uk/articles/nhs-could-offer-wegovy-patients-000135000.html"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "kyiv-mall",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "headline":  "Russian Strikes Hit Kyiv Shopping Centre as German Embassy Is Damaged",
+                        "deck":  "Four killed in the capital\u0027s Obolon district; Berlin summons Russia\u0027s ambassador",
+                        "body":  [
+                                     "A Russian strike hit a shopping centre in Kyiv\u0027s Obolon district on Thursday, killing at least four people and injuring at least 12, according to Mayor Vitali Klitschko and the Kyiv Independent.",
+                                     "A day earlier the German embassy was damaged in strikes on the capital, prompting Berlin to summon Russia\u0027s ambassador. Ukrainian officials say Wednesday\u0027s attacks across the country killed at least 21."
+                                 ],
+                        "article":  [
+                                        "A Russian strike hit a shopping centre in Kyiv\u0027s northern Obolon district on Thursday, killing at least four people and injuring at least 12, according to the city\u0027s mayor, Vitali Klitschko, and reporting by the Kyiv Independent. The strike struck the roof of the building, which sits directly above Heroiv Dnipra metro station. The station was closed while emergency crews worked at the site.",
+                                        "The attack came a day after a wave of strikes across Ukraine that officials said killed at least 21 people and injured around 60. During Wednesday\u0027s attacks on Kyiv, the German embassy was damaged. Accounts differ slightly: one report says a drone exploded outside the compound, blowing out windows. Germany\u0027s ambassador, Boris Ruge, said embassy staff were unharmed but that a person was killed outside the building.",
+                                        "Germany\u0027s foreign minister, Johann Wadephul, confirmed the damage and summoned Russia\u0027s ambassador in Berlin, a formal diplomatic protest. Other buildings in central Kyiv, including the city\u0027s opera house, were reported damaged in the same period.",
+                                        "Ukraine\u0027s foreign minister, Andrii Sybiha, said he had briefed US Secretary of State Marco Rubio on the attacks and on the need to strengthen Ukraine\u0027s air defences. Rubio has warned that the war risks spreading beyond Ukraine\u0027s borders. There was no detailed public response from Washington to Thursday\u0027s strike at the time of writing.",
+                                        "Ukraine has continued its own long-range campaign. France 24 reported that Ukraine launched hundreds of drones at Russia overnight, while Russian forces struck ships in the Black Sea. Both sides say they are targeting military and energy infrastructure.",
+                                        "The pattern of heavy strikes on cities as winter sets in has been repeated in each year of the full-scale war, with attacks on power stations and substations causing rolling blackouts. Shopping centres and residential buildings have been hit before, including the Retroville and Amstor malls in earlier years of the conflict.",
+                                        "Rescue work at the Obolon site was continuing on Thursday afternoon, and officials cautioned that casualty figures could change as debris is cleared."
+                                    ],
+                        "context":  "The full-scale war is nearing the end of its fifth year. Each winter, strikes on cities and the power grid intensify. Diplomatic efforts to agree a ceasefire have repeatedly stalled, and Ukraine\u0027s allies are debating how much more air-defence equipment they can supply.",
+                        "perspectives":  "Kyiv and its European partners say Russia is deliberately targeting civilians. Moscow consistently says it strikes only military and energy targets and denies hitting civilian sites; it had not commented on the Obolon strike at the time of writing.",
+                        "sources":  [
+                                        {
+                                            "name":  "Kyiv Independent",
+                                            "url":  "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+                                        },
+                                        {
+                                            "name":  "HNGN",
+                                            "url":  "https://www.hngn.com/articles/274030/20261203/kyiv-mall-hit-after-russian-strikes-damage-german-embassy-opera.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "caption":  "Heroiv Dnipra metro station in Obolon, which sits beneath the shopping centre that was hit (pre-war photo).",
+                                      "url":  "images/2026-12-03-midday/kyiv-mall.jpg",
+                                      "credit":  "Håkan Henriksson, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Low station building with Cyrillic lettering on a sunny square in Kyiv"
+                                  },
+                        "lead":  false
+                    },
+                    {
+                        "id":  "triple-star",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "headline":  "Astronomers Find a Star System That \u0027Should Not Exist\u0027 on Our Doorstep",
+                        "deck":  "Two dead stars and a survivor, just 28 light-years away, defy the textbooks",
+                        "body":  [
+                                     "Astronomers hunting for planets around a nearby red dwarf have instead found that it belongs to a triple-star system containing two white dwarfs, the closest such system known.",
+                                     "\"This system should not exist,\" said one of the researchers, because the red dwarf ought to have been swallowed long ago."
+                                 ],
+                        "article":  [
+                                        "A team led by the Trottier Institute for Research on Exoplanets at the Universite de Montreal was searching for planets around a small red dwarf star about 28 light-years from Earth when they noticed something odd in its motion.",
+                                        "Further observations revealed that the red dwarf is not alone. It is locked in orbit with a white dwarf, the dense, Earth-sized remnant of a dead star, and a second white dwarf circles the pair at a much greater distance. The system has been named Welopo\u0027ai. It is the closest known triple system to contain two white dwarfs.",
+                                        "What puzzles astronomers is how the red dwarf survived. The inner white dwarf was once a star about 40% more massive than the Sun. As such stars die, they swell into red giants hundreds of times their original size. A companion as close as this red dwarf, now orbiting about 4.6 times the Earth-Sun distance, closer than Jupiter is to the Sun, would normally have been engulfed, or the two stars would have merged.",
+                                        "Instead the red dwarf appears to have come through unscathed, in a surprisingly wide and stable orbit. \"This system should not exist,\" Patrick Dufour, a white dwarf specialist at the Universite de Montreal, told Space.com, adding that there was no clean explanation for how it got there.",
+                                        "The findings were published in the journal Astronomy and Astrophysics. Because the system is so close, it can be studied in unusual detail, and astronomers hope it will help explain how stars in multiple systems interact as they die.",
+                                        "Reports differ slightly on the distance, with one giving 27.6 light-years rather than 28."
+                                    ],
+                        "context":  "Most stars in our galaxy are in pairs or larger groups, and the way companions affect each other\u0027s lives and deaths is still poorly understood. White dwarfs are the fate that awaits the Sun in about five billion years.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/triple-star.png",
+                                      "caption":  "The Welopōʻai system photographed from Earth on 20 November: the red dwarf with its close white dwarf (A) and the distant second white dwarf (B).",
+                                      "credit":  "Ray Madhira, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Telescope image with two labelled points of light among stars"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/astronomy/stars/astronomers-discover-rare-triple-star-system-just-28-light-years-from-earth-and-they-have-no-idea-how-it-has-survived"
+                                        },
+                                        {
+                                            "name":  "Smithsonian",
+                                            "url":  "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/"
+                                        },
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "migrant-boat",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "headline":  "Hundreds Feared Dead as Migrant Boat Sinks Off Mauritania",
+                        "deck":  "Toll disputed: one official says 224 died; other counts are lower",
+                        "body":  [
+                                     "A boat carrying migrants from Senegal capsized near Nouadhibou, Mauritania, on the Atlantic route to the Canary Islands. A Senegalese official told the BBC that 224 of the 395 aboard died.",
+                                     "Mauritania\u0027s coast guard confirmed rescuing more than 170 people but has not confirmed a death toll."
+                                 ],
+                        "article":  [
+                                        "A boat carrying migrants from the Senegalese coastal town of Bargny capsized in waters near Nouadhibou, in northern Mauritania, while heading for Spain\u0027s Canary Islands, officials said this week.",
+                                        "Babacar Seck, an official in Bargny\u0027s mayor\u0027s office, told the BBC that 395 people had been aboard and that only 171 survived, which would put the number of dead at 224. If confirmed, it would be one of the deadliest single disasters on the route this year.",
+                                        "Other figures differ. Mauritania\u0027s coast guard said it had rescued more than 170 migrants but did not confirm a death toll, or that the vessel had capsized. Al Jazeera reported more than 100 dead. A Senegalese news site citing consular sources said about 314 people had been on board, of whom about 160 reached Nouadhibou, leaving roughly 150 dead or missing.",
+                                        "Such discrepancies are common in the immediate aftermath of sinkings at sea, where passenger numbers are not recorded and bodies may never be recovered.",
+                                        "The disaster comes amid a sharp rise in departures. The UN refugee agency says more than 8,200 migrants arrived in the Canary Islands in the first 12 days of November alone, triple the total for the whole of November last year. Another boat that left Senegal sank earlier in the month with dozens dead.",
+                                        "Senegal\u0027s President, Bassirou Diomaye Faye, has vowed to crack down on the smuggling networks that organise the journeys, which typically use long wooden fishing boats, known as pirogues, and can take more than a week.",
+                                        "Migrants making the crossing cite unemployment, the decline of local fishing and insecurity in the Sahel as reasons for leaving. Spain and the EU have funded coastal patrols in Senegal and Mauritania, but departures have continued."
+                                    ],
+                        "context":  "The Atlantic route from West Africa to the Canaries is one of the deadliest migration routes in the world because of its length and rough seas. Arrivals rose again this autumn after a lull earlier in the year.",
+                        "sources":  [
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/world/2026/12/02/more-than-200-people-dead-migrant-ship-off-west-africa-official-says/"
+                                        },
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/hundreds-dead-migrant-boat-sinks-senegal-5HjdnsJ_2/"
+                                        },
+                                        {
+                                            "name":  "Daily News Egypt",
+                                            "url":  "https://africa.dailynewsegypt.com/senegal-migrant-boat-mauritania/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/migrant-boat.jpg",
+                                      "caption":  "Wooden pirogues at Saint-Louis, Senegal. Boats of this kind are used for the Atlantic crossing to the Canary Islands (file photo).",
+                                      "credit":  "Adjoajo, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Long wooden pirogue boats on calm water off the Senegalese coast"
+                                  },
+                        "lead":  false
+                    },
+                    {
+                        "id":  "famine-warning",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "headline":  "Famine Warnings \u0027Flashing Red\u0027 in Sudan, South Sudan and Somalia",
+                        "deck":  "UN chief appeals for $2.8 billion as aid plans remain less than half funded",
+                        "body":  [
+                                     "UN Secretary-General António Guterres warned that famine signs are \"flashing red\" in Sudan, South Sudan and Somalia, driven by conflict and climate shocks worsened by El Niño.",
+                                     "Humanitarian plans for the three countries are less than half funded, leaving a $2.8 billion gap."
+                                 ],
+                        "article":  [
+                                        "The UN Secretary-General, António Guterres, has warned that famine warning signs are \"flashing red\" in Sudan, South Sudan and Somalia, and appealed for urgent funding to prevent mass starvation. \"Famine is never inevitable,\" he said.",
+                                        "Guterres blamed conflict for destroying lives and livelihoods, and said climate shocks, made worse by the current El Niño, were threatening harvests across the Horn of Africa.",
+                                        "In South Sudan, more than half the population faces crisis-level hunger or worse, according to UN figures, and analysts have identified a credible risk of famine in hard-to-reach parts of Jonglei and Upper Nile states, where fighting has cut off supplies.",
+                                        "In Somalia, the risk of famine has eased in the Baidoa area, but experts say severe food shortages and malnutrition still affect millions. In Sudan, where war between the army and the Rapid Support Forces has continued since April 2023, reports put the number facing acute food insecurity at more than 19 million.",
+                                        "The UN says humanitarian response plans for the three countries are \"not even half funded\", leaving a gap of $2.8 billion. Aid agencies have been forced to cut rations and close programmes after reductions in funding from major donors over the past two years.",
+                                        "Famine is a formal technical classification, declared only when specific thresholds for food shortage, acute malnutrition and deaths are met. Warnings of famine risk are intended to trigger action before those thresholds are crossed."
+                                    ],
+                        "context":  "Famine was confirmed in parts of Sudan in 2024. Donor funding for humanitarian aid has fallen sharply since 2025, while El Niño is expected to bring drought to parts of East Africa and floods to others.",
+                        "sources":  [
+                                        {
+                                            "name":  "UN News",
+                                            "url":  "https://news.un.org/en/story/2026/12/1168919"
+                                        },
+                                        {
+                                            "name":  "TRT World",
+                                            "url":  "https://www.trtworld.com/article/d715010355ef"
+                                        },
+                                        {
+                                            "name":  "Free Malaysia Today (AFP)",
+                                            "url":  "https://freemalaysiatoday.com/category/world/2026/12/03/un-chief-warns-of-famine-risk-in-the-horn-of-africa"
+                                        }
+                                    ],
+                        "image":  {
+                                      "caption":  "UN Secretary-General António Guterres, who issued the warning, at the COP31 climate summit in Türkiye.",
+                                      "url":  "images/2026-12-03-midday/famine-warning.jpg",
+                                      "credit":  "Xuthoria, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "António Guterres speaking at a UN conference podium"
+                                  },
+                        "lead":  false
+                    },
+                    {
+                        "id":  "iran-blockade",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "headline":  "Iran Says It Is Preparing to Break US Blockade as Inflation Soars",
+                        "deck":  "Stand-off over the Strait of Hormuz continues with no talks in sight",
+                        "body":  [
+                                     "Senior Iranian official Mohsen Rezaei told CNN that Tehran is preparing to break the US naval blockade in the Strait of Hormuz, and warned of an economic shock if Washington resumes strikes.",
+                                     "The blockade has halted Iran\u0027s oil exports; its central bank puts inflation at 85.8%."
+                                 ],
+                        "article":  [
+                                        "Mohsen Rezaei, a senior Iranian security official and former commander of the Revolutionary Guards, told CNN in an interview published on 30 November that Iran is preparing to break the US naval blockade in the Strait of Hormuz.",
+                                        "He warned that if President Trump relaunches broad US strikes, Iran would inflict what he called \"the greatest economic crisis of the century\", worse than 1929. He did not explain how.",
+                                        "The blockade is preventing Iran from exporting oil, its main source of foreign currency. Iran\u0027s central bank puts year-on-year inflation at 85.8%, with goods inflation at 118.3%, according to Iran International. Rezaei acknowledged rising prices and the currency\u0027s fall but said Iranians were prepared to endure them.",
+                                        "Diplomacy has stalled. Iran has set seven conditions for reopening the strait, including an end to the war, the lifting of sanctions and removal of the blockade. President Trump says he will keep the blockade in place and said last week he was inclined to resume strikes after the new year if no deal is reached.",
+                                        "NATO\u0027s secretary-general has backed US policy, while Tehran has warned other countries against helping to enforce the blockade.",
+                                        "About a fifth of the world\u0027s oil normally passes through the Strait of Hormuz, which is about 21 miles wide at its narrowest. Disruption there pushed oil above $100 a barrel earlier this year."
+                                    ],
+                        "context":  "The conflict began with US-Israeli strikes on Iran on 28 February 2026. Fighting has since paused, but the US blockade has remained. Oil prices fell below $100 a barrel in early November.",
+                        "perspectives":  "Some analysts, such as those writing in National Security Journal, say Iran\u0027s threat lacks credibility given its weakened economy, and note that many Iranians mocked it online. Others, including reporting by Iran International, stress that the blockade leaves Iran in an increasingly desperate position, which could make it more willing to take risks at sea.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/iran-blockade.jpg",
+                                      "caption":  "A US Navy destroyer during a mine-clearance mission in the Strait of Hormuz.",
+                                      "credit":  "NAVCENT Public Affairs, public domain, via Wikimedia Commons",
+                                      "alt":  "A grey warship in haze in the Strait of Hormuz"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "CNN",
+                                            "url":  "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk"
+                                        },
+                                        {
+                                            "name":  "The Hill",
+                                            "url":  "https://thehill.com/policy/defense/6248765-iran-strait-of-hormuz-us-blockade-tehran/"
+                                        },
+                                        {
+                                            "name":  "National Security Journal",
+                                            "url":  "https://nationalsecurityjournal.org/iran-didnt-see-this-coming-at-all-its-own-people-mocked-a-threat-to-wreck-the-us-economy-as-inflation-at-home-hit-85-8-percent/"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "epstein-files",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "headline":  "Congress Sends Second Epstein Files Bill to Trump",
+                        "deck":  "Senate passes it unanimously; White House has not said whether he will sign",
+                        "body":  [
+                                     "The Senate unanimously passed the Epstein Files Transparency Act II on Wednesday, a day after the House approved it 419-4.",
+                                     "The bill would let survivors, members of Congress and state attorneys general sue the Justice Department over withheld or poorly redacted records."
+                                 ],
+                        "article":  [
+                                        "The US Senate on Wednesday unanimously passed the Epstein Files Transparency Act II, sending it to President Trump. The House of Representatives had approved the bill by 419 votes to four the day before.",
+                                        "Democratic Senator Jeff Merkley brought the bill to the floor under a procedure that allows passage without a recorded vote if no senator objects. None did. A single objection would have stalled it.",
+                                        "The measure builds on the original Epstein Files Transparency Act, which President Trump signed into law last year and which required the Justice Department to release its files on the late financier and convicted sex offender Jeffrey Epstein.",
+                                        "Many of the documents released under that law failed to conceal the personal information of survivors of sexual abuse, while other material was withheld or heavily redacted. The new bill aims to address both problems.",
+                                        "It would allow survivors, members of Congress and state attorneys general to sue the Justice Department in federal court over withheld or improperly redacted records. It also sets out criminal penalties for officials who conceal, remove, destroy or misrepresent documents.",
+                                        "The White House has not said whether the president will sign the bill. Reports suggest he had urged senators not to pass it. If he vetoes it, Congress could override with two-thirds majorities in both chambers, margins the bill has already exceeded."
+                                    ],
+                        "context":  "Epstein died in jail in 2019 while awaiting trial on sex-trafficking charges. The handling of the government\u0027s files about him has been a recurring source of controversy across the political spectrum.",
+                        "perspectives":  "Supporters in both parties say the bill is needed to protect survivors and ensure full disclosure. The administration has argued in the past that some material must be withheld to protect victims and ongoing investigations.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/epstein-files.jpg",
+                                      "caption":  "Senator Jeff Merkley, who brought the bill to the Senate floor.",
+                                      "credit":  "United States Senate, public domain, via Wikimedia Commons",
+                                      "alt":  "Official portrait of Senator Jeff Merkley"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+                                        },
+                                        {
+                                            "name":  "Time",
+                                            "url":  "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/"
+                                        },
+                                        {
+                                            "name":  "Fox News",
+                                            "url":  "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "super-ice",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "headline":  "Scientists Revive a Wartime Idea to Make Ice as Strong as Concrete",
+                        "deck":  "\u0027BioPykrete\u0027 is ten times stronger than ordinary ice and far harder to shatter",
+                        "body":  [
+                                     "Researchers at the Hebrew University of Jerusalem have created a reinforced ice that withstands about ten times the crushing force of ordinary ice, in the range of low-grade concrete.",
+                                     "It is inspired by Pykrete, a Second World War plan to build aircraft carriers out of ice and wood pulp."
+                                 ],
+                        "article":  [
+                                        "Ordinary ice is brittle: once a crack starts, it races through the material. Researchers at the Hebrew University of Jerusalem say they have found a way to stop that happening.",
+                                        "Their material, called BioPykrete, adds a network of cellulose fibres to water before freezing, together with a protein that acts as a molecular bridge between the ice and the cellulose. When a crack begins to spread, it runs into the cellulose network, which blocks it.",
+                                        "In laboratory compression tests, the reinforced ice withstood roughly ten times the stress of pure ice, about 30 to 40 megapascals, similar to low-grade concrete. It also absorbed about 70 times more energy before breaking.",
+                                        "The idea has a colourful history. During the Second World War, the British inventor Geoffrey Pyke proposed mixing ice with wood pulp to build enormous, unsinkable aircraft carriers. The material, named Pykrete after him, was tested in Canada, but the ship was never built.",
+                                        "The researchers see the most likely use in polar regions, where shipping concrete and steel is expensive and ice is abundant. One report stressed that this is a laboratory proof of concept, not a building material that will appear on construction sites soon.",
+                                        "The work was published in the journal Colloids and Surfaces B: Biointerfaces."
+                                    ],
+                        "context":  "Building in the Arctic and Antarctic is costly because materials must be shipped or flown in. A strong material made largely from local ice could cut costs and emissions for research stations and temporary structures.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/super-ice.jpg",
+                                      "caption":  "A block of pykrete, the wartime mix of ice and wood pulp that inspired the new material.",
+                                      "credit":  "Charles Nichols, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "A brownish block of frozen pykrete on the ground"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
+                                        },
+                                        {
+                                            "name":  "American Friends of the Hebrew University",
+                                            "url":  "https://www.afhu.org/2026/09/22/scientists-create-super-ice-that-is-10-times-stronger-and-far-harder-to-shatter/"
+                                        },
+                                        {
+                                            "name":  "Gadget Review",
+                                            "url":  "https://www.gadgetreview.com/scientists-engineer-ice-10-times-stronger-than-normal-ice"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "petrol-prices",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "headline":  "Petrol Falls a Record 16p a Litre in November",
+                        "deck":  "A family tank costs nearly £9 less, and the RAC expects prices under 150p soon",
+                        "body":  [
+                                     "Average unleaded fell from 171.89p to 155.69p a litre in November, the RAC says, the biggest monthly fall since its records began in 2000.",
+                                     "A 55-litre family car now costs £85.63 to fill, and further falls are expected."
+                                 ],
+                        "article":  [
+                                        "The average price of a litre of unleaded petrol in the UK fell by 16.2p during November, from 171.89p to 155.69p, according to the RAC\u0027s Fuel Watch data. It is the largest single-month fall since the motoring organisation began keeping records in 2000, beating the previous record of 12.89p set in August 2022.",
+                                        "Filling a typical 55-litre family car with petrol now costs £85.63, £8.91 less than at the start of the month.",
+                                        "The fall follows lower oil prices. Brent crude dropped below $100 a barrel on 4 November, the day after the US midterm elections, and has stayed below that level since.",
+                                        "The RAC\u0027s head of policy, Simon Williams, said petrol should fall below 150p a litre within the next week or so, and diesel below 185p, provided retailers pass on lower wholesale costs. The RAC has repeatedly accused large retailers of being slow to cut prices when costs fall.",
+                                        "Prices vary widely. Northern Ireland ended November with the UK\u0027s cheapest fuel, at 136.9p for petrol and 163.9p for diesel. Motorway service stations cut prices by only about 14p, leaving unleaded at 179.90p and diesel at 204.60p.",
+                                        "Despite the fall, both fuels remain far above their levels before the US and Israeli strikes on Iran began on 28 February 2026, when petrol averaged 132.83p and diesel 142.38p."
+                                    ],
+                        "context":  "Fuel prices feed directly into inflation and household budgets. The Iran conflict and the blockade of the Strait of Hormuz drove a spike in oil prices earlier this year, which is now partly unwinding.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/petrol-prices.jpg",
+                                      "caption":  "Pump prices displayed at a filling station in Warwick (file photo).",
+                                      "credit":  "Robin Stott, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Roadside fuel price sign showing unleaded and diesel prices"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "RAC",
+                                            "url":  "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-by-16p-litre-ahead-of-christmas/"
+                                        },
+                                        {
+                                            "name":  "Morningstar / Alliance News",
+                                            "url":  "https://global.morningstar.com/en-gb/news/alliance-news/1796290458269334700/price-of-petrol-in-uk-drops-by-record-amount-in-single-month"
+                                        },
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/uk-petrol-prices-december-2026-record-drop-fuel-5HjdnwT_2/"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "ni-nurses",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "headline":  "Nurses in Northern Ireland Begin Industrial Action Over Pay",
+                        "deck":  "Staff will work only contracted hours after a 3.3% award went unpaid",
+                        "body":  [
+                                     "Royal College of Nursing members in Northern Ireland began open-ended action short of a strike today, refusing overtime and non-nursing duties.",
+                                     "Nurses in England and Wales received a 3.3% rise from April; those in Northern Ireland have not."
+                                 ],
+                        "article":  [
+                                        "Nurses in Northern Ireland began continuous industrial action short of a strike on Thursday in a dispute over pay. Members of the Royal College of Nursing (RCN) working in Health and Social Care services voted for the action, with 93% of those voting in favour, a result announced on 24 November.",
+                                        "Under the action, nurses will work only their contracted hours, take all their breaks, refuse overtime and decline non-nursing duties and acting-up roles. There is no end date.",
+                                        "The dispute centres on the 2026-27 pay award. An independent pay review body recommended a 3.3% rise from April. Nurses in England and Wales have received it, but the award has not been implemented in Northern Ireland.",
+                                        "The RCN blames the Northern Ireland Executive and the Department of Health. Health Minister Robbie Butler has said pay parity cannot be restored without a sufficient budget, and that none had been agreed seven months into the financial year.",
+                                        "No date for a full strike has been confirmed. One report says the RCN is coordinating with other health unions on a possible joint strike day, likely in early January.",
+                                        "Health leaders have warned that the action could add pressure to hospitals over winter, when demand peaks. The RCN says patient safety will be protected."
+                                    ],
+                        "context":  "Health spending in Northern Ireland is set by its power-sharing Executive, which has repeatedly struggled to agree budgets. A similar pay parity dispute led to the first strike in the RCN\u0027s history, in Northern Ireland in December 2019.",
+                        "perspectives":  "The RCN says nurses are being treated unfairly compared with colleagues elsewhere in the UK. The Department of Health says it supports fair pay but cannot fund the award without additional money from the Executive or Westminster.",
+                        "sources":  [
+                                        {
+                                            "name":  "Royal College of Nursing",
+                                            "url":  "https://www.rcn.org.uk/news-and-events/news/nursing-staff-vote-overwhelmingly-for-industrial-action-in-pay-dispute"
+                                        },
+                                        {
+                                            "name":  "Nursing in Practice",
+                                            "url":  "https://www.nursinginpractice.com/latest-news/nurses-in-northern-ireland-to-take-industrial-action-over-pay/"
+                                        },
+                                        {
+                                            "name":  "News Minimalist (BBC)",
+                                            "url":  "https://www.newsminimalist.com/articles/nurses-in-northern-ireland-begin-industrial-action-over-unpaid-pay-award-dca4d3d2"
+                                        }
+                                    ],
+                        "image":  {
+                                      "caption":  "Northern Ireland Health Minister Robbie Butler in the Assembly.",
+                                      "url":  "images/2026-12-03-midday/ni-nurses.jpg",
+                                      "credit":  "Northern Ireland Assembly, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Robbie Butler in a blue suit in the Assembly chamber"
+                                  },
+                        "lead":  false
+                    },
+                    {
+                        "id":  "smart-glasses",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "headline":  "Parliament Bans Smart Glasses From Westminster",
+                        "deck":  "Camera wearables barred from Sunday over privacy and security fears",
+                        "body":  [
+                                     "Smart glasses and other camera-equipped wearables will be banned across the parliamentary estate from 7 December, both Houses have announced.",
+                                     "Mobile phones and existing smartwatches are not affected."
+                                 ],
+                        "article":  [
+                                        "The UK Parliament has announced a ban on smart glasses and other wearable devices fitted with cameras across the Westminster estate, taking effect on Sunday 7 December. The decision followed consultation across the House of Commons and House of Lords.",
+                                        "The ban covers smart glasses, camera-equipped pin badges and some earbuds or headphones with built-in cameras. It does not apply to mobile phones or existing smartwatch models.",
+                                        "Officials cited privacy and security. Parliament is a working building and a public one, with thousands of visitors each week, and such devices can record people without their knowledge.",
+                                        "One report says exemptions may cover prescription glasses with the camera disabled, assistive devices for blind and partially sighted visitors, and accredited broadcast journalists, though this has not been widely confirmed.",
+                                        "The rule applies only to the parliamentary estate and is not a national ban. The government is separately examining whether smart glasses need further restrictions in particular settings.",
+                                        "Courts in England and Wales already restrict the use of camera glasses, and some cinemas have introduced their own bans."
+                                    ],
+                        "context":  "Camera glasses, led by Meta\u0027s Ray-Ban models, have become much more common in the past two years. Privacy campaigners say it is hard for bystanders to know when they are being filmed.",
+                        "perspectives":  "Privacy advocates have welcomed the move and called for similar rules elsewhere. Some technology commentators argue blanket bans are hard to enforce and may affect people who use the devices as accessibility aids.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/smart-glasses.jpg",
+                                      "caption":  "Ray-Ban Meta camera glasses, among the devices covered by the ban.",
+                                      "credit":  "CCadio, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Black smart glasses in front of a brown case"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Dawn (Reuters)",
+                                            "url":  "https://www.dawn.com/news/2048666/british-parliament-bans-smart-glasses-on-its-grounds"
+                                        },
+                                        {
+                                            "name":  "Digital Trends",
+                                            "url":  "https://www.digitaltrends.com/uk/no-more-smart-glasses-in-parliament-westminster-cracks-down-on-covert-filming/"
+                                        },
+                                        {
+                                            "name":  "Technology.org",
+                                            "url":  "https://www.technology.org/2026/12/03/uk-parliament-bans-smart-glasses-camera-wearables-westminster/"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "cariheart",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "headline":  "AI Tool That Predicts Heart Attacks Approved for NHS",
+                        "deck":  "Oxford-developed scan analysis flags risk up to a decade ahead",
+                        "body":  [
+                                     "NICE has recommended CaRi-Heart, an AI tool that analyses heart CT scans to predict heart attack risk up to ten years ahead, for use across the NHS in England.",
+                                     "Its developers say it can identify people who would otherwise be told their hearts are healthy."
+                                 ],
+                        "article":  [
+                                        "An artificial intelligence tool that can predict a person\u0027s risk of a heart attack up to ten years in advance has been recommended for use across the NHS in England by NICE, in guidance published on 2 December.",
+                                        "The technology, called CaRi-Heart, was developed at the University of Oxford and is sold by Caristo Diagnostics, an Oxford spin-out company. It analyses routine cardiac CT scans to detect inflammation in the fat surrounding the coronary arteries, an early warning sign that standard scans do not show.",
+                                        "NICE recommends the tool for everyone who has a cardiac CT scan after experiencing chest pain. It is expected to be most useful for people whose scans show no significant narrowing of the arteries. They are usually reassured and sent home, but some remain at high risk.",
+                                        "In an NHS England study of 1,600 patients, about half of those assessed started statin treatment or had their dose increased as a result.",
+                                        "Modelling by Oxford researchers suggests that using the tool on every 5,000 scans could prevent 129 cardiac deaths, 96 heart attacks, 22 strokes and 68 cases of heart failure. These are projections, not outcomes measured in routine use.",
+                                        "Oxford University Hospitals described it as the first health system to offer routine testing of this kind."
+                                    ],
+                        "context":  "Heart and circulatory disease causes about a quarter of all deaths in the UK. Many heart attacks occur in people whose arteries had not shown significant narrowing on earlier tests.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/cariheart.jpg",
+                                      "caption":  "A 3D reconstruction of the heart from a coronary CT scan, the kind of image the AI tool analyses.",
+                                      "credit":  "Goleisureintl, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "3D rendered heart from a CT scan showing coronary arteries"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "University of Oxford",
+                                            "url":  "https://www.ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use"
+                                        },
+                                        {
+                                            "name":  "Oxford University Hospitals",
+                                            "url":  "https://www.ouh.nhs.uk/news/articles/2516/"
+                                        },
+                                        {
+                                            "name":  "HuffPost UK",
+                                            "url":  "https://www.huffingtonpost.co.uk/entry/nhs-heart-attack-ai-cariheart_uk_6b1003bae4b0d2eeb434b2d0"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "greek-tomb",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "headline":  "Archaeologists Reach Doorway of 2,200-Year-Old Greek Tomb in Romania",
+                        "deck":  "Ten metres down, they found altars, scallop shells and clay objects possibly linked to Dionysus",
+                        "body":  [
+                                     "Archaeologists on Romania\u0027s Black Sea coast have dug 10 metres into a great burial mound to reach the entrance of a Hellenistic Greek tomb, sealed about 2,200 years ago.",
+                                     "Outside the doorway were ritual hearths, burnt scallop shells and small clay objects that may be linked to the god Dionysus."
+                                 ],
+                        "article":  [
+                                        "The Dulcesti tumulus, near the resort town of Mangalia, is part of the burial ground of Callatis, a Greek colony founded on the western shore of the Black Sea, probably in the early 4th century BC, by settlers from Heraclea Pontica in what is now Turkey.",
+                                        "A team led by archaeologist Maria-Magdalena Stefan of the National Museum of Romanian History dug down through the mound to reach a buried entrance about 10 metres below the surface. Reports describe its walls as more than 1.6 metres thick.",
+                                        "Immediately outside the entrance they identified four hearths. The largest may have served as an altar for libations, liquid offerings poured for the dead or for the gods.",
+                                        "In the ashes were burnt shells of the Mediterranean scallop Pecten jacobaeus, which would have been imported. Ms Stefan associates them with fertility and immortality.",
+                                        "The team also found small clay objects which they tentatively compare with the \u0027toys of Zagreus\u0027. In Orphic myth, the infant god Zagreus, identified with Dionysus, was lured by toys before being killed and reborn, making such objects a symbol of death and rebirth. The researchers stress that this interpretation is preliminary and needs laboratory analysis.",
+                                        "The entrance had originally been closed with a double-leaf stone door and was later sealed by alterations to the masonry. The chamber itself has not yet been fully explored."
+                                    ],
+                        "context":  "Greek city-states founded dozens of colonies around the Black Sea from the 7th century BC. Callatis grew rich on trade in grain, and its monumental tombs are among the best evidence of how its elite lived and died.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/greek-tomb.jpg",
+                                      "caption":  "A Greek funerary stele from the necropolis of Callatis, the ancient city whose burial ground contains the tomb.",
+                                      "credit":  "Dorieo, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Carved stone grave marker with a pediment and a seated figure in relief"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Heritage Daily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/2200-year-old-monumental-tomb-investigated-on-romanias-black-sea-coast/160248"
+                                        },
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/entrance-to-romanias-2200-year-old-fortress-like-greek-tumulus-discovered-10-meters-underground/"
+                                        },
+                                        {
+                                            "name":  "La Brujula Verde",
+                                            "url":  "https://www.labrujulaverde.com/en/2026/12/archaeologists-in-romania-open-greek-tomb-sealed-2200-years-ago-and-find-bonfires-for-libations-scallop-shells-and-toys-of-dionysus/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "paraquat-ban",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "headline":  "India and Bangladesh Ban Pesticide Linked to Suicides",
+                        "deck":  "WHO calls the paraquat bans \u0027momentous\u0027 and expects thousands of lives saved",
+                        "body":  [
+                                     "Two of the world\u0027s biggest rice producers have banned paraquat, a highly toxic weedkiller. The WHO says the move could save thousands of lives.",
+                                     "Pesticide poisoning is linked to about one in five suicides worldwide."
+                                 ],
+                        "article":  [
+                                        "India and Bangladesh, the world\u0027s largest and third-largest rice producers, have declared national bans on paraquat, one of the most toxic weedkillers in agricultural use. The bans were announced in September and have drawn praise this week from the World Health Organization, which called the decision \"momentous\".",
+                                        "Paraquat is highly poisonous if swallowed, and there is no antidote. The WHO estimates that about one in five suicides worldwide involve the ingestion of pesticides, mostly in rural areas of low- and middle-income countries where toxic chemicals are easy to obtain.",
+                                        "The WHO said it expects the bans to save thousands of lives and to set an important precedent for other countries.",
+                                        "The chemical has also been linked to Parkinson\u0027s disease and to poisoning among farm workers who handle it. It is already banned in more than 70 countries, including the UK and the rest of the EU.",
+                                        "Major producers and users, including the United States and China, still permit it in some form.",
+                                        "One aggregator has reported that India\u0027s ban could be stayed or narrowed following legal or industry challenges. That report could not be confirmed."
+                                    ],
+                        "context":  "Restricting access to lethal pesticides is one of the most effective suicide-prevention measures known. Sri Lanka\u0027s bans on the most toxic pesticides from the 1990s onwards are credited with a large fall in its suicide rate.",
+                        "perspectives":  "Some farmers\u0027 organisations argue that paraquat is cheap and effective, and that alternatives are more expensive or more labour-intensive. Public health groups say safer weed-control methods are widely available.",
+                        "sources":  [
+                                        {
+                                            "name":  "Good News Network",
+                                            "url":  "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/"
+                                        },
+                                        {
+                                            "name":  "Fix The News",
+                                            "url":  "https://fixthenews.com/s/bangladesh-and-india-ban-paraquat-pesticide-to-prevent-83bac8"
+                                        },
+                                        {
+                                            "name":  "Manorama Yearbook",
+                                            "url":  "https://www.manoramayearbook.in/current-affairs/india/2026/11/13/india-bans-paraquat-explained.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "caption":  "A farmer at work in a rice paddy in Rajshahi, Bangladesh, one of the two countries that has banned paraquat.",
+                                      "url":  "images/2026-12-03-midday/paraquat-ban.jpg",
+                                      "credit":  "Tahmid Reza, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Farmer bending over young rice plants in a flooded field"
+                                  },
+                        "lead":  false
+                    },
+                    {
+                        "id":  "el-nino",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "headline":  "Record El Niño to Last Until at Least March, Says UN Weather Agency",
+                        "deck":  "WMO calls it the strongest since 1950; NOAA\u0027s reading is more cautious",
+                        "body":  [
+                                     "The World Meteorological Organization says El Niño is almost certain to persist through March 2027, peaking around December and January.",
+                                     "It warns of higher risks of drought, floods and extreme heat, and a hotter 2027."
+                                 ],
+                        "article":  [
+                                        "The World Meteorological Organization (WMO) said on Thursday that the chance of El Niño conditions persisting through March 2027 is close to 100%, falling to about 90% through April and about 80% through May.",
+                                        "The event is forecast to peak in December and January. Sea surface temperatures in the central and eastern equatorial Pacific are projected to average a record 3.6C above normal between December and February. The WMO describes it as the strongest El Niño since modern datasets began in 1950.",
+                                        "The agency said effects would continue after the peak, raising the risk of drought in some regions, flooding in others, extreme heat and shifting rainfall patterns. It expects El Niño to push global temperatures higher in 2027.",
+                                        "The WMO stressed that impacts consistent with El Niño are more likely, but not guaranteed, in any given place.",
+                                        "The US National Oceanic and Atmospheric Administration (NOAA) has reportedly assessed the event as slightly short of record strength, using its own measures.",
+                                        "Governments and aid agencies use these forecasts to prepare for crop failures, water shortages and disease outbreaks. The UN has already linked El Niño to worsening hunger in East Africa."
+                                    ],
+                        "context":  "El Niño is a natural, periodic warming of the tropical Pacific that shifts weather patterns around the world. Combined with long-term warming from greenhouse gases, strong El Niños tend to produce record global temperatures in the following year, as happened in 2016 and 2024.",
+                        "perspectives":  "The WMO describes the event as the strongest on record. NOAA\u0027s assessment reportedly falls just short of that label. Both agencies agree it is exceptionally strong.",
+                        "sources":  [
+                                        {
+                                            "name":  "WMO",
+                                            "url":  "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+                                        },
+                                        {
+                                            "name":  "CBC",
+                                            "url":  "https://cbc.ca/news/climate/el-nino-wmo-2027-warmest-year-9.7445482"
+                                        },
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/US/el-nino-reaches-record-strength-continue-bring-impacts/story?id=138617268"
+                                        }
+                                    ],
+                        "image":  {
+                                      "caption":  "Sea-surface temperature anomalies across the Pacific on 10 November 2026, showing the current El Niño.",
+                                      "url":  "images/2026-12-03-midday/el-nino.png",
+                                      "credit":  "NOAA CoastWatch, public domain, via Wikimedia Commons",
+                                      "alt":  "Map of the Pacific with a band of deep red warm water along the equator"
+                                  },
+                        "lead":  false
+                    },
+                    {
+                        "id":  "majorca-coal",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "headline":  "Majorca Shuts Its Last Coal Units Four Years Early",
+                        "deck":  "Es Murterar station ends coal burning as renewables grow on the island",
+                        "body":  [
+                                     "Majorca has been authorised to permanently close the last coal-fired units at its Es Murterar power station, four years ahead of schedule.",
+                                     "Two gas turbines will remain to guarantee the island\u0027s electricity supply."
+                                 ],
+                        "article":  [
+                                        "The Spanish island of Majorca has received authorisation to permanently close the remaining coal-fired units at the Es Murterar power station near Alcúdia, four years earlier than planned.",
+                                        "The closure covers units three and four, the last of the plant\u0027s coal-burning generators. The energy company Endesa, which operates the station, said two gas turbines would remain in service to guarantee the island\u0027s electricity supply.",
+                                        "The Balearic regional government described the move as an important step in decarbonising the islands.",
+                                        "Es Murterar was for decades the largest single source of electricity on Majorca and one of the largest emitters of carbon dioxide in the Balearics. Its output has fallen as solar power has expanded on the island and as an undersea cable connecting Majorca to the Spanish mainland grid has carried more electricity.",
+                                        "Spain has been closing coal plants rapidly. Coal now provides a very small share of the country\u0027s electricity, while wind and solar provide the largest.",
+                                        "Some experts have cautioned that Spain still faces challenges in electrifying transport and heating, and in strengthening its grid, after a nationwide blackout in April 2025."
+                                    ],
+                        "context":  "Islands are often among the last places to give up fossil fuel power because they cannot easily draw on neighbouring grids. Several European countries, including the UK in 2024, have now stopped burning coal for electricity altogether.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/majorca-coal.jpg",
+                                      "caption":  "The chimney of Es Murterar power station, seen across the S\u0027Albufera wetlands.",
+                                      "credit":  "Chixoy, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Power station chimney beyond reeds and hills on Majorca"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "The Portugal News",
+                                            "url":  "https://www.theportugalnews.com/news/2026-11-15/mallorca-permanently-closes-coal-power-plant/1115464"
+                                        },
+                                        {
+                                            "name":  "Yahoo News",
+                                            "url":  "https://ca.news.yahoo.com/tiny-spanish-island-quits-coal-150042407.html"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "markets-yields",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "headline":  "Bond Yields Top 5% as Fed Is Expected to Raise Rates",
+                        "deck":  "Dow edges up while tech shares slip; US jobs report due Friday",
+                        "body":  [
+                                     "The 10-year US Treasury yield rose above 5% on Wednesday. The Dow gained 0.63% while the Nasdaq fell 0.45%.",
+                                     "Markets expect the Federal Reserve to raise rates by a quarter point on 9 December."
+                                 ],
+                        "article":  [
+                                        "The yield on the 10-year US Treasury bond rose 11.5 basis points to 5.074% on Wednesday, a level that tends to weigh on share prices by making safer assets more attractive.",
+                                        "Stock markets were mixed. The Dow Jones Industrial Average rose 0.63% to 51,257, while the technology-heavy Nasdaq fell 0.45% to 24,689. The S\u0026P 500 finished almost flat at 7,401. Traders shifted money from growth shares into companies more tied to the economic cycle.",
+                                        "Investors expect the Federal Reserve to raise its key interest rate by a quarter of a percentage point, to a range of 4.00% to 4.25%, at its meeting on 9 December. The European Central Bank is expected to raise its deposit rate to 2.75% on 17 December.",
+                                        "Recent data show inflation remains well above target. The Fed\u0027s preferred measure, the PCE price index, rose 3.8% in the year to October, with core inflation at 3.3%, its highest since late 2023.",
+                                        "The labour market is cooling but not collapsing. Payroll processor ADP said private employers added 76,000 jobs in November, slightly below forecasts of 80,000. CNBC reported that job openings rose in October to their highest level in more than two years. The official November jobs report is due on Friday.",
+                                        "Elsewhere, Brazil\u0027s economy shrank 0.4% in the third quarter, slightly more than expected."
+                                    ],
+                        "context":  "Central banks cut rates through 2024 and 2025 as inflation eased, but the oil shock from the Iran conflict has pushed prices up again. Tech shares fell sharply in November, with the S\u0026P 500 down 3.1% for the month as enthusiasm for AI cooled.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/markets-yields.jpg",
+                                      "caption":  "The Federal Reserve\u0027s Eccles Building in Washington, where rates are set.",
+                                      "credit":  "Federal Reserve, public domain, via Wikimedia Commons",
+                                      "alt":  "White marble Federal Reserve building under blue sky"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Rio Times",
+                                            "url":  "https://www.riotimesonline.com/global-economy-briefing-december-3-2026/"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+                                        },
+                                        {
+                                            "name":  "TalkMarkets",
+                                            "url":  "https://talkmarkets.com/article/the-december-2026-newsletter"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "genghis-manuscripts",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "headline":  "Lost Temple Yields Birch-Bark Texts With Teachings of Genghis Khan",
+                        "deck":  "Mongolian and Japanese archaeologists find fragments lying on a forgotten temple floor",
+                        "body":  [
+                                     "Archaeologists in Mongolia have recovered birch-bark manuscripts from the floor of a Buddhist temple that appears in no historical record.",
+                                     "One of the texts contains teachings attributed to Genghis Khan, said to have been given to his sons and brothers."
+                                 ],
+                        "article":  [
+                                        "A joint Mongolian and Japanese team excavating at Olon Sum in Ovorkhangai Province, central Mongolia, has recovered fragments of manuscripts written on birch bark in the traditional Mongol script.",
+                                        "The fragments were found on the floor of the eastern hall of a Buddhist temple, excavated for the first time. No historical record mentions the temple. Because the texts were recorded where they lay, researchers can study them in their original setting rather than as items detached from an archive.",
+                                        "Reports differ on the number. Archaeology Magazine and others give about 21 fragments from the eastern hall, while Mongolia\u0027s state news agency, Montsame, says around 30 fragments were found across two excavation areas this season.",
+                                        "According to Montsame, the manuscripts include a set of teachings attributed to Chinggis Khaan, the Mongolian name for Genghis Khan, said to have been addressed to his sons and younger brothers. Sayings attributed to the 13th-century ruler circulated widely in later centuries, and finds like this help historians trace how his legacy was preserved.",
+                                        "The Japanese side of the project includes Takashi Matsukawa, and the research team led by Shinichiro Miyake of Otani University plans to excavate the western half of the hall next.",
+                                        "Birch bark was widely used as a writing material across northern Asia because it was cheap and durable. A large cache of Mongolian birch-bark manuscripts found in the early 20th century by the Russian explorer Pyotr Kozlov is held partly at the Hermitage Museum in St Petersburg."
+                                    ],
+                        "context":  "Genghis Khan founded the Mongol Empire in the early 1200s, which became the largest contiguous land empire in history. Tibetan Buddhism spread widely in Mongolia from the 16th century.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/genghis-manuscripts.jpg",
+                                      "caption":  "Genghis Khan, in a 14th-century Yuan dynasty court portrait.",
+                                      "credit":  "Public domain, via Wikimedia Commons",
+                                      "alt":  "Painted portrait of Genghis Khan with a white beard and white cap"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeologymag.com/2026/12/birch-bark-manuscripts-mongolian-genghis-khans-teachings/"
+                                        },
+                                        {
+                                            "name":  "Montsame",
+                                            "url":  "https://montsame.mn/en/read/409818"
+                                        },
+                                        {
+                                            "name":  "Greek Reporter",
+                                            "url":  "https://greekreporter.com/2026/12/01/rare-manuscript-revealing-genghis-khans-teachings-unearthed-mongolia/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nvidia-hearing",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "headline":  "Nvidia Chief Faces Senators Over Chips Diverted to China",
+                        "deck":  "Jensen Huang says the company never knowingly sold to smugglers",
+                        "body":  [
+                                     "Nvidia\u0027s chief executive, Jensen Huang, appeared before the Senate Banking Committee over advanced chips that reached China through a Singapore-based customer.",
+                                     "In written testimony he said Nvidia never knowingly sold restricted chips to firms diverting them."
+                                 ],
+                        "article":  [
+                                        "Jensen Huang, chief executive of Nvidia, one of the world\u0027s most valuable companies, testified on Thursday before the US Senate Banking Committee about how its advanced AI chips reached China despite US export controls.",
+                                        "The hearing follows a closed-door session with a House committee on Tuesday, during which Huang acknowledged that advanced US semiconductors had been diverted to China. It was unclear whether he was referring specifically to Nvidia\u0027s chips.",
+                                        "At the centre of the inquiry is Megaspeed, a Singapore-based customer. The US Commerce Department blacklisted the company last month. Megaspeed and Nvidia both deny wrongdoing.",
+                                        "In his prepared statement, Huang said Nvidia never knowingly sold restricted chips to companies it believed were diverting them, and that he did not believe Megaspeed was sending chips to China. He said he never gave sensitive or confidential information to Alice Huang, a former Megaspeed executive whom US officials suspect of spying. NPR reported that he planned to tell senators he \"did not see clearly enough\" Nvidia\u0027s geopolitical risks until recently.",
+                                        "Huang said Nvidia has created new compliance roles, formed a board committee on national security and export controls, and developed technology to help detect smuggling.",
+                                        "Some lawmakers were sceptical. A House committee said earlier that Huang could not recall several details about Megaspeed, including how many chips were sold. Accounts of how senators responded on Thursday were still emerging."
+                                    ],
+                        "context":  "The US restricts sales of its most powerful AI chips to China on national security grounds. Huang has argued that tight restrictions help Chinese rivals such as Huawei, a position critics in Congress reject.",
+                        "perspectives":  "Critics in Congress say Nvidia showed \"willful blindness\" to where its chips ended up. Nvidia says it complies with the law, is cooperating with investigators and has strengthened its controls.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/nvidia-hearing.jpg",
+                                      "caption":  "Nvidia\u0027s chief executive, Jensen Huang, at Stanford in April 2026.",
+                                      "credit":  "Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Jensen Huang in a black leather jacket"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "gaia-dr4",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/gaia-dr4.jpg",
+                                      "caption":  "The Gaia spacecraft, which charted the stars from 2013 to 2025.",
+                                      "credit":  "European Space Agency, CC BY-SA 3.0 IGO, via Wikimedia Commons",
+                                      "alt":  "Gaia spacecraft with its circular sunshield"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "MPIA",
+                                            "url":  "https://www.mpia.de/6498503/2026_12_GaiaDR4_EN?c=5313826"
+                                        },
+                                        {
+                                            "name":  "Nature World News",
+                                            "url":  "https://www.natureworldnews.com/articles/74192/20261202/esas-gaia-data-release-4-maps-about-28-billion-stars-objects-across-milky-way.htm"
+                                        },
+                                        {
+                                            "name":  "ESA Cosmos",
+                                            "url":  "https://www.cosmos.esa.int/web/gaia/dr4-events"
+                                        }
+                                    ],
+                        "lead":  false,
+                        "headline":  "Gaia Uncovers 23 Hidden Black Holes, Including the Closest Yet",
+                        "deck":  "Europe\u0027s star map finds a black hole 650 light-years away and the heaviest of its kind",
+                        "body":  [
+                                     "The final big data release from Europe\u0027s Gaia telescope has revealed 23 previously unknown \u0027dormant\u0027 black holes, which give off no light and betray themselves only by tugging on companion stars.",
+                                     "One is about 650 light-years away, the closest known; another, at 37 times the mass of the Sun, is the heaviest of its kind found so far."
+                                 ],
+                        "article":  [
+                                        "The European Space Agency released the fourth major collection of data from its Gaia space telescope on 2 December. Based on 66 months of observations, nearly twice as long as the previous release, it charts about 2.8 billion stars and other objects. For the first time it includes every individual measurement taken of each one: about 400 terabytes in all.",
+                                        "Among the most striking results is a haul of black holes. Most known black holes are found because gas falling into them glows in X-rays. \u0027Dormant\u0027 black holes are quiet, and can only be detected by the way they make a visible companion star wobble as the two orbit each other. Gaia\u0027s precise measurements of stellar positions make it ideal for spotting that wobble.",
+                                        "A paper accompanying the release identifies 26 high-confidence systems hosting a dormant black hole, 23 of them previously unknown. One, about 650 light-years from Earth and paired with a white dwarf, is the closest known dormant black hole. Another is put at 37 times the mass of the Sun, which would make it the heaviest dormant black hole yet found, exceeding Gaia BH3, discovered in 2024 at about 33 solar masses.",
+                                        "The authors estimate the Milky Way may contain 100,000 or more such hidden black-hole pairs. They caution that not every candidate is certain, as other kinds of unseen companion can produce similar signals.",
+                                        "The release also gives astronomers new tools to find planets around other stars, to study how the Milky Way was assembled, and to calibrate the distance scale used across astronomy. A final \u0027legacy\u0027 release is expected no earlier than the end of 2030."
+                                    ],
+                        "context":  "Gaia launched in 2013 and finished its observations in 2025. Its earlier releases have been used in many thousands of scientific papers, making it one of the most productive space missions ever."
+                    },
+                    {
+                        "id":  "spacex-million",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "headline":  "Astronomers Alarmed as US Approves Up to a Million SpaceX Satellites",
+                        "deck":  "FCC authorises \u0027Starmind\u0027 orbital data centres; critics doubt it can be built",
+                        "body":  [
+                                     "The US Federal Communications Commission has authorised SpaceX to deploy up to one million satellites to act as orbital data centres for AI computing.",
+                                     "Astronomers warn the night sky and telescope images would be badly affected."
+                                 ],
+                        "article":  [
+                                        "The US Federal Communications Commission has authorised SpaceX to build and operate a constellation of up to one million satellites, which the company calls Starmind, to serve as orbital data centres for artificial intelligence computing.",
+                                        "The FCC\u0027s Space Bureau granted the application in part on 25 November, covering six orbital shells with a completion deadline of 2040. The approval is a ceiling, not a commitment, and no launch schedule has been set. For comparison, SpaceX\u0027s Starlink network, already the world\u0027s largest, numbers in the low tens of thousands at most.",
+                                        "The plan was opposed by Amazon, the satellite operator Viasat and the American Astronomical Society. Amazon called it \"a lofty ambition rather than a real plan\", arguing it would take centuries to deploy.",
+                                        "The European Southern Observatory modelled the effect on the night sky. It found that about two hours after sunset, almost 2,000 sunlit satellites would be visible to the naked eye under dark skies. An ESO astronomer said the Very Large Telescope in Chile could lose up to 10% of the pixels in every image.",
+                                        "The FCC said it would not substitute its judgment for SpaceX\u0027s on whether the technology is feasible. Reports differ on what conditions were attached; one outlet says approval depends on altitude limits, debris planning and deployment deadlines."
+                                    ],
+                        "context":  "The number of satellites in low Earth orbit has risen more than tenfold since 2019, mostly because of Starlink. Astronomers and space-safety experts have long warned about light pollution and collision risks.",
+                        "perspectives":  "SpaceX says orbital data centres could meet surging demand for AI computing using constant solar power. Astronomers and rival operators say the plan threatens science and space safety, and question whether it is realistic.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/spacex-million.jpg",
+                                      "caption":  "Streaks left by Starlink satellites across a telescope image, the problem astronomers fear will multiply.",
+                                      "credit":  "Victoria Girgis/Lowell Observatory, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Diagonal white satellite trails across a star field"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+                                        },
+                                        {
+                                            "name":  "EarthSky",
+                                            "url":  "https://earthsky.org/human-world/fcc-approves-one-million-data-centers-in-space/"
+                                        },
+                                        {
+                                            "name":  "The Watchers",
+                                            "url":  "https://watchers.news/epicenter/fcc-spacex-starmind-million-satellites-eso-astronomy/"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "premier-league",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "headline":  "Arsenal Held at Brentford as Chelsea Snatch 97th-Minute Winner",
+                        "deck":  "Gunners stay four points clear; Newcastle beat Manchester United",
+                        "body":  [
+                                     "A late Brentford equaliser denied Arsenal victory, but they remain top with 30 points from 13 games, four clear of Manchester City.",
+                                     "Estêvão scored in the 97th minute as Chelsea beat Crystal Palace 2-1."
+                                 ],
+                        "article":  [
+                                        "Arsenal remain top of the Premier League after a 1-1 draw at Brentford on Wednesday night, in which a late home goal denied them a win. They have 30 points from 13 games, four ahead of Manchester City, who beat Leeds United 2-0.",
+                                        "Chelsea\u0027s Brazilian teenager Estêvão scored in the 97th minute to give his side a 2-1 home win over Crystal Palace.",
+                                        "Liverpool beat Sunderland 2-1, Aston Villa beat Everton 2-1, and Newcastle United beat Manchester United 2-1, a defeat that increases pressure on the visitors.",
+                                        "Elsewhere, Hull City and Nottingham Forest drew 1-1, and Bournemouth and Brighton drew 0-0.",
+                                        "The midweek round is one of several packed into December before the Christmas and New Year fixtures, when squads are stretched and the title race often begins to take shape."
+                                    ],
+                        "context":  "Manchester City, who won four consecutive titles from 2021 to 2024, are again Arsenal\u0027s closest challengers. With 25 rounds still to play, a four-point lead is far from decisive.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/premier-league.jpg",
+                                      "caption":  "Stamford Bridge, where Estêvão\u0027s late goal beat Crystal Palace.",
+                                      "credit":  "Ank kumar, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Exterior of Stamford Bridge stadium"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ",
+                                            "url":  "https://www.rte.ie/sport/soccer/2026/1202/1601464-wednesdays-premier-league-updates/"
+                                        },
+                                        {
+                                            "name":  "NBC Sports",
+                                            "url":  "https://www.nbcsports.com/soccer/premier-league"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "human-catapult",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "headline":  "Skydivers Fired From Europe\u0027s Tallest Chimney Set Catapult Records",
+                        "deck":  "Launched from zero to 112mph in just over two seconds",
+                        "body":  [
+                                     "Two skydivers have set two Guinness World Records by being launched from a giant catapult built inside Europe\u0027s tallest chimney, in Trbovlje, Slovenia.",
+                                     "Dani Roman reached just over 100 metres above the launch point on his own."
+                                 ],
+                        "article":  [
+                                        "The veteran skydivers Dani Roman and Fred Fugen have set two Guinness World Records using a purpose-built human catapult installed inside the chimney of a former power station at Trbovlje, Slovenia, the tallest flue-gas stack in Europe.",
+                                        "The 60-metre catapult accelerated them from a standstill to about 180 km/h (112mph) in 2.15 seconds, before releasing them into the air above the chimney. They then opened parachutes to land.",
+                                        "Roman went first, alone, and reached 100.36 metres above his release point, recognised by Guinness as the greatest height reached by human catapult.",
+                                        "The pair then launched together. Roman reached 75.97 metres and Fugen 75.75 metres, a combined 151.72 metres, setting the record for greatest combined height by human catapult. A Guinness adjudicator was present.",
+                                        "Between them the two men have made more than 32,000 parachute jumps, but they said being thrown into the air by a machine was a very different experience. The attempt took place on 5 November and was organised by Red Bull.",
+                                        "Reports describe the heights differently, with some giving the combined launch as 498 feet and others describing the whole ride as nearly 1,500 feet."
+                                    ],
+                        "context":  "The Trbovlje chimney, at about 360 metres, was built in the 1970s to carry pollution from a coal power station away from the valley town. The plant has since closed, and the stack has become a landmark used for events.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/human-catapult.jpg",
+                                      "caption":  "The chimney at Trbovlje, Slovenia, Europe\u0027s tallest, which housed the catapult.",
+                                      "credit":  "MdeVicente, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A very tall slender white chimney beside an industrial building and green hills"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Interesting Engineering",
+                                            "url":  "https://interestingengineering.com/photo-story/giant-human-catapult-launches-skydivers"
+                                        },
+                                        {
+                                            "name":  "Red Bull",
+                                            "url":  "https://www.redbull.com/int-en/human-catapult"
+                                        },
+                                        {
+                                            "name":  "WION",
+                                            "url":  "https://www.wionews.com/trending/180-kmph-in-2-15-seconds-two-skydivers-set-world-records-with-giant-catapult-1794307175059"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mlb-lockout",
+                        "topic":  "Sport",
+                        "tone":  "negative",
+                        "headline":  "Baseball Owners Lock Out Players in Salary Cap Fight",
+                        "deck":  "Tenth stoppage in the sport\u0027s history threatens the 2027 season",
+                        "body":  [
+                                     "Major League Baseball locked out its players after their labour agreement expired, in a dispute over owners\u0027 demands for a salary cap.",
+                                     "The players\u0027 union says it will not be \"bullied\" into accepting one."
+                                 ],
+                        "article":  [
+                                        "Major League Baseball\u0027s owners locked out the players on 2 December, minutes after the sport\u0027s collective bargaining agreement expired at 11.59pm on 1 December. It is the tenth work stoppage in the league\u0027s history.",
+                                        "The central issue is a salary cap. In early November, MLB proposed a cap of $258.3 million and a minimum payroll of $180.2 million per team. It has since revised the plan so that 2027 would be cap-free, with the cap introduced in 2028.",
+                                        "The league argues a cap would give small-market teams a better chance of competing for titles. The players\u0027 union rejects it. Its interim executive director, Bruce Meyer, said: \"This is a choice by the owners to try and bully and break the union.\"",
+                                        "During a lockout, players cannot use team facilities and clubs cannot sign free agents. The stoppage threatens spring training and opening day, scheduled for 24 March, and potentially the whole 2027 season if it drags on.",
+                                        "The two sides have met 25 times since May and say they expect talks to resume this month. MLB also plans to file an unfair labour practice charge, accusing the union of failing to bargain in good faith."
+                                    ],
+                        "context":  "Baseball is the only major US professional league without a salary cap. Players have resisted one for decades; a 1994-95 strike over the issue cancelled the World Series. The last lockout, in 2021-22, delayed the season by a week.",
+                        "perspectives":  "Owners say a cap would improve competitive balance. Players say it would hold down wages and that owners could spend more under the current system if they chose to.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/mlb-lockout.jpg",
+                                      "caption":  "MLB Commissioner Rob Manfred at a game (file photo).",
+                                      "credit":  "Keith Allison, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Rob Manfred in a suit walking at a ballpark"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+                                        },
+                                        {
+                                            "name":  "CBS Sports",
+                                            "url":  "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "world-sport-star",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "headline":  "Six Named for BBC World Sport Star of the Year",
+                        "deck":  "Antonelli, Gu, Klæbo, Liu, Pogačar and Sawe contend; public vote open",
+                        "body":  [
+                                     "The BBC has announced a six-strong shortlist for World Sport Star of the Year, after a year that included the Milan-Cortina Winter Olympics.",
+                                     "Voting closes on Monday, and the winner will be named on 13 December."
+                                 ],
+                        "article":  [
+                                        "The BBC has named six contenders for its World Sport Star of the Year award, and public voting is now open.",
+                                        "They are Kimi Antonelli, the Italian driver who became Formula 1\u0027s youngest world champion; Eileen Gu, the Chinese freestyle skier, now with six Winter Olympic gold medals; Johannes Høsflot Klæbo, the Norwegian cross-country skier who became the most decorated Winter Olympian at the 2026 Games; Alysa Liu, the American figure skater who won the Olympic women\u0027s singles title; Tadej Pogačar, the Slovenian cyclist who won a fifth Tour de France; and Sabastian Sawe, the Kenyan runner nominated for his marathon record.",
+                                        "Four of the six were nominated largely for performances at the Milan-Cortina Winter Olympics in February.",
+                                        "Voting closes at 09:00 GMT on Monday 7 December. The winner will be announced during the Sports Personality of the Year programme on BBC One on Sunday 13 December.",
+                                        "Exact descriptions of the nominees\u0027 achievements vary slightly between reports; the BBC\u0027s own announcement is the official version."
+                                    ],
+                        "context":  "The award, previously called Overseas Sports Personality of the Year, has been presented since 1960 to recognise athletes from outside the UK.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/world-sport-star.jpg",
+                                      "caption":  "Kimi Antonelli celebrates after the 2026 Chinese Grand Prix.",
+                                      "credit":  "Liauzh, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Racing driver standing on his Mercedes car celebrating"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "News Minimalist (BBC)",
+                                            "url":  "https://www.newsminimalist.com/articles/vote-for-the-bbc-world-sport-star-of-the-year-2026-d166fb62"
+                                        },
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://ukpulse.co.uk/news/voting-opens-for-bbc-world-sport-star-of-the-year-2026"
+                                        }
+                                    ],
+                        "lead":  false
+                    },
+                    {
+                        "id":  "turner-prize",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "headline":  "Turner Prize Winner to Be Named Next Week in Middlesbrough",
+                        "deck":  "Critics call this year\u0027s exhibition grim but the strongest in years",
+                        "body":  [
+                                     "The 2026 Turner Prize will be announced on 10 December. The shortlist is Simeon Barclay, Kira Freije, Marguerite Humeau and Tanoa Sasraku.",
+                                     "Their work is on show at the Middlesbrough Institute of Modern Art until March."
+                                 ],
+                        "article":  [
+                                        "The winner of the 2026 Turner Prize, Britain\u0027s best-known award for contemporary art, will be announced on 10 December.",
+                                        "The four shortlisted artists are Simeon Barclay, Kira Freije, Marguerite Humeau and Tanoa Sasraku. An exhibition of their work opened on 26 September at the Middlesbrough Institute of Modern Art (MIMA), run by Teesside University, and continues until 29 March 2027.",
+                                        "Reviewing the show for Artnet, one critic described it as \"grim\" but the strongest in years.",
+                                        "Bookmakers make Tanoa Sasraku the favourite. Simeon Barclay has been the biggest mover in the betting, shortening from 10/1 to 6/1. Bookmakers\u0027 odds are not a guide to the jury\u0027s thinking.",
+                                        "The prize is awarded to an artist born or based in Britain for an outstanding exhibition or presentation in the previous year. The winner receives £25,000, and each of the other shortlisted artists £10,000.",
+                                        "Last year\u0027s prize went to Nnena Kalu, the first artist with a learning disability to win."
+                                    ],
+                        "context":  "Founded in 1984 and named after the painter JMW Turner, the prize is held at Tate Britain in alternate years and at a venue outside London in the others, as part of an effort to spread contemporary art beyond the capital.",
+                        "image":  {
+                                      "url":  "images/2026-12-03-midday/turner-prize.jpg",
+                                      "caption":  "The Middlesbrough Institute of Modern Art, host of this year\u0027s Turner Prize exhibition.",
+                                      "credit":  "Stinglehammer, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Modern glass and stone gallery building"
+                                  },
+                        "sources":  [
+                                        {
+                                            "name":  "Artnet",
+                                            "url":  "https://news.artnet.com/art-world/turner-prize-exhibition-2026-review-2815574"
+                                        },
+                                        {
+                                            "name":  "FAD Magazine",
+                                            "url":  "https://fadmagazine.com/2026/09/25/turner-prize-2026-mima-middlesbrough/"
+                                        },
+                                        {
+                                            "name":  "OLBG",
+                                            "url":  "https://www.olbg.com/news/turner-prize-2026-winner-odds-tanoa-sasraku-favourite-ahead-december-ceremony"
+                                        }
+                                    ],
+                        "lead":  false
+                    }
+                ]
+}
