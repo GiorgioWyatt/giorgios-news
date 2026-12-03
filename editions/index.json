@@ -1,11 +1,1 @@
-{
-    "editions":  [
-                     {
-                         "id":  "2026-12-03-midday",
-                         "label":  "Midday Edition",
-                         "publishedAt":  "2026-12-03T14:32:43+00:00",
-                         "number":  1,
-                         "count":  27
-                     }
-                 ]
-}
+{ "editions": [{"id":"2026-12-03-evening","label":"Evening Edition","publishedAt":"2026-12-03T20:13:20+00:00","number":2,"count":32},{"id":"2026-12-03-midday","label":"Midday Edition","publishedAt":"2026-12-03T14:32:43+00:00","number":1,"count":27}] }
