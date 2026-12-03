@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-03",
+  "facts": [
+    {
+      "id": "oxford-aztecs", "category": "History",
+      "title": "Oxford University is older than the Aztec Empire",
+      "fact": "Teaching was taking place at Oxford by 1096. Tenochtitlan, the Aztec capital, was not founded until 1325.",
+      "sections": [
+        { "heading": "How it came about", "paragraphs": ["Oxford has no founding date, but there is evidence of teaching there by 1096, and it grew rapidly from 1167 when Henry II banned English students from attending the University of Paris. By the early 13th century it had chancellors, colleges were starting to form, and it was an established centre of learning.", "The Mexica people founded Tenochtitlan on an island in Lake Texcoco in about 1325, and the Aztec Triple Alliance that ruled central Mexico formed in 1428. Oxford had been teaching for more than two centuries by then."] },
+        { "heading": "Why it surprises people", "paragraphs": ["We tend to file the Aztecs under 'ancient' and Oxford under 'old but still going'. In reality the Aztec Empire was a late-medieval power that lasted less than a century before the Spanish conquest in 1521, while Oxford has been running continuously for over 900 years."] }
+      ],
+      "sources": [ { "name": "University of Oxford", "url": "https://www.ox.ac.uk/about/organisation/history" }, { "name": "Wikipedia: Tenochtitlan", "url": "https://en.wikipedia.org/wiki/Tenochtitlan" } ]
+    },
+    {
+      "id": "cleopatra-moon", "category": "History",
+      "title": "Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid",
+      "fact": "The Great Pyramid of Giza was finished around 2560 BC. Cleopatra died in 30 BC, about 2,500 years later, and under 2,000 years before Apollo 11.",
+      "sections": [
+        { "heading": "The arithmetic", "paragraphs": ["The Great Pyramid was built for the pharaoh Khufu around 2600 to 2560 BC. Cleopatra VII died in 30 BC. That is a gap of roughly 2,530 years. Neil Armstrong stepped on the Moon in 1969, about 1,999 years after her death."] },
+        { "heading": "Why it matters", "paragraphs": ["Ancient Egypt lasted so long that it had its own 'ancient history'. To Cleopatra, who was of Greek Macedonian descent, the pyramids were already antiquities, older to her than the Romans are to us. The fact is a useful reminder of how vast the span of human civilisation is, and how easily we compress it."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Great Pyramid of Giza", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" }, { "name": "Wikipedia: Cleopatra", "url": "https://en.wikipedia.org/wiki/Cleopatra" } ]
+    },
+    {
+      "id": "honey-keeps", "category": "Food",
+      "title": "Sealed honey can keep for thousands of years",
+      "fact": "Archaeologists have found pots of honey in ancient Egyptian tombs that were still preserved.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["Honey is very low in water and very high in sugar, so it pulls moisture out of any bacteria or mould that land in it, killing them. It is also acidic, with a pH of around 3.5 to 4.5, and contains an enzyme from bees, glucose oxidase, that slowly produces small amounts of hydrogen peroxide, an antiseptic."] },
+        { "heading": "The catch", "paragraphs": ["Honey only stays this way if it is sealed. Left open, it absorbs water from the air and can ferment. Crystallisation, when it turns grainy, is not spoilage: gently warming the jar in hot water turns it back to liquid."] },
+        { "heading": "A useful side effect", "paragraphs": ["The same properties are why honey has been used on wounds since ancient times. Medical-grade honey dressings are still used in hospitals today."] }
+      ],
+      "sources": [ { "name": "Smithsonian Magazine", "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/" } ]
+    },
+    {
+      "id": "banana-berry", "category": "Nature",
+      "title": "Bananas are berries, but strawberries are not",
+      "fact": "In botany, a berry is a fleshy fruit that develops from a single flower's ovary. Bananas, tomatoes and even aubergines qualify; strawberries and raspberries do not.",
+      "sections": [
+        { "heading": "What counts as a berry", "paragraphs": ["Botanists define a berry as a fruit formed from one ovary of one flower, with a fleshy wall and usually several seeds inside. By that definition grapes, tomatoes, peppers, kiwis, aubergines and bananas are all berries."] },
+        { "heading": "Why strawberries fail the test", "paragraphs": ["A strawberry is an 'aggregate accessory fruit'. The red flesh grows from the part of the flower that holds the ovaries, not the ovaries themselves. Each little 'seed' on the outside is actually a separate fruit, called an achene, with a seed inside. Raspberries and blackberries are aggregate fruits too, made of many tiny fruits clustered together."] },
+        { "heading": "Why we got it wrong", "paragraphs": ["The everyday word 'berry' is centuries older than botany and simply meant a small, juicy fruit. Science later borrowed the word and gave it a stricter meaning."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Berry (botany)", "url": "https://en.wikipedia.org/wiki/Berry_(botany)" } ]
+    },
+    {
+      "id": "wombat-cubes", "category": "Nature",
+      "title": "Wombats produce cube-shaped droppings",
+      "fact": "A wombat can produce 80 to 100 cubes of dung a night, and uses them to mark territory on rocks and logs.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["For years nobody knew how wombats did it. A 2018 study led by Patricia Yang at the Georgia Institute of Technology found the answer in the animal's intestine. In the final part of the gut, the intestinal wall has bands of different stiffness. As the contents dry out and are squeezed along, the stiff and stretchy sections shape them into cubes with fairly sharp corners."] },
+        { "heading": "Why it helps", "paragraphs": ["Wombats have poor eyesight and communicate largely by smell. They leave droppings on prominent spots such as rocks and fallen logs, and the flat sides may stop the cubes rolling off. The research won an Ig Nobel Prize in 2019 and has prompted interest in new ways of manufacturing shaped materials."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Wombat", "url": "https://en.wikipedia.org/wiki/Wombat" } ]
+    },
+    {
+      "id": "octopus-hearts", "category": "Nature",
+      "title": "An octopus has three hearts and blue blood",
+      "fact": "Two hearts pump blood through the gills and a third pumps it round the body. Its blood is blue because it carries oxygen using copper, not iron.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["Octopus blood uses a copper-based protein called haemocyanin to carry oxygen, which turns blue when oxygenated. Haemocyanin is less efficient than our iron-based haemoglobin, so octopuses need extra pumping power: two 'branchial' hearts push blood through the gills, and a 'systemic' heart sends it round the body."] },
+        { "heading": "Curious consequences", "paragraphs": ["The systemic heart stops beating when an octopus swims, which may be one reason octopuses prefer crawling to swimming: swimming tires them quickly. Octopuses also have around 500 million neurons, two-thirds of them in their arms, which can taste and respond to touch semi-independently."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Octopus", "url": "https://en.wikipedia.org/wiki/Octopus" } ]
+    },
+    {
+      "id": "sharks-trees", "category": "Nature",
+      "title": "Sharks are older than trees",
+      "fact": "The earliest shark-like fossils date back more than 400 million years. The first true trees appeared around 385 million years ago.",
+      "sections": [
+        { "heading": "The timeline", "paragraphs": ["Fossil scales from early sharks are found in rocks over 420 million years old, and some researchers argue for even older evidence. The earliest known trees, such as Wattieza and Archaeopteris, appear in the Devonian period around 385 million years ago."] },
+        { "heading": "Survivors", "paragraphs": ["Sharks have since survived all five mass extinctions, including the one that wiped out the dinosaurs. They also pre-date the rings of Saturn, which many scientists think formed only a few hundred million years ago, though that is still debated."] },
+        { "heading": "Why it matters", "paragraphs": ["Many shark species are now in steep decline, mainly from overfishing. A group that has outlasted almost everything in Earth's history is now under pressure from a single species: us."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Evolution of fish", "url": "https://en.wikipedia.org/wiki/Evolution_of_fish" }, { "name": "Wikipedia: Archaeopteris", "url": "https://en.wikipedia.org/wiki/Archaeopteris" } ]
+    },
+    {
+      "id": "venus-day", "category": "Space",
+      "title": "A day on Venus is longer than its year",
+      "fact": "Venus takes about 243 Earth days to spin once on its axis, but only about 225 days to orbit the Sun.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["Venus spins extremely slowly, and backwards compared with most planets, so the Sun rises in the west and sets in the east. One full rotation relative to the stars takes about 243 Earth days, longer than its 225-day trip round the Sun."] },
+        { "heading": "A twist", "paragraphs": ["Because it spins backwards while orbiting forwards, the time from one sunrise to the next on Venus, its solar day, is shorter: about 117 Earth days. So, depending on how you define 'day', it is either longer than a year or about half of one."] },
+        { "heading": "Why it spins that way", "paragraphs": ["Nobody knows for certain. Theories include a giant collision early in its history, or the thick atmosphere and tides from the Sun gradually slowing and reversing its spin."] }
+      ],
+      "sources": [ { "name": "NASA: Venus", "url": "https://science.nasa.gov/venus/" } ]
+    },
+    {
+      "id": "eiffel-grows", "category": "Science",
+      "title": "The Eiffel Tower grows in summer",
+      "fact": "On hot days the iron in the Eiffel Tower expands, making it up to about 15 centimetres taller.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["Metals expand when they heat up. The tower is made of around 7,300 tonnes of puddled iron, and its height of about 330 metres means even a tiny expansion per metre adds up. On a hot day it can grow by roughly 15 centimetres, and shrink again in the cold."] },
+        { "heading": "It leans, too", "paragraphs": ["The side facing the sun heats and expands more than the shaded side, so the top of the tower moves slightly away from the sun during the day, tracing a small curve."] },
+        { "heading": "The bigger picture", "paragraphs": ["Engineers design bridges, railways and buildings with expansion joints for exactly this reason. Without them, steel tracks buckle in heatwaves, which is why trains are sometimes slowed on very hot days."] }
+      ],
+      "sources": [ { "name": "Official Eiffel Tower site", "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size" } ]
+    },
+    {
+      "id": "scotland-unicorn", "category": "Culture",
+      "title": "Scotland's national animal is the unicorn",
+      "fact": "The unicorn has been a symbol of Scotland since at least the 12th century and still appears on the Royal Coat of Arms.",
+      "sections": [
+        { "heading": "How it came about", "paragraphs": ["Unicorns appeared on the Scottish royal coat of arms from the reign of William I in the 12th century. In Celtic and medieval mythology the unicorn stood for purity, power and, importantly, untameability: legend said only a virgin could capture one."] },
+        { "heading": "Lion and unicorn", "paragraphs": ["When James VI of Scotland became James I of England in 1603, the royal arms combined England's lion with Scotland's unicorn. The two still face each other on the UK coat of arms. In the Scottish version of the arms, the unicorn takes the more prominent left-hand position."] },
+        { "heading": "Worth noticing", "paragraphs": ["Heraldic unicorns are often shown in chains, a nod to how dangerous the creature was thought to be, and perhaps to Scotland's own independent streak."] }
+      ],
+      "sources": [ { "name": "VisitScotland", "url": "https://www.visitscotland.com/about/uniquely-scottish/national-animal-unicorn" } ]
+    },
+    {
+      "id": "shortest-war", "category": "History",
+      "title": "The shortest war in history lasted under an hour",
+      "fact": "The Anglo-Zanzibar War on 27 August 1896 lasted somewhere between 38 and 45 minutes.",
+      "sections": [
+        { "heading": "What happened", "paragraphs": ["When Zanzibar's pro-British sultan died suddenly, his cousin Khalid bin Barghash seized the palace. Britain, which held strong influence over Zanzibar, wanted its own candidate and issued an ultimatum. When it expired at 9am, Royal Navy ships opened fire on the palace."] },
+        { "heading": "How it ended", "paragraphs": ["The bombardment set the palace ablaze and silenced its defences in well under an hour. Khalid fled to the German consulate. Around 500 people on the Zanzibari side were killed or wounded; one British sailor was injured."] },
+        { "heading": "The aftermath", "paragraphs": ["Britain installed its preferred sultan. Zanzibar was then made to pay for the shells used against it. The episode is often cited as a stark example of the imbalance of power in the colonial era."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Anglo-Zanzibar War", "url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War" } ]
+    },
+    {
+      "id": "great-fire-six", "category": "History",
+      "title": "The Great Fire of London officially killed just six people",
+      "fact": "The fire of 1666 destroyed over 13,000 houses and 87 churches, yet only six deaths were recorded.",
+      "sections": [
+        { "heading": "What happened", "paragraphs": ["The fire started in Thomas Farriner's bakery on Pudding Lane in the early hours of 2 September 1666. Fanned by a strong east wind through closely packed timber buildings, it burned for four days and destroyed most of the medieval City of London, including the old St Paul's Cathedral."] },
+        { "heading": "Why the number is doubted", "paragraphs": ["Historians think the real death toll was higher. The deaths of poor and unrecorded people were rarely noted, and the heat in some places was intense enough to leave few remains. But even so, most Londoners had time to flee as the fire spread."] },
+        { "heading": "Its legacy", "paragraphs": ["Christopher Wren rebuilt St Paul's and over 50 churches. New building rules required brick and stone, and the fire encouraged the growth of insurance, including some of the first fire brigades run by insurance companies."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Great Fire of London", "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London" } ]
+    },
+    {
+      "id": "two-minute-rule", "category": "Life Pro Tip",
+      "title": "If a task takes less than two minutes, do it now",
+      "fact": "The 'two-minute rule' from productivity writer David Allen stops small jobs piling up into a draining to-do list.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["In his book Getting Things Done, David Allen argues that for any task that takes under two minutes, such as replying to a quick message, filing a letter or putting a mug in the dishwasher, writing it down and coming back to it later takes more effort than simply doing it."] },
+        { "heading": "Why it helps", "paragraphs": ["Unfinished tasks tend to linger in the mind, a tendency psychologists have long studied. Clearing small ones immediately reduces that background mental load and keeps your list for the things that genuinely need planning."] },
+        { "heading": "When not to use it", "paragraphs": ["If you are in the middle of focused work, constantly breaking off for two-minute jobs can wreck your concentration. Many people batch small tasks into a set time instead."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Getting Things Done", "url": "https://en.wikipedia.org/wiki/Getting_Things_Done" } ]
+    },
+    {
+      "id": "doorway-effect", "category": "Mind",
+      "title": "Walking through a doorway can make you forget why you came in",
+      "fact": "Psychologists call it the 'doorway effect': passing into a new room seems to make the brain file away what you were doing.",
+      "sections": [
+        { "heading": "The research", "paragraphs": ["Studies led by Gabriel Radvansky at the University of Notre Dame found that people were more likely to forget what they were carrying or planning after walking through a doorway than after walking the same distance within one room. The effect appeared in virtual environments as well as real ones."] },
+        { "heading": "Why it happens", "paragraphs": ["The leading explanation is that the brain organises memory into 'event boundaries'. A doorway signals that one episode has ended and another has begun, so information tied to the previous room becomes harder to reach."] },
+        { "heading": "The fix", "paragraphs": ["Going back to the room where you had the thought often brings it back, because the surroundings act as a cue. Saying your goal out loud before you set off can help too."] }
+      ],
+      "sources": [ { "name": "Scientific American", "url": "https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/" } ]
+    },
+    {
+      "id": "chilli-milk", "category": "Life Pro Tip",
+      "title": "To cool a chilli burn, drink milk, not water",
+      "fact": "The heat in chillies comes from capsaicin, which dissolves in fat and is lifted by milk proteins. Water just spreads it around.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["Capsaicin triggers the same pain receptors in your mouth that respond to heat, which is why chilli feels 'hot'. It does not dissolve well in water, so a glass of water tends to wash it round your mouth. Milk contains fat, which dissolves capsaicin, and a protein called casein, which binds to it and helps carry it away."] },
+        { "heading": "Other things that work", "paragraphs": ["Yoghurt, raita and lassi work for the same reason, which may be why they are so often served with spicy dishes. Starchy foods such as rice or bread help by physically absorbing some of it."] },
+        { "heading": "Measuring the burn", "paragraphs": ["Chilli heat is measured in Scoville heat units. A jalapeno is a few thousand; the hottest chillies bred today exceed two million."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Capsaicin", "url": "https://en.wikipedia.org/wiki/Capsaicin" } ]
+    },
+    {
+      "id": "egg-float", "category": "Life Pro Tip",
+      "title": "A fresh egg sinks in water; an old one floats",
+      "fact": "Put an egg in a bowl of water: if it lies flat on the bottom it's fresh, if it stands up it's older, and if it floats, it's best avoided.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["An eggshell is porous. Over time, moisture slowly escapes and air seeps in, enlarging the small air pocket at the wide end of the egg. The bigger that pocket gets, the more buoyant the egg becomes."] },
+        { "heading": "Reading the result", "paragraphs": ["A very fresh egg lies on its side at the bottom. One that tilts or stands on end is older but usually fine to cook. An egg that floats has lost a lot of moisture, and while that does not prove it is bad, it is worth cracking it into a separate bowl and checking the smell before using it."] },
+        { "heading": "Worth knowing", "paragraphs": ["British Lion eggs carry a best-before date and are produced under a vaccination scheme against salmonella, which is why the Food Standards Agency now says they are safe to eat runny, even for pregnant women."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Egg as food", "url": "https://en.wikipedia.org/wiki/Egg_as_food" }, { "name": "Food Standards Agency", "url": "https://www.food.gov.uk/safety-hygiene/eggs" } ]
+    },
+    {
+      "id": "pyramid-workers", "category": "History",
+      "title": "The pyramids were built by paid workers, not slaves",
+      "fact": "Excavations at Giza have uncovered a town where the builders lived, ate beef and were buried with honour near the pyramids.",
+      "sections": [
+        { "heading": "The evidence", "paragraphs": ["Since the 1990s, archaeologists including Mark Lehner and Zahi Hawass have excavated the workers' settlement south of the Giza plateau. They found bakeries, breweries, sleeping quarters and evidence that workers ate large amounts of cattle, sheep and goat meat."] },
+        { "heading": "Honoured burials", "paragraphs": ["Workers' tombs were found close to the pyramids, which would have been an honour unlikely to be given to slaves. Some skeletons show healed fractures and even signs of surgery, suggesting they received medical care."] },
+        { "heading": "How the myth arose", "paragraphs": ["The idea of slave-built pyramids comes partly from the Greek historian Herodotus and later from films. Most Egyptologists now think the pyramids were built by a permanent skilled workforce, supported by rotating teams of labourers who may have worked as a form of national service or tax."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Egyptian pyramid construction techniques", "url": "https://en.wikipedia.org/wiki/Egyptian_pyramid_construction_techniques" } ]
+    },
+    {
+      "id": "mayday-french", "category": "Language",
+      "title": "'Mayday' comes from French",
+      "fact": "The distress call was chosen in 1923 because it sounds like the French 'venez m'aider', meaning 'come and help me'.",
+      "sections": [
+        { "heading": "How it came about", "paragraphs": ["Frederick Stanley Mockford, a senior radio officer at Croydon Airport in London, was asked to come up with a distress word that pilots and ground staff would easily understand. Much of the traffic at the time was between Croydon and Le Bourget in Paris, so he chose a word based on French."] },
+        { "heading": "Why it is said three times", "paragraphs": ["'Mayday, mayday, mayday' is repeated so it cannot be mistaken for a message about a mayday, or confused in poor reception. A less urgent call, 'pan-pan', comes from the French 'panne', meaning a breakdown."] },
+        { "heading": "Don't misuse it", "paragraphs": ["Making a false mayday call is a criminal offence in the UK and many other countries, because it puts rescuers at risk and can divert them from real emergencies."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Mayday", "url": "https://en.wikipedia.org/wiki/Mayday" } ]
+    },
+    {
+      "id": "ok-origin", "category": "Language",
+      "title": "'OK' began as a joke spelling",
+      "fact": "It first appeared in a Boston newspaper in 1839 as an abbreviation of 'oll korrect', a deliberate misspelling of 'all correct'.",
+      "sections": [
+        { "heading": "How it came about", "paragraphs": ["In the late 1830s, young writers in Boston had a fad for comic abbreviations of misspelled phrases, such as 'OW' for 'oll wright'. 'OK' first appeared in print in the Boston Morning Post on 23 March 1839. The linguist Allen Walker Read traced this origin in the 1960s."] },
+        { "heading": "Why it survived", "paragraphs": ["Most of the fad's abbreviations died out quickly. 'OK' got a boost in 1840 when supporters of President Martin Van Buren, nicknamed 'Old Kinderhook' after his home town, formed 'OK Clubs'. The telegraph later helped spread it, since it was short and unambiguous."] },
+        { "heading": "Today", "paragraphs": ["It is now thought to be one of the most widely recognised words on Earth, used in dozens of languages."] }
+      ],
+      "sources": [ { "name": "Wikipedia: OK", "url": "https://en.wikipedia.org/wiki/OK" } ]
+    },
+    {
+      "id": "stomach-lining", "category": "Body",
+      "title": "Your stomach replaces its lining every few days",
+      "fact": "The cells lining the inside of your stomach are renewed every three to five days, so the acid that digests food does not digest you.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["Stomach acid is strong enough to dissolve many metals over time. The stomach protects itself with a thick layer of mucus and bicarbonate, and by constantly shedding and replacing the cells on its inner surface, which are produced by stem cells in the stomach wall."] },
+        { "heading": "When it goes wrong", "paragraphs": ["Stomach ulcers happen when that protection breaks down. For decades they were blamed on stress, until Australian doctors Barry Marshall and Robin Warren showed that a bacterium, Helicobacter pylori, was a major cause. Marshall famously drank a culture of the bacteria to prove it. They won the Nobel Prize in 2005."] },
+        { "heading": "The bigger picture", "paragraphs": ["Different tissues renew at very different rates: skin cells over a few weeks, red blood cells over about four months, and some cells, such as many neurons in the brain, rarely if ever."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Gastric mucosa", "url": "https://en.wikipedia.org/wiki/Gastric_mucosa" }, { "name": "Nobel Prize 2005", "url": "https://www.nobelprize.org/prizes/medicine/2005/summary/" } ]
+    },
+    {
+      "id": "nintendo-cards", "category": "Business",
+      "title": "Nintendo started out making playing cards in 1889",
+      "fact": "Founded in Kyoto by Fusajiro Yamauchi, Nintendo made hanafuda cards for decades before turning to toys and video games.",
+      "sections": [
+        { "heading": "How it came about", "paragraphs": ["Fusajiro Yamauchi founded Nintendo Koppai in 1889 to make hanafuda, Japanese playing cards decorated with flowers. In 1959 it struck a deal with Disney to print Disney characters on cards, which helped it grow."] },
+        { "heading": "Trying everything", "paragraphs": ["In the 1960s Nintendo experimented with a taxi company, instant rice and a chain of 'love hotels'. Its turn to toys came through engineer Gunpei Yokoi, whose extending arm toy, the Ultra Hand, sold over a million units. Yokoi later created the Game & Watch and the Game Boy."] },
+        { "heading": "Still dealing", "paragraphs": ["Nintendo still sells hanafuda cards in Japan, more than 135 years after its founding."] }
+      ],
+      "sources": [ { "name": "Wikipedia: History of Nintendo", "url": "https://en.wikipedia.org/wiki/History_of_Nintendo" } ]
+    },
+    {
+      "id": "tittle", "category": "Language",
+      "title": "The dot over an 'i' has a name: it's a tittle",
+      "fact": "The small dot above a lower-case i or j is called a tittle, and it may be where the phrase 'to a T' comes from.",
+      "sections": [
+        { "heading": "Where it came from", "paragraphs": ["The word comes from the Latin 'titulus', meaning a small mark or inscription. Medieval scribes added the dot to the letter i to make it easier to tell apart from neighbouring strokes in letters like m, n and u, which could otherwise blur together."] },
+        { "heading": "A phrase it may have inspired", "paragraphs": ["'Jot and tittle', from the King James Bible, means the tiniest detail. Some etymologists think the phrase 'to a T', meaning exactly, may come from 'to a tittle', though others link it to the T-square used by draughtsmen."] },
+        { "heading": "Did you notice?", "paragraphs": ["Capital I and J have no tittle, and in Turkish the dotted and dotless i are different letters with different sounds."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Tittle", "url": "https://en.wikipedia.org/wiki/Tittle" } ]
+    },
+    {
+      "id": "pringles-ashes", "category": "Culture",
+      "title": "The inventor of the Pringles can was buried in one",
+      "fact": "When Fredric Baur died in 2008, his family placed part of his ashes in a Pringles can, as he had requested.",
+      "sections": [
+        { "heading": "The invention", "paragraphs": ["Fredric Baur was an organic chemist and food storage specialist at Procter and Gamble. In the 1960s he worked on making a crisp that would not break or go stale in the bag. The answer was a uniform saddle-shaped crisp made from dried potato, stacked neatly in a tubular can. He patented the can design in 1970."] },
+        { "heading": "The request", "paragraphs": ["Baur was so proud of the design that he asked to be buried in one. When he died aged 89, his children stopped at a pharmacy on the way to the funeral home to choose a can. Part of his ashes were buried in it in Cincinnati, Ohio, and the rest in an urn."] },
+        { "heading": "The shape", "paragraphs": ["The Pringle's curved shape is a mathematical surface called a hyperbolic paraboloid, which makes the crisps strong and lets them stack snugly."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Fredric Baur", "url": "https://en.wikipedia.org/wiki/Fredric_J._Baur" } ]
+    },
+    {
+      "id": "napoleon-height", "category": "History",
+      "title": "Napoleon wasn't short",
+      "fact": "He was about 1.69 metres (5ft 7in), average or slightly above for a Frenchman of his time.",
+      "sections": [
+        { "heading": "Where the myth came from", "paragraphs": ["At his death his height was recorded as 5 feet 2 inches, but in French units. A French inch was longer than an English one, so the true figure was around 5ft 7in. British cartoonists, especially James Gillray, then delighted in drawing him as a tiny, tantrum-prone 'Little Boney'."] },
+        { "heading": "Other reasons", "paragraphs": ["His affectionate nickname 'le petit caporal', the little corporal, was about fondness, not size. He was also often surrounded by his Imperial Guard, who had minimum height requirements and so made him look smaller."] },
+        { "heading": "A lasting label", "paragraphs": ["The 'Napoleon complex', the idea that short men compensate with aggression, is named after him, even though he was not short. Research on whether the effect exists at all is mixed."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Napoleon complex", "url": "https://en.wikipedia.org/wiki/Napoleon_complex" } ]
+    },
+    {
+      "id": "chess-atoms", "category": "Science",
+      "title": "There are more possible games of chess than atoms in the observable universe",
+      "fact": "The mathematician Claude Shannon estimated around 10 to the power of 120 possible games. The observable universe has roughly 10 to the power of 80 atoms.",
+      "sections": [
+        { "heading": "How the estimate works", "paragraphs": ["In 1950 Claude Shannon, the father of information theory, estimated that a typical position offers about 30 legal moves, and a typical game lasts about 40 moves per player. Multiplying the possibilities together gives roughly 10 to the 120, now known as the Shannon number."] },
+        { "heading": "How big is that?", "paragraphs": ["The number of atoms in the observable universe is estimated at about 10 to the 80. So even if every atom were a computer checking a billion games a second since the Big Bang, it would not get close to playing them all."] },
+        { "heading": "Why it matters", "paragraphs": ["This is why computers cannot 'solve' chess by brute force. Engines instead evaluate positions and prune away bad lines. Draughts (checkers), with far fewer possibilities, was solved in 2007: perfect play from both sides leads to a draw."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Shannon number", "url": "https://en.wikipedia.org/wiki/Shannon_number" } ]
+    },
+    {
+      "id": "rule-20-20-20", "category": "Life Pro Tip",
+      "title": "Use the 20-20-20 rule to rest your eyes from screens",
+      "fact": "Every 20 minutes, look at something about 20 feet (6 metres) away for 20 seconds.",
+      "sections": [
+        { "heading": "Why it helps", "paragraphs": ["Focusing on something close up, such as a screen or book, keeps the small ciliary muscles in your eyes contracted. Looking into the distance lets them relax. We also blink less when we concentrate on screens, which dries the eyes."] },
+        { "heading": "Where it came from", "paragraphs": ["The rule is widely recommended by optometrists, including the American Academy of Ophthalmology and the College of Optometrists, as a simple way to reduce digital eye strain, which can cause tired eyes, headaches and blurred vision."] },
+        { "heading": "Other tips", "paragraphs": ["Position your screen about an arm's length away and slightly below eye level, make a conscious effort to blink fully, and reduce glare. Screens do not cause permanent eye damage, but if strain persists, an eye test is worthwhile."] }
+      ],
+      "sources": [ { "name": "American Academy of Ophthalmology", "url": "https://www.aao.org/eye-health/tips-prevention/computer-usage" } ]
+    },
+    {
+      "id": "lightning-per-second", "category": "Science",
+      "title": "Lightning strikes about 44 times every second",
+      "fact": "Satellite data suggest there are around 1.4 billion lightning flashes on Earth each year.",
+      "sections": [
+        { "heading": "How we know", "paragraphs": ["NASA instruments on satellites, such as the Lightning Imaging Sensor, counted flashes from orbit for years. They found an average of around 44 flashes per second worldwide, counting both cloud-to-ground and in-cloud lightning."] },
+        { "heading": "Where it strikes", "paragraphs": ["Lightning is far more common over land than sea, and in the tropics. The most lightning-struck place on Earth is Lake Maracaibo in Venezuela, where storms light up the sky on around 140 to 160 nights a year."] },
+        { "heading": "How hot?", "paragraphs": ["A lightning bolt heats the air around it to about 30,000C, roughly five times hotter than the surface of the Sun. That sudden heating makes the air expand explosively, which is the sound we hear as thunder."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Lightning", "url": "https://en.wikipedia.org/wiki/Lightning" } ]
+    },
+    {
+      "id": "neutron-teaspoon", "category": "Space",
+      "title": "A teaspoon of neutron star would weigh about a billion tonnes",
+      "fact": "Neutron stars pack more mass than the Sun into a ball about 20 kilometres across.",
+      "sections": [
+        { "heading": "How they form", "paragraphs": ["When a massive star runs out of fuel, its core collapses in a fraction of a second and the outer layers explode as a supernova. Gravity crushes the core so hard that electrons and protons merge into neutrons, leaving an object roughly the size of a city."] },
+        { "heading": "How dense?", "paragraphs": ["A neutron star typically has about 1.4 times the mass of the Sun in a sphere about 20 kilometres wide. That means a single teaspoon of its material would weigh around a billion tonnes on Earth, similar to a mountain."] },
+        { "heading": "Extreme in every way", "paragraphs": ["Some neutron stars, called pulsars, spin hundreds of times a second and sweep beams of radio waves across space like lighthouses. Collisions between neutron stars are thought to produce much of the universe's gold and platinum."] }
+      ],
+      "sources": [ { "name": "NASA: Neutron stars", "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html" } ]
+    },
+    {
+      "id": "two-birthdays", "category": "Culture",
+      "title": "The British monarch has two birthdays",
+      "fact": "Alongside their real birthday, the sovereign has an 'official birthday' in summer, marked by Trooping the Colour.",
+      "sections": [
+        { "heading": "How it came about", "paragraphs": ["The tradition dates to 1748 and King George II, who was born in November. Rather than hold a public celebration in cold, wet weather, he combined his birthday celebrations with the annual summer military parade."] },
+        { "heading": "How it works now", "paragraphs": ["The official birthday is usually marked on a Saturday in June with Trooping the Colour on Horse Guards Parade in London, a flypast by the Royal Air Force, and the publication of the Birthday Honours list."] },
+        { "heading": "Not only the UK", "paragraphs": ["Commonwealth realms set their own dates. Australia, for example, celebrates the King's Birthday as a public holiday in June in most states, but Western Australia does so in September or October."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Trooping the Colour", "url": "https://en.wikipedia.org/wiki/Trooping_the_Colour" } ]
+    },
+    {
+      "id": "sloth-breath", "category": "Nature",
+      "title": "Sloths can hold their breath for up to 40 minutes",
+      "fact": "By slowing their heart rate, sloths can stay underwater far longer than dolphins can between breaths.",
+      "sections": [
+        { "heading": "How it works", "paragraphs": ["Sloths are surprisingly good swimmers. When they dive, they can slow their heart rate dramatically, conserving oxygen. This allows them to stay submerged for up to about 40 minutes, while bottlenose dolphins typically surface every few minutes."] },
+        { "heading": "Why so slow?", "paragraphs": ["Sloths live on a diet of leaves, which provide very little energy and take a long time to digest, sometimes weeks. Their slow movement and low body temperature are adaptations to save energy."] },
+        { "heading": "A walking ecosystem", "paragraphs": ["A sloth's fur hosts algae, which give it a greenish tint and camouflage, as well as moths and beetles. Some of those moths live nowhere else."] }
+      ],
+      "sources": [ { "name": "Wikipedia: Sloth", "url": "https://en.wikipedia.org/wiki/Sloth" } ]
+    }
+  ]
+}

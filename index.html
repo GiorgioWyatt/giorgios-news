@@ -193,6 +193,7 @@ body { margin: 0; min-height: 100vh; }
 img { max-width: 100%; }
 [hidden] { display: none !important; }
 </style>
+<link rel="stylesheet" href="extras.css">
 </head>
 <body>
 
@@ -362,6 +363,15 @@ function showReport() {
   const id = location.hash.slice(1);
   const list = current ? (current.stories || []) : [];
   const idx = list.findIndex((s, i) => storyId(s, i) === id);
+  // "Did You Know" facts open in the same report view.
+  if (id.startsWith("fact-") && window.gnFactReport) {
+    const r = document.getElementById("report"); r.replaceChildren();
+    if (window.gnFactReport(id.slice(5), r)) {
+      const wasHidden = ov.hidden; ov.hidden = false; document.body.style.overflow = "hidden"; ov.scrollTop = 0;
+      if (wasHidden) document.getElementById("backBtn").focus({ preventScroll: true });
+      return;
+    }
+  }
   if (!id || idx < 0) { if (!ov.hidden) { ov.hidden = true; document.body.style.overflow = ""; } return; }
   const s = list[idx];
   const r = document.getElementById("report"); r.replaceChildren();
@@ -526,5 +536,6 @@ if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>
+<script src="extras.js"></script>
 </body>
 </html>
