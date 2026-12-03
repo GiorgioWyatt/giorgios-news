@@ -394,7 +394,7 @@ function showReport() {
 /* ── Taste learning: "see more / see less" votes ──────────────
    Each vote is kept on this phone (so the buttons remember your choice) and sent to the
    private vote store that the editor reads before every edition. Unsent votes retry later. */
-const VOTE_URL = "";   // set to the vote store's address once it is running
+const VOTE_URL = "https://giorgios-news-votes.giorgios-news-votes.workers.dev/vote";   // set to the vote store's address once it is running
 const VOTES_KEY = "gn-votes", QUEUE_KEY = "gn-vote-queue";
 function readStore(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
 function writeStore(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
