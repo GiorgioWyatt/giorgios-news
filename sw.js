@@ -1,6 +1,6 @@
 // Giorgio's News service worker: app shell cached; editions and photos fetched fresh, with the last copy kept for offline reading.
-const SHELL = "gn-shell-v1";
-const DATA = "gn-data-v1";
+const SHELL = "gn-shell-v2";
+const DATA = "gn-data-v2";
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon.png"];
 
 self.addEventListener("install", e => {

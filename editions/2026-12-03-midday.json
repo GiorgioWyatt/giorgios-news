@@ -43,7 +43,18 @@
                                             "name":  "Instituto de Astrofisica de Canarias",
                                             "url":  "https://www.iac.es/en/outreach/news/esas-hera-mission-reveals-first-images-asteroid-dimorphos-after-dart-impact"
                                         }
-                                    ]
+                                    ],
+                        "tags":  [
+                                     "space",
+                                     "asteroids",
+                                     "planetary defence"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/hera-dimorphos-2.jpg",
+                                       "caption":  "DART\u0027s final images of Dimorphos before impact in 2022, with the outline of the spacecraft over the spot it struck.",
+                                       "credit":  "NASA/Johns Hopkins APL, public domain, via Wikimedia Commons",
+                                       "alt":  "Grey boulder-strewn asteroid surface with a spacecraft outline marking the impact point"
+                                   }
                     },
                     {
                         "id":  "wegovy-liver",
@@ -81,7 +92,18 @@
                                             "url":  "https://www.aol.co.uk/articles/nhs-could-offer-wegovy-patients-000135000.html"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "nhs",
+                                     "medicine",
+                                     "weight-loss drugs"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/wegovy-liver-2.jpg",
+                                       "caption":  "Semaglutide, the active ingredient in Wegovy, is also sold in tablet form as Rybelsus.",
+                                       "credit":  "Grendelkhan, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A small medicine bottle labelled Rybelsus"
+                                   }
                     },
                     {
                         "id":  "kyiv-mall",
@@ -124,7 +146,17 @@
                                       "credit":  "Håkan Henriksson, CC BY 3.0, via Wikimedia Commons",
                                       "alt":  "Low station building with Cyrillic lettering on a sunny square in Kyiv"
                                   },
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/kyiv-mall-2.jpg",
+                                       "caption":  "Inside Heroiv Dnipra metro station, which was closed after the strike (pre-war photo).",
+                                       "credit":  "Nushtaev Dmitriy, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Long marble metro hall with columns"
+                                   }
                     },
                     {
                         "id":  "triple-star",
@@ -164,7 +196,18 @@
                                             "name":  "ScienceDaily",
                                             "url":  "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
                                         }
-                                    ]
+                                    ],
+                        "tags":  [
+                                     "space",
+                                     "astronomy",
+                                     "stars"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/triple-star-2.png",
+                                       "caption":  "The wider star field around Welopōʻai, photographed on 20 November.",
+                                       "credit":  "Ray Madhira, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Dense field of stars against black sky"
+                                   }
                     },
                     {
                         "id":  "migrant-boat",
@@ -206,7 +249,17 @@
                                       "credit":  "Adjoajo, CC BY-SA 3.0, via Wikimedia Commons",
                                       "alt":  "Long wooden pirogue boats on calm water off the Senegalese coast"
                                   },
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "migration",
+                                     "africa"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/migrant-boat-2.jpg",
+                                       "caption":  "Bargny, the Senegalese coastal town the boat set out from.",
+                                       "credit":  "Pamgueye, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Railway station platform in Bargny, Senegal"
+                                   }
                     },
                     {
                         "id":  "famine-warning",
@@ -247,7 +300,18 @@
                                       "credit":  "Xuthoria, CC BY-SA 4.0, via Wikimedia Commons",
                                       "alt":  "António Guterres speaking at a UN conference podium"
                                   },
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "africa",
+                                     "humanitarian",
+                                     "famine"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/famine-warning-2.jpg",
+                                       "caption":  "Merol Market in Bor, capital of Jonglei State, one of the areas the UN flagged.",
+                                       "credit":  "Mr leroy playpus (Tuttle), CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Market stalls and shoppers in Bor, South Sudan"
+                                   }
                     },
                     {
                         "id":  "iran-blockade",
@@ -289,7 +353,18 @@
                                             "url":  "https://nationalsecurityjournal.org/iran-didnt-see-this-coming-at-all-its-own-people-mocked-a-threat-to-wreck-the-us-economy-as-inflation-at-home-hit-85-8-percent/"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "iran",
+                                     "middle east",
+                                     "oil"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/iran-blockade-2.jpg",
+                                       "caption":  "Mohsen Rezaei, the Iranian official who made the threat, in August 2026.",
+                                       "credit":  "Mehr News, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Portrait of Mohsen Rezaei"
+                                   }
                     },
                     {
                         "id":  "epstein-files",
@@ -331,7 +406,17 @@
                                             "url":  "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "us politics",
+                                     "congress"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/epstein-files-2.jpg",
+                                       "caption":  "The US Capitol, where both chambers of Congress passed the bill this week.",
+                                       "credit":  "Architect of the Capitol, public domain, via Wikimedia Commons",
+                                       "alt":  "West front of the United States Capitol"
+                                   }
                     },
                     {
                         "id":  "super-ice",
@@ -371,7 +456,12 @@
                                             "name":  "Gadget Review",
                                             "url":  "https://www.gadgetreview.com/scientists-engineer-ice-10-times-stronger-than-normal-ice"
                                         }
-                                    ]
+                                    ],
+                        "tags":  [
+                                     "science",
+                                     "materials",
+                                     "inventions"
+                                 ]
                     },
                     {
                         "id":  "petrol-prices",
@@ -412,7 +502,17 @@
                                             "url":  "https://www.lbc.co.uk/article/uk-petrol-prices-december-2026-record-drop-fuel-5HjdnwT_2/"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "cost of living",
+                                     "fuel prices"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/petrol-prices-2.jpg",
+                                       "caption":  "A petrol pump nozzle.",
+                                       "credit":  "Rama, CC BY-SA 2.0 FR, via Wikimedia Commons",
+                                       "alt":  "Close-up of a petrol pump nozzle"
+                                   }
                     },
                     {
                         "id":  "ni-nurses",
@@ -454,7 +554,18 @@
                                       "credit":  "Northern Ireland Assembly, CC BY 3.0, via Wikimedia Commons",
                                       "alt":  "Robbie Butler in a blue suit in the Assembly chamber"
                                   },
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "nhs",
+                                     "strikes",
+                                     "northern ireland"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/ni-nurses-2.jpg",
+                                       "caption":  "Parliament Buildings at Stormont, seat of the Northern Ireland Assembly, which must agree the health budget.",
+                                       "credit":  "Gerald England, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "The white neoclassical Parliament Buildings at Stormont"
+                                   }
                     },
                     {
                         "id":  "smart-glasses",
@@ -496,7 +607,18 @@
                                             "url":  "https://www.technology.org/2026/12/03/uk-parliament-bans-smart-glasses-camera-wearables-westminster/"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "privacy",
+                                     "uk parliament",
+                                     "gadgets"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/smart-glasses-2.png",
+                                       "caption":  "The House of Commons chamber, part of the estate where the ban applies.",
+                                       "credit":  "UK Parliament, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Green benches of the House of Commons chamber"
+                                   }
                     },
                     {
                         "id":  "cariheart",
@@ -537,7 +659,18 @@
                                             "url":  "https://www.huffingtonpost.co.uk/entry/nhs-heart-attack-ai-cariheart_uk_6b1003bae4b0d2eeb434b2d0"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "nhs",
+                                     "ai",
+                                     "heart health"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/cariheart-2.jpg",
+                                       "caption":  "Coronary CT imaging of the heart\u0027s arteries, the scans CaRi-Heart analyses.",
+                                       "credit":  "Goleisureintl, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "CT image showing coronary arteries"
+                                   }
                     },
                     {
                         "id":  "greek-tomb",
@@ -577,7 +710,11 @@
                                             "name":  "La Brujula Verde",
                                             "url":  "https://www.labrujulaverde.com/en/2026/12/archaeologists-in-romania-open-greek-tomb-sealed-2200-years-ago-and-find-bonfires-for-libations-scallop-shells-and-toys-of-dionysus/"
                                         }
-                                    ]
+                                    ],
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient greece"
+                                 ]
                     },
                     {
                         "id":  "paraquat-ban",
@@ -619,7 +756,18 @@
                                       "credit":  "Tahmid Reza, CC BY-SA 4.0, via Wikimedia Commons",
                                       "alt":  "Farmer bending over young rice plants in a flooded field"
                                   },
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "public health",
+                                     "farming",
+                                     "india"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/paraquat-ban-2.png",
+                                       "caption":  "A model of the paraquat molecule.",
+                                       "credit":  "Benjah-bmm27, public domain, via Wikimedia Commons",
+                                       "alt":  "Ball-and-stick model of a molecule"
+                                   }
                     },
                     {
                         "id":  "el-nino",
@@ -661,7 +809,17 @@
                                       "credit":  "NOAA CoastWatch, public domain, via Wikimedia Commons",
                                       "alt":  "Map of the Pacific with a band of deep red warm water along the equator"
                                   },
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "climate",
+                                     "weather"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/el-nino-2.jpg",
+                                       "caption":  "WMO Secretary-General Celeste Saulo, whose agency issued the forecast.",
+                                       "credit":  "Xavier Lejeune / European Union, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Celeste Saulo at a meeting in Brussels"
+                                   }
                     },
                     {
                         "id":  "majorca-coal",
@@ -698,7 +856,12 @@
                                             "url":  "https://ca.news.yahoo.com/tiny-spanish-island-quits-coal-150042407.html"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "energy",
+                                     "climate",
+                                     "spain"
+                                 ]
                     },
                     {
                         "id":  "markets-yields",
@@ -739,7 +902,18 @@
                                             "url":  "https://talkmarkets.com/article/the-december-2026-newsletter"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "markets",
+                                     "interest rates",
+                                     "us economy"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/markets-yields-2.jpg",
+                                       "caption":  "The New York Stock Exchange, where the Dow closed higher on Wednesday.",
+                                       "credit":  "Arild Vågen, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Facade of the New York Stock Exchange"
+                                   }
                     },
                     {
                         "id":  "genghis-manuscripts",
@@ -779,7 +953,18 @@
                                             "name":  "Greek Reporter",
                                             "url":  "https://greekreporter.com/2026/12/01/rare-manuscript-revealing-genghis-khans-teachings-unearthed-mongolia/"
                                         }
-                                    ]
+                                    ],
+                        "tags":  [
+                                     "archaeology",
+                                     "history",
+                                     "mongolia"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/genghis-manuscripts-2.jpg",
+                                       "caption":  "A medieval Mongol-era manuscript written on birch bark, the same material as the new finds (museum example).",
+                                       "credit":  "Модификатор, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Fragment of birch bark with handwritten script"
+                                   }
                     },
                     {
                         "id":  "nvidia-hearing",
@@ -821,7 +1006,18 @@
                                             "url":  "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "ai",
+                                     "tech companies",
+                                     "us-china"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/nvidia-hearing-2.jpg",
+                                       "caption":  "The Dirksen Senate Office Building in Washington, home of the Senate Banking Committee\u0027s hearing room.",
+                                       "credit":  "Architect of the Capitol, public domain, via Wikimedia Commons",
+                                       "alt":  "Large white marble government office building"
+                                   }
                     },
                     {
                         "id":  "gaia-dr4",
@@ -861,7 +1057,18 @@
                                         "The authors estimate the Milky Way may contain 100,000 or more such hidden black-hole pairs. They caution that not every candidate is certain, as other kinds of unseen companion can produce similar signals.",
                                         "The release also gives astronomers new tools to find planets around other stars, to study how the Milky Way was assembled, and to calibrate the distance scale used across astronomy. A final \u0027legacy\u0027 release is expected no earlier than the end of 2030."
                                     ],
-                        "context":  "Gaia launched in 2013 and finished its observations in 2025. Its earlier releases have been used in many thousands of scientific papers, making it one of the most productive space missions ever."
+                        "context":  "Gaia launched in 2013 and finished its observations in 2025. Its earlier releases have been used in many thousands of scientific papers, making it one of the most productive space missions ever.",
+                        "tags":  [
+                                     "space",
+                                     "astronomy",
+                                     "black holes"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/gaia-dr4-2.jpg",
+                                       "caption":  "Gaia\u0027s dormant black holes reveal themselves through the wobble of companion stars.",
+                                       "credit":  "European Space Agency, CC BY-SA 3.0 IGO, via Wikimedia Commons",
+                                       "alt":  "ESA graphic of black holes found by Gaia"
+                                   }
                     },
                     {
                         "id":  "spacex-million",
@@ -902,7 +1109,18 @@
                                             "url":  "https://watchers.news/epicenter/fcc-spacex-starmind-million-satellites-eso-astronomy/"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "space",
+                                     "satellites",
+                                     "spacex"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/spacex-million-2.jpg",
+                                       "caption":  "Starlink satellites streaking across an image from the Cerro Tololo observatory in Chile.",
+                                       "credit":  "NOIRLab/CTIO/AURA/DELVE, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Bright satellite streaks across a telescope image"
+                                   }
                     },
                     {
                         "id":  "premier-league",
@@ -938,7 +1156,18 @@
                                             "url":  "https://www.nbcsports.com/soccer/premier-league"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "premier league",
+                                     "football",
+                                     "arsenal"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/premier-league-2.jpg",
+                                       "caption":  "Brentford\u0027s Gtech Community Stadium, where Arsenal were held to a draw.",
+                                       "credit":  "AndyScott, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Exterior of Brentford\u0027s football stadium"
+                                   }
                     },
                     {
                         "id":  "human-catapult",
@@ -978,7 +1207,17 @@
                                             "name":  "WION",
                                             "url":  "https://www.wionews.com/trending/180-kmph-in-2-15-seconds-two-skydivers-set-world-records-with-giant-catapult-1794307175059"
                                         }
-                                    ]
+                                    ],
+                        "tags":  [
+                                     "records",
+                                     "extreme sport"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/human-catapult-2.jpg",
+                                       "caption":  "The former Trbovlje coal power station, whose chimney housed the catapult.",
+                                       "credit":  "romanm, public domain, via Wikimedia Commons",
+                                       "alt":  "Industrial power station building beneath a towering chimney"
+                                   }
                     },
                     {
                         "id":  "mlb-lockout",
@@ -1019,7 +1258,17 @@
                                             "url":  "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "baseball",
+                                     "us sport"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/mlb-lockout-2.jpg",
+                                       "caption":  "Seats at Boston\u0027s Fenway Park. Ballparks stay closed to players during the lockout (file photo).",
+                                       "credit":  "David, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Rows of green stadium seats with one red seat"
+                                   }
                     },
                     {
                         "id":  "world-sport-star",
@@ -1055,7 +1304,18 @@
                                             "url":  "https://ukpulse.co.uk/news/voting-opens-for-bbc-world-sport-star-of-the-year-2026"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "sports awards",
+                                     "olympics",
+                                     "cycling"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/world-sport-star-2.jpg",
+                                       "caption":  "Nominee Tadej Pogačar on the final stage of the 2026 Tour de France.",
+                                       "credit":  "Kiril Simeonovski, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Cyclist in the yellow jersey riding in the Tour de France"
+                                   }
                     },
                     {
                         "id":  "turner-prize",
@@ -1096,7 +1356,145 @@
                                             "url":  "https://www.olbg.com/news/turner-prize-2026-winner-odds-tanoa-sasraku-favourite-ahead-december-ceremony"
                                         }
                                     ],
-                        "lead":  false
+                        "lead":  false,
+                        "tags":  [
+                                     "art",
+                                     "awards"
+                                 ],
+                        "image2":  {
+                                       "url":  "images/2026-12-03-midday/turner-prize-2.jpg",
+                                       "caption":  "MIMA in Middlesbrough\u0027s Centre Square.",
+                                       "credit":  "Francis Hannaway, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Glass-fronted modern art gallery"
+                                   }
                     }
-                ]
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "World",
+                       "headline":  "Missile debris injures four in Riyadh",
+                       "text":  "Debris from a Houthi missile intercepted over the Saudi capital injured four people, according to reports on Thursday. The Yemen-based Houthis have fired missiles at Saudi Arabia intermittently since the war in Yemen began in 2015.",
+                       "source":  {
+                                      "name":  "10 Things",
+                                      "url":  "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "headline":  "Two arrested over alleged help to Iranian intelligence",
+                       "text":  "The Metropolitan Police said two people had been arrested on suspicion of assisting Iran\u0027s foreign intelligence service. No further details of the allegations have been released.",
+                       "source":  {
+                                      "name":  "Mundifact",
+                                      "url":  "https://mundifact.com/briefing/united-kingdom/2026-12-02"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "headline":  "Three killed in New Forest crash",
+                       "text":  "A baby, a woman and a man died in a collision involving three vehicles on the A35 in the New Forest, Hampshire. Two men have been arrested.",
+                       "source":  {
+                                      "name":  "Mundifact",
+                                      "url":  "https://mundifact.com/briefing/united-kingdom/2026-12-02"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "headline":  "Armed Forces Bill clears Parliament",
+                       "text":  "The Armed Forces Bill completed its passage through Parliament after the Lords accepted changes made by MPs. It now awaits Royal Assent.",
+                       "source":  {
+                                      "name":  "UK Parliament",
+                                      "url":  "https://www.parliament.uk/business/news/2026/"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "headline":  "Court clears way for Fort Hood gunman\u0027s execution",
+                       "text":  "A US federal appeals court has cleared the way for the Army to execute Nidal Hasan, who killed 13 people in the 2009 shooting at Fort Hood, Texas. The US military has not carried out an execution since 1961.",
+                       "source":  {
+                                      "name":  "WORLD News",
+                                      "url":  "https://wng.org/podcasts/thursday-morning-news-december-3-2026-1796237806"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "headline":  "US job openings reach two-year high",
+                       "text":  "Job openings in the US rose in October to their highest level in more than two years, CNBC reported, a sign that demand for workers remains firm despite higher interest rates.",
+                       "source":  {
+                                      "name":  "CNBC",
+                                      "url":  "https://www.cnbc.com/economy/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "headline":  "Brazil\u0027s economy shrinks in third quarter",
+                       "text":  "Brazil\u0027s economy contracted by 0.4% in the third quarter, slightly worse than the 0.3% fall forecast, as high interest rates weighed on Latin America\u0027s largest economy.",
+                       "source":  {
+                                      "name":  "Rio Times",
+                                      "url":  "https://www.riotimesonline.com/global-economy-briefing-december-3-2026/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "headline":  "Play video games with your mind after an hour\u0027s practice",
+                       "text":  "Yale researchers have developed technology that lets people control video games using brain signals after less than an hour of training, according to ScienceDaily.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "headline":  "New fish species found inside another fish",
+                       "text":  "Scientists have described a new deep-sea cardinalfish, Epigonus masamunei, from a single specimen recovered from the stomach of a beardfish caught off Japan.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-11-deep-sea-fish-species-stomach.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "headline":  "Tobacco plants coaxed into making a cancer drug",
+                       "text":  "Scientists have engineered tobacco plants to produce a widely used cancer drug, SciTechDaily reports, a step towards cheaper plant-based manufacturing of medicines.",
+                       "source":  {
+                                      "name":  "SciTechDaily",
+                                      "url":  "https://scitechdaily.com/"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "headline":  "Turmeric does less for knee pain than thought",
+                       "text":  "A Cochrane review has found that turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/news/"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "headline":  "Global temperature record broken again within days",
+                       "text":  "Copernicus data show global temperatures on 28 November reached about 2.3C above pre-industrial levels, breaking a daily record set only days earlier, Scientific American reports.",
+                       "source":  {
+                                      "name":  "Scientific American",
+                                      "url":  "https://scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "headline":  "Bulls fight back from 17 down to beat Knicks",
+                       "text":  "The Chicago Bulls overturned a 17-point deficit to beat the New York Knicks 123-117 for their fourth straight NBA win.",
+                       "source":  {
+                                      "name":  "KORN Radio",
+                                      "url":  "https://kornradio.com/sports/wednesday-sports-december-2-2026/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "headline":  "Girl, 11, sets record spinning hoop around her hair bun",
+                       "text":  "Praneet Kaur from Punjab, India, set a Guinness World Record with 86 hula hoop rotations around her hair bun in 30 seconds, beating the previous mark of 61.",
+                       "source":  {
+                                      "name":  "OdishaTV",
+                                      "url":  "https://odishatv.in/trending/hula-hoop-around-a-hair-bun-11-year-old-indian-girl-pulls-off-86-spins-on-30-seconds-makes-guinness-record-watch-12860728"
+                                  }
+                   }
+               ]
 }
