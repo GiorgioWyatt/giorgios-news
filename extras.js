@@ -235,6 +235,49 @@
     queue = rd.paragraphs || [];
     const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>', PAUSE = '<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
     play.innerHTML = PLAY;
+
+    // Recorded audio (preferred): keeps playing with the screen locked or in other apps,
+    // and shows on the lock screen like a podcast.
+    const audioUrl = typeof rd.audio === "string" && /^rundown\/[A-Za-z0-9._-]+\.mp3(\?v=\d+)?$/.test(rd.audio) ? rd.audio : null;
+    if (audioUrl) {
+      const au = new Audio(); au.preload = "metadata"; au.src = audioUrl;
+      status.textContent = "Tap to listen. It keeps playing with your screen locked.";
+      const timeEl = el("span", "rd-time", "");
+      status.after(timeEl);
+      // Paragraph highlighting by share of words spoken.
+      const counts = queue.map(t => t.split(/\s+/).length); const total = counts.reduce((a, b) => a + b, 0) || 1;
+      const bounds = []; counts.reduce((acc, c) => { bounds.push((acc + c) / total); return acc + c; }, 0);
+      const fmt = s => isFinite(s) ? Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0") : "0:00";
+      let lastIdx = -1;
+      function paintA() {
+        play.innerHTML = au.paused ? PLAY : PAUSE;
+        const known = isFinite(au.duration) && au.duration > 0;
+        const frac = known ? au.currentTime / au.duration : 0;
+        fill.style.width = Math.round(frac * 100) + "%";
+        timeEl.textContent = known ? `${fmt(au.currentTime)} / ${fmt(au.duration)}` : (au.currentTime ? fmt(au.currentTime) : "");
+        const idx = au.paused && au.currentTime === 0 ? -1 : bounds.findIndex(b => frac <= b);
+        if (idx !== lastIdx) { paras.forEach((pp, i) => pp.classList.toggle("speaking", i === idx)); if (idx >= 0 && !au.paused) paras[idx].scrollIntoView({ block: "center", behavior: "smooth" }); lastIdx = idx; }
+      }
+      ["timeupdate", "play", "pause", "loadedmetadata"].forEach(ev => au.addEventListener(ev, paintA));
+      au.addEventListener("ended", () => { status.textContent = "That's the rundown. Tap to hear it again."; au.currentTime = 0; paintA(); });
+      au.addEventListener("error", () => { status.textContent = "The recording couldn't be played. Check your connection."; });
+      play.onclick = () => { if (au.paused) { au.playbackRate = rate; au.play().catch(() => { status.textContent = "Tap play again to start."; }); status.textContent = "Playing"; } else { au.pause(); status.textContent = "Paused"; } };
+      stop.onclick = () => { au.currentTime = 0; au.pause(); status.textContent = "Tap to listen"; paintA(); };
+      speeds.forEach((b, i) => { b.onclick = () => { rate = [1, 1.15, 1.3][i]; au.playbackRate = rate; speeds.forEach(x => x.setAttribute("aria-pressed", x === b)); }; });
+      barEl.style.cursor = "pointer";
+      barEl.onclick = e => { if (!au.duration) return; const r = barEl.getBoundingClientRect(); au.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * au.duration; };
+      paras.forEach((pp, i) => { pp.style.cursor = "pointer"; pp.onclick = () => { if (!au.duration) return; au.currentTime = (i ? bounds[i - 1] : 0) * au.duration + 0.05; if (au.paused) play.onclick(); }; });
+      if ("mediaSession" in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({ title: "Daily Rundown · " + (rd.title || ""), artist: "Giorgio's News", album: "Daily Rundown",
+          artwork: [{ src: "icons/icon-512-v2.png", sizes: "512x512", type: "image/png" }] });
+        navigator.mediaSession.setActionHandler("play", () => au.play());
+        navigator.mediaSession.setActionHandler("pause", () => au.pause());
+        navigator.mediaSession.setActionHandler("seekbackward", () => { au.currentTime = Math.max(0, au.currentTime - 15); });
+        navigator.mediaSession.setActionHandler("seekforward", () => { au.currentTime = Math.min(au.duration || 0, au.currentTime + 15); });
+      }
+      v.append(player, text);
+      return;
+    }
     function paint() {
       play.innerHTML = speaking && !synth.paused ? PAUSE : PLAY;
       fill.style.width = queue.length ? Math.round(pos / queue.length * 100) + "%" : "0";
