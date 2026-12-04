@@ -1,331 +1,849 @@
 {
-  "date": "2026-12-03",
-  "facts": [
-    {
-      "id": "oxford-aztecs", "category": "History",
-      "title": "Oxford University is older than the Aztec Empire",
-      "fact": "Teaching was taking place at Oxford by 1096. Tenochtitlan, the Aztec capital, was not founded until 1325.",
-      "sections": [
-        { "heading": "How it came about", "paragraphs": ["Oxford has no founding date, but there is evidence of teaching there by 1096, and it grew rapidly from 1167 when Henry II banned English students from attending the University of Paris. By the early 13th century it had chancellors, colleges were starting to form, and it was an established centre of learning.", "The Mexica people founded Tenochtitlan on an island in Lake Texcoco in about 1325, and the Aztec Triple Alliance that ruled central Mexico formed in 1428. Oxford had been teaching for more than two centuries by then."] },
-        { "heading": "Why it surprises people", "paragraphs": ["We tend to file the Aztecs under 'ancient' and Oxford under 'old but still going'. In reality the Aztec Empire was a late-medieval power that lasted less than a century before the Spanish conquest in 1521, while Oxford has been running continuously for over 900 years."] }
-      ],
-      "sources": [ { "name": "University of Oxford", "url": "https://www.ox.ac.uk/about/organisation/history" }, { "name": "Wikipedia: Tenochtitlan", "url": "https://en.wikipedia.org/wiki/Tenochtitlan" } ]
-    },
-    {
-      "id": "cleopatra-moon", "category": "History",
-      "title": "Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid",
-      "fact": "The Great Pyramid of Giza was finished around 2560 BC. Cleopatra died in 30 BC, about 2,500 years later, and under 2,000 years before Apollo 11.",
-      "sections": [
-        { "heading": "The arithmetic", "paragraphs": ["The Great Pyramid was built for the pharaoh Khufu around 2600 to 2560 BC. Cleopatra VII died in 30 BC. That is a gap of roughly 2,530 years. Neil Armstrong stepped on the Moon in 1969, about 1,999 years after her death."] },
-        { "heading": "Why it matters", "paragraphs": ["Ancient Egypt lasted so long that it had its own 'ancient history'. To Cleopatra, who was of Greek Macedonian descent, the pyramids were already antiquities, older to her than the Romans are to us. The fact is a useful reminder of how vast the span of human civilisation is, and how easily we compress it."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Great Pyramid of Giza", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" }, { "name": "Wikipedia: Cleopatra", "url": "https://en.wikipedia.org/wiki/Cleopatra" } ]
-    },
-    {
-      "id": "honey-keeps", "category": "Food",
-      "title": "Sealed honey can keep for thousands of years",
-      "fact": "Archaeologists have found pots of honey in ancient Egyptian tombs that were still preserved.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["Honey is very low in water and very high in sugar, so it pulls moisture out of any bacteria or mould that land in it, killing them. It is also acidic, with a pH of around 3.5 to 4.5, and contains an enzyme from bees, glucose oxidase, that slowly produces small amounts of hydrogen peroxide, an antiseptic."] },
-        { "heading": "The catch", "paragraphs": ["Honey only stays this way if it is sealed. Left open, it absorbs water from the air and can ferment. Crystallisation, when it turns grainy, is not spoilage: gently warming the jar in hot water turns it back to liquid."] },
-        { "heading": "A useful side effect", "paragraphs": ["The same properties are why honey has been used on wounds since ancient times. Medical-grade honey dressings are still used in hospitals today."] }
-      ],
-      "sources": [ { "name": "Smithsonian Magazine", "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/" } ]
-    },
-    {
-      "id": "banana-berry", "category": "Nature",
-      "title": "Bananas are berries, but strawberries are not",
-      "fact": "In botany, a berry is a fleshy fruit that develops from a single flower's ovary. Bananas, tomatoes and even aubergines qualify; strawberries and raspberries do not.",
-      "sections": [
-        { "heading": "What counts as a berry", "paragraphs": ["Botanists define a berry as a fruit formed from one ovary of one flower, with a fleshy wall and usually several seeds inside. By that definition grapes, tomatoes, peppers, kiwis, aubergines and bananas are all berries."] },
-        { "heading": "Why strawberries fail the test", "paragraphs": ["A strawberry is an 'aggregate accessory fruit'. The red flesh grows from the part of the flower that holds the ovaries, not the ovaries themselves. Each little 'seed' on the outside is actually a separate fruit, called an achene, with a seed inside. Raspberries and blackberries are aggregate fruits too, made of many tiny fruits clustered together."] },
-        { "heading": "Why we got it wrong", "paragraphs": ["The everyday word 'berry' is centuries older than botany and simply meant a small, juicy fruit. Science later borrowed the word and gave it a stricter meaning."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Berry (botany)", "url": "https://en.wikipedia.org/wiki/Berry_(botany)" } ]
-    },
-    {
-      "id": "wombat-cubes", "category": "Nature",
-      "title": "Wombats produce cube-shaped droppings",
-      "fact": "A wombat can produce 80 to 100 cubes of dung a night, and uses them to mark territory on rocks and logs.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["For years nobody knew how wombats did it. A 2018 study led by Patricia Yang at the Georgia Institute of Technology found the answer in the animal's intestine. In the final part of the gut, the intestinal wall has bands of different stiffness. As the contents dry out and are squeezed along, the stiff and stretchy sections shape them into cubes with fairly sharp corners."] },
-        { "heading": "Why it helps", "paragraphs": ["Wombats have poor eyesight and communicate largely by smell. They leave droppings on prominent spots such as rocks and fallen logs, and the flat sides may stop the cubes rolling off. The research won an Ig Nobel Prize in 2019 and has prompted interest in new ways of manufacturing shaped materials."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Wombat", "url": "https://en.wikipedia.org/wiki/Wombat" } ]
-    },
-    {
-      "id": "octopus-hearts", "category": "Nature",
-      "title": "An octopus has three hearts and blue blood",
-      "fact": "Two hearts pump blood through the gills and a third pumps it round the body. Its blood is blue because it carries oxygen using copper, not iron.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["Octopus blood uses a copper-based protein called haemocyanin to carry oxygen, which turns blue when oxygenated. Haemocyanin is less efficient than our iron-based haemoglobin, so octopuses need extra pumping power: two 'branchial' hearts push blood through the gills, and a 'systemic' heart sends it round the body."] },
-        { "heading": "Curious consequences", "paragraphs": ["The systemic heart stops beating when an octopus swims, which may be one reason octopuses prefer crawling to swimming: swimming tires them quickly. Octopuses also have around 500 million neurons, two-thirds of them in their arms, which can taste and respond to touch semi-independently."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Octopus", "url": "https://en.wikipedia.org/wiki/Octopus" } ]
-    },
-    {
-      "id": "sharks-trees", "category": "Nature",
-      "title": "Sharks are older than trees",
-      "fact": "The earliest shark-like fossils date back more than 400 million years. The first true trees appeared around 385 million years ago.",
-      "sections": [
-        { "heading": "The timeline", "paragraphs": ["Fossil scales from early sharks are found in rocks over 420 million years old, and some researchers argue for even older evidence. The earliest known trees, such as Wattieza and Archaeopteris, appear in the Devonian period around 385 million years ago."] },
-        { "heading": "Survivors", "paragraphs": ["Sharks have since survived all five mass extinctions, including the one that wiped out the dinosaurs. They also pre-date the rings of Saturn, which many scientists think formed only a few hundred million years ago, though that is still debated."] },
-        { "heading": "Why it matters", "paragraphs": ["Many shark species are now in steep decline, mainly from overfishing. A group that has outlasted almost everything in Earth's history is now under pressure from a single species: us."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Evolution of fish", "url": "https://en.wikipedia.org/wiki/Evolution_of_fish" }, { "name": "Wikipedia: Archaeopteris", "url": "https://en.wikipedia.org/wiki/Archaeopteris" } ]
-    },
-    {
-      "id": "venus-day", "category": "Space",
-      "title": "A day on Venus is longer than its year",
-      "fact": "Venus takes about 243 Earth days to spin once on its axis, but only about 225 days to orbit the Sun.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["Venus spins extremely slowly, and backwards compared with most planets, so the Sun rises in the west and sets in the east. One full rotation relative to the stars takes about 243 Earth days, longer than its 225-day trip round the Sun."] },
-        { "heading": "A twist", "paragraphs": ["Because it spins backwards while orbiting forwards, the time from one sunrise to the next on Venus, its solar day, is shorter: about 117 Earth days. So, depending on how you define 'day', it is either longer than a year or about half of one."] },
-        { "heading": "Why it spins that way", "paragraphs": ["Nobody knows for certain. Theories include a giant collision early in its history, or the thick atmosphere and tides from the Sun gradually slowing and reversing its spin."] }
-      ],
-      "sources": [ { "name": "NASA: Venus", "url": "https://science.nasa.gov/venus/" } ]
-    },
-    {
-      "id": "eiffel-grows", "category": "Science",
-      "title": "The Eiffel Tower grows in summer",
-      "fact": "On hot days the iron in the Eiffel Tower expands, making it up to about 15 centimetres taller.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["Metals expand when they heat up. The tower is made of around 7,300 tonnes of puddled iron, and its height of about 330 metres means even a tiny expansion per metre adds up. On a hot day it can grow by roughly 15 centimetres, and shrink again in the cold."] },
-        { "heading": "It leans, too", "paragraphs": ["The side facing the sun heats and expands more than the shaded side, so the top of the tower moves slightly away from the sun during the day, tracing a small curve."] },
-        { "heading": "The bigger picture", "paragraphs": ["Engineers design bridges, railways and buildings with expansion joints for exactly this reason. Without them, steel tracks buckle in heatwaves, which is why trains are sometimes slowed on very hot days."] }
-      ],
-      "sources": [ { "name": "Official Eiffel Tower site", "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size" } ]
-    },
-    {
-      "id": "scotland-unicorn", "category": "Culture",
-      "title": "Scotland's national animal is the unicorn",
-      "fact": "The unicorn has been a symbol of Scotland since at least the 12th century and still appears on the Royal Coat of Arms.",
-      "sections": [
-        { "heading": "How it came about", "paragraphs": ["Unicorns appeared on the Scottish royal coat of arms from the reign of William I in the 12th century. In Celtic and medieval mythology the unicorn stood for purity, power and, importantly, untameability: legend said only a virgin could capture one."] },
-        { "heading": "Lion and unicorn", "paragraphs": ["When James VI of Scotland became James I of England in 1603, the royal arms combined England's lion with Scotland's unicorn. The two still face each other on the UK coat of arms. In the Scottish version of the arms, the unicorn takes the more prominent left-hand position."] },
-        { "heading": "Worth noticing", "paragraphs": ["Heraldic unicorns are often shown in chains, a nod to how dangerous the creature was thought to be, and perhaps to Scotland's own independent streak."] }
-      ],
-      "sources": [ { "name": "VisitScotland", "url": "https://www.visitscotland.com/about/uniquely-scottish/national-animal-unicorn" } ]
-    },
-    {
-      "id": "shortest-war", "category": "History",
-      "title": "The shortest war in history lasted under an hour",
-      "fact": "The Anglo-Zanzibar War on 27 August 1896 lasted somewhere between 38 and 45 minutes.",
-      "sections": [
-        { "heading": "What happened", "paragraphs": ["When Zanzibar's pro-British sultan died suddenly, his cousin Khalid bin Barghash seized the palace. Britain, which held strong influence over Zanzibar, wanted its own candidate and issued an ultimatum. When it expired at 9am, Royal Navy ships opened fire on the palace."] },
-        { "heading": "How it ended", "paragraphs": ["The bombardment set the palace ablaze and silenced its defences in well under an hour. Khalid fled to the German consulate. Around 500 people on the Zanzibari side were killed or wounded; one British sailor was injured."] },
-        { "heading": "The aftermath", "paragraphs": ["Britain installed its preferred sultan. Zanzibar was then made to pay for the shells used against it. The episode is often cited as a stark example of the imbalance of power in the colonial era."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Anglo-Zanzibar War", "url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War" } ]
-    },
-    {
-      "id": "great-fire-six", "category": "History",
-      "title": "The Great Fire of London officially killed just six people",
-      "fact": "The fire of 1666 destroyed over 13,000 houses and 87 churches, yet only six deaths were recorded.",
-      "sections": [
-        { "heading": "What happened", "paragraphs": ["The fire started in Thomas Farriner's bakery on Pudding Lane in the early hours of 2 September 1666. Fanned by a strong east wind through closely packed timber buildings, it burned for four days and destroyed most of the medieval City of London, including the old St Paul's Cathedral."] },
-        { "heading": "Why the number is doubted", "paragraphs": ["Historians think the real death toll was higher. The deaths of poor and unrecorded people were rarely noted, and the heat in some places was intense enough to leave few remains. But even so, most Londoners had time to flee as the fire spread."] },
-        { "heading": "Its legacy", "paragraphs": ["Christopher Wren rebuilt St Paul's and over 50 churches. New building rules required brick and stone, and the fire encouraged the growth of insurance, including some of the first fire brigades run by insurance companies."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Great Fire of London", "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London" } ]
-    },
-    {
-      "id": "two-minute-rule", "category": "Life Pro Tip",
-      "title": "If a task takes less than two minutes, do it now",
-      "fact": "The 'two-minute rule' from productivity writer David Allen stops small jobs piling up into a draining to-do list.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["In his book Getting Things Done, David Allen argues that for any task that takes under two minutes, such as replying to a quick message, filing a letter or putting a mug in the dishwasher, writing it down and coming back to it later takes more effort than simply doing it."] },
-        { "heading": "Why it helps", "paragraphs": ["Unfinished tasks tend to linger in the mind, a tendency psychologists have long studied. Clearing small ones immediately reduces that background mental load and keeps your list for the things that genuinely need planning."] },
-        { "heading": "When not to use it", "paragraphs": ["If you are in the middle of focused work, constantly breaking off for two-minute jobs can wreck your concentration. Many people batch small tasks into a set time instead."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Getting Things Done", "url": "https://en.wikipedia.org/wiki/Getting_Things_Done" } ]
-    },
-    {
-      "id": "doorway-effect", "category": "Mind",
-      "title": "Walking through a doorway can make you forget why you came in",
-      "fact": "Psychologists call it the 'doorway effect': passing into a new room seems to make the brain file away what you were doing.",
-      "sections": [
-        { "heading": "The research", "paragraphs": ["Studies led by Gabriel Radvansky at the University of Notre Dame found that people were more likely to forget what they were carrying or planning after walking through a doorway than after walking the same distance within one room. The effect appeared in virtual environments as well as real ones."] },
-        { "heading": "Why it happens", "paragraphs": ["The leading explanation is that the brain organises memory into 'event boundaries'. A doorway signals that one episode has ended and another has begun, so information tied to the previous room becomes harder to reach."] },
-        { "heading": "The fix", "paragraphs": ["Going back to the room where you had the thought often brings it back, because the surroundings act as a cue. Saying your goal out loud before you set off can help too."] }
-      ],
-      "sources": [ { "name": "Scientific American", "url": "https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/" } ]
-    },
-    {
-      "id": "chilli-milk", "category": "Life Pro Tip",
-      "title": "To cool a chilli burn, drink milk, not water",
-      "fact": "The heat in chillies comes from capsaicin, which dissolves in fat and is lifted by milk proteins. Water just spreads it around.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["Capsaicin triggers the same pain receptors in your mouth that respond to heat, which is why chilli feels 'hot'. It does not dissolve well in water, so a glass of water tends to wash it round your mouth. Milk contains fat, which dissolves capsaicin, and a protein called casein, which binds to it and helps carry it away."] },
-        { "heading": "Other things that work", "paragraphs": ["Yoghurt, raita and lassi work for the same reason, which may be why they are so often served with spicy dishes. Starchy foods such as rice or bread help by physically absorbing some of it."] },
-        { "heading": "Measuring the burn", "paragraphs": ["Chilli heat is measured in Scoville heat units. A jalapeno is a few thousand; the hottest chillies bred today exceed two million."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Capsaicin", "url": "https://en.wikipedia.org/wiki/Capsaicin" } ]
-    },
-    {
-      "id": "egg-float", "category": "Life Pro Tip",
-      "title": "A fresh egg sinks in water; an old one floats",
-      "fact": "Put an egg in a bowl of water: if it lies flat on the bottom it's fresh, if it stands up it's older, and if it floats, it's best avoided.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["An eggshell is porous. Over time, moisture slowly escapes and air seeps in, enlarging the small air pocket at the wide end of the egg. The bigger that pocket gets, the more buoyant the egg becomes."] },
-        { "heading": "Reading the result", "paragraphs": ["A very fresh egg lies on its side at the bottom. One that tilts or stands on end is older but usually fine to cook. An egg that floats has lost a lot of moisture, and while that does not prove it is bad, it is worth cracking it into a separate bowl and checking the smell before using it."] },
-        { "heading": "Worth knowing", "paragraphs": ["British Lion eggs carry a best-before date and are produced under a vaccination scheme against salmonella, which is why the Food Standards Agency now says they are safe to eat runny, even for pregnant women."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Egg as food", "url": "https://en.wikipedia.org/wiki/Egg_as_food" }, { "name": "Food Standards Agency", "url": "https://www.food.gov.uk/safety-hygiene/eggs" } ]
-    },
-    {
-      "id": "pyramid-workers", "category": "History",
-      "title": "The pyramids were built by paid workers, not slaves",
-      "fact": "Excavations at Giza have uncovered a town where the builders lived, ate beef and were buried with honour near the pyramids.",
-      "sections": [
-        { "heading": "The evidence", "paragraphs": ["Since the 1990s, archaeologists including Mark Lehner and Zahi Hawass have excavated the workers' settlement south of the Giza plateau. They found bakeries, breweries, sleeping quarters and evidence that workers ate large amounts of cattle, sheep and goat meat."] },
-        { "heading": "Honoured burials", "paragraphs": ["Workers' tombs were found close to the pyramids, which would have been an honour unlikely to be given to slaves. Some skeletons show healed fractures and even signs of surgery, suggesting they received medical care."] },
-        { "heading": "How the myth arose", "paragraphs": ["The idea of slave-built pyramids comes partly from the Greek historian Herodotus and later from films. Most Egyptologists now think the pyramids were built by a permanent skilled workforce, supported by rotating teams of labourers who may have worked as a form of national service or tax."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Egyptian pyramid construction techniques", "url": "https://en.wikipedia.org/wiki/Egyptian_pyramid_construction_techniques" } ]
-    },
-    {
-      "id": "mayday-french", "category": "Language",
-      "title": "'Mayday' comes from French",
-      "fact": "The distress call was chosen in 1923 because it sounds like the French 'venez m'aider', meaning 'come and help me'.",
-      "sections": [
-        { "heading": "How it came about", "paragraphs": ["Frederick Stanley Mockford, a senior radio officer at Croydon Airport in London, was asked to come up with a distress word that pilots and ground staff would easily understand. Much of the traffic at the time was between Croydon and Le Bourget in Paris, so he chose a word based on French."] },
-        { "heading": "Why it is said three times", "paragraphs": ["'Mayday, mayday, mayday' is repeated so it cannot be mistaken for a message about a mayday, or confused in poor reception. A less urgent call, 'pan-pan', comes from the French 'panne', meaning a breakdown."] },
-        { "heading": "Don't misuse it", "paragraphs": ["Making a false mayday call is a criminal offence in the UK and many other countries, because it puts rescuers at risk and can divert them from real emergencies."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Mayday", "url": "https://en.wikipedia.org/wiki/Mayday" } ]
-    },
-    {
-      "id": "ok-origin", "category": "Language",
-      "title": "'OK' began as a joke spelling",
-      "fact": "It first appeared in a Boston newspaper in 1839 as an abbreviation of 'oll korrect', a deliberate misspelling of 'all correct'.",
-      "sections": [
-        { "heading": "How it came about", "paragraphs": ["In the late 1830s, young writers in Boston had a fad for comic abbreviations of misspelled phrases, such as 'OW' for 'oll wright'. 'OK' first appeared in print in the Boston Morning Post on 23 March 1839. The linguist Allen Walker Read traced this origin in the 1960s."] },
-        { "heading": "Why it survived", "paragraphs": ["Most of the fad's abbreviations died out quickly. 'OK' got a boost in 1840 when supporters of President Martin Van Buren, nicknamed 'Old Kinderhook' after his home town, formed 'OK Clubs'. The telegraph later helped spread it, since it was short and unambiguous."] },
-        { "heading": "Today", "paragraphs": ["It is now thought to be one of the most widely recognised words on Earth, used in dozens of languages."] }
-      ],
-      "sources": [ { "name": "Wikipedia: OK", "url": "https://en.wikipedia.org/wiki/OK" } ]
-    },
-    {
-      "id": "stomach-lining", "category": "Body",
-      "title": "Your stomach replaces its lining every few days",
-      "fact": "The cells lining the inside of your stomach are renewed every three to five days, so the acid that digests food does not digest you.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["Stomach acid is strong enough to dissolve many metals over time. The stomach protects itself with a thick layer of mucus and bicarbonate, and by constantly shedding and replacing the cells on its inner surface, which are produced by stem cells in the stomach wall."] },
-        { "heading": "When it goes wrong", "paragraphs": ["Stomach ulcers happen when that protection breaks down. For decades they were blamed on stress, until Australian doctors Barry Marshall and Robin Warren showed that a bacterium, Helicobacter pylori, was a major cause. Marshall famously drank a culture of the bacteria to prove it. They won the Nobel Prize in 2005."] },
-        { "heading": "The bigger picture", "paragraphs": ["Different tissues renew at very different rates: skin cells over a few weeks, red blood cells over about four months, and some cells, such as many neurons in the brain, rarely if ever."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Gastric mucosa", "url": "https://en.wikipedia.org/wiki/Gastric_mucosa" }, { "name": "Nobel Prize 2005", "url": "https://www.nobelprize.org/prizes/medicine/2005/summary/" } ]
-    },
-    {
-      "id": "nintendo-cards", "category": "Business",
-      "title": "Nintendo started out making playing cards in 1889",
-      "fact": "Founded in Kyoto by Fusajiro Yamauchi, Nintendo made hanafuda cards for decades before turning to toys and video games.",
-      "sections": [
-        { "heading": "How it came about", "paragraphs": ["Fusajiro Yamauchi founded Nintendo Koppai in 1889 to make hanafuda, Japanese playing cards decorated with flowers. In 1959 it struck a deal with Disney to print Disney characters on cards, which helped it grow."] },
-        { "heading": "Trying everything", "paragraphs": ["In the 1960s Nintendo experimented with a taxi company, instant rice and a chain of 'love hotels'. Its turn to toys came through engineer Gunpei Yokoi, whose extending arm toy, the Ultra Hand, sold over a million units. Yokoi later created the Game & Watch and the Game Boy."] },
-        { "heading": "Still dealing", "paragraphs": ["Nintendo still sells hanafuda cards in Japan, more than 135 years after its founding."] }
-      ],
-      "sources": [ { "name": "Wikipedia: History of Nintendo", "url": "https://en.wikipedia.org/wiki/History_of_Nintendo" } ]
-    },
-    {
-      "id": "tittle", "category": "Language",
-      "title": "The dot over an 'i' has a name: it's a tittle",
-      "fact": "The small dot above a lower-case i or j is called a tittle, and it may be where the phrase 'to a T' comes from.",
-      "sections": [
-        { "heading": "Where it came from", "paragraphs": ["The word comes from the Latin 'titulus', meaning a small mark or inscription. Medieval scribes added the dot to the letter i to make it easier to tell apart from neighbouring strokes in letters like m, n and u, which could otherwise blur together."] },
-        { "heading": "A phrase it may have inspired", "paragraphs": ["'Jot and tittle', from the King James Bible, means the tiniest detail. Some etymologists think the phrase 'to a T', meaning exactly, may come from 'to a tittle', though others link it to the T-square used by draughtsmen."] },
-        { "heading": "Did you notice?", "paragraphs": ["Capital I and J have no tittle, and in Turkish the dotted and dotless i are different letters with different sounds."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Tittle", "url": "https://en.wikipedia.org/wiki/Tittle" } ]
-    },
-    {
-      "id": "pringles-ashes", "category": "Culture",
-      "title": "The inventor of the Pringles can was buried in one",
-      "fact": "When Fredric Baur died in 2008, his family placed part of his ashes in a Pringles can, as he had requested.",
-      "sections": [
-        { "heading": "The invention", "paragraphs": ["Fredric Baur was an organic chemist and food storage specialist at Procter and Gamble. In the 1960s he worked on making a crisp that would not break or go stale in the bag. The answer was a uniform saddle-shaped crisp made from dried potato, stacked neatly in a tubular can. He patented the can design in 1970."] },
-        { "heading": "The request", "paragraphs": ["Baur was so proud of the design that he asked to be buried in one. When he died aged 89, his children stopped at a pharmacy on the way to the funeral home to choose a can. Part of his ashes were buried in it in Cincinnati, Ohio, and the rest in an urn."] },
-        { "heading": "The shape", "paragraphs": ["The Pringle's curved shape is a mathematical surface called a hyperbolic paraboloid, which makes the crisps strong and lets them stack snugly."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Fredric Baur", "url": "https://en.wikipedia.org/wiki/Fredric_J._Baur" } ]
-    },
-    {
-      "id": "napoleon-height", "category": "History",
-      "title": "Napoleon wasn't short",
-      "fact": "He was about 1.69 metres (5ft 7in), average or slightly above for a Frenchman of his time.",
-      "sections": [
-        { "heading": "Where the myth came from", "paragraphs": ["At his death his height was recorded as 5 feet 2 inches, but in French units. A French inch was longer than an English one, so the true figure was around 5ft 7in. British cartoonists, especially James Gillray, then delighted in drawing him as a tiny, tantrum-prone 'Little Boney'."] },
-        { "heading": "Other reasons", "paragraphs": ["His affectionate nickname 'le petit caporal', the little corporal, was about fondness, not size. He was also often surrounded by his Imperial Guard, who had minimum height requirements and so made him look smaller."] },
-        { "heading": "A lasting label", "paragraphs": ["The 'Napoleon complex', the idea that short men compensate with aggression, is named after him, even though he was not short. Research on whether the effect exists at all is mixed."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Napoleon complex", "url": "https://en.wikipedia.org/wiki/Napoleon_complex" } ]
-    },
-    {
-      "id": "chess-atoms", "category": "Science",
-      "title": "There are more possible games of chess than atoms in the observable universe",
-      "fact": "The mathematician Claude Shannon estimated around 10 to the power of 120 possible games. The observable universe has roughly 10 to the power of 80 atoms.",
-      "sections": [
-        { "heading": "How the estimate works", "paragraphs": ["In 1950 Claude Shannon, the father of information theory, estimated that a typical position offers about 30 legal moves, and a typical game lasts about 40 moves per player. Multiplying the possibilities together gives roughly 10 to the 120, now known as the Shannon number."] },
-        { "heading": "How big is that?", "paragraphs": ["The number of atoms in the observable universe is estimated at about 10 to the 80. So even if every atom were a computer checking a billion games a second since the Big Bang, it would not get close to playing them all."] },
-        { "heading": "Why it matters", "paragraphs": ["This is why computers cannot 'solve' chess by brute force. Engines instead evaluate positions and prune away bad lines. Draughts (checkers), with far fewer possibilities, was solved in 2007: perfect play from both sides leads to a draw."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Shannon number", "url": "https://en.wikipedia.org/wiki/Shannon_number" } ]
-    },
-    {
-      "id": "rule-20-20-20", "category": "Life Pro Tip",
-      "title": "Use the 20-20-20 rule to rest your eyes from screens",
-      "fact": "Every 20 minutes, look at something about 20 feet (6 metres) away for 20 seconds.",
-      "sections": [
-        { "heading": "Why it helps", "paragraphs": ["Focusing on something close up, such as a screen or book, keeps the small ciliary muscles in your eyes contracted. Looking into the distance lets them relax. We also blink less when we concentrate on screens, which dries the eyes."] },
-        { "heading": "Where it came from", "paragraphs": ["The rule is widely recommended by optometrists, including the American Academy of Ophthalmology and the College of Optometrists, as a simple way to reduce digital eye strain, which can cause tired eyes, headaches and blurred vision."] },
-        { "heading": "Other tips", "paragraphs": ["Position your screen about an arm's length away and slightly below eye level, make a conscious effort to blink fully, and reduce glare. Screens do not cause permanent eye damage, but if strain persists, an eye test is worthwhile."] }
-      ],
-      "sources": [ { "name": "American Academy of Ophthalmology", "url": "https://www.aao.org/eye-health/tips-prevention/computer-usage" } ]
-    },
-    {
-      "id": "lightning-per-second", "category": "Science",
-      "title": "Lightning strikes about 44 times every second",
-      "fact": "Satellite data suggest there are around 1.4 billion lightning flashes on Earth each year.",
-      "sections": [
-        { "heading": "How we know", "paragraphs": ["NASA instruments on satellites, such as the Lightning Imaging Sensor, counted flashes from orbit for years. They found an average of around 44 flashes per second worldwide, counting both cloud-to-ground and in-cloud lightning."] },
-        { "heading": "Where it strikes", "paragraphs": ["Lightning is far more common over land than sea, and in the tropics. The most lightning-struck place on Earth is Lake Maracaibo in Venezuela, where storms light up the sky on around 140 to 160 nights a year."] },
-        { "heading": "How hot?", "paragraphs": ["A lightning bolt heats the air around it to about 30,000C, roughly five times hotter than the surface of the Sun. That sudden heating makes the air expand explosively, which is the sound we hear as thunder."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Lightning", "url": "https://en.wikipedia.org/wiki/Lightning" } ]
-    },
-    {
-      "id": "neutron-teaspoon", "category": "Space",
-      "title": "A teaspoon of neutron star would weigh about a billion tonnes",
-      "fact": "Neutron stars pack more mass than the Sun into a ball about 20 kilometres across.",
-      "sections": [
-        { "heading": "How they form", "paragraphs": ["When a massive star runs out of fuel, its core collapses in a fraction of a second and the outer layers explode as a supernova. Gravity crushes the core so hard that electrons and protons merge into neutrons, leaving an object roughly the size of a city."] },
-        { "heading": "How dense?", "paragraphs": ["A neutron star typically has about 1.4 times the mass of the Sun in a sphere about 20 kilometres wide. That means a single teaspoon of its material would weigh around a billion tonnes on Earth, similar to a mountain."] },
-        { "heading": "Extreme in every way", "paragraphs": ["Some neutron stars, called pulsars, spin hundreds of times a second and sweep beams of radio waves across space like lighthouses. Collisions between neutron stars are thought to produce much of the universe's gold and platinum."] }
-      ],
-      "sources": [ { "name": "NASA: Neutron stars", "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html" } ]
-    },
-    {
-      "id": "two-birthdays", "category": "Culture",
-      "title": "The British monarch has two birthdays",
-      "fact": "Alongside their real birthday, the sovereign has an 'official birthday' in summer, marked by Trooping the Colour.",
-      "sections": [
-        { "heading": "How it came about", "paragraphs": ["The tradition dates to 1748 and King George II, who was born in November. Rather than hold a public celebration in cold, wet weather, he combined his birthday celebrations with the annual summer military parade."] },
-        { "heading": "How it works now", "paragraphs": ["The official birthday is usually marked on a Saturday in June with Trooping the Colour on Horse Guards Parade in London, a flypast by the Royal Air Force, and the publication of the Birthday Honours list."] },
-        { "heading": "Not only the UK", "paragraphs": ["Commonwealth realms set their own dates. Australia, for example, celebrates the King's Birthday as a public holiday in June in most states, but Western Australia does so in September or October."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Trooping the Colour", "url": "https://en.wikipedia.org/wiki/Trooping_the_Colour" } ]
-    },
-    {
-      "id": "sloth-breath", "category": "Nature",
-      "title": "Sloths can hold their breath for up to 40 minutes",
-      "fact": "By slowing their heart rate, sloths can stay underwater far longer than dolphins can between breaths.",
-      "sections": [
-        { "heading": "How it works", "paragraphs": ["Sloths are surprisingly good swimmers. When they dive, they can slow their heart rate dramatically, conserving oxygen. This allows them to stay submerged for up to about 40 minutes, while bottlenose dolphins typically surface every few minutes."] },
-        { "heading": "Why so slow?", "paragraphs": ["Sloths live on a diet of leaves, which provide very little energy and take a long time to digest, sometimes weeks. Their slow movement and low body temperature are adaptations to save energy."] },
-        { "heading": "A walking ecosystem", "paragraphs": ["A sloth's fur hosts algae, which give it a greenish tint and camouflage, as well as moths and beetles. Some of those moths live nowhere else."] }
-      ],
-      "sources": [ { "name": "Wikipedia: Sloth", "url": "https://en.wikipedia.org/wiki/Sloth" } ]
-    }
-  ]
+    "date":  "2026-12-04",
+    "facts":  [
+                  {
+                      "id":  "mammoths-and-pyramids",
+                      "category":  "History",
+                      "title":  "Woolly mammoths were still alive after the Great Pyramid was built",
+                      "fact":  "A last population of woolly mammoths survived on Wrangel Island, off northern Siberia, until about 4,000 years ago, centuries after Egyptians raised the Great Pyramid of Giza.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Woolly mammoths once roamed a vast cold grassland stretching across Europe, Asia and North America. As the last Ice Age ended, the climate warmed, their habitat shrank and human hunters spread. Mammoths had largely vanished from mainland Siberia by about 10,000 years ago. Small groups held on where the sea cut them off: on St Paul Island in Alaska until around 5,600 years ago, and on Wrangel Island in the Arctic Ocean for far longer."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it surprises people",
+                                           "paragraphs":  [
+                                                              "We tend to file mammoths under \u0027prehistoric\u0027, alongside cave paintings, and the pyramids under \u0027ancient civilisation\u0027. In fact the two overlap. The Great Pyramid dates to roughly 4,500 years ago, so it was already centuries old when the last Wrangel mammoths died. Why they finally disappeared is still debated: researchers have considered inbreeding in a tiny population, disease, a sudden weather disaster and other causes. It is a useful reminder that extinction can be a long, drawn-out affair rather than a single event."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Woolly mammoth",
+                                          "url":  "https://en.wikipedia.org/wiki/Woolly_mammoth"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "more-trees-than-stars",
+                      "category":  "Science",
+                      "title":  "Earth has far more trees than the Milky Way has stars",
+                      "fact":  "A 2015 study estimated about 3.04 trillion trees on Earth, while our galaxy is thought to hold somewhere between 100 and 400 billion stars.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How they counted",
+                                           "paragraphs":  [
+                                                              "Nobody counted three trillion trunks one by one. A team led from Yale University combined tree counts made on the ground in forests around the world with satellite data, then built statistical models to estimate tree density across the whole planet. Their answer, about 422 trees for every person, was around seven and a half times higher than some earlier estimates of just over 400 billion, which had relied much more heavily on satellite imagery alone."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The good news about the big number comes with a sobering footnote. The same study estimated that more than 15 billion trees are lost each year through deforestation, changes in land use and forest management, and that the global total has fallen by roughly 46 per cent since the start of human civilisation. As for the stars, astronomers cannot count them individually either, which is why the figure for the Milky Way spans such a wide range. Even at the top end, trees win comfortably."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Yale News: Seeing the forest and the trees",
+                                          "url":  "https://news.yale.edu/2015/09/02/seeing-forest-and-trees-all-3-trillion-them"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Milky Way",
+                                          "url":  "https://en.wikipedia.org/wiki/Milky_Way"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "oklo-natural-reactor",
+                      "category":  "Science",
+                      "title":  "Nature built nuclear reactors nearly two billion years before we did",
+                      "fact":  "At Oklo in Gabon, uranium deposits sustained natural nuclear chain reactions, on and off, for a few hundred thousand years, some two billion years ago.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it was discovered",
+                                           "paragraphs":  [
+                                                              "In 1972, a routine check at a French uranium processing plant found something odd. Natural uranium almost always contains about 0.72 per cent of the fissile isotope uranium-235, but a sample from Gabon held only around 0.60 per cent. Missing nuclear fuel is a serious matter, so scientists investigated. The explanation was that the uranium had already been \u0027burnt\u0027 in the ground, long ago. Traces of the telltale products of fission confirmed it, and a number of separate reactor sites were identified."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How it worked",
+                                           "paragraphs":  [
+                                                              "Two billion years ago uranium-235 made up a much larger share of natural uranium, high enough to support a chain reaction in rich ore. Groundwater acted as the moderator, slowing neutrons so they could split more atoms. As the reaction heated up, the water boiled away and the reaction stopped. Once the rock cooled, water seeped back and it restarted, in a cycle of roughly three hours. Oklo is also studied for clues about how radioactive waste behaves underground over immense spans of time."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Natural nuclear fission reactor",
+                                          "url":  "https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "greenland-shark-age",
+                      "category":  "Nature",
+                      "title":  "Some Greenland sharks may have been born before the Great Fire of London",
+                      "fact":  "Greenland sharks are thought to live for centuries: one study put its oldest specimen at roughly 272 to 510 years old, with a central estimate of about 390.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How we know",
+                                           "paragraphs":  [
+                                                              "Most fish can be aged by counting growth rings in bones or ear stones, but sharks have skeletons of cartilage. Researchers instead looked at the eye. Proteins at the centre of the lens form before birth and are never replaced, so they preserve a chemical record from that time. Radiocarbon dating of this material, published in 2016, suggested extraordinary ages. The uncertainty is large, so any single figure should be treated with caution, but even the lower end makes it exceptionally long-lived."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The sharks live in the cold, deep waters of the North Atlantic and Arctic, and everything about them is slow. They grow only gradually and are thought not to reach sexual maturity until around 150 years old. That has real consequences for conservation. A population in which an individual needs a century and a half before it can breed recovers very slowly from overfishing or accidental capture in nets. Scientists are also interested in how their bodies resist the wear of age."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Greenland shark",
+                                          "url":  "https://en.wikipedia.org/wiki/Greenland_shark"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "france-longest-border-brazil",
+                      "category":  "Geography",
+                      "title":  "France\u0027s longest land border is with Brazil",
+                      "fact":  "The frontier between French Guiana and Brazil runs for about 730 km, longer than France\u0027s border with Spain, Switzerland or any other neighbour.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "French Guiana, on the north-east coast of South America, is not a colony or an independent state in today\u0027s legal sense. It is an overseas department of France, as much part of the republic as any county around Paris. It uses the euro and belongs to the European Union. France and first Portugal, then Brazil, argued for a long time over where the line should run, with France once claiming territory much further south, towards the Araguari River."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The border today",
+                                           "paragraphs":  [
+                                                              "Much of the boundary follows the Oyapock River, called the Oiapoque on the Brazilian side, through dense rainforest. There is only one bridge across it, linking Saint-Georges in French Guiana with the Brazilian town of Oiapoque. So the quiz answer to \u0027Which country does France share its longest border with?\u0027 is not a European one. French Guiana also hosts Europe\u0027s main spaceport at Kourou, which means European rockets lift off from South America."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Brazil–France border",
+                                          "url":  "https://en.wikipedia.org/wiki/Brazil%E2%80%93France_border"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Borders of France",
+                                          "url":  "https://en.wikipedia.org/wiki/Borders_of_France"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "float-to-live",
+                      "category":  "Life Pro Tip",
+                      "title":  "If you fall into cold water, float first and swim later",
+                      "fact":  "Tilt your head back so your ears are under, relax, breathe and spread your limbs: floating gets you through the first dangerous moments of cold water shock.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Sudden immersion in cold water, which the RNLI counts as anything below 15°C and so includes much of the water around the UK, can trigger cold water shock. You gasp, your breathing races and your heart works harder. The instinct to thrash and strike out for shore raises the risk of inhaling water. The worst of the shock usually eases after around a minute or so. Floating keeps your airway clear while it passes, giving you the chance to think."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What to do",
+                                           "paragraphs":  [
+                                                              "Tilt your head back with your ears submerged and try to relax and breathe normally. Spread your arms and legs to steady yourself, gently sculling with your hands if needed. It is completely normal for your legs to sink; people float differently. Once your breathing is under control, call for help or, if it is safe, swim to safety. If you see someone else in trouble, remember Phone, Float, Throw: ring 999 and ask for the Coastguard, tell them to float and throw something buoyant. Do not go in after them."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Royal Life Saving Society UK: Water Safety Code",
+                                          "url":  "https://www.rlss.org.uk/wsc"
+                                      },
+                                      {
+                                          "name":  "RNLI: Float to Live",
+                                          "url":  "https://rnli.org/water-safety/float"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "mars-blue-sunsets",
+                      "category":  "Space",
+                      "title":  "On Mars, sunsets are blue",
+                      "fact":  "Where Earth gets red and orange evenings, the sky around the setting Sun on Mars glows blue, as photographed in colour by NASA\u0027s Curiosity rover in 2015.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The difference comes down to dust. Mars has a very thin atmosphere filled with fine particles, and these happen to be the right size to let blue light pass forward through the air more efficiently than longer, redder wavelengths. Blue light therefore stays concentrated in the part of the sky near the Sun. The effect is most obvious at sunset, when sunlight takes its longest path through the atmosphere. On Earth, gas molecules scatter blue light across the whole sky, leaving reds to dominate at dusk."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The picture",
+                                           "paragraphs":  [
+                                                              "Curiosity captured the scene from Gale Crater on 15 April 2015, at the end of its 956th Martian day, using the left-hand camera of its Mastcam. NASA described it as the first sunset the rover had observed in colour. Earlier missions had also recorded Martian dusks. Images like these are more than pretty postcards: how light behaves near the horizon helps scientists work out the size and spread of the dust, which matters for understanding Martian weather and for planning future solar-powered equipment."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NASA Photojournal: Sunset in Mars\u0027 Gale Crater",
+                                          "url":  "https://science.nasa.gov/photojournal/sunset-in-mars-gale-crater/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "emu-war",
+                      "category":  "History",
+                      "title":  "Australia once sent soldiers with machine guns against emus, and struggled",
+                      "fact":  "In 1932 a small military party with two Lewis guns tried to cull emus damaging Western Australian wheat fields; the birds scattered so effectively that the campaign became a national joke.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "After the First World War many former soldiers were settled on farmland in Western Australia. When about 20,000 emus arrived during their migration, flattening crops and breaking fences, the farmers asked for the weapon they knew: the machine gun. The government agreed, and Major Gwynydd Meredith of the Royal Australian Artillery led the operation, supplied with 10,000 rounds. It ran, with an interruption, from early November to 10 December 1932."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Who won?",
+                                           "paragraphs":  [
+                                                              "The emus split into small groups and ran, making poor targets, and the first attempt was soon withdrawn amid ridicule. A second effort did better. Meredith finally reported 986 confirmed kills from 9,860 rounds, a suspiciously neat ten bullets per bird, so treat the figures with caution. Emus remained a nuisance, and bounties proved far more effective: more than 57,000 were claimed in six months of 1934. The episode is now remembered as the \u0027Great Emu War\u0027. The emus, for their part, carried on much as before."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Emu War",
+                                          "url":  "https://en.wikipedia.org/wiki/Emu_War"
+                                      },
+                                      {
+                                          "name":  "Britannica: Emu War",
+                                          "url":  "https://www.britannica.com/topic/Emu-War"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "michelin-guide-tyres",
+                      "category":  "Business",
+                      "title":  "The Michelin Guide began as a way to sell more tyres",
+                      "fact":  "The first Michelin Guide, in 1900, was a free handbook for French motorists, intended to encourage driving, and therefore tyre wear.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "In 1900 there were fewer than 3,000 cars on French roads, not much of a market for a tyre maker. The brothers Édouard and André Michelin reasoned that if motoring were easier and more appealing, people would drive further and buy more tyres. Their little book offered maps, instructions for dealing with tyres, and lists of places to find fuel, repairs, food and a bed. Nearly 35,000 free copies of the first edition were distributed."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Where the stars came from",
+                                           "paragraphs":  [
+                                                              "Restaurant listings grew more important as the years passed. The guide began awarding a single star in 1926 and introduced the ranking of up to three stars in 1931. The wording reveals its motoring roots: one star meant a very good restaurant in its category, two meant cooking \u0027worth a detour\u0027, and three meant it was \u0027worth a special journey\u0027. A marketing booklet for drivers became one of the most feared and coveted judgements in the world of food."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Michelin Guide",
+                                          "url":  "https://en.wikipedia.org/wiki/Michelin_Guide"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "crows-remember-faces",
+                      "category":  "Nature",
+                      "title":  "Crows remember your face, and tell their friends",
+                      "fact":  "In experiments at the University of Washington, wild crows learned to recognise a mask worn by people who had trapped them, and scolded it for years afterwards.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The experiment",
+                                           "paragraphs":  [
+                                                              "Wildlife scientist John Marzluff suspected that crows could tell people apart. To test this fairly, researchers wore rubber masks. A caveman face was worn while crows were trapped and banded, making it the \u0027dangerous\u0027 one; a mask of the American politician Dick Cheney was the harmless comparison. Later, people walked the campus in each. Crows largely ignored the neutral face but shrieked at and mobbed the dangerous one, whoever happened to be behind it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The most striking part was that birds which had never been trapped joined in. Information about a risky face appeared to spread between neighbours and from parents to young, a form of social learning that lets a whole community avoid a threat without each member experiencing it. Crows and their relatives have large brains for their size and are noted for problem-solving. The practical lesson is simple: it pays to be polite to your local crows, because they may well be keeping track."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "The Seattle Times: UW professor learns crows don\u0027t forget a face",
+                                          "url":  "https://www.seattletimes.com/seattle-news/uw-professor-learns-crows-dont-forget-a-face/"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: John Marzluff",
+                                          "url":  "https://en.wikipedia.org/wiki/John_Marzluff"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "gps-needs-einstein",
+                      "category":  "Space",
+                      "title":  "Your satnav only works because it allows for Einstein\u0027s relativity",
+                      "fact":  "Clocks on GPS satellites gain about 38 microseconds a day compared with clocks on the ground, and the system is designed to correct for it.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Your phone finds its position by timing signals from satellites, each carrying extremely accurate atomic clocks. Two effects predicted by Einstein pull in opposite directions. Because the satellites move fast, their clocks run slow by about 7 microseconds a day. Because gravity is weaker up there, they run fast by about 45 microseconds. The net result is a gain of roughly 38 microseconds daily. Engineers compensate by setting the satellite clocks to tick very slightly slow before launch."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Thirty-eight millionths of a second sounds trivial, but radio signals travel about 300 metres in a single microsecond. Left uncorrected, the discrepancy would build into ranging errors of around ten kilometres or more after just one day, and keep growing. So a theory often seen as remote from daily life, concerned with space, time and gravity, is quietly involved every time a delivery driver finds your door or a map app tells you to turn left."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Error analysis for the Global Positioning System",
+                                          "url":  "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
+                                      },
+                                      {
+                                          "name":  "GPS World: GPS takes into account time warps",
+                                          "url":  "https://www.gpsworld.com/gps-takes-into-account-mysterious-black-hole-time-warps/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "olympic-art-medals",
+                      "category":  "Culture",
+                      "title":  "The Olympics once handed out medals for painting and poetry",
+                      "fact":  "From 1912 to 1948, artists competed for Olympic medals in architecture, literature, music, painting and sculpture.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Pierre de Coubertin, founder of the modern Games, wanted them to celebrate mind as well as muscle, as he believed the ancient Greeks had. Art competitions arrived at Stockholm in 1912. Coubertin himself won the literature gold that year with an \u0027Ode to Sport\u0027, entered under a pseudonym. Britain\u0027s John Copley took a silver for engraving in 1948 at the age of 73, which makes him the oldest Olympic medallist on record."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why they stopped",
+                                           "paragraphs":  [
+                                                              "The Games then had strict rules about amateurism, and a 1949 report concluded that practically all the art entrants were professionals who made a living from their work. In 1954 the International Olympic Committee voted to replace the contests with exhibitions. For decades the art medals were also left out of official national tallies, until the committee began counting them again in 2021. Cultural programmes still run alongside the Games, but nobody now stands on a podium for a sonnet."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Art competitions at the Summer Olympics",
+                                          "url":  "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "spit-dont-rinse",
+                      "category":  "Life Pro Tip",
+                      "title":  "After brushing your teeth, spit but don\u0027t rinse",
+                      "fact":  "NHS advice is to spit out excess toothpaste and not rinse straight away, so the fluoride stays on your teeth and keeps protecting them.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Fluoride strengthens tooth enamel and helps it resist the acids that cause decay. When you finish brushing, a thin film of concentrated toothpaste remains on your teeth, where it can carry on working. A swill of water washes much of it away. Many people rinse out of childhood habit, so this is one of the cheapest health upgrades going: you simply do less. It may feel odd for a few days and then becomes normal."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The details",
+                                           "paragraphs":  [
+                                                              "Brush twice a day for about two minutes, including last thing at night. The NHS says adults should use toothpaste containing at least 1,350 parts per million of fluoride, which you can check on the tube. Mouthwash counts as rinsing too: even a fluoride one used immediately after brushing washes off the more concentrated fluoride from the paste. Use it at a different time, such as after lunch, and avoid eating or drinking for 30 minutes afterwards."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: How to keep your teeth clean",
+                                          "url":  "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "window-wind-eye",
+                      "category":  "Language",
+                      "title":  "A window was originally a \u0027wind eye\u0027",
+                      "fact":  "The English word comes from the Old Norse vindauga, joining the words for wind and eye.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Long before glazing was common, an opening in the wall or roof of a house let smoke out and light in, and inevitably let the wind in too. Norse speakers called it a wind eye. English picked up the word around the thirteenth century, following centuries of contact with Scandinavian settlers. It pushed aside the native Old English term eagthyrel, meaning \u0027eye hole\u0027. Other languages reached for similar pictures: Gothic had a word meaning \u0027eye door\u0027."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Window is a fine example of a hidden compound: two words worn so smooth by use that speakers no longer see the join. It is also a souvenir of the Viking age. English absorbed many everyday Norse words, including sky, egg, knife and the pronoun they, which suggests close, ordinary contact between neighbours rather than just raids. Next time a draught sneaks round the frame, you can reflect that the window is only living up to its name."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wiktionary: window",
+                                          "url":  "https://en.wiktionary.org/wiki/window"
+                                      },
+                                      {
+                                          "name":  "Merriam-Webster: window",
+                                          "url":  "https://www.merriam-webster.com/dictionary/window"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "antikythera-computer",
+                      "category":  "History",
+                      "title":  "Ancient Greeks built a geared \u0027computer\u0027 to predict eclipses",
+                      "fact":  "The Antikythera mechanism, recovered from a shipwreck in 1901, used at least 30 bronze gears to model the movements of the Sun and Moon more than 2,000 years ago.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it was found",
+                                           "paragraphs":  [
+                                                              "Sponge divers came across a Roman-era wreck off the Greek island of Antikythera, and among the statues and cargo was a corroded lump of bronze. In 1902 an archaeologist noticed a gear wheel in it. Today it survives as 82 fragments, perhaps only about a third of the original. X-ray studies revealed a dense nest of meshing cogs and tiny inscriptions. The device is usually dated to the second or early first century BC."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What it did",
+                                           "paragraphs":  [
+                                                              "Turning it advanced pointers showing the positions of the Sun and Moon, forecast eclipses years ahead and tracked the cycle of athletic games, including those at Olympia. It is often called the first known analogue computer. In 2021 a University College London team proposed a model of how the front displayed the planets, though not all details are settled. Nothing of comparable mechanical complexity is known to survive from the following thousand years or so. Researchers are still working on it."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Antikythera mechanism",
+                                          "url":  "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+                                      },
+                                      {
+                                          "name":  "UCL News: Experts recreate a mechanical Cosmos",
+                                          "url":  "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "human-stripes",
+                      "category":  "Body",
+                      "title":  "Your skin has stripes you cannot normally see",
+                      "fact":  "Human skin is organised along invisible patterns called Blaschko\u0027s lines, which form V shapes on the back and swirls on the chest and sides.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How they were found",
+                                           "paragraphs":  [
+                                                              "In 1901 the German dermatologist Alfred Blaschko compared the shapes of rashes and birthmarks in more than 140 patients. He noticed that many did not follow nerves or blood vessels, but traced the same curious routes from one person to another. He drew them out as a map of the body. The result looks a little like animal markings, with streaks down the limbs, whorls on the trunk and wavy patterns on the head."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why they exist",
+                                           "paragraphs":  [
+                                                              "The leading explanation is that the lines record how skin cells multiplied and migrated as the embryo grew. Each stripe reflects the descendants of earlier cells fanning outwards. Normally all the cells look alike, so nothing shows. But if a genetic change occurs in one early cell, only its descendants carry it, a situation called mosaicism, and certain skin conditions then reveal the pattern. For doctors, a rash that follows these lines is a useful diagnostic clue."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Blaschko\u0027s lines",
+                                          "url":  "https://en.wikipedia.org/wiki/Blaschko%27s_lines"
+                                      },
+                                      {
+                                          "name":  "DermNet: Blaschko lines",
+                                          "url":  "https://dermnetnz.org/topics/blaschko-lines"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cool-burns-20-minutes",
+                      "category":  "Life Pro Tip",
+                      "title":  "Cool a burn under running water for a full 20 minutes",
+                      "fact":  "NHS first aid for burns and scalds is 20 minutes under cool running water, started as soon as possible and within three hours, with no butter, oils or creams.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Heat does not stop harming tissue the instant you pull your hand away. Cool running water draws heat out, eases pain and helps limit the damage. Twenty minutes feels much longer than most people expect, so set a timer on your phone. If there is no running water, cool bottled water or a wet towel will do. Remove nearby clothing and jewellery before swelling starts, but leave anything that is stuck to the skin."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What next",
+                                           "paragraphs":  [
+                                                              "Once cooled, lay cling film over the burn if you can, without wrapping it round tightly. Do not put on creams, oils or butter, use sticky dressings or burst blisters. Call 999 or go to A\u0026E if the burn is very large or deep, is on the face, genitals or bottom, or was caused by a chemical or electricity. If you are unsure, ring NHS 111, and seek their advice for any burn on a child under five."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Burns and scalds treatment",
+                                          "url":  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "bubble-wrap-wallpaper",
+                      "category":  "Business",
+                      "title":  "Bubble Wrap was meant to be wallpaper",
+                      "fact":  "In 1957, Alfred Fielding and Marc Chavannes created bubbly plastic while trying to make a textured wallpaper; it found its real calling protecting parcels.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The two inventors sealed layers of plastic, reportedly a pair of shower curtains, so that pockets of air were trapped between them. As interior décor it was a flop. They then tried promoting it as insulation for greenhouses, which did not take off either. Fielding co-founded the company Sealed Air in 1960 to develop the material. Sometimes an invention is perfectly good and simply has not yet met the problem it is suited to solve."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Finding a purpose",
+                                           "paragraphs":  [
+                                                              "The breakthrough came with the computer age. IBM was shipping its new 1401 computer, a delicate and expensive machine, and bubble cushioning proved an excellent way to protect it. It was light, clean and far tidier than crumpled newspaper or loose packing. The idea spread across industry. The name Bubble Wrap is a trademark belonging to Sealed Air, and the material even has its own unofficial celebration on the last Monday of January, largely devoted to popping."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Bubble wrap",
+                                          "url":  "https://en.wikipedia.org/wiki/Bubble_wrap"
+                                      },
+                                      {
+                                          "name":  "Mental Floss: Bubble Wrap was supposed to be wallpaper",
+                                          "url":  "https://www.mentalfloss.com/article/13092/bubble-wrap-was-originally-supposed-be-wallpaper"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "chimborazo-farthest",
+                      "category":  "Geography",
+                      "title":  "Everest\u0027s summit is not the farthest point from Earth\u0027s centre",
+                      "fact":  "The peak of Chimborazo in Ecuador is about 2 km farther from the centre of the Earth than the top of Everest, although it is some 2,600 m lower above sea level.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The Earth is not a perfect sphere. Its spin makes it bulge around the middle, so sea level at the equator already sits farther from the centre than sea level at higher latitudes. Chimborazo, a volcano about 6,260 m high, stands very close to the equator and gets the benefit of that bulge. Everest is much farther north. Measured from the centre, Chimborazo\u0027s summit is about 6,384.4 km out, against 6,382.3 km for Everest."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Which is tallest?",
+                                           "paragraphs":  [
+                                                              "It depends on the ruler. Everest, at 8,849 m, remains the highest above sea level, which is what matters for thin air and the difficulty of climbing it. Mauna Kea in Hawaii is often named the tallest from base to summit, because much of it is hidden beneath the Pacific. Chimborazo wins for distance from the planet\u0027s core, and so you could say that someone standing on top is as far \u0027out\u0027 as you can get on foot."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Chimborazo",
+                                          "url":  "https://en.wikipedia.org/wiki/Chimborazo"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "ketchup-fish-sauce",
+                      "category":  "Food",
+                      "title":  "Ketchup started out as a fish sauce",
+                      "fact":  "The word ketchup most likely comes from a Hokkien Chinese term, kê-tsiap, for a sauce of fermented fish; tomatoes joined much later.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Traders encountered the salty, savoury sauce in South-East Asia and brought the taste home to Britain, where cooks tried to imitate it with whatever they had. \u0027Ketchup\u0027 came to mean a thin, dark, pungent seasoning rather than any particular ingredient. Mushroom and walnut versions were popular, and mushroom ketchup can still be bought today. The spelling wandered too, with \u0027catchup\u0027 and \u0027catsup\u0027 both appearing in print over the years."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Enter the tomato",
+                                           "paragraphs":  [
+                                                              "The first known tomato ketchup recipe was published in 1812 by the American scientist James Mease, who called tomatoes \u0027love apples\u0027. His version had no vinegar or sugar. Commercial bottles followed, but some spoiled easily and relied on dubious preservatives. Recipes with more sugar and vinegar kept much better, helping to create the thick, sweet-sharp sauce now familiar. Heinz began making ketchup in 1876 and came to dominate the market so thoroughly that few remember the fishy ancestor. The name is the clue."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "National Geographic: How was ketchup invented?",
+                                          "url":  "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Ketchup",
+                                          "url":  "https://en.wikipedia.org/wiki/Ketchup"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "spotlight-effect",
+                      "category":  "Mind",
+                      "title":  "People notice your embarrassing moments far less than you think",
+                      "fact":  "In a well-known study, students made to wear a Barry Manilow T-shirt guessed that about half the people in a room had noticed it; only around a quarter had.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The experiment",
+                                           "paragraphs":  [
+                                                              "Psychologist Thomas Gilovich and colleagues published the work in 2000. A volunteer put on a shirt judged embarrassing by fellow students, briefly joined a room of others, and then estimated how many could say who was pictured on it. The wearers overshot by a wide margin. The researchers named this the \u0027spotlight effect\u0027: we behave as though a beam of attention follows us around. Exact percentages differ between summaries, but the overestimate is the consistent finding."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "We experience our own appearance and mistakes in vivid detail, and find it hard to adjust enough for the fact that others are not inside our heads. They are, mostly, busy worrying about themselves. That is a comforting thought before a presentation, after a clumsy remark or on a bad hair day. The same applies to the stumble you keep replaying at night: there is a good chance the other people either missed it or forgot it long ago."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Psychology Today: The Spotlight Effect",
+                                          "url":  "https://www.psychologytoday.com/us/blog/are-we-born-racist/201206/the-spotlight-effect"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Spotlight effect",
+                                          "url":  "https://en.wikipedia.org/wiki/Spotlight_effect"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "dont-wash-chicken",
+                      "category":  "Life Pro Tip",
+                      "title":  "Don\u0027t wash raw chicken: it spreads germs around your kitchen",
+                      "fact":  "Food safety officials advise never washing raw chicken, because splashes can carry campylobacter bacteria onto hands, surfaces and utensils.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Campylobacter is the most common cause of food poisoning in the UK, and raw poultry is a major source of it. Rinsing does not make the meat safe. Instead the running water flings tiny droplets around the sink, where they can land on the draining board, clean crockery or salad waiting nearby. Thorough cooking is what kills the bacteria, so there is nothing useful a rinse can achieve that the oven will not do properly."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What to do instead",
+                                           "paragraphs":  [
+                                                              "Take chicken straight from packet to pan or tray. Keep it apart from foods that will be eaten without further cooking, and use separate boards and knives, or wash them very well in between. Wash your hands with soap and warm water after handling it. Store it covered at the bottom of the fridge so it cannot drip onto anything else. Before serving, check it is steaming hot right through, with no pink meat and clear juices."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Food Standards Agency: Campylobacter",
+                                          "url":  "https://www.gov.uk/government/publications/campylobacter/campylobacter"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "muscle-little-mouse",
+                      "category":  "Language",
+                      "title":  "The word \u0027muscle\u0027 means \u0027little mouse\u0027",
+                      "fact":  "Muscle comes from the Latin musculus, a diminutive of mus, \u0027mouse\u0027, apparently because some flexing muscles looked like small mice moving under the skin.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Roman writers used musculus for both a little mouse and a muscle. The idea was not unique to Latin: the ancient Greek word mys could likewise mean mouse or muscle, which is why medical terms for muscle begin with \u0027myo\u0027, as in myocardium, the heart muscle. The usual explanation is visual, with a bulging biceps and its tendon standing in for a mouse\u0027s body and tail, though that is an interpretation rather than something we can prove."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A shellfish cousin",
+                                           "paragraphs":  [
+                                                              "The same Latin word also gave English \u0027mussel\u0027, the shellfish, probably because of its small, dark, rounded shape. So muscle and mussel are what linguists call a doublet: two words that share an origin but arrived with different meanings and spellings. Etymology is full of such family reunions. The anatomy lab, the seafood counter and the mouse in the skirting board turn out to be closer relatives, linguistically at least, than anyone would guess."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wiktionary: muscle",
+                                          "url":  "https://en.wiktionary.org/wiki/muscle"
+                                      },
+                                      {
+                                          "name":  "Etymonline: muscle",
+                                          "url":  "https://www.etymonline.com/word/muscle"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "babies-more-bones",
+                      "category":  "Body",
+                      "title":  "Babies have around 300 bones, but adults have only 206",
+                      "fact":  "A newborn has roughly 300 bones; many fuse together during childhood and adolescence, leaving 206 in the adult skeleton, not counting small extras.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Much of a baby\u0027s skeleton is soft cartilage, and many future bones start as several separate pieces. As a child grows, cartilage is gradually replaced by hard bone, and neighbouring pieces knit together. So we do not lose bones: they merge. The skull is a good example. It begins as separate plates with flexible joins, including the soft spots you can feel on an infant\u0027s head, and these close up over time."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The flexibility is useful. Separate skull plates can shift a little during birth and leave room for a rapidly growing brain. Zones of cartilage near the ends of long bones, known as growth plates, let arms and legs lengthen until the late teens or so. Because these areas are weaker than mature bone, injuries to them in children are taken seriously. Doctors can also estimate a young person\u0027s age from X-rays by seeing which parts have fused."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Bone",
+                                          "url":  "https://en.wikipedia.org/wiki/Bone"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "mona-lisa-theft",
+                      "category":  "Culture",
+                      "title":  "A theft helped turn the Mona Lisa into a global superstar",
+                      "fact":  "In 1911 an Italian workman, Vincenzo Peruggia, took the Mona Lisa from the Louvre; it was missing for more than two years, amid enormous publicity.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What happened",
+                                           "paragraphs":  [
+                                                              "The painting vanished on 21 August 1911, and its absence was reported the following day. The investigation went down some embarrassing paths: the poet Guillaume Apollinaire was arrested and Pablo Picasso was brought in for questioning, though both were cleared. Peruggia had kept the picture hidden all along. In late 1913 he tried to hand it over to a gallery director in Florence and was caught. It returned to Paris in January 1914."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Leonardo da Vinci\u0027s portrait was already admired by artists and critics, so the theft did not create its reputation from nothing. What it did was put the face in newspapers around the world, reaching people who had never set foot in a gallery. Both the disappearance and the recovery made headlines. Fame then fed on itself, as later artists parodied it and advertisers borrowed it. Today many visitors queue to see it chiefly because it is so famous."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Mona Lisa",
+                                          "url":  "https://en.wikipedia.org/wiki/Mona_Lisa"
+                                      },
+                                      {
+                                          "name":  "ABC News: The art heist and Vincenzo Peruggia",
+                                          "url":  "https://www.abc.net.au/news/2025-04-14/mona-list-art-heist-by-vincenzo-peruggia/105150860"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "koala-fingerprints",
+                      "category":  "Nature",
+                      "title":  "Koala fingerprints look remarkably like ours",
+                      "fact":  "Koalas have loops and whorls on their fingertips so similar to human prints that they can be hard to tell apart, even under a microscope.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it was noticed",
+                                           "paragraphs":  [
+                                                              "In the 1990s the anatomist Maciej Henneberg, then at the University of Adelaide, studied the ridged skin on koala paws and drew attention to how human it looked. He suggested that a koala print might conceivably be mistaken for a person\u0027s at a crime scene. That was a hypothetical warning: despite what some retellings claim, there is no good evidence that a koala has ever actually confused a police investigation."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it happens",
+                                           "paragraphs":  [
+                                                              "Humans and koalas are very distant relatives, whose lineages parted well over a hundred million years ago, and most animals in between lack such prints. So the likeness appears to have evolved separately, a process called convergent evolution. Both of us grasp things with our hands. Koalas climb and pick through eucalyptus leaves, and the ridges are thought to help with grip and fine touch. The koala is therefore a natural experiment that helps researchers ask what fingerprints are really for."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Fingerprint",
+                                          "url":  "https://en.wikipedia.org/wiki/Fingerprint"
+                                      },
+                                      {
+                                          "name":  "Earth.com: Koalas have fingerprints nearly identical to humans",
+                                          "url":  "https://www.earth.com/news/koalas-have-fingerprints-nearly-identical-to-humans-an-evolutionary-puzzle-not-yet-solved/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "nosebleed-lean-forward",
+                      "category":  "Life Pro Tip",
+                      "title":  "For a nosebleed, lean forward, not back",
+                      "fact":  "Sit down, tilt your head forward and pinch the soft part of your nose just above the nostrils for 10 to 15 minutes, breathing through your mouth.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Many of us were told to tip the head back. That only sends blood down the throat, where swallowing it can make you feel sick. Leaning forward lets it drain out where you can see it. Pinching the soft lower part of the nose puts direct pressure on the area that usually bleeds, giving a clot time to form. Squeezing the bony bridge does not. Time it with a clock and resist letting go early to check."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "When to get help",
+                                           "paragraphs":  [
+                                                              "Go to A\u0026E if the bleeding lasts longer than 10 to 15 minutes, seems excessive, follows a blow to the head, makes you vomit from swallowed blood, or comes with weakness, dizziness or difficulty breathing. See a GP if nosebleeds keep recurring, if you take blood thinners or have a clotting disorder, or if a child under two has one. For a day afterwards, avoid blowing your nose, hot drinks, alcohol and strenuous exercise."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Nosebleed",
+                                          "url":  "https://www.nhs.uk/conditions/nosebleed/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "fax-before-telephone",
+                      "category":  "History",
+                      "title":  "The fax machine\u0027s ancestor was patented before the telephone",
+                      "fact":  "Scottish clockmaker Alexander Bain patented ideas for sending images by electricity in 1843, more than 30 years before Alexander Graham Bell\u0027s telephone patent of 1876.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Bain, born in Caithness in 1810, trained as a clockmaker and became a pioneer of electric clocks. His understanding of how to keep two pendulums in step suggested something bolder. If a device at one end scanned a surface line by line, and a synchronised device at the other marked paper at matching moments, a copy could be recreated at a distance. He experimented with the idea from 1843 to 1846."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Bain\u0027s apparatus was experimental, not an office machine, and others improved on the concept: Frederick Bakewell patented an image telegraph in 1848. But the central principle, breaking a picture into lines, sending it as electrical signals and rebuilding it in step at the other end, runs through later fax machines and early television. It shows that technologies we associate with the late twentieth century can have roots in the age of the telegraph and the steam train. Old ideas often wait."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Alexander Bain (inventor)",
+                                          "url":  "https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cacao-money",
+                      "category":  "Food",
+                      "title":  "Cocoa beans were once money, and people forged them",
+                      "fact":  "In Mesoamerica cacao beans served as currency; a 1545 price list puts a large tomato at one bean and a turkey hen at 100.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it worked",
+                                           "paragraphs":  [
+                                                              "Cacao was valuable because the trees are fussy about where they grow and the beans were needed to make a prized drink. The Maya used them as money, and under the Aztecs conquered peoples paid tribute in cacao, with merchants hauling huge loads of it. The beans made handy small change. The price list, recorded after the Spanish conquest, also values a small rabbit at 30 beans, so it reflects early colonial prices rather than strictly Aztec ones."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Counterfeit chocolate",
+                                           "paragraphs":  [
+                                                              "Wherever there is money, someone tries to fake it. Cocoa beans were often counterfeited, with substitutes including amaranth dough, wax and broken pieces of avocado stone passed off as the real thing. The story neatly illustrates what economists call commodity money: something with a use of its own that also works as a means of exchange. It had one unusual advantage over gold coins. If you grew tired of saving, you could always drink your wealth."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: History of chocolate",
+                                          "url":  "https://en.wikipedia.org/wiki/History_of_chocolate"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Cocoa bean",
+                                          "url":  "https://en.wikipedia.org/wiki/Cocoa_bean"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "leftover-rice",
+                      "category":  "Life Pro Tip",
+                      "title":  "Chill leftover rice within an hour, as reheating may not save it",
+                      "fact":  "Cool cooked rice quickly, ideally within an hour, keep it in the fridge for no more than a day and never reheat it more than once.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Uncooked rice can carry spores of a bacterium called Bacillus cereus, and these can survive cooking. Leave the pan on the side for hours and the spores can grow into bacteria that multiply and produce toxins, causing vomiting or diarrhoea. Some of those toxins withstand reheating, so a blast in the microwave is no guarantee. The real protection comes earlier, by not giving the bacteria a warm spell in which to get going."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "In practice",
+                                           "paragraphs":  [
+                                                              "Spread leftover rice in a shallow container so it loses heat faster, or cool it under cold running water in a sieve, then refrigerate it. Eat it within 24 hours. If reheating, do so once only and make sure it is steaming hot all the way through. Rice for a cold salad follows the same rules. If you have no idea how long a pot has been sitting out, the safest choice is to throw it away."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Food Standards Agency: Home food fact checker",
+                                          "url":  "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker"
+                                      }
+                                  ]
+                  }
+              ]
 }
