@@ -1,0 +1,1808 @@
+{
+    "label":  "Morning Edition",
+    "number":  3,
+    "publishedAt":  "2026-12-04T07:23:13+00:00",
+    "stories":  [
+                    {
+                        "id":  "wallabies",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient history",
+                                     "animals",
+                                     "indonesia"
+                                 ],
+                        "headline":  "People Ferried Wallabies Across the Open Sea 42,000 Years Ago",
+                        "deck":  "Bones from a remote Indonesian island are the oldest known evidence of humans deliberately shipping animals",
+                        "body":  [
+                                     "Bones from a rock shelter on a remote Indonesian island show that people carried live wallabies across more than 100 kilometres of open ocean about 42,000 years ago, according to a study in the journal Science.",
+                                     "The researchers say it is the earliest known case of humans deliberately moving animals by sea, pushing the record back by about 20,000 years."
+                                 ],
+                        "article":  [
+                                        "Wallabies are not good swimmers. So when archaeologists dug into a rock shelter on Fordata, a small island in the Tanimbar group of eastern Indonesia, and found their bones, the obvious question was how the animals had got there.",
+                                        "The answer put forward by an international team led by the Australian National University is that people took them. Remains of two kinds of marsupial, the agile wallaby and a small forest wallaby called a pademelon, were found at the Elivavan rock shelter in layers matching the earliest known human occupation of the island, about 42,000 years ago. The nearest natural populations lived across more than 100 kilometres of sea, on the Ice Age landmass of Sahul that then joined Australia and New Guinea.",
+                                        "\"We did not expect wallabies,\" is the gist of how lead author Dr Hendri Kaharudin described the surprise: there are no modern or historical records of them on the island. Co-author Professor Kris Helgen said that because wallabies are poor swimmers, they were most likely carried by people.",
+                                        "The team interprets this as a deliberate strategy. Small islands often have little to hunt, and releasing animals that could breed would have given settlers a lasting supply of fresh meat. Co-author Dr Ceri Shipton described it as a way of making small, resource-poor islands liveable.",
+                                        "The previous oldest known example of people moving a wild animal across water was the common cuscus, a possum-like marsupial taken to New Ireland in Papua New Guinea. The new find predates that by roughly 20,000 years. The wallabies appear to have thrived for a very long time, probably dying out only between the 17th and 19th centuries.",
+                                        "There are limits to what the evidence shows. The idea that the animals arrived alive, and in numbers able to breed, is an inference from the bones. No boat has been found, and one report notes that the finding rests on a single test pit, the first ever dug by archaeologists on Fordata. Professor Sue O\u0027Connor said it is not yet clear who made the voyages or whether the wallabies came with the very first settlers.",
+                                        "Even so, the study adds to a picture of Ice Age people in this part of the world as capable seafarers, who moved in both directions between New Guinea and eastern Indonesia and, it now seems, planned ahead when they did so."
+                                    ],
+                        "context":  "The islands between Asia and Australia have never been fully joined to either, so reaching them always required boats. How early people used the sea, and for what, is one of the big questions about human history.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/wallabies.jpg",
+                                      "caption":  "Agile wallabies, one of the two species identified in the Fordata rock shelter (file photo from Australia).",
+                                      "alt":  "Two agile wallabies standing in grass",
+                                      "credit":  "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/wallabies-2.jpg",
+                                       "caption":  "A dusky pademelon, a small forest wallaby. Pademelon bones were also found on Fordata (file photo of a related species).",
+                                       "alt":  "A small brown pademelon",
+                                       "credit":  "NasserHalaweh, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Australian National University",
+                                            "url":  "https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago"
+                                        },
+                                        {
+                                            "name":  "Science",
+                                            "url":  "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
+                                        },
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "andrew-city",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "royal family",
+                                     "london"
+                                 ],
+                        "headline":  "Andrew Stripped of the Freedom of the City of London",
+                        "deck":  "The City\u0027s ruling council acted after he did not respond to a request to give up the honour",
+                        "body":  [
+                                     "The City of London Corporation has removed the Freedom of the City from Andrew Mountbatten-Windsor, one of the last formal honours he still held.",
+                                     "The Court of Common Council voted on Thursday, using a new power it created in September so that an honour inherited from a parent could be taken away."
+                                 ],
+                        "article":  [
+                                        "Andrew Mountbatten-Windsor has lost the Freedom of the City of London after a vote by the Court of Common Council, the main decision-making body of the City of London Corporation, on Thursday.",
+                                        "The Corporation said his association with the late sex offender Jeffrey Epstein was \"wholly unacceptable and inconsistent\" with the obligations of someone who holds the Freedom. One report said the vote was unanimous, though that has not been widely confirmed.",
+                                        "Removing the honour was not straightforward. Andrew received it in 2012 by patrimony, a route open to the child of someone who is already a Freeman. In March the Corporation said it was not able to take it away, because there was no lawful way to remove a Freedom granted by that route.",
+                                        "In May the Court passed a motion of censure after he failed to reply to a letter asking him to give the honour up voluntarily, and instructed officials to find a legal way forward. In September it approved a new Act of Common Council giving it the authority to revoke a Freedom, and said the matter would be dealt with urgently.",
+                                        "The Corporation has not said whether he made any written representations before the vote, and no public response from him had been reported on Thursday.",
+                                        "The Freedom of the City is a centuries-old honour. Today it is largely ceremonial, but it is still seen as a mark of public standing, which is why its removal carries weight.",
+                                        "The Corporation is the local authority for the Square Mile, the historic financial district, and is separate from the Mayor of London and the capital\u0027s boroughs. The Freedom of the City dates back to the medieval period, when it allowed a person to carry on a trade within the City. The old practical privileges have long since faded, and admission today is mainly a sign of connection with the City and its institutions. Those admitted include people who apply through livery companies, those nominated for their public service and, as in this case, the children of existing Freemen.",
+                                        "Separately, Andrew was arrested in February on suspicion of misconduct in public office and released under investigation. That inquiry remains open, and he has not been charged."
+                                    ],
+                        "context":  "Andrew has been progressively stripped of titles and honours because of his links to Epstein. He has previously denied wrongdoing.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/andrew-city.png",
+                                      "caption":  "Andrew Mountbatten-Windsor (in military uniform, shaking hands) during a 2018 visit to Northern Ireland, while still Duke of York.",
+                                      "alt":  "Andrew in uniform greeting guests",
+                                      "credit":  "Northern Ireland Office, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/andrew-city-2.jpg",
+                                       "caption":  "Guildhall, home of the City of London Corporation and its Court of Common Council.",
+                                       "alt":  "The stone frontage of Guildhall in the City of London",
+                                       "credit":  "Diliff, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news/2026-12-03/andrew-mountbatten-windsor-stripped-of-freedom-of-city-of-london"
+                                        },
+                                        {
+                                            "name":  "Sky News",
+                                            "url":  "https://news.sky.com/story/andrew-mountbatten-windsor-stripped-of-freedom-of-the-city-of-london-13619658"
+                                        },
+                                        {
+                                            "name":  "City of London Corporation",
+                                            "url":  "https://news.cityoflondon.gov.uk/city-corporation-approves-new-power-to-remove-freedom-of-the-city-of-london/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "palestine-action",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "courts",
+                                     "protest",
+                                     "uk crime"
+                                 ],
+                        "headline":  "Eight Palestine Action Supporters Convicted Over £1m Factory Raid",
+                        "deck":  "Old Bailey jury returns verdicts over a 2024 break-in at a defence firm in Sandwich, Kent",
+                        "body":  [
+                                     "Eight supporters of Palestine Action have been found guilty at the Old Bailey over a June 2024 break-in at Instro Precision, a defence company in Sandwich, Kent, that caused more than £1 million of damage.",
+                                     "All eight were remanded in custody to await sentencing. No date has been set."
+                                 ],
+                        "article":  [
+                                        "A jury at the Old Bailey has convicted eight men and women, aged between 23 and 53, over a break-in at Instro Precision in Sandwich. Prosecutors said the firm was targeted because of its links to the Israeli defence group Elbit Systems.",
+                                        "Six of the defendants, Hannah Davidson, Nasser Akhtar, Seiriol Davies, Maximillian Dixon, Eoin O\u0027Meara and Julija Brigadirova, were convicted of criminal damage, burglary and violent disorder. Nirad Abrol and Xavi Davies were convicted of criminal damage and burglary.",
+                                        "The court heard that masked intruders set off fireworks and red smoke bombs, sprayed a security guard with red paint and damaged equipment. The group claimed responsibility online and posted footage from body-worn cameras. Prosecutors said Abrol acted as the getaway driver and helped to immobilise vehicles that could have reached the scene, while Brigadirova helped to prepare and stayed at a safe house.",
+                                        "The case relied on CCTV, mobile phone location data, number-plate recognition, vehicle tracking, financial records and forensic evidence.",
+                                        "Frank Ferguson of the Crown Prosecution Service said this was a carefully organised plot rather than a spontaneous protest, and that holding a political view gives no lawful excuse to trespass, destroy property or threaten violence. The CPS worked with Kent Police.",
+                                        "Palestine Action campaigned against companies it said supplied weapons used by Israel in Gaza. The government banned it as a terrorist organisation in July 2025, after the Sandwich raid took place. Critics of the ban, including civil liberties groups, argued it went too far; ministers said the group\u0027s actions had escalated. In February 2026 High Court judges ruled the proscription unlawful, and the legal argument over the ban has continued.",
+                                        "The verdicts do not bring the matter to an end. Sentencing will be a separate hearing, at which the judge will consider each defendant\u0027s role, the damage caused and any mitigation put forward on their behalf. Defendants can also seek leave to appeal against conviction or sentence. Neither the court\u0027s sentencing timetable nor any plans to appeal had been reported. Instro Precision, the target of the break-in, makes specialist equipment in Sandwich, a historic town on the Kent coast.",
+                                        "The verdicts follow a separate case over a raid on an Elbit site near Bristol, in which four people were convicted of criminal damage in May."
+                                    ],
+                        "context":  "Direct action against arms firms linked to Israel has led to a series of criminal trials since the Gaza war began in 2023.",
+                        "perspectives":  "Prosecutors say this was planned criminal damage and disorder that political beliefs cannot excuse. Supporters of the group have argued their actions were aimed at stopping weapons supply to Israel and have criticised the ban on Palestine Action.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/palestine-action.jpg",
+                                      "caption":  "The Central Criminal Court, known as the Old Bailey, where the verdicts were delivered (file photo).",
+                                      "alt":  "The Old Bailey building and its dome",
+                                      "credit":  "Acabashi, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/palestine-action-2.jpg",
+                                       "caption":  "Inside the Central Criminal Court (file photo).",
+                                       "alt":  "The grand hall of the Old Bailey",
+                                       "credit":  "Michael D Beckwith, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Jerusalem Post (Reuters)",
+                                            "url":  "https://www.jpost.com/international/article-917088"
+                                        },
+                                        {
+                                            "name":  "GB News",
+                                            "url":  "https://www.gbnews.com/news/palestine-action-activists-guilty-raid-israeli-linked-defence-factory"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "november-heat",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "el nino",
+                                     "temperature records"
+                                 ],
+                        "headline":  "November Was First Month Ever More Than 2C Above Normal",
+                        "deck":  "Copernicus data show the world smashed its monthly warmth record as a powerful El Nino builds",
+                        "body":  [
+                                     "Last month was 2.05C warmer than the late 19th century average, according to preliminary data from Europe\u0027s Copernicus climate service. It is the first calendar month on record to pass 2C.",
+                                     "The margin over the previous biggest monthly departure was about 0.27C, which scientists describe as exceptionally large."
+                                 ],
+                        "article":  [
+                                        "The world has just had its first month more than 2C warmer than pre-industrial times. Preliminary figures from the Copernicus Climate Change Service put November 2026 at 2.05C above the 1850 to 1900 average, in a record that reaches back to 1940.",
+                                        "The size of the jump has drawn attention. The previous largest monthly departure was 1.78C, set in December 2023, so November beat it by about 0.27C. On 28 November the daily figure reached 2.3C, the largest in the dataset, and about half of the month\u0027s days were above 2C. October had already been the hottest October on record.",
+                                        "Scientists point to two causes working together: long-term warming driven by greenhouse gas emissions, and one of the strongest El Nino events recorded. El Nino is a natural warming of the tropical Pacific that pushes global temperatures up for a time. Copernicus\u0027s Samantha Burgess said a typical El Nino adds about 0.2C and suggested this one may add roughly twice as much.",
+                                        "Because global temperatures tend to lag the Pacific by about three months, climate scientist Zeke Hausfather said the peak may not yet have arrived. Many researchers expect 2027 to be warmer than 2026. Up to 29 November, 2026 was running just behind 2024, the warmest full year on record.",
+                                        "One hot month does not mean the Paris Agreement\u0027s 2C limit has been broken. That goal is judged on averages over many years. Hausfather warned, however, that if warming continues at the current pace, a month like this would look ordinary by the late 2040s, and he said the warming trend is now running at roughly twice the speed seen in the late 20th century.",
+                                        "The effects of a strong El Nino are felt far beyond the Pacific. It tends to shift rainfall patterns across the tropics, raising the risk of drought in some regions, including parts of Australia and southern Asia, and of flooding in others, including parts of South America and East Africa. Australia is already preparing for a difficult bushfire season. Warmer oceans can also stress coral reefs and fisheries. In Britain the influence on winter weather is weaker and less predictable, because conditions over the Atlantic play a larger part.",
+                                        "The figures may be adjusted slightly once final data are in, though scientists do not expect that to change the headline finding. The United Nations weather agency said this week that the El Nino is likely to last until at least March."
+                                    ],
+                        "context":  "Countries agreed in Paris in 2015 to hold warming well below 2C and to try to limit it to 1.5C. Those targets refer to long-term averages.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/november-heat.png",
+                                      "caption":  "Sea surface temperatures in November 2026, showing the El Nino warmth across the equatorial Pacific.",
+                                      "alt":  "Satellite-based map of unusually warm Pacific waters",
+                                      "credit":  "NOAA Coast Watch, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/november-heat-2.jpg",
+                                       "caption":  "A model of a Sentinel-3 satellite, part of Europe\u0027s Copernicus programme that monitors the planet.",
+                                       "alt":  "A model of an Earth observation satellite",
+                                       "credit":  "Neq00, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Scientific American",
+                                            "url":  "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/"
+                                        },
+                                        {
+                                            "name":  "The Watchers",
+                                            "url":  "https://watchers.news/2026/12/03/november-2026-is-first-month-over-2-c-3-6-f-above-preindustrial-levels-in-era5/"
+                                        },
+                                        {
+                                            "name":  "Sky News",
+                                            "url":  "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "squid-brains",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "animals",
+                                     "neuroscience",
+                                     "ocean"
+                                 ],
+                        "headline":  "Baby Squid Grow Their Brains From Organs Outside Them",
+                        "deck":  "Scientists find \u0027neural fountains\u0027 behind the eyes that supply almost all new brain cells",
+                        "body":  [
+                                     "Newly hatched bobtail squid build their large brains using nerve cells made somewhere else: in a pair of little organs behind the eyes, researchers report in Science.",
+                                     "The team, led by Johns Hopkins Medicine, says it shows that animals have found more than one way to grow a big brain."
+                                 ],
+                        "article":  [
+                                        "A hatchling bobtail squid is tiny, but within months its brain grows more than 200-fold. Scientists wanting to know where all those new cells come from have found an unexpected answer: mostly not from the brain at all.",
+                                        "Researchers from Johns Hopkins Medicine, Harvard University and the Marine Biological Laboratory at Woods Hole studied Euprymna berryi, a species of bobtail squid. They added a chemical to the tanks that tags cells as they divide, then followed the tagged cells over several days.",
+                                        "At first they saw nothing in the brain. By day seven, thousands of labelled cells that looked like developing neurons had appeared. Almost no dividing cells could be found inside the brain itself. Instead, the cells were being born in the anterior chamber organs, paired structures behind the eyes that sit outside the central nervous system.",
+                                        "From there they travel in two streams, one to the upper part of the central brain and one to the optic lobe, which handles vision. When the team removed the front part of one of these organs, new neurons stopped appearing in particular regions on that side, which they take as confirmation of its role.",
+                                        "The organs were first described in the 1950s, but what they did had remained a mystery. The researchers have proposed a new name for such sources: fontes neurales, or neural fountains. Senior author Loyal Goff said almost all the neurons that build the squid brain come from outside it, and that this shows the vertebrate route to a large brain is not the only one.",
+                                        "Squid and humans last shared an ancestor around 600 million years ago, and cephalopods evolved their intelligence quite separately. The team also built a research tool covering more than 800 genes involved in nerve development.",
+                                        "The result matters partly because of what biologists thought they knew about how nervous systems are built. In animals such as mice and humans, new neurons are made within the developing brain and spinal cord, from stem cells that sit inside that tissue. Squid appear to have placed their factory somewhere else and shipped the finished product in. Comparing the two approaches could help scientists work out which rules of brain building are universal and which are simply the way our own branch of life happened to do it.",
+                                        "The work is basic research in a single species, and the researchers say it has no medical application yet, though Dr Goff suggested it might one day inform thinking about brain injury or engineering nerve tissue."
+                                    ],
+                        "context":  "Squid, octopuses and cuttlefish are the most neurologically complex animals without backbones, and a 2021 octopus study had already hinted that neurons form outside the brain near the eyes.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/squid-brains.jpg",
+                                      "caption":  "A bobtail squid of the genus Euprymna (file photo).",
+                                      "alt":  "A small rounded bobtail squid",
+                                      "credit":  "Rickard Zerpe, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/squid-brains-2.jpg",
+                                       "caption":  "A young Hawaiian bobtail squid, a close relative of the species studied.",
+                                       "alt":  "A tiny translucent squid hatchling",
+                                       "credit":  "Lilasnoow, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-squid-brains-neurons.html"
+                                        },
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rosebank-delay",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "north sea oil",
+                                     "energy",
+                                     "climate"
+                                 ],
+                        "headline":  "Rosebank Oilfield Decision Set to Slip Into 2027",
+                        "deck":  "Ministers have not published a timetable as Labour MPs line up on both sides",
+                        "body":  [
+                                     "A decision on whether to allow drilling at Rosebank, the UK\u0027s largest untapped oilfield, is now expected next year rather than before Christmas, according to several reports.",
+                                     "The Prime Minister, Andy Burnham, says the government is not dragging its feet and that the ruling must be legally sound."
+                                 ],
+                        "article":  [
+                                        "The government is expected to wait until 2027 before ruling on Rosebank, a large field about 130 kilometres north-west of Shetland, according to reports first carried by the Telegraph. No official timetable has been published.",
+                                        "Mr Burnham rejected suggestions of stalling. He told broadcasters the government was doing what was necessary to decide as soon as possible, and told the Scotsman a decision would come within a month or two.",
+                                        "The choice rests with the Energy Secretary, Miatta Fahnbulleh, in what is described as a quasi-judicial process, meaning she must weigh all the evidence and be ready to defend the result in court. Rosebank drew about six times as many consultation responses as Jackdaw, a gasfield approved in October.",
+                                        "Rosebank is estimated to hold 300 to 500 million barrels of oil equivalent. Adura, the joint venture of Equinor and Shell developing it, says it would bring £6.6 billion of investment, £1.4 billion in tax by 2029 and about 1,200 jobs at peak. The campaign group Uplift says burning its oil would release more than 200 million tonnes of carbon dioxide.",
+                                        "Labour is divided. About 92 of its MPs have urged ministers to block the field, and some aides have reportedly threatened to resign. Around 80, many from Scotland, back approval, as do the GMB and Unite unions. The Chancellor, John Healey, is reported to favour it. Reports that Ms Fahnbulleh is minded to refuse have been dismissed by her department as speculation.",
+                                        "The timing is politically awkward. A refusal would please climate campaigners and many Labour backbenchers but draw criticism from the industry, unions and opposition parties who say the country will still use oil and gas for years. An approval would risk a significant rebellion and a fresh legal challenge. Rosebank\u0027s developers had been aiming for first oil in the first half of 2027, so a ruling next year leaves little room. Because most oil from British waters is sold on international markets, economists also disagree about how much new fields affect what households pay.",
+                                        "The Conservatives and the Green leader, Zack Polanski, have both criticised the delay, for opposite reasons. The Conservatives are seeking a Commons vote on Rosebank as part of debate on the Energy Independence Bill."
+                                    ],
+                        "context":  "The field was approved in 2023, but Scotland\u0027s Court of Session ruled in January 2025 that the approval was unlawful because it had not assessed the emissions from burning the oil.",
+                        "perspectives":  "Supporters say Rosebank would protect jobs, tax revenue and investor confidence; Equinor\u0027s chief executive has warned that blocking it would make the UK uninvestable. Opponents say new drilling is incompatible with climate goals and would do little for household bills.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/rosebank-delay.jpg",
+                                      "caption":  "Miatta Fahnbulleh, the Energy Secretary, who must make the decision.",
+                                      "alt":  "Official portrait of Miatta Fahnbulleh",
+                                      "credit":  "©House of Commons / Roger Harris, CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/rosebank-delay-2.jpg",
+                                       "caption":  "Gudrun, a North Sea platform run by Rosebank co-developer Equinor in Norwegian waters (file photo).",
+                                       "alt":  "An offshore oil platform at sea",
+                                       "credit":  "Sten Dueland, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027"
+                                        },
+                                        {
+                                            "name":  "The Scotsman",
+                                            "url":  "https://www.scotsman.com/news/politics/rosebank-decision-will-be-made-in-a-month-or-two-says-burnham-9436049"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/live-news/20261203-uk-s-burnham-insists-oil-field-decision-will-come-soon"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "black-friday",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cost of living",
+                                     "retail",
+                                     "high street"
+                                 ],
+                        "headline":  "Black Friday Fails to Rescue High Street as Footfall Falls",
+                        "deck":  "Shopper numbers dropped for an eighth month running in November, retailers say",
+                        "body":  [
+                                     "Visits to UK shops were 4% lower in November than a year earlier, the eighth monthly fall in a row, according to the British Retail Consortium.",
+                                     "Bad weather hit Black Friday itself, while shoppers increasingly spent online and spread their buying across weeks of promotions."
+                                 ],
+                        "article":  [
+                                        "The run-up to Christmas has started slowly for many shops. Figures from the British Retail Consortium (BRC) and the data firm Sensormatic show total footfall down 4% year on year in November. That was less severe than October\u0027s 4.7% fall, but still the eighth decline in a row.",
+                                        "Shopping centres saw a 4.9% drop, high streets 3.8% and retail parks 3.6%. On Black Friday itself, 27 November, the picture was worse: one set of BRC data put shop visits down 9.9% and high streets down 15%, with poor weather keeping people away.",
+                                        "BRC chief executive Helen Dickinson said there was little to be positive about, and urged ministers to help revive high streets through reform of business rates and planning rules.",
+                                        "Sensormatic said long promotional periods had spread spending out, and its consultancy head, Andy Sumpter, said the month was an improvement on October.",
+                                        "Sales figures from the accountancy firm BDO tell a similar story. Retail sales rose just 1.6% in November, below the rate of inflation. In-store sales over Black Friday fell 2.8%, while online sales rose 8.5%. BDO\u0027s head of retail, Sophie Michael, pointed to rising food costs and competing demands on household budgets, with some money going on meals out and experiences instead.",
+                                        "There were brighter signs elsewhere: Barclaycard data showed Black Friday transactions reached their highest level of the year, and Cyber Monday footfall edged up.",
+                                        "The figures matter beyond the shop floor. Retail is one of the largest private employers in the United Kingdom, and weak trade in the final quarter can lead to store closures and job cuts early in the new year. This autumn has already seen Poundland go into administration, putting thousands of jobs at risk. For households, the long run of discounts may bring some bargains in the weeks before Christmas, although consumer groups regularly advise checking whether a sale price is genuinely lower than before.",
+                                        "Retailers, who have faced higher taxes, employment costs and energy bills this year, are now pinning their hopes on December. Some have also warned that a tax exemption for small parcels sent from overseas, which benefits online firms such as Shein and Temu, puts British shops at a disadvantage."
+                                    ],
+                        "context":  "The final quarter of the year, known in the trade as the golden quarter, brings in a large share of many retailers\u0027 annual profits.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/black-friday.jpg",
+                                      "caption":  "Christmas shopping on London\u0027s Oxford Street (file photo).",
+                                      "alt":  "Oxford Street decorated for Christmas",
+                                      "credit":  "Chris Downer, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/black-friday-2.jpg",
+                                       "caption":  "Shops on a high street in Erdington, Birmingham (file photo).",
+                                       "alt":  "Shopfronts along a high street",
+                                       "credit":  "Paul Collins, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "City AM",
+                                            "url":  "https://www.cityam.com/high-street-footfall-falls-as-black-friday-disappoints/"
+                                        },
+                                        {
+                                            "name":  "Irish News (PA)",
+                                            "url":  "https://www.irishnews.com/news/uk/black-friday-fails-to-boost-high-street-as-shoppers-stay-at-home-3M5F6DZ4DVI7TD4S22QUE4VJEM/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "red-dot",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "james webb",
+                                     "black holes",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Webb Spots the Farthest \u0027Little Red Dot\u0027 Ever Seen",
+                        "deck":  "A mysterious object shining about 500 million years after the Big Bang may be a growing black hole",
+                        "body":  [
+                                     "Astronomers using the James Webb Space Telescope have found the most distant yet of the puzzling \u0027little red dots\u0027, compact objects scattered through the early universe.",
+                                     "Its light set out when the cosmos was only about 400 to 500 million years old, earlier than any such object known before."
+                                 ],
+                        "article":  [
+                                        "Since Webb began work, astronomers have been finding small, intensely red specks in images of the young universe. Nothing quite like them appears nearby. Now a team has found the most distant one so far.",
+                                        "The object, catalogued as CW-LRD-z10, was identified in a large Webb survey called COSMOS-Web by a team led by Takumi Tanaka, a graduate student at the University of Tokyo\u0027s Kavli Institute, working with Professor John Silverman. Spectroscopy, which splits light into its component colours, put it at a redshift of 10.36, meaning we see it as it was roughly 400 to 500 million years after the Big Bang.",
+                                        "Until now, little red dots were known mainly from a period between about 600 million and 1.5 billion years after the Big Bang. The previous record holder with a confirmed distance sat at a redshift of about 9.3.",
+                                        "What they are is still debated. A leading idea is that each hides a supermassive black hole that is feeding and growing inside a dense cocoon of gas. If so, finding one this early suggests that large black holes were taking shape remarkably soon after the universe began.",
+                                        "The team combined data from two Webb instruments that see in infrared light and found that the object\u0027s spectrum closely resembles those of little red dots found closer to home.",
+                                        "Some caution is needed. The researchers describe it as a likely candidate, and its black hole nature has not been proven. The next step is to look for particular signatures of hydrogen that would reveal gas swirling around a black hole.",
+                                        "Part of what makes little red dots so puzzling is that they do not behave like ordinary galaxies or like typical feeding black holes. Many show little of the X-ray glow usually expected from matter falling into a black hole. That has led some researchers to suggest they are black holes wrapped in such thick gas that they shine almost like enormous stars, an idea sometimes called a black hole star. Others have argued for very compact, dense groups of stars. More distant examples help to test which explanation fits.",
+                                        "The findings appear in The Astrophysical Journal Letters. Little red dots were first recognised in 2022 and have become one of the biggest surprises of the Webb era."
+                                    ],
+                        "context":  "Because light takes time to travel, looking at very distant objects means looking back in time. Webb was built to see the first few hundred million years.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/red-dot.jpg",
+                                      "caption":  "The gold-coated mirror segments of the James Webb Space Telescope, photographed before launch.",
+                                      "alt":  "Hexagonal gold mirror of the Webb telescope",
+                                      "credit":  "Chris Gunn, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/red-dot-2.jpg",
+                                       "caption":  "A deep field of distant galaxies imaged by Webb (file image).",
+                                       "alt":  "Thousands of galaxies against black space",
+                                       "credit":  "NASA, ESA, CSA, and STScI, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org (Kavli IPMU)",
+                                            "url":  "https://phys.org/news/2026-11-webb-farthest-red-dot-universe.html"
+                                        },
+                                        {
+                                            "name":  "Cosmic Dawn Center",
+                                            "url":  "https://cosmicdawn.dk/news/webb-finds-the-most-distant-little-red-dot-yet/"
+                                        },
+                                        {
+                                            "name":  "Universe Today",
+                                            "url":  "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "saudi-missile",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "middle east",
+                                     "saudi arabia",
+                                     "yemen",
+                                     "iran"
+                                 ],
+                        "headline":  "Saudi Air Defences Shoot Down Second Missile Over Riyadh",
+                        "deck":  "Interception comes a day after falling debris injured four people at an office tower",
+                        "body":  [
+                                     "A Saudi-led coalition says it destroyed a Houthi cruise missile heading for the Riyadh region, reporting no casualties or damage.",
+                                     "It is the second day running that the Saudi capital has been targeted. On Thursday, debris from an intercepted missile hit an office tower and injured four people."
+                                 ],
+                        "article":  [
+                                        "Saudi air defences intercepted another cruise missile over the Riyadh region, the coalition fighting Yemen\u0027s Houthi movement said on Friday. It reported no injuries or damage and did not say what the missile had been aimed at.",
+                                        "A day earlier, wreckage from an intercepted Houthi missile fell on an office tower in the capital, injuring four people.",
+                                        "The coalition spokesman, Turki al-Maliki, said attacks on civilians would be met with a firm response.",
+                                        "The Houthis, an armed movement backed by Iran that controls much of northern Yemen, including the capital Sanaa, have stepped up missile and drone strikes on Saudi Arabia this autumn. Saudi authorities said in November that at least 26 people had been killed in suspected Houthi attacks since 23 September. The US embassy in Riyadh has issued a security alert warning of a heightened threat.",
+                                        "The attacks are unfolding against the wider war involving the United States, Israel and Iran. Strikes resumed in July after a short-lived understanding between Washington and Tehran in June.",
+                                        "Shipping is also under pressure. Iran\u0027s Revolutionary Guards said a tanker caught fire and exploded after hitting a sea mine in the Strait of Hormuz while trying to leave covertly under US air protection. That account has not been independently confirmed. The UN says at least 150 commercial vessels in the region have been attacked this year.",
+                                        "The attacks on Riyadh are notable because the capital lies many hundreds of kilometres from Houthi-held territory. Saudi air defences have intercepted missiles and drones there before, but even a successful interception can be dangerous, as falling debris showed on Thursday. For people in Britain, the main knock-on effects are likely to come through energy prices and shipping costs. The Strait of Hormuz and the Red Sea are two of the world\u0027s most important routes for oil and goods, and both have been affected by the conflict.",
+                                        "What happens next depends partly on whether Saudi Arabia answers with strikes of its own, which could widen the conflict further, with consequences for oil supplies and prices."
+                                    ],
+                        "context":  "Saudi Arabia led a military campaign against the Houthis from 2015. A truce in 2022 brought several years of relative quiet before hostilities flared again.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/saudi-missile.jpg",
+                                      "caption":  "The skyline of Riyadh, including the Kingdom Centre tower (file photo).",
+                                      "alt":  "Riyadh\u0027s skyline with tall towers",
+                                      "credit":  "B.alotaby, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/saudi-missile-2.jpg",
+                                       "caption":  "Coalition spokesman Turki al-Maliki (file photo).",
+                                       "alt":  "A man in military uniform",
+                                       "credit":  "Belqees TV, CC BY 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+                                        },
+                                        {
+                                            "name":  "Anadolu Agency",
+                                            "url":  "https://www.aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370"
+                                        },
+                                        {
+                                            "name":  "Kuwait Times",
+                                            "url":  "https://kuwaittimes.com/article/54937/world/coalition-intercepts-another-houthi-cruise-missile-over-riyadh/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "galileo-telescope",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "history",
+                                     "astronomy",
+                                     "galileo"
+                                 ],
+                        "headline":  "Forgotten Manuscript Hints Galileo Built a Four-Lens Telescope",
+                        "deck":  "A friar\u0027s 1666 account could push an important optical advance back by more than a decade",
+                        "body":  [
+                                     "A historian at the University of Limerick has found a 1666 manuscript describing a four-lens telescope that its author says was made by Galileo.",
+                                     "If the attribution holds, such designs were being tried by 1630 at the latest, earlier than previously thought. The researcher says it is not yet confirmed."
+                                 ],
+                        "article":  [
+                                        "A manuscript written more than 350 years ago may reveal a side of Galileo\u0027s workshop that nobody knew about.",
+                                        "Dr Jose Maria Moreno Madrid of the University of Limerick came across a work from 1666 called De Tellescopiis Stellarum, written by Ignacio Munoz, a Spanish Dominican friar. In it Munoz describes a terrestrial telescope with four lenses and states that it was manufactured by Galileo.",
+                                        "That matters because four-lens telescopes had been dated to about 1643 to 1645, after Galileo\u0027s death in 1642. If he really built one, experiments with the design must have begun by 1630 at the latest. Extra lenses can turn the image the right way up and improve the view of distant objects on land.",
+                                        "Munoz\u0027s drawings show an unusual tube that tapers the opposite way from the norm, fitted with an erecting eyepiece. He says the instrument was handed to him for testing by the Marquis of Mancera, the viceroy of New Spain, at a time when the friar had been exiled to Portuguese India and was looking for a way home.",
+                                        "How would such an object have reached the marquis? Historical accounts say Galileo gave three telescopes to King Philip IV of Spain, and the research suggests one could have passed from there to Mancera.",
+                                        "There are important caveats. No other document links this instrument to Mancera. Only eight telescopes from the mid-17th century survive, and none can be tied to Galileo with certainty. The claim therefore rests on one author writing decades after the fact, and the researcher calls it unconfirmed.",
+                                        "Early telescopes mostly used two lenses. Galileo\u0027s design paired a curved-out lens at the front with a curved-in eyepiece, giving an upright but narrow view. Astronomers later favoured designs with a wider field that showed the image upside down, which matters little when looking at stars but a great deal on land or at sea. Adding further lenses turns the picture the right way up again. Knowing when craftsmen first managed this helps historians trace how quickly optical skill advanced in the decades after the telescope appeared.",
+                                        "The study is published in the journal Annals of Science. Dr Moreno Madrid hopes further evidence will turn up in archives."
+                                    ],
+                        "context":  "Galileo did not invent the telescope, but from 1609 he improved it dramatically and used it to discover Jupiter\u0027s largest moons, among other things.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/galileo-telescope.jpg",
+                                      "caption":  "Telescopes made by Galileo, preserved at the Museo Galileo in Florence. They are not the instrument described by Munoz.",
+                                      "alt":  "Historic telescopes in a museum display",
+                                      "credit":  "Zde, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/galileo-telescope-2.jpg",
+                                       "caption":  "Galileo Galilei, painted by Justus Sustermans.",
+                                       "alt":  "Portrait of an elderly bearded Galileo",
+                                       "credit":  "Justus Sustermans, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (University of Limerick)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
+                                        },
+                                        {
+                                            "name":  "Annals of Science",
+                                            "url":  "https://doi.org/10.1080/00033790.2026.2661195"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "gaza-floods",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "gaza",
+                                     "humanitarian aid",
+                                     "floods",
+                                     "middle east"
+                                 ],
+                        "headline":  "UN Chief Urges Aid Into Gaza as Floods Swamp Tents",
+                        "deck":  "A winter storm has hit camps where most displaced people live, and a young boy has drowned",
+                        "body":  [
+                                     "The UN Secretary-General, Antonio Guterres, has called on Israel to remove obstacles to aid after heavy rain and wind flooded thousands of shelters in Gaza.",
+                                     "Israel says large quantities of tents and winter supplies have already entered and blames Hamas for holding back reconstruction."
+                                 ],
+                        "article":  [
+                                        "A winter storm has brought misery to Gaza\u0027s displacement camps. Hamas, which governs parts of the territory, said about 20,000 tents were flooded and more than 2,800 shelters damaged. One report said a five-year-old boy drowned in floodwater at Al-Qarara, north of Khan Younis.",
+                                        "According to UN figures, about 1.4 million of Gaza\u0027s 2.1 million people are living in tents or makeshift shelters.",
+                                        "Mr Guterres\u0027s spokesman, Stephane Dujarric, said the UN was alarmed by the impact of the rain, wind and flooding. The Secretary-General called for tents, pumps, engine oil, spare parts and heavy machinery to be allowed in immediately, and described the lack of proper shelter, now for a fourth winter, as unacceptable.",
+                                        "Israel\u0027s military body for civilian affairs, COGAT, said more than 103,000 tents and 9,400 lorry loads of winter supplies had entered in recent months. An official acknowledged that tents are not ideal in winter, but said Hamas\u0027s refusal to disarm is holding up reconstruction and raised concern that some materials could be put to military use.",
+                                        "Hamas accuses Israel, which controls the crossings, of blocking relief.",
+                                        "The weather has already proved deadly this season. In early November a nine-month-old baby died of hypothermia in a tent in Khan Younis, and five people, including three children, were killed during torrential rain.",
+                                        "Winter in Gaza brings heavy downpours and cold nights, and tents pitched on sand or among rubble offer little defence. Damaged drains and sewage systems mean floodwater can be contaminated, raising the risk of disease. Aid agencies have said for several winters that pumps, fuel, spare parts and more durable shelter materials are needed. Some of those items are restricted by Israel on the grounds that they could have military uses, and that question of what may enter has been a persistent source of dispute.",
+                                        "The figures come from the UN, Hamas and Israeli authorities and have not all been independently verified. Mr Guterres leaves office on 31 December."
+                                    ],
+                        "context":  "A ceasefire in October 2025 ended two years of war that began with the Hamas-led attack of October 2023. Both sides accuse each other of breaking it, and large-scale rebuilding has not begun.",
+                        "perspectives":  "The UN says restrictions on entry are preventing adequate shelter. Israel says substantial supplies are getting in and that Hamas\u0027s refusal to disarm blocks reconstruction. Hamas says Israel is obstructing aid.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/gaza-floods.jpg",
+                                      "caption":  "Tents flooded by heavy rain at Deir el-Balah in Gaza (file photo from an earlier storm).",
+                                      "alt":  "Rows of makeshift tents in Gaza",
+                                      "credit":  "Ashraf Amra, CC BY-SA 3.0 igo, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/gaza-floods-2.jpg",
+                                       "caption":  "UN Secretary-General Antonio Guterres (file photo).",
+                                       "alt":  "Antonio Guterres speaking",
+                                       "credit":  "Xuthoria, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The New Arab (AFP)",
+                                            "url":  "https://www.newarab.com/news/un-chief-urges-israel-open-gaza-aid-amid-brutal-winter"
+                                        },
+                                        {
+                                            "name":  "Arab News",
+                                            "url":  "https://www.arabnews.com/middle-east/stop-blocking-aid-to-gaza-un-chief-tells-israel-as-5-year-old-drowns-in-floodwaters-3015138"
+                                        },
+                                        {
+                                            "name":  "Malay Mail",
+                                            "url":  "https://www.malaymail.com/news/world/2026/12/04/un-chief-warns-of-worsening-gaza-crisis-as-israel-urged-to-open-aid-access-amid-brutal-winter/245834"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "palmyra-textile",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "silk road",
+                                     "ancient history",
+                                     "textiles"
+                                 ],
+                        "headline":  "Syrian Fabric Found in 2,000-Year-Old Tomb in Mongolia",
+                        "deck":  "A scrap of red wool travelled from the desert city of Palmyra to a nomad noble\u0027s grave",
+                        "body":  [
+                                     "A fragment of red woollen cloth from an elite tomb in northern Mongolia has been traced to Palmyra, the great caravan city in present-day Syria, thousands of kilometres to the west.",
+                                     "The cloth formed the decorative border of a quilted felt rug buried in the early first century AD."
+                                 ],
+                        "article":  [
+                                        "Long before anyone used the phrase Silk Road, goods were moving astonishing distances across Asia. A small piece of red wool is the latest proof.",
+                                        "The fragment comes from Tomb 22 at Noyon Uul, a burial ground in northern Mongolia used by the elite of the Xiongnu, a powerful nomadic confederation that rivalled Han China. The tomb dates to the early first century AD. The cloth had been used as the edging of a quilted felt rug.",
+                                        "Researchers have now linked it to Palmyra, the wealthy oasis city whose merchants ran caravans between the Roman world and the East. According to Mongolia\u0027s state news agency, the wool fibres are about 24 micrometres thick and the cloth was coloured with a red pigment made from insects. Later laboratory work also detected the dye compounds alizarin and purpurin.",
+                                        "The idea of a western origin is not new. A study in 2016 found technical similarities between woollen tapestries from the same tomb and textiles from Palmyra, from Dura-Europos in Syria and from Masada, and suggested they were made in eastern Mediterranean workshops. They probably reached Mongolia along southern branches of the trade routes, though exactly how the piece travelled is unknown.",
+                                        "The new analysis was part of a joint Mongolian and Russian project running from 2024 to 2026. Published reporting does not name the researchers or a journal, so the details should be treated with some caution until fuller results appear.",
+                                        "The site has a long history of surprises. The Russian explorer Pyotr Kozlov reached it in 1924, and excavations between 2006 and 2012 recovered more than 1,300 objects from three elite tombs. Frozen and waterlogged conditions have helped to preserve materials that usually rot.",
+                                        "The Xiongnu are known largely from Chinese records and from their graves. Their rulers acquired silk from Han China, often as tribute or gifts, and the burials at Noyon Uul also contain goods from Central Asia and further west. Palmyra, for its part, grew rich by organising camel caravans across the Syrian desert and handling goods moving between the Mediterranean, Persia and India. A piece of Palmyrene wool in Mongolia shows that western products travelled east as well as eastern silk travelling west.",
+                                        "More than 120 textiles are now on show at the Chinggis Khaan National Museum in Ulaanbaatar until 16 December."
+                                    ],
+                        "context":  "Finds like this show that luxury goods passed through many hands, linking societies that may have known very little about one another.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/palmyra-textile.jpg",
+                                      "caption":  "A textile recovered from the Noyon Uul burials in Mongolia (file image, not necessarily the Palmyrene fragment).",
+                                      "alt":  "Fragment of an ancient woven textile",
+                                      "credit":  "Undetermined, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/palmyra-textile-2.jpg",
+                                       "caption":  "The great colonnade at Palmyra in Syria, photographed before wartime damage.",
+                                       "alt":  "Ancient stone columns in the desert",
+                                       "credit":  "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/2000-year-old-palmyra-textile-found-in-a-xiongnu-elite-tomb-in-mongolia/"
+                                        },
+                                        {
+                                            "name":  "MONTSAME",
+                                            "url":  "https://montsame.mn/en/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "venezuela-return",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "venezuela",
+                                     "elections",
+                                     "latin america"
+                                 ],
+                        "headline":  "Venezuela Opposition Leader Returns After Two Years in Exile",
+                        "deck":  "Edmundo Gonzalez, widely seen abroad as the 2024 election winner, is welcomed home",
+                        "body":  [
+                                     "Edmundo Gonzalez, who stood against Nicolas Maduro in 2024, has flown back to Venezuela after more than two years in Spain, drawing jubilant scenes.",
+                                     "He says he holds a mandate that belongs to the people. The country is still run by an interim government and no new election has been set."
+                                 ],
+                        "article":  [
+                                        "The former diplomat who many governments believe won Venezuela\u0027s last presidential election is home. Edmundo Gonzalez returned on Thursday after more than two years in exile, and footage showed supporters giving him a rapturous welcome.",
+                                        "\"Finally, I\u0027m coming home,\" he wrote on social media, adding that he was the custodian of a mandate belonging to the Venezuelan people.",
+                                        "In July 2024 the electoral council declared Mr Maduro the winner with 51 per cent but did not publish the usual breakdown of results. The opposition released tally sheets that it said showed Mr Gonzalez had won by a landslide, and election monitors said the vote fell short of democratic standards. The United States, Argentina and European governments refused to recognise Mr Maduro\u0027s victory.",
+                                        "Mr Gonzalez left for Spain in September 2024 after a warrant accused him of conspiracy. The government later offered a reward for his capture, and his son-in-law was held for more than a year before being released this year.",
+                                        "Much has changed since. US forces captured Mr Maduro on 3 January 2026, and he faces drugs, weapons and torture charges in the United States. His former deputy, Delcy Rodriguez, is interim president and has authorised prisoner releases. National Assembly leader Jorge Rodriguez, her brother, has said a law barring certain opposition figures from office will be repealed. She has called for unity.",
+                                        "Maria Corina Machado, the opposition leader and Nobel Peace laureate who returned in October, described what Mr Gonzalez had endured as cruel persecution. She has called a rally on Saturday.",
+                                        "His return is a test of how much room the interim government will give its opponents. The warrant against him and the reward offered for his capture were among the clearest signs of the pressure the previous government put on the opposition. Supporters will be watching whether he can move and speak freely, and whether Saturday\u0027s rally passes off peacefully. Investors and neighbouring countries will be watching too: Venezuela has some of the world\u0027s largest oil reserves, and millions of its citizens have left in the past decade.",
+                                        "The United States has set out a three-stage plan that ends in a political transition but has not openly pushed for early elections. The opposition continues to demand a new vote."
+                                    ],
+                        "context":  "Venezuela has endured years of economic collapse and mass emigration. Who governs it next, and how that is decided, remains unresolved.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/venezuela-return.jpg",
+                                      "caption":  "Edmundo Gonzalez (file photo).",
+                                      "alt":  "Portrait of Edmundo Gonzalez",
+                                      "credit":  "The Biden White House, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/venezuela-return-2.jpg",
+                                       "caption":  "Maria Corina Machado greeting supporters in Oslo during Nobel week, 2025.",
+                                       "alt":  "Maria Corina Machado waving to a crowd",
+                                       "credit":  "Kevin Payravi, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera / AP",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera video",
+                                            "url":  "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nvidia-smuggling",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ai",
+                                     "chips",
+                                     "tech companies",
+                                     "us politics"
+                                 ],
+                        "headline":  "Nvidia Boss Admits Its Chips Are Being Smuggled",
+                        "deck":  "Jensen Huang tells senators he failed to see clearly enough the company\u0027s place in geopolitics",
+                        "body":  [
+                                     "Nvidia\u0027s chief executive has told a US Senate committee that he believes computers containing the company\u0027s advanced chips are being smuggled overseas.",
+                                     "It was Jensen Huang\u0027s first public testimony since a scandal over suspected diversion of chips to China erupted last month."
+                                 ],
+                        "article":  [
+                                        "Jensen Huang, head of one of the world\u0027s most valuable companies, told the Senate Banking Committee on Thursday: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\" He pointed to a very complicated supply chain, in which other firms build Nvidia\u0027s processors into finished machines.",
+                                        "The affair centres on Alice Huang, formerly an executive at Megaspeed, a Singapore-based Nvidia customer that US investigators suspect of passing top-end chips to China. Mr Huang has acknowledged a relationship with her, and said he did not believe at the time that she was an intelligence asset. Megaspeed and Nvidia deny wrongdoing, and Beijing has called the espionage claims baseless.",
+                                        "Mr Huang resigned on 12 November and returned 11 days later, after President Trump campaigned for his reinstatement and AI shares fell. He said on Thursday that he had not, until recently, seen clearly enough Nvidia\u0027s place in geopolitics. The day before, he was questioned behind closed doors by members of the House for nearly 12 hours.",
+                                        "The committee\u0027s Republican chairman, Tim Scott, told him he could be part of the clean-up crew or the cover-up crew. Democrat Elizabeth Warren called it a huge national security and corruption scandal.",
+                                        "The hearing also reached the White House. Representative Gregory Meeks said Mr Huang had testified that the White House sought a 25 million dollar donation from Nvidia for the President\u0027s ballroom, months before the administration allowed sales of Nvidia\u0027s H200 chip to China. President Trump holds Nvidia shares; the White House says independent institutions manage his investments and denies any conflict of interest.",
+                                        "Nvidia\u0027s graphics processors have become the workhorses of artificial intelligence, used to train and run the largest models. That has made the company one of the most valuable in the world and put it at the centre of rivalry between the United States and China. Lawmakers in both parties have asked whether chips could be tracked after sale and whether penalties for diversion are strong enough. The company has argued that overly tight limits would push Chinese customers towards home-grown alternatives.",
+                                        "Commerce Secretary Howard Lutnick withdrew from a public appearance before the Senate committee. After the threat of a subpoena, he agreed to a sworn interview in private on 17 December."
+                                    ],
+                        "context":  "Washington restricts exports of the most advanced AI chips to China on national security grounds. Enforcing those rules across long supply chains has proved difficult.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/nvidia-smuggling.jpg",
+                                      "caption":  "Jensen Huang speaking at a technology show in 2025.",
+                                      "alt":  "Jensen Huang on stage",
+                                      "credit":  "Pronoia, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/nvidia-smuggling-2.jpg",
+                                       "caption":  "The US Capitol, where the hearing took place (file photo).",
+                                       "alt":  "The dome of the US Capitol",
+                                       "credit":  "Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Standard (AFP)",
+                                            "url":  "https://www.thestandard.com.hk/world/article/350411/Nvidia-boss-concedes-in-Senate-grilling-that-top-chips-were-smuggled"
+                                        },
+                                        {
+                                            "name":  "SBS News",
+                                            "url":  "https://news.sbs.co.kr/english/article.do?news_id=N1008877817"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wef-jobs",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "jobs",
+                                     "economy"
+                                 ],
+                        "headline":  "AI Expected to Create 19 Million Jobs and Remove 18 Million",
+                        "deck":  "World Economic Forum survey sees more work overall by 2032 but warns of a widening training gap",
+                        "body":  [
+                                     "Large employers expect 217 million jobs to be created and 128 million to disappear worldwide by 2032, a net gain of 89 million, according to the World Economic Forum.",
+                                     "AI is the biggest single source of change, but its gains and losses almost cancel out."
+                                 ],
+                        "article":  [
+                                        "Will artificial intelligence take your job or make a new one? According to the World Economic Forum\u0027s latest Future of Jobs report, published on Thursday, employers expect it to do both in nearly equal measure.",
+                                        "The forum surveyed more than 1,500 companies, each with at least 500 staff, in 28 industries and 55 economies between May and September. They expect AI to create about 19 million jobs and displace about 18 million by 2032.",
+                                        "Across all causes, the picture is more positive: 217 million new roles against 128 million lost, a net increase of 89 million, or about 6 per cent of the jobs covered.",
+                                        "Some of the biggest gains are far from computer screens. Farm workers are expected to rise by 12 million, building trades by 10 million and nurses by 8 million.",
+                                        "The sharpest falls are in clerical and routine work. The report projects 11 million fewer cashiers, and about 5 million fewer each of stock clerks and administrative assistants. Web developer jobs are expected to fall by 22 per cent and software tester posts by 16 per cent, with AI the main reason.",
+                                        "Sriram Gutta of the forum said many people in declining roles have the fewest options to move, and that the training gap is widening. Employers estimate 64 per cent of workers will need training by 2032, and that 14 per cent need it but are unlikely to get it, both higher than in last year\u0027s survey.",
+                                        "For workers, the practical message is that change is likely to be uneven. A role may survive while the tasks within it shift, with software taking on routine drafting, sorting or checking. Careers advisers generally suggest building skills that are harder to automate and keeping training up to date, though access to that training varies widely between employers and countries. The forum, best known for its annual meeting in Davos, has published these surveys regularly, and earlier editions have been revised as technology moved faster or slower than expected.",
+                                        "These are employers\u0027 expectations rather than forecasts of what will happen. Small firms and informal work are not covered, and the report itself says the evidence so far of AI\u0027s effect on jobs is mixed."
+                                    ],
+                        "context":  "Estimates of AI\u0027s impact on employment vary enormously. Surveys of employers are one of several ways researchers try to measure it.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/wef-jobs.jpg",
+                                      "caption":  "A supermarket checkout. The report expects cashier roles to see some of the steepest falls (file photo from Norway).",
+                                      "alt":  "A cashier\u0027s checkout in a supermarket",
+                                      "credit":  "Wolfmann, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/wef-jobs-2.jpg",
+                                       "caption":  "Construction workers on a building site; building trades are expected to grow (file photo).",
+                                       "alt":  "Workers on a construction site",
+                                       "credit":  "Boudoirphotographyguide, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption"
+                                        },
+                                        {
+                                            "name":  "Forbes",
+                                            "url":  "https://www.forbes.com/sites/rachelwells/2026/12/03/ai-could-displace-18-million-jobs-by-2032-which-jobs-are-at-risk/"
+                                        },
+                                        {
+                                            "name":  "World Economic Forum",
+                                            "url":  "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cartagena-skulls",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "archaeology",
+                                     "roman",
+                                     "spain",
+                                     "ancient history"
+                                 ],
+                        "headline":  "Nearly 400 Skulls Discovered Beneath a Roman Amphitheatre in Spain",
+                        "deck":  "The remains at Cartagena may date from the war between Rome and Carthage 2,200 years ago",
+                        "body":  [
+                                     "Archaeologists in Cartagena have uncovered about 390 human skulls and 22 horse skulls packed into a natural hollow beneath the city\u0027s Roman amphitheatre.",
+                                     "Early evidence points to the Second Punic War, but the human bones have not yet been dated."
+                                 ],
+                        "article":  [
+                                        "Beneath the seats where Romans once watched spectacles, excavators in the Spanish city of Cartagena have found something far older and darker.",
+                                        "Since the first skulls appeared in June, near the gate traditionally used to carry the dead from the arena, the team has recorded about 390 human skulls and 22 horse skulls. They lie in a depression in the rock covering about 20 square metres, in at least three layers. The deposit is not fully excavated and continues beneath old walls.",
+                                        "The city\u0027s mayor, Noelia Arroyo, called it a buried army. The scientific director, Jose Miguel Noguera Celdran, said the circumstances point to considerable violence, though exactly what happened is unclear.",
+                                        "Pottery, a Carthaginian coin struck around 220 to 215 BC and a radiocarbon-dated horse bone suggest the Second Punic War. The favoured explanation is the capture in 209 BC of the Carthaginian city then standing here by the Roman general Scipio, later known as Scipio Africanus. A mutiny in 206 BC is also being considered.",
+                                        "Early study by a University of Murcia team suggests most of the dead were men aged between 20 and 35, and physical differences may point to two distinct groups. So far there is no conclusive evidence of wounds at death or of beheading.",
+                                        "Researchers have not decided whether these were defenders of the city, Roman soldiers or civilians caught in the fighting. Twenty samples are due to go to the Max Planck Institute for Evolutionary Anthropology in Leipzig for DNA analysis, with more radiocarbon dating to follow.",
+                                        "The Second Punic War, fought from 218 to 201 BC, was the conflict in which Hannibal led his army, famously with elephants, from Spain into Italy. Spain was Carthage\u0027s source of silver and soldiers, so Scipio\u0027s strike at its main port was a heavy blow. Ancient writers describe a bloody assault on the city. Physical remains from that period on this scale are rare, which is why specialists will be keen to see whether the laboratory results match the written accounts. The amphitheatre itself was built over the site much later.",
+                                        "Those tests should show where these people came from, and whether the leading theory holds."
+                                    ],
+                        "context":  "Cartagena, founded as Qart Hadasht, was Carthage\u0027s main base in Spain. Its fall was a turning point in the long struggle between Carthage and Rome.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/cartagena-skulls.jpg",
+                                      "caption":  "The Roman amphitheatre of Cartagena, beneath which the remains were found (file photo).",
+                                      "alt":  "Ruins of a Roman amphitheatre",
+                                      "credit":  "P4K1T0, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/cartagena-skulls-2.jpg",
+                                       "caption":  "Roman Cartagena: the city\u0027s ancient theatre, a separate monument (file photo).",
+                                       "alt":  "Stone seating of an ancient Roman theatre",
+                                       "credit":  "Diego Delso, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/archaeologists-discover-a-buried-army-beneath-the-roman-amphitheater-of-cartagena/"
+                                        },
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "billionaires",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "wealth",
+                                     "economy",
+                                     "ai"
+                                 ],
+                        "headline":  "World Billionaires Hit Record 3,302 With Almost $20 Trillion",
+                        "deck":  "UBS says soaring AI valuations helped fortunes grow by about a quarter in a year",
+                        "body":  [
+                                     "There are now more billionaires than ever, and they hold more money than ever, according to the Swiss bank UBS.",
+                                     "Its annual report counts 3,302, up 13% in a year, with combined wealth of 19.7 trillion dollars."
+                                 ],
+                        "article":  [
+                                        "The number of billionaires in the world has passed 3,000 for the first time, according to UBS\u0027s Billionaire Ambitions Report, published on Thursday. It counts 3,302, more than 13 per cent up on a year earlier.",
+                                        "Their combined wealth rose by about a quarter to 19.7 trillion dollars, roughly £14.4 trillion, a sum comparable to the annual output of China\u0027s economy.",
+                                        "UBS points to the surge in value of artificial intelligence companies and to large share sales. Self-made billionaires still hold more than two-thirds of the total, but those whose fortunes span generations are the fastest-growing group.",
+                                        "The United States has 1,009 billionaires, mainland China 562 and Germany 193. Switzerland has overtaken the United Kingdom to take second place in Europe, with one report giving the figures as 91 to 90. The number of women billionaires rose to 447, and their combined wealth grew by almost 23 per cent.",
+                                        "The report also identifies a group it calls moonshot billionaires, backing high-risk ventures. In a survey of clients, nearly three-quarters said they planned to invest more in areas such as AI, robotics, longevity and clean energy.",
+                                        "The richest individual is Elon Musk, whose net worth was about 896 billion dollars at the time of writing, after briefly passing a trillion following SpaceX\u0027s stock market debut. Such figures move daily with share prices.",
+                                        "Totals of this kind are estimates. Banks and wealth researchers calculate them from share prices, company filings, property and other holdings, and much private wealth is hard to value. A sharp fall in technology shares could shrink the figure quickly, just as the boom swelled it. The findings are likely to feed debates about inequality. Some economists argue that large fortunes reflect successful businesses that create jobs and products, while others say very concentrated wealth brings outsized political influence and should be taxed more heavily.",
+                                        "Campaigners have argued that concentration on this scale is a problem. The charity Oxfam said in January that the 12 richest billionaires held more wealth than the poorest half of humanity."
+                                    ],
+                        "context":  "Whether and how to tax very large fortunes is a live political debate in many countries.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/billionaires.jpg",
+                                      "caption":  "The UBS headquarters in Zurich (file photo).",
+                                      "alt":  "The UBS building in Zurich",
+                                      "credit":  "Ank Kumar, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/billionaires-2.jpg",
+                                       "caption":  "Superyachts in Monaco harbour (file photo).",
+                                       "alt":  "Large yachts moored in a harbour",
+                                       "credit":  "Mike is Michi, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "BBC News (via Yahoo)",
+                                            "url":  "https://sg.finance.yahoo.com/news/number-billionaires-hits-record-high-015200015.html"
+                                        },
+                                        {
+                                            "name":  "MarketScreener",
+                                            "url":  "https://www.marketscreener.com/news/ubs-billionaire-ambitions-report-2026-billionaire-wealth-hits-record-high-as-investors-eye-moonshot-ce7851dddb8cf220"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "thames-water",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "thames water",
+                                     "water companies",
+                                     "cost of living",
+                                     "utilities"
+                                 ],
+                        "headline":  "Thames Water Debt Nears £20bn as Rescue Decision Looms",
+                        "deck":  "Profits fall by almost two-thirds while regulators weigh a revised plan from lenders",
+                        "body":  [
+                                     "Thames Water, Britain\u0027s biggest water company, saw half-year pre-tax profit fall from £414m to £156m, while its debt climbed to £19.8bn.",
+                                     "The regulator Ofwat is considering a £10bn rescue from the firm\u0027s lenders, with a view expected early in the new year."
+                                 ],
+                        "article":  [
+                                        "Results for the six months to 30 September show Thames Water under heavy strain. Statutory debt rose to £19.81bn from £18.52bn a year earlier, and cash fell to £239m. The company spent more than £90m on restructuring advisers and financing fees in the period.",
+                                        "The firm blamed the hottest UK summer on record for stress on ageing equipment. It recorded 77 supply failures in six months, against about 25 that would be expected in a whole year. It said it fixed around 1,000 leaks a week, reduced waste water spills by 18 per cent and invested a record £1.52bn.",
+                                        "A group of more than 100 lenders, called London \u0026 Valley Water, has put forward what it calls a final rescue. It would put in £3.5bn of new shares, arrange more than £6.5bn of new borrowing and write off £6.4bn, or 40 per cent, of what the creditors are owed. The government would get a special golden share with a veto over major sales or takeovers. In return the group wants certain performance penalties waived until 2030.",
+                                        "Chief executive Chris Weston called the revised offer a material step up but said he could not judge whether it would be approved. The company says the proposal is not binding, and that without a deal it could fall into special administration, a form of temporary public control.",
+                                        "Campaigners oppose it. We Own It says the lenders still want penalty waivers and rewards for failure, and 50 MPs have signed a petition against the deal.",
+                                        "For households, the question is what any outcome means for bills and service. Under special administration, the company would keep supplying water while administrators sought a new owner, and the government might have to provide funding in the meantime. A lender-led deal would avoid that but leave creditors in charge of the recovery. Thames has been in financial difficulty for several years, weighed down by borrowing built up since privatisation in 1989 and criticised for leaks and sewage pollution. A previous rescue led by the investment firm KKR fell through last year.",
+                                        "Ofwat is expected to decide in early January. If it is minded to accept, a six-week consultation would follow, and ministers could still block it."
+                                    ],
+                        "context":  "Thames serves millions of customers in London and the Thames Valley. The Prime Minister said in September he planned laws allowing failing water firms to be taken into public ownership.",
+                        "perspectives":  "Lenders and the company\u0027s board say the plan is the quickest route to a stable business. Campaigners and some MPs argue for public ownership or special administration instead.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/thames-water.jpg",
+                                      "caption":  "A Thames Water sewage treatment works (file photo).",
+                                      "alt":  "Tanks at a sewage treatment works",
+                                      "credit":  "Simon Burchell, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/thames-water-2.jpg",
+                                       "caption":  "Thames Water at work (file photo).",
+                                       "alt":  "A Thames Water vehicle",
+                                       "credit":  "Kaihsu Tai, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NewsHub",
+                                            "url":  "https://www.newshub.co.uk/economy/2026/12/03/thames-water-debt-tops-ps198bn-as-profits-fall-in-heatwave/"
+                                        },
+                                        {
+                                            "name":  "Hackney Gazette (PA)",
+                                            "url":  "https://www.hackneygazette.co.uk/news/national/26776554.thames-water-creditors-submit-final-gbp10bn-rescue-plan-get-government-backing/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "colosseum-inscription",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "roman",
+                                     "language",
+                                     "ancient history"
+                                 ],
+                        "headline":  "Laser Scans Revive a Lost Inscription on the Colosseum",
+                        "deck":  "Tiny holes that once held bronze letters suggest an emperor\u0027s name was later removed",
+                        "body":  [
+                                     "Researchers at the University of Warwick have used laser scanning to propose a new reading of a vanished inscription on Rome\u0027s Colosseum.",
+                                     "They argue it credited the emperor Domitian with finishing the arena, challenging a well-known theory about how the building was paid for."
+                                 ],
+                        "article":  [
+                                        "The letters are long gone, but the holes remain. Bronze lettering on Roman monuments was fixed with pegs, and the pattern of holes left behind can sometimes reveal what was written.",
+                                        "A Warwick team, Alison Cooley, Paula Wilson, Mike Donnelly and Mark Williams, spent two days in March 2025 scanning marble blocks from the Colosseum with a blue-light laser capable of capturing detail finer than a tenth of a millimetre. The blocks were unearthed in 1813 and later reused for a fifth-century inscription recording repairs.",
+                                        "In 1995 the scholar Geza Alfoldy proposed that the original text credited the emperors Vespasian and Titus and said the building was paid for from the spoils of war. That reading helped to popularise the idea that treasure looted from Jerusalem in AD 70 financed the Colosseum.",
+                                        "The new proposal is different. It reads, in Latin, that the Emperor Caesar Domitian Augustus, son of the deified Vespasian, completed the arena. The authors link this to Domitian\u0027s remodelling in the mid-80s, which added machinery beneath the arena floor. They suggest the bronze letters may have been taken down after his assassination in AD 96, when Rome moved to erase his memory.",
+                                        "The team is careful about its limits. The holes are between one and twelve millimetres deep, and perhaps half the original ones have been lost. The new wording is a hypothesis, and the study does not rule out that spoils from Jerusalem helped to pay for the building.",
+                                        "Reading inscriptions from their fixing holes is a recognised but tricky technique. Different letters leave different patterns of pegs, yet holes may be damaged, reused or lost when stones are recut, and more than one wording can sometimes fit. Precise scanning allows researchers to measure depth and angle in a way that was not possible by eye, and to share the data so others can test the proposal. Domitian, who ruled from AD 81 to 96, was a prolific builder whose name was removed from many monuments after he was killed.",
+                                        "The research is published in the Journal of Roman Archaeology."
+                                    ],
+                        "context":  "The Colosseum, opened in AD 80 under Titus, is Rome\u0027s most famous monument, yet details of its construction history are still being worked out.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/colosseum-inscription.jpg",
+                                      "caption":  "The Colosseum in Rome (file photo).",
+                                      "alt":  "The outer wall of the Colosseum",
+                                      "credit":  "Nicholas Hartmann, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/colosseum-inscription-2.jpg",
+                                       "caption":  "The underground passages beneath the Colosseum\u0027s arena floor.",
+                                       "alt":  "The exposed underground structures of the Colosseum",
+                                       "credit":  "Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/laser-scans-bring-the-colosseums-2000-year-old-ghost-inscription-back-to-life/"
+                                        },
+                                        {
+                                            "name":  "Journal of Roman Archaeology",
+                                            "url":  "https://doi.org/10.1017/S1047759426100981"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tardigrades-mars",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "space",
+                                     "mars",
+                                     "animals",
+                                     "astrobiology"
+                                 ],
+                        "headline":  "Tardigrades Could Survive 1,000 Years Dormant on Mars",
+                        "deck":  "Experiments suggest the tiny \u0027water bears\u0027 could endure if shielded from radiation",
+                        "body":  [
+                                     "Dried-out tardigrades, microscopic animals famous for their toughness, could remain viable on Mars for about a thousand years if protected from radiation, a study suggests.",
+                                     "The work informs how careful missions need to be about carrying life from Earth."
+                                 ],
+                        "article":  [
+                                        "Tardigrades, often called water bears, can dry themselves into a shrivelled state known as a tun and wait for better times. Researchers have now asked how long they could wait on another planet.",
+                                        "A team whose first author is Professor Corien Bakermans of Penn State Altoona placed about 6,000 dehydrated tardigrades in chambers simulating conditions on Earth and Mars. After 28 days they were rehydrated for a day to see which revived.",
+                                        "The thin Martian-style atmosphere was tolerated. Radiation proved the main limit, though the hardiest animals survived even the largest dose tested, 6,000 gray, far more than a person could withstand.",
+                                        "A statistical model then suggested that dormant tardigrades could last for more than a millennium, provided they were shielded from ultraviolet light, for example by being underground. Professor Bakermans said the dried state is very hardy indeed.",
+                                        "The soil was a complication. Simulated Martian regolith combined with radiation was harmful unless it had first been washed, and an earlier study by the same team found that minerals in it may damage the animals.",
+                                        "The findings do not mean there are tardigrades on Mars, or that they could live and breed there. Surviving dormant is very different from being active. The simulated soil may not match the real thing, and not every surface condition was tested.",
+                                        "Tardigrades are less than about a millimetre long, with a plump body and eight stubby legs, and live in damp places such as moss, soil and ponds. Their dried tun form slows life almost to a standstill. Scientists have identified proteins that appear to help shield their cells and DNA during drying and radiation exposure, and are studying whether similar tricks could protect medicines or crops. Understanding their limits also helps researchers judge how long Earth life accidentally carried aboard a lander might linger.",
+                                        "The study, published in the journal Astrobiology, matters for planetary protection: the rules meant to stop spacecraft contaminating other worlds, which could confuse the search for life that arose there."
+                                    ],
+                        "context":  "Tardigrades have previously survived exposure to the vacuum of space in orbital experiments.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/tardigrades-mars.png",
+                                      "caption":  "A tardigrade seen through a scanning electron microscope (file image).",
+                                      "alt":  "Microscope image of a plump eight-legged tardigrade",
+                                      "credit":  "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012), CC BY 2.5, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/tardigrades-mars-2.jpg",
+                                       "caption":  "The surface of Mars photographed by NASA\u0027s Curiosity rover.",
+                                       "alt":  "Rocky reddish Martian landscape",
+                                       "credit":  "Mars Science Laboratory, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
+                                        },
+                                        {
+                                            "name":  "Astrobiology",
+                                            "url":  "https://home.liebertpub.com/publications/astrobiology/99"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "trump-pardons",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "justice"
+                                 ],
+                        "headline":  "Trump Issues 63 Pardons and Commutations in a Single Day",
+                        "deck":  "The batch includes drug cases and Clean Air Act offences, a White House official says",
+                        "body":  [
+                                     "President Trump has granted clemency to 63 people, including people convicted of drug crimes and nine breaches of the Clean Air Act.",
+                                     "The official list had not yet been published when the grants were reported."
+                                 ],
+                        "article":  [
+                                        "The White House has confirmed that President Trump granted 63 pardons and commutations on Thursday, in one of the largest batches of his second term. A pardon forgives an offence; a commutation reduces a sentence.",
+                                        "Among those named was Chris Young, who was given two life sentences after a 2014 drug trafficking conviction. Another recipient, Ferome Jason Brown, had served time for trying to sell crack cocaine in 1994. The group also includes people convicted of nine criminal violations of the Clean Air Act, a 1963 law limiting emissions.",
+                                        "Before this announcement Mr Trump had granted roughly 220 pardons in his second term, already more than the 144 of his first. Al Jazeera reports that no president since Bill Clinton\u0027s second term has issued so many.",
+                                        "Clemency has been a prominent feature of this presidency. On his first day back in office Mr Trump issued a blanket pardon covering about 1,500 people involved in the Capitol riot of 6 January 2021. He has also pardoned the former Binance chief Changpeng Zhao and the former Honduran president Juan Orlando Hernandez, who had been convicted of drug trafficking.",
+                                        "Critics question whether the power is being used to reward supporters. Ihsan Alkhatib, a political science professor at Murray State University, told Al Jazeera that connections and political money can influence clemency decisions, and suggested that Mr Trump\u0027s own experience in the courts may incline him towards second chances.",
+                                        "Supporters of such grants argue that many long sentences, particularly for older drug offences, were excessive.",
+                                        "A pardon does not erase the historical record of a conviction, but it can restore rights such as voting, gun ownership or eligibility for certain jobs, depending on state law. A commutation shortens or ends a sentence while leaving the conviction in place. Requests have traditionally been reviewed by the Office of the Pardon Attorney in the Justice Department, which advises the President, although presidents are not bound to follow that route. The power covers federal offences only, not convictions under state law.",
+                                        "The White House gave few further details, and has not said whether more grants are planned."
+                                    ],
+                        "context":  "The US constitution gives presidents very broad power to pardon federal offences, and presidents of both parties have faced criticism over how they use it.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/trump-pardons.jpg",
+                                      "caption":  "Donald Trump in the Oval Office (file photo).",
+                                      "alt":  "Donald Trump at his desk",
+                                      "credit":  "The White House, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/trump-pardons-2.jpg",
+                                       "caption":  "The US Department of Justice, which houses the Office of the Pardon Attorney.",
+                                       "alt":  "The Justice Department building in Washington",
+                                       "credit":  "APK, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera / AP",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/news/trump-to-announce-new-pardons/"
+                                        },
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "moon-potatoes",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "moon",
+                                     "farming",
+                                     "nasa"
+                                 ],
+                        "headline":  "Potatoes Thrive in Mock Moon Soil With Help From Worms",
+                        "deck":  "Adding worm compost let plants grow about as well as in ordinary soil",
+                        "body":  [
+                                     "Potatoes can complete their whole life cycle in imitation lunar soil if it is enriched with compost made by earthworms, researchers at Oregon State University report.",
+                                     "With 30% compost, growth matched that of plants in soil from Earth."
+                                 ],
+                        "article":  [
+                                        "Future Moon bases will need fresh food, and carrying all of it from Earth would be costly. One answer may be a very familiar vegetable.",
+                                        "A team led by Aymeric Goyer at Oregon State University grew potatoes in five kinds of simulated regolith, the dusty material covering the Moon, representing both its dark lowland plains and its bright highlands. Soil from Hermiston, Oregon, served as a comparison.",
+                                        "On its own, the mock Moon soil produced stunted plants with poor roots. Mixing in 5 to 15 per cent vermicompost, material processed by earthworms, helped somewhat. At 30 per cent, the plants grew as well as those in the Earth soil.",
+                                        "The potatoes that resulted kept their nutritional quality, and there was no significant rise in glycoalkaloids, the natural toxins that potatoes can produce under stress. Postdoctoral researcher David Handy suggested the compost binds up heavy metals in the simulated soil, reducing the harm to roots.",
+                                        "Professor Goyer said potatoes can complete their entire life cycle in such soil when organic matter is added.",
+                                        "The caveats are significant. These were laboratory imitations rather than real lunar material, and growing anything on the Moon would also mean dealing with radiation, low gravity, temperature swings and the need to supply water and air. A follow-up study will test ten potato varieties.",
+                                        "Lunar regolith is a hostile growing medium. It contains no organic matter or living microbes, its grains are sharp because there is no wind or water to wear them down, and it holds metals that can harm roots. Compost supplies nutrients, helps retain water and gives beneficial microbes somewhere to live. On a base, worms could turn food scraps and inedible plant parts into that compost, closing the loop. Potatoes are attractive because they yield a lot of energy from a small area and most of the plant\u0027s harvest is easy to cook.",
+                                        "The research, funded by NASA and linked to its Artemis programme to return people to the Moon, appears in the journal npj Microgravity."
+                                    ],
+                        "context":  "Space agencies are studying how astronauts might grow food and recycle waste on long missions rather than rely on deliveries.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/moon-potatoes.jpg",
+                                      "caption":  "A flowering potato plant growing in ordinary soil in Norfolk (file photo).",
+                                      "alt":  "A potato plant in flower",
+                                      "credit":  "Kolforn (Kolforn) I\u0027d appreciate if you could mail me (Kolforn@gmail.com) if you, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/moon-potatoes-2.jpg",
+                                       "caption":  "Lunar soil simulant used to imitate the Moon\u0027s surface (file photo).",
+                                       "alt":  "Grey powdery simulated lunar soil",
+                                       "credit":  "ArnoldReinhold, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (Oregon State University)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+                                        },
+                                        {
+                                            "name":  "npj Microgravity",
+                                            "url":  "https://doi.org/10.1038/s41526-026-00668-z"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tesla-spacex",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "tech companies",
+                                     "space",
+                                     "elon musk",
+                                     "markets"
+                                 ],
+                        "headline":  "Tesla and SpaceX Race to Agree Merger Before Christmas",
+                        "deck":  "Combining Elon Musk\u0027s two biggest firms would create a company worth about $3.5 trillion",
+                        "body":  [
+                                     "Tesla\u0027s board chair says talks on merging with SpaceX are making progress but no agreement has been reached.",
+                                     "According to CNBC, the two sides want to announce a deal before Christmas, in what would be the largest corporate merger in history."
+                                 ],
+                        "article":  [
+                                        "Speaking at Tesla\u0027s annual shareholder meeting in Austin, Texas, board chair Robyn Denholm said: \"While we are making progress, we have not yet reached agreement and we cannot guarantee that we will.\" Ms Denholm leads the special committee handling the talks for Tesla. The deal was not on the formal agenda, and the company would not take questions on it.",
+                                        "CNBC, citing sources, reported that negotiations are heated and that both sides hope to announce terms before Christmas.",
+                                        "Mr Musk confirmed in October that the two companies had set up special committees to explore an all-share deal, saying a merger would be a good idea. Since then Tesla shares have risen by about 14 to 15 per cent, while SpaceX shares have fallen about 6 per cent since its quarterly results.",
+                                        "SpaceX is valued at about 1.9 trillion dollars and Tesla at 1.7 trillion. Together they would join rockets, satellite internet and artificial intelligence with electric vehicles, self-driving technology and robots. SpaceX had already merged with Mr Musk\u0027s AI company, xAI, before listing on the stock market in June.",
+                                        "Mr Musk runs both businesses. He owns nearly 20 per cent of Tesla and controls 80 per cent of the votes at SpaceX. He says he has stepped back from the talks as a conflicted party, though any deal would need his approval as well as that of a majority of Tesla shares.",
+                                        "A combined company would be unusual not only for its size but for its breadth, spanning cars, rockets, satellites, social media and artificial intelligence under one chief executive. Supporters argue that the businesses could share chips, engineering talent and computing power. Sceptics say shareholders who bought into one kind of company would find themselves owning another, and that putting so much under one person\u0027s control raises questions of governance. Any all-share deal would also have to satisfy courts if investors challenged the terms.",
+                                        "Analysts quoted widely expect a merger eventually but disagree on what Tesla shareholders should receive. A deal would also face national security scrutiny, because of Tesla\u0027s large operations in China and SpaceX\u0027s US defence contracts."
+                                    ],
+                        "context":  "Mr Musk has repeatedly moved assets and technology between his companies, which has raised questions among some investors about whose interests come first.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/tesla-spacex.jpg",
+                                      "caption":  "A SpaceX Starship lifting off (file photo).",
+                                      "alt":  "A giant rocket launching",
+                                      "credit":  "Steve Jurvetson from Los Altos, USA, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/tesla-spacex-2.jpg",
+                                       "caption":  "Tesla\u0027s factory in Texas (file photo).",
+                                       "alt":  "A very large car factory building",
+                                       "credit":  "Larry D. Moore, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Standard (CNBC, Reuters)",
+                                            "url":  "https://www.thestandard.com.hk/finance/article/350428/Tesla-and-SpaceX-race-to-finalize-megamerger-terms-before-Christmas"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/xml/rss/all.xml"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "measles-low",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "vaccines",
+                                     "measles",
+                                     "global health"
+                                 ],
+                        "headline":  "Measles Deaths Fall to a Historic Low, WHO Says",
+                        "deck":  "Vaccines have saved more than 60 million lives since 2000, but gaps leave outbreaks growing",
+                        "body":  [
+                                     "About 72,000 people died of measles in 2025, the fewest on record and 91% fewer than in 2000, according to World Health Organization estimates.",
+                                     "The agency warns that progress is fragile, with around 10 million infections last year and many children still unprotected."
+                                 ],
+                        "article":  [
+                                        "One of the great successes of public health has reached a new milestone. The World Health Organization (WHO) estimates that 72,000 people died of measles in 2025, down 91 per cent since 2000. Vaccination is credited with saving more than 60 million lives over that time.",
+                                        "The WHO\u0027s Director-General, Dr Tedros Adhanom Ghebreyesus, said measles deaths had never been lower, thanks to vaccines, but warned that elimination must be actively defended, with two doses for every child.",
+                                        "The report, published on 27 November, also contains warnings. About 10 million people caught measles last year, and 59 countries had large or disruptive outbreaks. Eleven of those were in countries previously declared free of the disease.",
+                                        "Global coverage has barely moved: 84 per cent of children received a first dose and 77 per cent a second. Measles is so infectious that far higher levels are needed to stop it spreading.",
+                                        "The gap between rich and poor is wide. In low-income countries coverage was 69 per cent for the first dose and 57 per cent for the second, compared with 93 and 91 per cent in high-income countries. More than 29 million children were unvaccinated or under-protected, and those in conflict zones are particularly exposed.",
+                                        "Cases in the Americas have risen sharply, and the region lost its measles-free status in 2025 after sustained transmission in Canada. By the end of the year, 95 countries had achieved or kept elimination.",
+                                        "Measles spreads through the air and can linger in a room after an infected person has left. One case can infect around nine out of ten unprotected people nearby, which explains why even small gaps in vaccination can allow outbreaks. Two doses give long-lasting protection to the great majority. Health services in Britain have run catch-up campaigns in recent years after uptake fell below the 95 per cent level that experts say is needed, and parents can ask their GP surgery to check a child\u0027s records.",
+                                        "WHO is calling for stronger political commitment, better disease surveillance, faster responses to outbreaks and work to build trust in vaccines. In the UK, the MMR vaccine is offered free on the NHS."
+                                    ],
+                        "context":  "Measles can cause pneumonia, brain damage and death. It was a routine childhood killer before a vaccine arrived in the 1960s.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/measles-low.jpg",
+                                      "caption":  "A child receiving a vaccination (file photo).",
+                                      "alt":  "A health worker vaccinating a child",
+                                      "credit":  "Julien Harneis., CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/measles-low-2.jpg",
+                                       "caption":  "The measles virus seen through an electron microscope.",
+                                       "alt":  "Microscope image of a measles virus particle",
+                                       "credit":  "Photo Credit: Cynthia S. Goldsmith Content Providers(s): CDC/ Courtesy of Cynthi, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "World Health Organization",
+                                            "url":  "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress"
+                                        },
+                                        {
+                                            "name":  "Positive News",
+                                            "url":  "https://www.positive.news/environment/conservation/what-went-right-this-week-the-good-news-that-matters/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "haiti-carrefour",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "haiti",
+                                     "gangs",
+                                     "el salvador"
+                                 ],
+                        "headline":  "Troops Retake Key Sites From Gangs Near Haiti\u0027s Capital",
+                        "deck":  "Salvadoran and Haitian forces seize a power facility and coastguard base in Carrefour",
+                        "body":  [
+                                     "Salvadoran troops working with Haitian security forces have recaptured a power facility and a coastguard headquarters in Carrefour, a suburb of Port-au-Prince held by gangs for more than two years.",
+                                     "Haiti\u0027s prime minister called it a new phase, while stressing that the ground must now be held."
+                                 ],
+                        "article":  [
+                                        "In an operation launched from the sea on Wednesday, troops from El Salvador and Haitian forces moved into Carrefour, a crowded coastal suburb south-west of the capital. They retook a power installation and the Admiral Killick coastguard base, which had been the state\u0027s last foothold there before it was lost.",
+                                        "El Salvador\u0027s President, Nayib Bukele, said on X that his forces had neutralised all threats. He said gangs had claimed nobody could enter Carrefour, but that it was now clear they could not stand up to his troops. He said the mission was a joint effort with Haiti\u0027s police and coastguard and with Vectus Global, a private security company founded by Erik Prince.",
+                                        "Mr Bukele sent about 2,500 troops to Haiti in October after four Salvadorans went missing in a gang attack, and the deployment has since grown into a wider offensive alongside a UN-backed gang suppression force and contractors.",
+                                        "Haiti\u0027s Prime Minister, Alix Didier Fils-Aime, said the offensive marked a new stage and emphasised keeping recovered territory. The army also said it had retaken the National Penitentiary, the country\u0027s largest prison.",
+                                        "The scale of the crisis remains vast. According to Reuters, gangs control more than 80 per cent of the capital region, more than 22,000 people have been killed in gang violence and related operations since 2022 and nearly 1.5 million have been displaced.",
+                                        "Carrefour matters because of where it sits. It lies along the road linking the capital to Haiti\u0027s southern peninsula, so gang control there has affected the movement of food, fuel and people. Armed groups have levied tolls and set their own rules in areas they hold. An analyst at the Global Initiative against Transnational Organized Crime described a very strong system of internal governance run by the gang leader in the district, suggesting that replacing it with working public services will be harder than taking buildings.",
+                                        "Military pushes have so far struggled to produce lasting gains. Mr Bukele has been praised for cutting crime at home and criticised by rights groups for mass detentions and abuses, which has prompted questions about the methods used abroad."
+                                    ],
+                        "context":  "Haiti has been in deepening crisis since the assassination of President Jovenel Moise in 2021, with no elected national leadership.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/haiti-carrefour.png",
+                                      "caption":  "Salvadoran soldiers arriving in Haiti on 29 October.",
+                                      "alt":  "Soldiers arriving in Haiti",
+                                      "credit":  "La Prensa Gráfica, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/haiti-carrefour-2.jpg",
+                                       "caption":  "President Nayib Bukele of El Salvador (file photo).",
+                                       "alt":  "Nayib Bukele",
+                                       "credit":  "PresidenciaSV, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera (Reuters, AP)",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera video",
+                                            "url":  "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "canada-climate",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "canada",
+                                     "climate",
+                                     "energy"
+                                 ],
+                        "headline":  "Canada Concedes It Will Miss 2030 Climate Target",
+                        "deck":  "Mark Carney unveils a new plan as MPs pass a bill to fast-track big projects",
+                        "body":  [
+                                     "Prime Minister Mark Carney says Canada is on course to cut emissions about 25% below 2005 levels by 2030, well short of its pledge of 40 to 45%.",
+                                     "Hours later the House of Commons passed a bill to speed up approval of major mines, pipelines and energy projects."
+                                 ],
+                        "article":  [
+                                        "Canada has acknowledged that it will not meet the target it promised under the Paris climate agreement. Mr Carney, unveiling a new plan, said the approach of his predecessor\u0027s government had been well intentioned but relied too heavily on regulation.",
+                                        "By 2050 the plan aims to double electricity supply and raise electricity\u0027s share of energy use to 40 per cent, drawing on hydro, nuclear, wind and solar power, with rebates for electric vehicles and heat pumps. Critics say it offers little on cutting emissions during this decade and warn that gas-fired power could undermine it.",
+                                        "The same day, MPs passed Bill C-39, the Building Canada Strong Act, which now goes to the Senate. It sets a one-year limit on federal reviews of some major projects, lets the government designate national interest areas where approvals are faster, and allows it to change or cancel conditions on existing permits. It also removes an end date on fast-track powers created last year in response to US tariffs.",
+                                        "Ministers say the bill will attract investment, speed clean energy and infrastructure and reduce dependence on the United States during a trade war. Environment Minister Julie Dabrusin said environmental standards are unchanged and that one agency would now lead each review.",
+                                        "Opponents see it differently. Julia Levin of Environmental Defence called it the largest rollback of environmental protection in Canadian history. Ecojustice warned that projects could proceed before their effects are understood, and unions say it weakens the right to strike.",
+                                        "The vote relied on the Liberals\u0027 narrow majority in the Commons. The Senate can propose amendments, so the bill\u0027s final shape is not yet settled. Provinces play a large part in Canadian energy and environmental policy, and several have their own views on pipelines and emissions rules. Indigenous rights are also likely to be central, because many major projects cross traditional territories and governments have a legal duty to consult. Conservationists have pointed to the endangered southern resident killer whales near Vancouver as an example of what conditions on permits protect.",
+                                        "Mr Carney has already scrapped the consumer carbon tax and backed an oil pipeline from Alberta to the Pacific coast."
+                                    ],
+                        "context":  "Canada is a major oil and gas producer, which has long made its climate targets politically difficult.",
+                        "perspectives":  "The government argues that faster building is essential for economic security and clean power. Environmental groups say the bill weakens safeguards and that the plan lets near-term targets slip.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/canada-climate.jpg",
+                                      "caption":  "Prime Minister Mark Carney (file photo).",
+                                      "alt":  "Mark Carney speaking",
+                                      "credit":  "Simon Dawson/10 Downing Street, OGL 3, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/canada-climate-2.jpg",
+                                       "caption":  "The Roberts Bank port in British Columbia, where an expansion approved with conditions to protect killer whales is cited in the debate.",
+                                       "alt":  "A large coastal container and coal port",
+                                       "credit":  "Canuckle, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera RSS",
+                                            "url":  "https://www.aljazeera.com/xml/rss/all.xml"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "snooker-trump-osullivan",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "snooker",
+                                     "ronnie o\u0027sullivan"
+                                 ],
+                        "headline":  "O\u0027Sullivan and Trump Meet in UK Championship Quarter-Final",
+                        "deck":  "Two of snooker\u0027s biggest names play in York this afternoon",
+                        "body":  [
+                                     "Ronnie O\u0027Sullivan and Judd Trump meet at 1pm today in the quarter-finals of the UK Championship at the York Barbican.",
+                                     "It is their 35th professional meeting, with O\u0027Sullivan narrowly ahead, 18 to 16."
+                                 ],
+                        "article":  [
+                                        "The tie of the week at the UK Championship has arrived. Judd Trump, ranked fifth, booked it by beating Joe O\u0027Connor 6-2 on Thursday. O\u0027Sullivan had got there the previous day with a 6-3 win over Neil Robertson, finishing with a break of 113.",
+                                        "O\u0027Sullivan has won this title eight times, first in 1993 and most recently in 2023. Trump has won it twice, in 2011 and 2024. Across 34 previous meetings, O\u0027Sullivan leads 18-16.",
+                                        "Trump said it should be a good match, that it was nice to see O\u0027Sullivan playing well and that their games at big events are always special.",
+                                        "Elsewhere, the draw has produced a good story in Mark Allen. The 2022 champion beat John Higgins 6-4. Allen has spoken of time spent in a mental health clinic and of expecting to give up, and said after limited match practice that he felt as good as anyone left and believed he could win.",
+                                        "There was an upset too: world number one Zhao Xintong lost 6-1 to Zhang Anda. Reigning world champion Wu Yize came from 5-4 down to beat Ding Junhui 6-5.",
+                                        "Today\u0027s other afternoon quarter-final pits Chang Bingyu against Mark Williams. In the evening session at 7pm, Shaun Murphy faces Wu, and Zhang plays Allen.",
+                                        "The pair are among the most watched players of their era. O\u0027Sullivan is known for speed and ambidextrous skill, and has won more Triple Crown events than anyone else. Trump, from Bristol, is renowned for his long potting and heavy scoring, and became world champion in 2019. Matches at this stage are decided over the best of 11 frames, so a quick start can prove decisive.",
+                                        "The tournament, one of the sport\u0027s three biggest events, runs until Sunday."
+                                    ],
+                        "context":  "The UK Championship, the Masters and the World Championship make up snooker\u0027s Triple Crown.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/snooker-trump-osullivan.jpg",
+                                      "caption":  "Judd Trump (file photo).",
+                                      "alt":  "Judd Trump at a snooker table",
+                                      "credit":  "DerHexer, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/snooker-trump-osullivan-2.jpg",
+                                       "caption":  "Ronnie O\u0027Sullivan (file photo).",
+                                       "alt":  "Ronnie O\u0027Sullivan playing snooker",
+                                       "credit":  "Pete, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/more-sports/snooker/news/13619672/uk-championship-snooker-judd-trump-sets-up-quarter-final-vs-ronnie-osullivan-in-york-after-beating-joe-oconnor"
+                                        },
+                                        {
+                                            "name":  "Flashscore",
+                                            "url":  "https://www.flashscore.co.uk/news/snooker-uk-championship-o-sullivan-sinks-robertson-as-murphy-storms-into-uk-championship-quarters/bufhesHt/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fitzpatrick-bahamas",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "golf",
+                                     "matt fitzpatrick",
+                                     "tiger woods"
+                                 ],
+                        "headline":  "Fitzpatrick Leads in Bahamas as Woods Makes His Return",
+                        "deck":  "The Englishman shoots 65 in a field of 20 that includes the world\u0027s best",
+                        "body":  [
+                                     "England\u0027s Matt Fitzpatrick leads the Hero World Challenge in the Bahamas after an opening round of 65, seven under par.",
+                                     "Tiger Woods, back in competition, shot 77 but hit the ball further than anyone in the field."
+                                 ],
+                        "article":  [
+                                        "Matt Fitzpatrick made the best start at Albany, recovering from a bogey at the first hole with eight birdies. The world number three, who has won three times on the PGA Tour this year, credited good iron play and putting.",
+                                        "Xander Schauffele is second after a round that included three chip-ins, which he nonetheless described as a little sloppy. Sam Burns and the world number one, Scottie Scheffler, shot 67. Scheffler, who won the event in 2023 and 2024, was using a stand-in caddie after his regular bag carrier fell ill.",
+                                        "Much of the attention was on Tiger Woods. His five-over 77 left him near the bottom of the 20-man field, but there were flashes of the old power. He led the field for driving distance, including a 361-yard drive on the third that set up a birdie.",
+                                        "The Hero World Challenge is hosted by Woods\u0027s foundation. It is an unofficial event, so winning does not count towards official tour victories, but it attracts an elite field at the end of the season.",
+                                        "The second round takes place on Friday, with Burns and Scheffler paired together.",
+                                        "The tournament comes at the quiet end of the golfing year and offers players a competitive tune-up before the new season. With only 20 competitors and no halfway cut, everyone plays all four rounds. For Woods, who has dealt with repeated injuries and operations in recent years, simply getting through them will be a measure of progress. Fitzpatrick, meanwhile, has the chance to round off a strong year in which he has climbed near the top of the world rankings. Scheffler\u0027s presence just behind him means the lead is far from secure: the American has made a habit of strong finishes, and with several of the game\u0027s leading names within a few shots, a single low round could reorder the whole leaderboard before Sunday.",
+                                        "These are first-round scores, with plenty of golf still to be played before the weekend\u0027s finish."
+                                    ],
+                        "context":  "Fitzpatrick, from Sheffield, won the US Open in 2022.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/fitzpatrick-bahamas.jpg",
+                                      "caption":  "Matt Fitzpatrick (file photo).",
+                                      "alt":  "Matt Fitzpatrick on a golf course",
+                                      "credit":  "Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/fitzpatrick-bahamas-2.jpg",
+                                       "caption":  "Tiger Woods (file photo).",
+                                       "alt":  "Tiger Woods",
+                                       "credit":  "The White House, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NBC Sports",
+                                            "url":  "https://www.nbcsports.com/golf/news/fitzpatrick-schauffele-atop-stacked-leaderboard-after-first-round-of-hero-world-challenge"
+                                        },
+                                        {
+                                            "name":  "Fox Sports",
+                                            "url":  "https://www.foxsports.com/golf/leaderboard?eventId=123\u0026tab=leaderboard"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "netball-decider",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "netball",
+                                     "england",
+                                     "jamaica"
+                                 ],
+                        "headline":  "England Roses Head to Kingston for Series Decider",
+                        "deck":  "Netball series with Jamaica is level at one match each with two to play",
+                        "body":  [
+                                     "England\u0027s netballers play Jamaica in Kingston on Saturday and Sunday with the Horizon Series level at 1-1.",
+                                     "Captain Fran Williams says there is no gap in quality between the sides, only in execution."
+                                 ],
+                        "article":  [
+                                        "The Vitality Roses face a noisy weekend as they try to take the Rhone-Hornsby Trophy on Jamaican soil. The series against the Sunshine Girls is finely balanced after the opening matches in London last month.",
+                                        "England edged the first contest 47-46 at the Copper Box on 21 November. Jamaica answered emphatically the following day, winning 55-40.",
+                                        "Williams, 28, said the first match had been a close back-and-forth affair, while the second was a lesson, with Jamaica bringing energy from the start. She said England needed to stick to their plan for the full 60 minutes. Asked whether they could win in Kingston, she said yes without hesitation.",
+                                        "The captain said Jamaican crowds are loud and firmly behind the home side, but that she enjoys the atmosphere. The squad has had a few days on the island to adjust from the British winter.",
+                                        "She described the captaincy as both a privilege and a responsibility she takes seriously. Her comments came at a reception for the two teams at the British High Commissioner\u0027s residence.",
+                                        "The series also serves as useful preparation for both squads, giving coaches a chance to try combinations in a demanding setting. Netball\u0027s profile in England has grown steadily since the Roses won Commonwealth gold in 2018, with larger crowds and more televised matches. Jamaica\u0027s game is often built on height and athleticism in the circle, which puts a premium on England\u0027s defending and on patient attacking. A win in Kingston would be a notable result for Williams and her team. With the series level, the arithmetic is simple: a side that takes both weekend matches will lift the trophy outright, while one win apiece would leave the two teams still level after four games, underlining how little has separated them so far.",
+                                        "Both matches are at the National Indoor Sports Centre in Kingston."
+                                    ],
+                        "context":  "Jamaica are among the strongest netball nations in the world, and their contests with England have been closely fought in recent years.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/netball-decider.jpg",
+                                      "caption":  "England netballer Jess Shaw at the 2026 Commonwealth Games (file photo).",
+                                      "alt":  "A netball player in a red England kit",
+                                      "credit":  "Soodge, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/netball-decider-2.jpg",
+                                       "caption":  "Jamaica\u0027s Jhaniele Fowler-Nembhard pictured at the 2026 Horizon Series.",
+                                       "alt":  "A Jamaican netballer on court",
+                                       "credit":  "Soodge, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Jamaica Observer",
+                                            "url":  "https://www.jamaicaobserver.com/2026/12/03/england-roses-captain-embraces-rivalry-netball-series-reaches-jamaica/"
+                                        },
+                                        {
+                                            "name":  "Roadblock Radio",
+                                            "url":  "https://roadblockradio.com/news/england-roses-captain-embraces-the-rivalry-as-netball-series-reaches-jamaica"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "winchcombe",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "meteorites",
+                                     "origins of life"
+                                 ],
+                        "headline":  "Gloucestershire Meteorite Reveals Chemistry Cooked in Deep Space",
+                        "deck":  "New analysis of the 2021 Winchcombe fall traces how sulphur compounds formed inside an asteroid",
+                        "body":  [
+                                     "The meteorite that landed on a Gloucestershire driveway in 2021 is still giving up secrets.",
+                                     "A University of Glasgow-led team says its organic compounds suggest material from interstellar space reacted with water inside the parent asteroid."
+                                 ],
+                        "article":  [
+                                        "On the evening of 28 February 2021 a fireball crossed the skies of England. Sixteen meteor cameras recorded it, and the largest piece ended up on a driveway in Winchcombe, Gloucestershire, where it was collected within 12 hours. A second piece was recovered six days later.",
+                                        "That speed matters. Winchcombe is a rare carbon-rich type of meteorite, and the quick recovery meant it had little time to be contaminated by Earth.",
+                                        "A team led by Douglas Morrison of the University of Glasgow has now examined its organic chemistry in fine detail. An initial survey picked up more than a thousand distinct molecular signals, around a tenth of them compounds known as organic sulphonates.",
+                                        "The researchers then measured whole molecules and the isotopes within them, using less than 150 milligrams of powdered rock. The ratio of heavy to ordinary hydrogen, and variations in carbon, confirmed that the compounds came from space.",
+                                        "Their interpretation is that sulphur-bearing compounds formed in the cold clouds between the stars were incorporated into an asteroid, where they reacted with liquid water to produce these more complex molecules.",
+                                        "The work is partly a demonstration of a new analytical method, and the proposed formation route is an interpretation of the data rather than something observed.",
+                                        "Winchcombe\u0027s fame comes from both its chemistry and the way it was found. Members of the public, including the family whose driveway it hit, reported and protected the material, and scientists linked it to camera footage that allowed its orbit to be reconstructed. That means researchers know not only what it is made of but roughly where in the solar system it came from. Earlier studies had already found water in it similar in make-up to water on Earth, supporting the idea that asteroids helped supply our oceans.",
+                                        "Meteorites like this are time capsules from the birth of the solar system. Scientists study them to learn what ingredients may have been delivered to the early Earth before life began."
+                                    ],
+                        "context":  "Winchcombe was the first meteorite recovered in the UK for 30 years, and fragments are displayed at the Natural History Museum.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/winchcombe.jpg",
+                                      "caption":  "A fragment of the Winchcombe meteorite.",
+                                      "alt":  "A dark piece of meteorite rock",
+                                      "credit":  "Geni, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/winchcombe-2.jpg",
+                                       "caption":  "The Winchcombe meteorite on display.",
+                                       "alt":  "Meteorite fragments in a museum case",
+                                       "credit":  "Matt Brown, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org (Universe Today)",
+                                            "url":  "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
+                                        },
+                                        {
+                                            "name":  "Universe Today",
+                                            "url":  "https://www.universetoday.com/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "brand-appeal",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "courts",
+                                     "uk crime"
+                                 ],
+                        "headline":  "Russell Brand Lodges Appeal Against Conviction and Sentence",
+                        "deck":  "The comedian was jailed for ten and a half years last month for rape and sexual assault",
+                        "body":  [
+                                     "Russell Brand has begun an appeal against both his convictions and his prison sentence, the Metropolitan Police have confirmed.",
+                                     "Brand, 51, was found guilty of raping one woman and sexually assaulting three others."
+                                 ],
+                        "article":  [
+                                        "The Metropolitan Police said on Thursday that it was aware Russell Brand had lodged an appeal, and that it would not be appropriate to comment further while legal proceedings continue.",
+                                        "Brand was convicted at Southwark Crown Court in early November of one count of rape and three of sexual assault. The jury found that he raped a fan and sexually assaulted three people who worked in television and radio during his rise to fame. He was acquitted on three other charges.",
+                                        "He was jailed for ten and a half years. Judge Joel Bennathan said he had used his status and staggering arrogance to become a sexual predator. Victims described in statements to the court how his fame had left them feeling powerless and afraid to speak out for years.",
+                                        "Lodging an appeal does not mean a full hearing will follow. A judge normally first decides whether there are arguable grounds, a process that can take months. The grounds have not been made public.",
+                                        "Separately, the Attorney General\u0027s office has faced calls to refer the sentence to the Court of Appeal as too lenient, with a deadline reported as 7 December.",
+                                        "Further allegations have been made since the verdict. An official inquiry was also opened into whether Brand broke prison rules, after his wife read a message from him protesting his innocence on their podcast.",
+                                        "The Court of Appeal does not rehear a trial. It considers whether a conviction is unsafe, for example because of an error in how the law was applied or how the jury was directed, or whether new evidence undermines it. On sentence, it asks whether the term was wrong in principle or manifestly excessive. If the Attorney General\u0027s office also refers the sentence as unduly lenient, the court would weigh both arguments. Brand remains in custody while the process continues.",
+                                        "Anyone affected by sexual violence can contact Rape Crisis or the police."
+                                    ],
+                        "context":  "The prosecution followed a 2023 media investigation into Brand\u0027s conduct. He has maintained that he is innocent.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/brand-appeal.jpg",
+                                      "caption":  "Russell Brand (file photo).",
+                                      "alt":  "Russell Brand",
+                                      "credit":  "jessie essex, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/brand-appeal-2.jpg",
+                                       "caption":  "The Royal Courts of Justice, home of the Court of Appeal.",
+                                       "alt":  "The Gothic frontage of the Royal Courts of Justice",
+                                       "credit":  "This image was produced by me, David Castor (user:dcastor). The pictures I submi, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTE (PA)",
+                                            "url":  "https://www.rte.ie/news/world/2026/1203/1601651-brand-appeal/"
+                                        },
+                                        {
+                                            "name":  "Sky News",
+                                            "url":  "https://news.sky.com/story/russell-brand-appeals-against-rape-and-sexual-assault-convictions-13619765"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rhino-calf",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "conservation",
+                                     "animals",
+                                     "zoo",
+                                     "wildlife"
+                                 ],
+                        "headline":  "Rare Rhino Calf Born on Camera at Chester Zoo",
+                        "deck":  "The greater one-horned rhino was up on its feet within an hour",
+                        "body":  [
+                                     "Chester Zoo has welcomed a greater one-horned rhino calf, a species once pushed close to extinction.",
+                                     "Mother Asha and her newborn are said to be healthy after a pregnancy of about 15 months."
+                                 ],
+                        "article":  [
+                                        "The zoo\u0027s cameras captured the moment the calf arrived. Weighing about 45 kilograms, roughly the size of a large dog, it was standing within an hour and feeding soon afterwards, keepers said.",
+                                        "Emma Evison, who manages the zoo\u0027s rhino team, said birth carries risks even for an experienced mother, but that this one went smoothly. Mother and calf spent their first days indoors to stay warm before moving to a paddock away from visitors.",
+                                        "It is Asha\u0027s fourth calf. The father, Beni, died earlier this year after a short illness, so the youngster is an especially welcome arrival. Staff remembered him as a calm animal who helped with training and research.",
+                                        "Scientists at the zoo had followed the pregnancy by testing hormones in Asha\u0027s dung at its own laboratory. Conservation scientist John O\u0027Hanlan said she is one of relatively few greater one-horned rhinos in Europe still breeding.",
+                                        "The species was driven to the brink in the early 1900s by hunting and the loss of its habitat. Protection has brought a recovery, and around 4,000 now live in India and Nepal.",
+                                        "Mark Brayshaw, the zoo\u0027s head of mammals, said that although wild rhinos are better protected today, many are concentrated in a single Indian national park, which leaves them vulnerable to disease or disaster. Zoo breeding programmes across Europe act as an insurance population.",
+                                        "Greater one-horned rhinos, also called Indian rhinos, are recognisable by their single horn and thick folds of skin that look like armour plating. They are strong swimmers and spend much of their time in wallows and rivers on grassy floodplains. Calves usually stay with their mothers for two years or more. Because females carry their young for well over a year and have one at a time, populations grow slowly, which makes every successful birth count for the breeding programme.",
+                                        "The zoo announced the birth in late November and has been raising funds with an offer to name the calf."
+                                    ],
+                        "context":  "The greater one-horned rhino is one of the few large mammals whose numbers have rebounded strongly thanks to sustained protection.",
+                        "image":  {
+                                      "url":  "images/2026-12-04-morning/rhino-calf.jpg",
+                                      "caption":  "A greater one-horned rhino at Chester Zoo (file photo).",
+                                      "alt":  "A greater one-horned rhinoceros",
+                                      "credit":  "Nigel Swales, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-04-morning/rhino-calf-2.jpg",
+                                       "caption":  "A greater one-horned rhino calf with its mother (file photo from another site).",
+                                       "alt":  "A rhino calf beside its mother",
+                                       "credit":  "Przemek P, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Chester Zoo",
+                                            "url":  "https://www.chesterzoo.org/news/greater-one-horned-rhino-born-at-chester-zoo"
+                                        },
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/animals/land-mammals/cute-alert-check-out-this-adorable-rhino-calf-being-born-and-taking-its-first-steps"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "David Jason Denies Online Allegations",
+                       "text":  "Sir David Jason has told the Daily Mail that sexual misconduct claims about him circulating online are false, and says they have cost him a television role.",
+                       "source":  {
+                                      "name":  "Sky News",
+                                      "url":  "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Fog Warnings in Central Scotland",
+                       "text":  "A yellow warning for dense fog covered much of Scotland\u0027s central belt, Fife, Stirling and Dundee until early this morning, with disruption possible on busy roads.",
+                       "source":  {
+                                      "name":  "Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/warning-dense-fog-could-cause-173921866.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Three Charged Over Defence Site",
+                       "text":  "Three men have been charged under the National Security Act with trying to get into a Ministry of Defence site that makes weapons for Ukraine.",
+                       "source":  {
+                                      "name":  "Sky News",
+                                      "url":  "https://news.sky.com/story/three-men-charged-under-national-security-act-with-trying-to-gain-entry-to-ministry-of-defence-site-13619170"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Unfair Dismissal Rules Change Next Month",
+                       "text":  "From 1 January the service needed to claim unfair dismissal falls to six months and the cap on compensation is removed.",
+                       "source":  {
+                                      "name":  "Irwin Mitchell",
+                                      "url":  "https://www.irwinmitchell.com/news-and-insights/expert-comment/post/102mggd/unfair-dismissal-reforms-from-1-january-2027-what-you-need-to-do-now"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Betfred Cuts Head Office Jobs",
+                       "text":  "The bookmaker is cutting more than 100 head office roles, citing higher gambling taxes.",
+                       "source":  {
+                                      "name":  "Sky News",
+                                      "url":  "https://news.sky.com/story/betfred-to-cut-head-office-jobs-after-gambling-tax-hikes-13619503"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "US Jobless Claims at 57-Year Low",
+                       "text":  "New claims for unemployment benefit in the United States fell to their lowest level since 1969.",
+                       "source":  {
+                                      "name":  "The Standard",
+                                      "url":  "https://www.thestandard.com.hk/finance/article/350420/US-labor-market-resilient-as-weekly-jobless-claims-drop-to-57-12-year-low"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Ukraine Presses for More Interceptors",
+                       "text":  "President Zelensky is again asking for air defence missiles as Russian attacks intensify, with Washington saying it is seeking European help amid a shortage.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "EU to Tighten Russian Visas",
+                       "text":  "EU interior ministers and Norway agreed to cut visas for non-essential travel by Russians to a minimum, though no timetable was set.",
+                       "source":  {
+                                      "name":  "Al Arabiya",
+                                      "url":  "https://english.alarabiya.net/News/world/2026/12/03/eu-ministers-agree-to-further-tighten-visa-restrictions-for-russians"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Korean Court to Rule on Yoon Drone Case",
+                       "text":  "An appeal court in Seoul was due to rule today on former president Yoon Suk Yeol\u0027s 30-year sentence over sending drones into North Korea.",
+                       "source":  {
+                                      "name":  "Seoul Economic Daily",
+                                      "url":  "https://en.sedaily.com/society/2026/12/04/appeals-court-rules-friday-on-yoons-pyongyang-drone-case"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "UN Condemns Sudan Aid Site Strike",
+                       "text":  "The UN Secretary-General has called for accountability after a drone strike on a humanitarian site in Sudan.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Fort Hood Killer Due to Be Executed",
+                       "text":  "The US Army says Nidal Hasan, who killed 13 people at Fort Hood in 2009, is due to be executed by firing squad on Saturday.",
+                       "source":  {
+                                      "name":  "Sky News",
+                                      "url":  "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "negative",
+                       "headline":  "Sydney Swelters in Early Heatwave",
+                       "text":  "Australia\u0027s biggest city has had its first major heatwave of the bushfire season, as the country braces for a severe El Nino summer.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Lupus Skin Drug Passes Late-Stage Trial",
+                       "text":  "Biogen says its drug litifilimab significantly cleared skin disease in people with cutaneous lupus compared with a placebo; full results are awaited.",
+                       "source":  {
+                                      "name":  "Unusual Whales",
+                                      "url":  "https://unusualwhales.com/news/biogen-stock-jumps-lupus-litifilimab-trial-results-2026-12-03"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Amazon Books 120 Rocket Launches",
+                       "text":  "Amazon has ordered 120 launches on Blue Origin\u0027s New Glenn rocket for its broadband satellite network, starting in 2029.",
+                       "source":  {
+                                      "name":  "Space.com",
+                                      "url":  "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Playing Video Games by Thought",
+                       "text":  "Yale researchers taught volunteers to steer a game character using brain activity read by a scanner, in under an hour of training.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Officer Finds Bronze Age Warrior Stone",
+                       "text":  "An off-duty Spanish Civil Guard officer out exercising spotted a carved granite warrior stone, about 3,000 years old, reused in a livestock building.",
+                       "source":  {
+                                      "name":  "Arkeonews",
+                                      "url":  "https://arkeonews.net/3000-year-old-bronze-age-warrior-stele-discovered-by-chance-in-spain/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "UNESCO Tile Listing Stirs Rivalry",
+                       "text":  "UNESCO\u0027s recognition of Algeria\u0027s zellige mosaic tilework has reignited a cultural dispute with Morocco.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Lionesses Close In on World Cup",
+                       "text":  "England women, 4-0 up from the first leg, play Ukraine at Wembley on Saturday at 5.30pm with a place at the 2027 World Cup at stake.",
+                       "source":  {
+                                      "name":  "England Football",
+                                      "url":  "https://www.englandfootball.com/articles/2026/Nov/26/where-to-watch-england-womens-teams-wu23s-november-december-internationals-20262611"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Formula 1 Season Finale Begins",
+                       "text":  "Practice starts in Abu Dhabi today, with Mercedes already champions and Red Bull and McLaren fighting for third.",
+                       "source":  {
+                                      "name":  "FIA",
+                                      "url":  "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript"
+                                  }
+                   }
+               ]
+}
