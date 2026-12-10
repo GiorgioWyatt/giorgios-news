@@ -1,0 +1,1778 @@
+{
+    "label":  "Evening Edition",
+    "number":  6,
+    "publishedAt":  "2026-12-10T18:05:17+00:00",
+    "stories":  [
+                    {
+                        "id":  "planet",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "exoplanets",
+                                     "astronomy"
+                                 ],
+                        "headline":  "The Planet That Vanished From View While Astronomers Watched",
+                        "deck":  "A giant world 1,000 light-years away no longer crosses its star, and an unseen neighbour appears to be tipping it over",
+                        "body":  [
+                                     "A Jupiter-sized planet that used to pass regularly in front of its star has stopped doing so. Astronomers led by the University of California, Los Angeles call it the first known \u0027disappearing planet\u0027.",
+                                     "The planet has not been destroyed. The team believes the pull of a hidden companion is tilting its orbit, taking it out of our line of sight for decades."
+                                 ],
+                        "article":  [
+                                        "For a few years the signal was dependable. Every time the planet TOI-2535 b swung round its star, the star\u0027s light dipped slightly. Then the dips grew shorter, and by 2026 they had gone altogether.",
+                                        "The UCLA-led team, including the astronomers Yee and Petigura, reports that the planet is still there. It is a \u0027hot Jupiter\u0027, a giant gas world orbiting very close to its star, about 1,000 light-years from Earth. What has changed is the angle of its path. As seen from here, it now passes above or below the star rather than across its face.",
+                                        "The researchers\u0027 explanation is a second planet that nobody has yet seen. Its orbit is tilted relative to that of TOI-2535 b, and its gravity is slowly swinging the inner planet\u0027s orbital plane round, much as a spinning top wobbles. Before the transits stopped, their timing had shifted by as much as six hours, another sign of a tug from something nearby. One report puts the neighbour\u0027s tilt at about five degrees or more.",
+                                        "The planet should come back. The team estimates that it will start crossing its star again in 30 to 50 years. The hidden companion may be found much sooner by other methods.",
+                                        "The find also bears on an old puzzle: how giant planets end up so close to their stars, where they could not easily have formed. Some are thought to be thrown inwards violently, others to drift in gradually. Yee said that because this one still has a close neighbour, it probably migrated by slowly spiralling in rather than being flung.",
+                                        "The work appears in the Astrophysical Journal Letters, with an early version posted on the arXiv research server. The data came from NASA\u0027s TESS satellite, which watches for the tiny dimmings that betray a planet.",
+                                        "Transit hunting has been the most productive way of finding worlds around other stars. NASA\u0027s Kepler telescope, launched in 2009, used it to discover thousands of them, and TESS has continued the search across most of the sky since 2018. The method records only the planets whose orbits happen to be seen almost edge-on, which means that for every one detected there are many more that never cross their star from our point of view. A planet that slides out of that narrow window is a reminder that the catalogue is a snapshot.",
+                                        "The main caveat is that the companion remains a deduction. It explains what has been observed, but until it is detected directly its size and orbit are not firmly known."
+                                    ],
+                        "context":  "Most known planets beyond the Solar System were found by the transit method, which only works when an orbit happens to be lined up with our view. This case shows that the alignment can change within a human lifetime.",
+                        "image":  {
+                                      "caption":  "NASA\u0027s TESS planet-hunting satellite, whose observations tracked the transits (file image).",
+                                      "alt":  "The TESS spacecraft with its solar panels",
+                                      "url":  "images/2026-12-10-evening/planet.jpg",
+                                      "credit":  "Orbital ATK / NASA, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "An artist\u0027s illustration of a hot Jupiter close to its star. It is not an image of TOI-2535 b.",
+                                       "alt":  "Illustration of a giant gas planet near a star",
+                                       "url":  "images/2026-12-10-evening/planet-2.jpg",
+                                       "credit":  "International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "UCLA Newsroom",
+                                            "url":  "https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top"
+                                        },
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+                                        },
+                                        {
+                                            "name":  "arXiv",
+                                            "url":  "https://arxiv.org/pdf/2611.13343"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "maya",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "maya",
+                                     "history"
+                                 ],
+                        "headline":  "Two Untouched Maya Royal Tombs Found Beneath a Looted Palace",
+                        "deck":  "A cooking griddle in one grave may show that visitors from a distant Mexican city arrived earlier than thought",
+                        "body":  [
+                                     "Archaeologists in northern Guatemala have excavated two intact royal tombs at La Honradez, capital of an ancient Maya dynasty, even though looters had already tunnelled through the palace above.",
+                                     "At a neighbouring site they also found a ritual deposit holding the remains of about 100 people, along with objects linked to the great city of Teotihuacan."
+                                 ],
+                        "article":  [
+                                        "Looters had picked over the palace at La Honradez, but they missed what lay underneath. A team led by Francisco Estrada-Belli of Tulane University excavated two sealed royal tombs there in August 2025, and the results have now been made public through Tulane, National Geographic and Guatemala\u0027s culture ministry.",
+                                        "The tombs date from the early centuries of Maya kingship. Tulane puts them at about AD 300 to 450, while the ministry gives a narrower range of about AD 300 to 400. It was a period when many royal dynasties were emerging and the first stone monuments with inscriptions appeared.",
+                                        "One tomb held 13 pottery vessels. Among them was a comal, a flat griddle of the kind used to cook tortillas. Tulane says it is believed to be the earliest example yet found in the Maya lowlands.",
+                                        "Such a humble object matters because of where the habit may have come from. Estrada-Belli reads it as evidence that people from Teotihuacan, a vast city in the highlands of central Mexico, were present in the lowlands at least a generation earlier than had been thought. Others are more cautious: the griddle and other burial details suggest the person buried may have been an outsider, but it is not known whether the object was simply traded.",
+                                        "The second discovery is darker. At Chochkitam, close by, the team found a ritual shaft containing the remains of about 100 people. Reports based on the official account say many showed signs of beheading, removal of flesh and cremation. Objects connected with Teotihuacan were found with them.",
+                                        "How and why Teotihuacan reached into the Maya world is one of the long-running arguments of American archaeology. Inscriptions elsewhere record a dramatic arrival of outsiders at the great city of Tikal in the late fourth century. The new finds suggest the contact may have a longer and more complicated story.",
+                                        "The setting adds to the interest. The Peten region of northern Guatemala is covered in dense forest that hides a great many ancient buildings. In recent years airborne laser scanning, known as lidar, has revealed far more houses, roads, field systems and defences there than archaeologists had expected, changing estimates of how many people the lowlands once supported. Looting remains a serious problem across the region, and intact royal burials are rare. A sealed tomb keeps the positions of objects and bones as mourners left them, which is information that is lost once a grave is robbed.",
+                                        "Analysis of the remains and objects will now continue. A longer account is due in the January issue of National Geographic."
+                                    ],
+                        "context":  "The Maya never formed a single empire. Their lowland cities were separate kingdoms that traded, married and fought with one another and with powers far beyond.",
+                        "image":  {
+                                      "caption":  "Painted Maya dishes from northern Peten, the same region as the tombs. Museum pieces of a later date, not finds from this dig.",
+                                      "alt":  "Square painted Maya ceramic dishes in a museum case",
+                                      "url":  "images/2026-12-10-evening/maya.jpg",
+                                      "credit":  "Daderot, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Pyramid of the Sun at Teotihuacan in Mexico, the city linked to some of the finds (file photo).",
+                                       "alt":  "A great stepped pyramid under a blue sky",
+                                       "url":  "images/2026-12-10-evening/maya-2.jpg",
+                                       "credit":  "Peachseltzer, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org (Tulane)",
+                                            "url":  "https://phys.org/news/2026-12-archaeologist-discoveries-guatemala-reshape-maya.html"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/03/archaeologists-in-guatemala-uncover-two-royal-maya-tombs-and-pit-with-over-100-human-remai"
+                                        },
+                                        {
+                                            "name":  "National Geographic",
+                                            "url":  "https://www.nationalgeographic.com/history/article/maya-royal-tomb-discovery-cremation-pit"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fury",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "boxing",
+                                     "fury",
+                                     "joshua"
+                                 ],
+                        "headline":  "Fury and Joshua Reach the Scales on the Eve of Their Fight",
+                        "deck":  "The heavyweights were due to weigh in this evening before tomorrow night\u0027s meeting in Cardiff, ten years in the talking",
+                        "body":  [
+                                     "Tyson Fury and Anthony Joshua were due to step on the scales at 5pm today at the International Convention Centre Wales in Newport, with the public admitted.",
+                                     "They meet tomorrow at the Principality Stadium for the vacant WBA \u0027super\u0027 heavyweight title. Netflix is showing the fight. Official weights were not confirmed when this edition was prepared."
+                                 ],
+                        "article":  [
+                                        "After a decade of negotiations, false starts and insults, the final formality before Britain\u0027s two best-known heavyweights fight was set for this evening. The weigh-in was scheduled for 5pm at the International Convention Centre Wales, with doors opening at 3pm and entry limited to adults who had registered.",
+                                        "We could not confirm the official weights in time for this edition. Recent form gives a guide. Fury weighed 264 and a half pounds, just under 19 stone, for his win over Mariusz Wach this summer, and some previews expect him to be heavier this time. Joshua, 37, has been around 250 pounds, close to 18 stone, in five of his past six bouts.",
+                                        "Weight matters less at heavyweight than in other divisions, because there is normally no upper limit. It still offers clues about how a fighter has prepared and how he intends to box. A lighter Fury might plan to move and use his reach; a heavier one might look to lean on his man and tire him out.",
+                                        "The fight takes place tomorrow, Friday 11 December, at the Principality Stadium in Cardiff, which has a retractable roof and has staged major bouts before, including Joshua\u0027s. Ring walks are expected at about 1am.",
+                                        "At stake is the vacant WBA \u0027super\u0027 heavyweight title, although for many followers the title is secondary. Both men have held world championships, and each has long been asked to prove himself against the other.",
+                                        "Earlier in the week the pair traded words at a final news conference in Newport, where Fury won a coin toss and Joshua made bold predictions about what would happen in the ring.",
+                                        "The two men have taken very different routes to this point. Joshua won Olympic super-heavyweight gold at London 2012 and later unified several world titles before losing them to Oleksandr Usyk, who beat him twice. Fury shocked Wladimir Klitschko to become world champion in 2015, spent a long spell out of the sport, then returned to fight a celebrated trilogy with the American Deontay Wilder. He too was twice beaten by Usyk. Both are now well into the later stages of their careers, which is why many followers regard this as the last realistic chance to settle the argument.",
+                                        "For viewers, the broadcaster is a change from the usual pay-per-view arrangements: the card is being streamed by Netflix."
+                                    ],
+                        "context":  "A Fury-Joshua fight has been discussed since both men first held world titles. It has been close to happening more than once before falling through.",
+                        "image":  {
+                                      "caption":  "Tyson Fury (file photo).",
+                                      "alt":  "Tyson Fury at a boxing venue",
+                                      "url":  "images/2026-12-10-evening/fury.jpg",
+                                      "credit":  "Mike DiDomizio, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Anthony Joshua in 2017 (file photo).",
+                                       "alt":  "Portrait of Anthony Joshua",
+                                       "url":  "images/2026-12-10-evening/fury-2.png",
+                                       "credit":  "Jumeirah, CC BY 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ICC Wales",
+                                            "url":  "https://www.iccwales.com/whats-on/tyson-fury-vs-anthony-joshua-press-conference-public-weigh-in"
+                                        },
+                                        {
+                                            "name":  "Fox Sports",
+                                            "url":  "https://www.foxsports.com/articles/boxing/new-dawn-for-old-rivals-tyson-fury-and-anthony-joshua-to-finally-square-off"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.co.uk/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "israel",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "middle east",
+                                     "elections"
+                                 ],
+                        "headline":  "Israel\u0027s Parliament Meets to Decide Netanyahu\u0027s Successor",
+                        "deck":  "A late session is expected to hand power to former army chief Gadi Eisenkot by a narrow margin",
+                        "body":  [
+                                     "The Knesset began its delayed session this afternoon to vote on a government led by Gadi Eisenkot. He is widely expected to win, which would end Benjamin Netanyahu\u0027s time as prime minister.",
+                                     "Speeches were still going on at about 6pm UK time, so the result was not in when this edition was prepared."
+                                 ],
+                        "article":  [
+                                        "Israel\u0027s parliament was still working towards its decision this evening. The confidence vote on Gadi Eisenkot\u0027s coalition was put back to 5.30pm local time, 3.30pm in Britain, and the debate that precedes it was expected to last for hours, possibly late into the night. At about 6pm in Britain, speeches were still under way, with both Mr Eisenkot and Mr Netanyahu heckled during the opening of the debate, according to Al Jazeera.",
+                                        "If the government is approved, Mr Eisenkot, a former chief of the Israel Defence Forces, will be sworn in as Israel\u0027s 15th prime minister. The Times of Israel, Al Jazeera, France 24 and the Washington Post all reported before the vote that he was expected to succeed.",
+                                        "The arithmetic is tight. Accounts differ on how to count his bloc: some put it at 47 of the 120 seats, and others at 54 once the ultra-Orthodox United Torah Judaism party, which agreed a deal this week, is included. Either way it is short of 61. A government needs only more votes for than against, however, and Arab parties have pledged support or abstention.",
+                                        "There were loose ends. The Times of Israel reported that the positions of two United Torah Judaism members were still unclear, and that at least one lawmaker on Mr Eisenkot\u0027s side had said he would vote against. Former prime minister Naftali Bennett also said he would vote no. None of this was expected to be enough to defeat the government. Mansour Abbas, leader of the Arab party Ra\u0027am, said his party would vote in favour.",
+                                        "Mr Netanyahu, who has led the caretaker administration since October\u0027s inconclusive election, urged supporters to do everything to stop the new government. The National reported that he had been told to vacate his office in the Knesset ahead of the handover.",
+                                        "If the vote passes, the new ministers take office at once and Mr Netanyahu moves to the opposition benches. A minority government would then face the harder task of passing laws, above all a budget, with partners who agree on little beyond the need for change.",
+                                        "Israel\u0027s parliament is elected by proportional representation, with the whole country treated as a single constituency. No party has ever won an outright majority, so every government has been a coalition. That gives small parties considerable influence, and agreements often turn on contested questions such as public funding for religious institutions and whether ultra-Orthodox men should serve in the military. Mr Netanyahu first became prime minister in 1996, lost office in 1999, returned in 2009, was displaced in 2021 and came back at the end of 2022. He has shown before that a spell in opposition need not end his career.",
+                                        "Readers wanting the final tally should check a live news source; this paper will report it in the next edition."
+                                    ],
+                        "context":  "Mr Netanyahu is Israel\u0027s longest-serving prime minister. The change would come while the region remains at war on several fronts.",
+                        "perspectives":  "Mr Eisenkot\u0027s allies present the government as a way out of political deadlock. Mr Netanyahu and his supporters argue it should be blocked, and have campaigned against it up to the vote.",
+                        "image":  {
+                                      "caption":  "Gadi Eisenkot (file photo).",
+                                      "alt":  "Portrait of Gadi Eisenkot",
+                                      "url":  "images/2026-12-10-evening/israel.jpg",
+                                      "credit":  "Ronen Horesh, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The plenum chamber of the Knesset, where the vote is being held (file photo).",
+                                       "alt":  "The debating chamber of the Israeli parliament",
+                                       "url":  "images/2026-12-10-evening/israel-2.jpg",
+                                       "credit":  "he:משתמש:בית השלום, Attribution, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Times of Israel",
+                                            "url":  "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government"
+                                        },
+                                        {
+                                            "name":  "The National",
+                                            "url":  "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "irancyber",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "cyber security",
+                                     "national security"
+                                 ],
+                        "headline":  "Man Charged With Spying for Iran as UK Blames Tehran for Hack",
+                        "deck":  "Iran\u0027s ambassador was summoned, and ministers say Iranian state actors were highly likely behind a July cyberattack",
+                        "body":  [
+                                     "A 45-year-old British-Iranian man has been charged over alleged surveillance of Foreign Office staff, and the Foreign Secretary, Ed Miliband, ordered Iran\u0027s ambassador to be summoned.",
+                                     "Separately, the government said Iranian state actors were \u0027highly likely\u0027 to have been behind a July cyberattack that disrupted a British company."
+                                 ],
+                        "article":  [
+                                        "Two developments on Wednesday put Britain\u0027s relations with Iran under fresh strain. In the first, the Crown Prosecution Service charged Siavash Rastinifard, a 45-year-old dual British-Iranian national, with conduct likely to assist a foreign intelligence service between May 2025 and March 2026, under the National Security Act 2023. Police say he was arrested on 2 December.",
+                                        "Mr Rastinifard has been charged, not convicted, and the allegations have yet to be tested in court. Officials said the case is not linked to other recent national security investigations, including an incident at RAF Fairford.",
+                                        "Mr Miliband said he had told his department to summon the Iranian ambassador to make clear that activity of this kind would not be tolerated.",
+                                        "In the second, the Security Minister, Dan Jarvis, used the launch of the government\u0027s National Cyber Action Plan to say that Iranian state actors were highly likely to have been behind an attack on industrial devices around the world in July, which disrupted a British company. That wording is an intelligence assessment rather than a statement of certainty.",
+                                        "Mr Jarvis did not name the firm, describe the equipment or say how the business was affected. The Telegraph reported in August that hackers linked to Iran had shut down a small British power generator for four days in July, but officials have not confirmed that this is the same incident.",
+                                        "The action plan sets out measures to strengthen the country\u0027s defences, including a proposed ban on ransom payments by public bodies and operators of essential services.",
+                                        "The attack described by Mr Jarvis was aimed at industrial devices, the small computers that open valves, run pumps and control machinery in places such as water works, factories and power plants. Security agencies in Britain and the United States have warned for several years that such equipment is often left connected to the internet with weak or factory-set passwords, making it an easy target. Governments tend to publish attributions like this partly to warn organisations and partly to signal to the state concerned that its activity has been noticed. Iran has generally rejected Western accusations of hostile operations. We found no response from Tehran to these latest claims at the time of writing.",
+                                        "Britain has summoned Iran\u0027s envoy before. In May 2025 the ambassador was called in after three Iranian nationals were charged under the same Act."
+                                    ],
+                        "context":  "MI5 and ministers have repeatedly warned about hostile activity linked to the Iranian state. The latest accusations come while Iran is at war with the United States and under heavy economic pressure.",
+                        "image":  {
+                                      "caption":  "Dan Jarvis, the Security Minister (official portrait).",
+                                      "alt":  "Official portrait of Dan Jarvis",
+                                      "url":  "images/2026-12-10-evening/irancyber.jpg",
+                                      "credit":  "Richard Townshend, CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Government offices in Westminster that house the Treasury and adjoin the Foreign Office (file photo).",
+                                       "alt":  "A large stone government building in London",
+                                       "url":  "images/2026-12-10-evening/irancyber-2.jpg",
+                                       "credit":  "Carlos Delgado, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The National",
+                                            "url":  "https://www.thenationalnews.com/news/uk/2026/12/09/uk-summons-iranian-ambassador-after-man-charged-with-spying-on-foreign-office-staff/"
+                                        },
+                                        {
+                                            "name":  "The Defense Post",
+                                            "url":  "https://thedefensepost.com/2026/12/09/uk-iran-cyberattack/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nobel",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "nobel prize",
+                                     "science",
+                                     "literature"
+                                 ],
+                        "headline":  "Nobel Winners Collect Their Medals in Stockholm and Oslo",
+                        "deck":  "Scientists who hunt ghost particles and switch on brain cells with light share the day with a poet and a judge",
+                        "body":  [
+                                     "The 2026 Nobel laureates received their awards today, the anniversary of Alfred Nobel\u0027s death. In Stockholm the prizes were presented by King Carl XVI Gustaf.",
+                                     "They include the physicist behind a telescope built into Antarctic ice, three pioneers of optogenetics, and the Canadian poet Anne Carson. Navi Pillay received the Peace Prize in Oslo."
+                                 ],
+                        "article":  [
+                                        "Nobel Day brought this year\u0027s winners together for the formal part of their honour: a medal, a diploma and a document confirming the prize money, handed over at the Stockholm Concert Hall in the afternoon, with a banquet at City Hall to follow.",
+                                        "The physics prize went to Francis Halzen for the IceCube Neutrino Observatory and the discovery of high-energy neutrinos arriving from deep space. Neutrinos pass through almost everything, including the Earth. IceCube catches the rare ones that do interact by watching for faint flashes of light with sensors frozen into a huge block of ice at the South Pole.",
+                                        "The medicine prize was shared by Karl Deisseroth, Peter Hegemann and Georg Nagel for work on light-sensitive ion channels and optogenetics. Their discoveries allow researchers to switch chosen nerve cells on or off with light, which has transformed the study of how brains work.",
+                                        "In chemistry, Henri Kagan and Kenso Soai were honoured for work on how molecules of one \u0027handedness\u0027 can come to dominate a reaction, a question that touches on why living things use only one mirror-image form of many molecules.",
+                                        "Anne Carson received the literature prize for work that, as the Swedish Academy put it, has created new forms in playful dialogue with the classical tradition. The economics prize went to Robert Hall and Michael Woodford for their work on the foundations of policies that steady economies.",
+                                        "The Peace Prize is the exception to the Swedish setting. It is awarded in Norway, where the South African jurist Navi Pillay was honoured for a lifetime\u0027s work in international law and human rights. Israel boycotted the ceremony.",
+                                        "The day follows a long-established ritual. Laureates spend the preceding week giving lectures about their work, and the prize in each category can be shared by no more than three people. The prize money, set each year by the Nobel Foundation, is divided among them. The economics award is a later addition: it was created by Sweden\u0027s central bank in 1968 in memory of Alfred Nobel and is handed out alongside the originals. Nobel\u0027s will set out only five fields, which were physics, chemistry, physiology or medicine, literature and peace.",
+                                        "The prizes were first awarded in 1901, five years after Nobel\u0027s death. The inventor of dynamite left most of his fortune to fund them."
+                                    ],
+                        "context":  "The winners are announced in October, but the awards are not handed over until 10 December. This year marks 125 years since the first ceremonies.",
+                        "image":  {
+                                      "caption":  "Stockholm Concert Hall, where the awards are presented (file photo).",
+                                      "alt":  "The auditorium of Stockholm Concert Hall with a Nobel Prize banner",
+                                      "url":  "images/2026-12-10-evening/nobel.jpg",
+                                      "credit":  "Karen Zhou, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The IceCube Laboratory at the South Pole at dawn (file photo).",
+                                       "alt":  "A research building on the Antarctic ice",
+                                       "url":  "images/2026-12-10-evening/nobel-2.jpg",
+                                       "credit":  "John Hardin, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "APA",
+                                            "url":  "https://en.apa.az/science-and-education/2026-nobel-prize-laureates-receive-their-awards-541489"
+                                        },
+                                        {
+                                            "name":  "NobelPrize.org",
+                                            "url":  "https://www.nobelprize.org/ceremonies/nobel-week-2026/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "khan",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "london",
+                                     "labour"
+                                 ],
+                        "headline":  "Sadiq Khan Said to Be Planning a Fourth Run for Mayor",
+                        "deck":  "Reports say Downing Street has encouraged him to stand again in 2028, though no formal decision has been announced",
+                        "body":  [
+                                     "Sadiq Khan is planning to seek an unprecedented fourth term as Mayor of London, according to reports today. He had been widely expected to stand down.",
+                                     "His spokesperson said he would announce a formal decision next year, about a year before the May 2028 election."
+                                 ],
+                        "article":  [
+                                        "London\u0027s mayoral race in 2028 may not be the open contest many had assumed. Reports today say Sadiq Khan, first elected in 2016, is preparing to run for a fourth time.",
+                                        "He has not declared. A spokesperson said that, as with previous elections, Mr Khan would announce his formal decision next year, around a year before polling day.",
+                                        "Accounts based on Guardian reporting say Downing Street has encouraged him to stand, and that cabinet ministers told the newspaper this was their strong preference. Other coverage is more cautious, describing him only as considering it. City AM reports that he intends to run.",
+                                        "That would mark a change of mind. Mr Khan signalled interest in 2025 but was later reported to have told friends he would probably step down, and he had been expected to confirm in early 2027 that he would not stand.",
+                                        "If he were to win again and serve the full term, he would have held the office for 16 years, twice as long as either of his predecessors, Ken Livingstone and Boris Johnson.",
+                                        "His Conservative opponent is already in place: James Cleverly was confirmed last month as the party\u0027s candidate. Other parties will choose their own contenders in due course.",
+                                        "Mr Khan was MP for Tooting and served as a transport minister before moving to City Hall. His time as mayor has included the opening of the Elizabeth line, free school meals for primary pupils and the expansion of the Ultra Low Emission Zone to cover the whole of Greater London, which was welcomed by clean-air campaigners and strongly opposed by many drivers and some outer boroughs. He was knighted in 2025. Mayoral elections now use a first-past-the-post system, which means the candidate with the most votes wins outright without second preferences being counted. That change makes a crowded field harder to forecast.",
+                                        "The question for Labour is whether a well-known incumbent is its best chance of holding City Hall, or whether voters will want a new face after more than a decade. The capital\u0027s elections have become harder to predict as support has spread across more parties."
+                                    ],
+                        "context":  "The mayor of London controls transport, has powers over policing and planning, and is one of the most prominent elected posts in the country.",
+                        "perspectives":  "Supporters in government see Mr Khan as Labour\u0027s strongest candidate. Opponents are likely to argue that three terms are enough and that London needs a change.",
+                        "image":  {
+                                      "caption":  "Sadiq Khan in 2025 (file photo).",
+                                      "alt":  "Sadiq Khan speaking",
+                                      "url":  "images/2026-12-10-evening/khan.jpg",
+                                      "credit":  "Raph_PH, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Crystal in the Royal Docks, now London\u0027s City Hall (file photo).",
+                                       "alt":  "A glass building with angled faces beside a dock",
+                                       "url":  "images/2026-12-10-evening/khan-2.jpg",
+                                       "credit":  "Paul Wilkinson, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "City AM",
+                                            "url":  "https://www.cityam.com/sadiq-khan-to-run-again-for-london-mayor-in-2028/"
+                                        },
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://ukpulse.co.uk/news/sadiq-khan-plans-unprecedented-fourth-run-as-london-mayor"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "water",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "water",
+                                     "public health",
+                                     "london"
+                                 ],
+                        "headline":  "Hundreds of Wembley Homes Told to Boil Water After Bacteria Find",
+                        "deck":  "Residents of a development in north-west London have been under the precaution for nearly two weeks",
+                        "body":  [
+                                     "Nearly 900 homes at the Fulton and Fifth development in Wembley Park have been told to boil water before drinking or cooking with it, after bacteria were found in the supply.",
+                                     "The private supplier, Last Mile Water, says investigations are continuing but has not said when the water will be safe. Bottled water has been handed out."
+                                 ],
+                        "article":  [
+                                        "For almost two weeks, people living in a group of modern blocks in Wembley Park have been unable to drink straight from their taps. Residents were told on 27 November that Pseudomonas aeruginosa had been found in water throughout the buildings.",
+                                        "The boil water notice was issued by Last Mile Water, a small utility company responsible for the development\u0027s supply. It is not Thames Water or Affinity Water, which serve most homes in the area. The company says it is investigating but has stopped short of saying when the supply will be cleared.",
+                                        "Brent Council said the risk to most people was generally low, but that notices had been issued as a precaution while further testing took place. Bottled water has since been distributed.",
+                                        "Pseudomonas aeruginosa is a common bacterium found in soil and water. In healthy people it can cause nausea, vomiting or diarrhoea. For people with weakened immune systems it can be much more serious, including long-term lung infections.",
+                                        "It is also known for forming films on the inside of pipes and fittings, which can make it harder to remove than some other contaminants, and for resisting a number of antibiotics. Hospitals monitor water systems for it for that reason.",
+                                        "Under a boil water notice, water should be brought to a rolling boil and allowed to cool before it is drunk, used to prepare food or used to brush teeth. Residents with particular health concerns are generally advised to speak to a GP.",
+                                        "Disruption of this kind is more than an inconvenience for households with babies, elderly residents or anyone receiving treatment that lowers immunity, since they are the groups most vulnerable to infection. Boiling kills the bacteria, so water treated that way can safely be used. Showering and washing are usually still allowed under boil notices, though residents should follow the specific advice given to them. Water quality in England and Wales is overseen by the Drinking Water Inspectorate, which can investigate incidents and require suppliers to take action. Residents in other private developments may want to check who actually supplies their water, as it is not always the large regional company.",
+                                        "The next step is further sampling. Notices of this kind are normally lifted only once repeated tests show the water is clear."
+                                    ],
+                        "context":  "Most homes in England are supplied by large regional water companies, but some newer developments are served by smaller licensed firms that run the local network.",
+                        "image":  {
+                                      "caption":  "Flats on Wembley Park Drive (file photo of the area, not the affected development).",
+                                      "alt":  "Brick flats beside a road at dusk",
+                                      "url":  "images/2026-12-10-evening/water.jpg",
+                                      "credit":  "David Howard, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Pseudomonas aeruginosa grown in a laboratory dish (file photo from the US Centers for Disease Control).",
+                                       "alt":  "Bacterial colonies on a culture plate",
+                                       "url":  "images/2026-12-10-evening/water-2.jpg",
+                                       "credit":  "CDC, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/dangerous-vomiting-bug-found-water-071523360.html"
+                                        },
+                                        {
+                                            "name":  "Evening Standard via Inkl",
+                                            "url":  "https://www.inkl.com/news/hundreds-in-luxury-north-london-flats-told-to-boil-water-after-dangerous-bacteria-found-in-supply"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "shutdown",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "congress",
+                                     "shutdown"
+                                 ],
+                        "headline":  "Senate Turns to House Bill as US Shutdown Deadline Nears",
+                        "deck":  "Funding expires at midnight on Friday, and a vote to move the stopgap forward is due only hours before",
+                        "body":  [
+                                     "US Senate leaders have dropped a broader funding package that failed and turned to a short-term bill already passed by the House of Representatives.",
+                                     "The House approved it by 344 votes to 74. Unless the Senate passes the same text before midnight on Friday, parts of the government will begin to close."
+                                 ],
+                        "article":  [
+                                        "The route to avoiding a partial government shutdown changed overnight. After a wider Senate package was blocked, the Majority Leader, John Thune, moved to take up the stopgap that the House had passed.",
+                                        "That bill would keep most federal agencies funded until 19 March and fund some parts of government for the full year. It cleared the House by a wide margin, 344 to 74, which is unusual in a closely divided Congress.",
+                                        "The Senate\u0027s own plan had failed 45 to 50. Democrats said they would not agree to move ahead without a final deal or the wording of a bill to examine.",
+                                        "Mr Thune has filed to end debate on the House measure, setting up a procedural vote on Friday. The timing is tight: funding lapses at midnight that day, and Senate rules can eat up many hours. One report notes that final passage could slip into the weekend unless every senator agrees to speed things along.",
+                                        "Assessments differ. Roll Call reported that the risk of a shutdown had ebbed once the Senate turned to the House bill, while the Washington Post had earlier described the chances of meeting the deadline as fading.",
+                                        "The dispute has a foreign dimension. President Trump has reportedly threatened to cut off aid to Ukraine if Congress does not avert a shutdown, and Democrats have been seeking limits on money for the war with Iran.",
+                                        "Shutdowns have become a recurring feature of American politics. The longest before this year ran for several weeks and left hundreds of thousands of federal workers without pay, with knock-on effects at airports, national parks and in the processing of benefits and permits. Payments such as Social Security continue because they do not depend on annual spending bills. Federal employees are by law paid retrospectively once funding is restored, although contractors may not be. In the Senate most legislation needs 60 votes to overcome a filibuster, so the governing party usually requires some support from the other side even when it holds a majority.",
+                                        "In a shutdown, agencies without funding stop non-essential work. Many federal employees are sent home or work without pay until money is restored, while services judged essential carry on."
+                                    ],
+                        "context":  "Congress is meant to pass annual spending bills before the financial year starts on 1 October, but frequently relies on temporary extensions instead.",
+                        "perspectives":  "Republican leaders argue the House bill is the practical way to keep government open. Democrats have objected to proceeding on funding plans without agreed terms, including on war spending.",
+                        "image":  {
+                                      "caption":  "John Thune, the Senate Majority Leader (official portrait).",
+                                      "alt":  "Official portrait of John Thune",
+                                      "url":  "images/2026-12-10-evening/shutdown.jpg",
+                                      "credit":  "U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The East Front of the US Capitol (file photo).",
+                                       "alt":  "The domed US Capitol building",
+                                       "url":  "images/2026-12-10-evening/shutdown-2.jpg",
+                                       "credit":  "Beethoven, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Roll Call",
+                                            "url":  "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+                                        },
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+                                        },
+                                        {
+                                            "name":  "Government Executive",
+                                            "url":  "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "webb",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "james webb",
+                                     "exoplanets"
+                                 ],
+                        "headline":  "Webb Catches Young Planets Flaring, With Hints of Three Moons",
+                        "deck":  "A survey in the Orion Nebula saw outbursts nobody expected from worlds so small, and dips that could be moons",
+                        "body":  [
+                                     "The James Webb Space Telescope has recorded flares from young, planet-sized objects in the Orion Nebula, a surprise because flaring was thought to be something stars do.",
+                                     "The same observations contain brightness dips consistent with three moons beyond our Solar System. They remain unconfirmed."
+                                 ],
+                        "article":  [
+                                        "Stars flare often. Planets were not supposed to. Yet a Webb survey of about 40 young objects of planetary mass in the Orion Nebula Cluster has caught sudden brightenings among them.",
+                                        "\u0027We see stars flaring all the time, but nobody really thought planets could flare,\u0027 said Mary Anne Limbach of the University of Michigan, who leads the programme.",
+                                        "Flares are generally powered by magnetism, so the outbursts give astronomers a way to estimate how strong these objects\u0027 magnetic fields are. The reports put them at no less than ten times the strength of Jupiter\u0027s, itself the most powerful planetary field in our Solar System.",
+                                        "The data also show brief dips in light that could be caused by small bodies passing in front of three of the objects. If so, they would be exomoons, moons orbiting worlds outside the Solar System. One candidate system, labelled STORM 58, is an infant giant several times the mass of Jupiter.",
+                                        "Caution is needed. Astronomers have proposed exomoons before without being able to confirm them, and the team describes these as candidates. Further observations would have to show the dips repeating in a way that only a moon would produce.",
+                                        "The finding raises the question of whether Jupiter itself flared when it was young. That cannot be answered from these observations, but studying infant worlds elsewhere is one of the few ways to approach it.",
+                                        "Webb is well suited to this work because young, planet-sized bodies are faint and give off most of their light as infrared, which the telescope was built to detect. Launched on Christmas Day 2021, it orbits the Sun about a million miles from Earth, behind a sunshield the size of a tennis court that keeps its instruments cold. The Orion Nebula, visible to the naked eye as a hazy patch in the sword of the constellation Orion, is one of the nearest large star-forming regions, and winter evenings are a good time for British skywatchers to find it.",
+                                        "The results are published in the Astrophysical Journal Letters. The team next plans to turn to Westerlund 2, a crowded and glittering nursery of young stars."
+                                    ],
+                        "context":  "Hundreds of moons are known in our Solar System, but none beyond it has been firmly confirmed. Several of the Solar System\u0027s moons are leading places to look for conditions suited to life.",
+                        "image":  {
+                                      "caption":  "Part of the Orion Nebula seen by Webb in earlier observations.",
+                                      "alt":  "Glowing clouds of gas and dust in the Orion Nebula",
+                                      "url":  "images/2026-12-10-evening/webb.jpg",
+                                      "credit":  "ESA/Webb, NASA, CSA, M. Zamani (ESA/Webb), the PDRs4All ERS Team, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Webb\u0027s gold-coated primary mirror being shown to reporters before launch (file photo).",
+                                       "alt":  "The hexagonal gold mirrors of the James Webb Space Telescope in a clean room",
+                                       "url":  "images/2026-12-10-evening/webb-2.jpg",
+                                       "credit":  "NASA Goddard Space Flight Center / NASA/GSFC/Bill Hrybyk, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "University of Michigan",
+                                            "url":  "https://news.umich.edu/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds/"
+                                        },
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ukraine",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "us politics",
+                                     "diplomacy"
+                                 ],
+                        "headline":  "Rubio Calls Zelensky Ungrateful and Plays Down Hopes of Peace",
+                        "deck":  "The US Secretary of State says the war is not close to ending, even as negotiators discuss next steps",
+                        "body":  [
+                                     "Marco Rubio has sharply criticised President Zelensky for saying the Trump administration does not want Ukraine to win, and said the war was not on the verge of being resolved.",
+                                     "Officials from Ukraine, the United States and Europe have nonetheless continued to discuss how peace talks might proceed."
+                                 ],
+                        "article":  [
+                                        "A public quarrel has opened between Washington and Kyiv. In an interview with Politico, Volodymyr Zelensky said he did not believe the Trump administration wanted Ukraine to win the war. Mr Rubio responded by calling it an ungrateful statement.",
+                                        "The Secretary of State also gave a gloomy view of diplomacy, saying the conflict was not on the verge of a resolution. The CIA Director, John Ratcliffe, is reported to expect that Vladimir Putin is unlikely to consider a deal before spring.",
+                                        "That contrasts with the tone struck last week by the US envoys Steve Witkoff and Jared Kushner, who told reporters that everyone was now saying the right things.",
+                                        "Behind the exchange, talks about talks have not stopped. Ukraine\u0027s negotiator, Rustem Umerov, said the sides had agreed positions on how the process should go forward, and security guarantees for Ukraine were also discussed, with European officials involved.",
+                                        "Pressure on Kyiv has also come from another direction. President Trump has reportedly threatened to cut off aid to Ukraine if Congress fails to avert a government shutdown by Friday.",
+                                        "Ukraine\u0027s position has long been that any settlement must include firm guarantees against a renewed attack. Russia has set out demands, including over territory, that Ukraine has rejected. Nothing in the latest reporting suggests either side has changed those fundamentals.",
+                                        "The war itself has continued throughout the diplomacy, with Russian forces pressing along parts of the front and both sides carrying out long-range strikes, including attacks on energy systems as winter sets in. European governments have increased their own military and financial support and have discussed what part they might play in guaranteeing any ceasefire. A central difficulty is that a guarantee strong enough to reassure Ukraine may be one that Russia refuses to accept, while a weaker one offers Kyiv little protection. Previous rounds of talks have produced exchanges of prisoners but no agreement to stop the fighting.",
+                                        "The next test will be whether the three-way discussions produce a date and format for further negotiations, and whether the row between the two governments cools or deepens."
+                                    ],
+                        "context":  "Russia launched its full-scale invasion of Ukraine in February 2022. The United States has been both a major supplier of support to Kyiv and the main broker of recent diplomacy.",
+                        "perspectives":  "Mr Zelensky has voiced doubts about the administration\u0027s commitment to a Ukrainian victory. US officials say they are working to end the war and regard the remark as unfair given American support.",
+                        "image":  {
+                                      "caption":  "Marco Rubio, the US Secretary of State (official portrait).",
+                                      "alt":  "Official portrait of Marco Rubio",
+                                      "url":  "images/2026-12-10-evening/ukraine.jpg",
+                                      "credit":  "U.S. Department of State, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "President Zelensky at a meeting in June 2026 (file photo).",
+                                       "alt":  "Volodymyr Zelensky at a meeting",
+                                       "url":  "images/2026-12-10-evening/ukraine-2.jpg",
+                                       "credit":  "Lula Oficial, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "monkeys",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "wildlife",
+                                     "amazon"
+                                 ],
+                        "headline":  "Two New Kinds of Howler Monkey Were Hiding in the Amazon",
+                        "deck":  "Genomes and museum specimens reveal species that had been lumped in with their better-known relatives",
+                        "body":  [
+                                     "Scientists have described two new species of red howler monkey, the first additions to the group in more than 80 years, after comparing whole genomes and body features.",
+                                     "One of them lives in a part of the Brazilian Amazon that is losing forest quickly, and may prove to be critically endangered."
+                                 ],
+                        "article":  [
+                                        "Howler monkeys are among the loudest animals on land, and their calls carry for long distances through the forest. Even so, two kinds of them have only now been recognised as species in their own right.",
+                                        "They are the Pantepui red howler, Alouatta iroi, from the north-western Amazon, and the Mato Grosso red howler, Alouatta matogrossensis, from the southern Brazilian Amazon, between the Madeira and Teles Pires rivers.",
+                                        "The study, led by the University of Salford with the CIBIO-BIOPOLIS research centre in Portugal, sequenced the genomes of 86 howler monkeys representing 11 of the 13 species then recognised. The researchers set the genetic results beside measurements of living animals and museum specimens. Populations that had been treated as one turned out to be distinct.",
+                                        "CIBIO says it is the first time new species have been described in the genus since 1940. The team also recommends that the howlers of Trinidad and Tobago be treated as a separate species.",
+                                        "The naming has a practical side. Conservation laws and funding generally work species by species, so an animal that has no name of its own can slip through the net. The Mato Grosso howler lives in an area of rapid deforestation, and the scientists warn it may qualify as critically endangered, although a formal assessment has yet to be made.",
+                                        "The work was published in the journal Communications Biology in late October. It is part of a wider pattern in which DNA analysis is uncovering hidden diversity even among large, familiar mammals.",
+                                        "Howlers range widely through Central and South America and have long puzzled specialists, because different populations can look very alike while carrying quite different genetic histories. Coat colour, the traditional guide, can vary with age and sex. Whole-genome sequencing allows researchers to estimate when groups stopped interbreeding, and large rivers in the Amazon often turn out to mark those boundaries, since many primates will not or cannot cross them. Museum collections are valuable in this kind of work: skulls and skins gathered decades ago provide reference points that would be impossible to obtain afresh, and some are the original specimens on which earlier species names were based.",
+                                        "Next steps include working out exactly where each species lives and how many individuals remain."
+                                    ],
+                        "context":  "Howlers are leaf and fruit eaters that help spread seeds through tropical forests. Their enlarged throat bone acts as a resonating chamber for their calls.",
+                        "image":  {
+                                      "caption":  "A red howler monkey, a close relative of the newly described species (file photo).",
+                                      "alt":  "A reddish-brown howler monkey in a tree",
+                                      "url":  "images/2026-12-10-evening/monkeys.jpg",
+                                      "credit":  "Christoph Moning, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A red howler in the wild (file photo of a related species).",
+                                       "alt":  "A red howler monkey among branches",
+                                       "url":  "images/2026-12-10-evening/monkeys-2.jpg",
+                                       "credit":  "Alessandro Catenazzi, CC BY-SA 2.5, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Mongabay",
+                                            "url":  "https://news.mongabay.com/short-article/2026/11/genetic-study-describes-two-new-species-of-amazonian-howler-monkeys/"
+                                        },
+                                        {
+                                            "name":  "CIBIO",
+                                            "url":  "https://www.cibio.up.pt/en/media/two-new-howler-monkey-species-discovered-in-the-amazon-after-84-years/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "heart",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "nhs",
+                                     "ai",
+                                     "heart disease"
+                                 ],
+                        "headline":  "AI That Spots Hidden Heart Danger Cleared for NHS Use",
+                        "deck":  "The tool reads inflammation invisible to the eye on scans that patients with chest pain already have",
+                        "body":  [
+                                     "The health assessment body NICE has recommended an artificial intelligence tool, CaRi-Heart, that estimates a person\u0027s ten-year heart risk from a routine CT scan.",
+                                     "Developed from Oxford research, it looks for inflammation around the heart\u0027s arteries. Further evidence will be gathered over three years."
+                                 ],
+                        "article":  [
+                                        "Many heart attacks strike people whose scans showed no serious narrowing of the arteries. CaRi-Heart is designed to find some of those at hidden risk.",
+                                        "It analyses the fat around the coronary arteries on a CT angiogram, a scan commonly given to people with chest pain. Changes in that fat reveal inflammation that a human reader is unlikely to see. The software combines it with other information to give a risk score covering the next ten years. It adds to the usual scan report rather than replacing it.",
+                                        "NICE published its guidance on 2 December, recommending that the tool be offered to patients having this kind of scan, while evidence continues to be collected until about December 2029.",
+                                        "Professor Charalambos Antoniades, who led the Oxford team, said a heart attack can strike seemingly without warning, but that the tool can help find warning signs that were previously invisible.",
+                                        "In an NHS England pilot involving more than 1,600 patients, around half of those reassessed were started on a statin or had their dose increased. Oxford modelling suggests that using it across the roughly 300,000 such scans carried out in England each year could prevent several thousand heart attacks and more than 7,000 cardiac deaths.",
+                                        "Those figures are projections. No randomised trial has yet shown that care guided by the tool reduces heart attacks or deaths, and a recommendation does not mean every hospital will offer it straight away.",
+                                        "Standard risk calculators used by GPs rely on factors such as age, blood pressure, cholesterol, smoking and family history. They work reasonably well across large groups but can miss individuals whose arteries are inflamed despite ordinary readings. Inflammation is now widely regarded as one of the processes that makes fatty deposits in artery walls liable to rupture, which is what triggers most heart attacks. The advice for anyone with sudden or persistent chest pain has not changed: ring 999. Stopping smoking, controlling blood pressure and staying active remain the most reliable ways to lower risk.",
+                                        "A risk score also does not say whether or when any individual will have a heart attack. Its value lies in helping doctors decide who might benefit from earlier treatment."
+                                    ],
+                        "context":  "Coronary heart disease remains one of the biggest causes of death in Britain. Cheap, widely used drugs such as statins can lower risk when people at danger are identified in time.",
+                        "image":  {
+                                      "caption":  "A CT image of the coronary arteries (illustrative file image).",
+                                      "alt":  "CT imaging of the arteries around a heart",
+                                      "url":  "images/2026-12-10-evening/heart.jpg",
+                                      "credit":  "Goleisureintl, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The John Radcliffe Hospital in Oxford, a base for cardiovascular research (file photo).",
+                                       "alt":  "The main entrance of the John Radcliffe Hospital",
+                                       "url":  "images/2026-12-10-evening/heart-2.jpg",
+                                       "credit":  "Luna Char, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "EMJ",
+                                            "url":  "https://www.emjreviews.com/general-healthcare/news/nice-backs-ai-tool-to-assess-heart-attack-risk-from-routine-ct-scans/"
+                                        },
+                                        {
+                                            "name":  "SelectScience",
+                                            "url":  "https://www.selectscience.net/article/groundbreaking-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "getty",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "copyright",
+                                     "law"
+                                 ],
+                        "headline":  "Getty Loses Appeal in Landmark AI Copyright Case",
+                        "deck":  "Appeal judges rule that an image-making model which stores none of the pictures is not an infringing copy",
+                        "body":  [
+                                     "The Court of Appeal has unanimously dismissed Getty Images\u0027 appeal against Stability AI, maker of the Stable Diffusion image generator.",
+                                     "The judges agreed that the model is not an infringing copy because it does not store Getty\u0027s photographs. A narrow trademark finding in Getty\u0027s favour was left in place."
+                                 ],
+                        "article":  [
+                                        "One of the most closely watched legal fights between creators and AI firms went Stability AI\u0027s way again today. Getty, which owns a vast library of photographs, had asked the Court of Appeal to overturn a High Court ruling that largely rejected its claim.",
+                                        "The three judges refused. They held that the trained model contains none of the photographs and so cannot itself be an infringing copy. They also ruled that the provisions on importing and distributing infringing copies, on which Getty relied, apply only to physical objects, so downloading a model falls outside them.",
+                                        "The case was narrower than it began. In June 2025 Getty dropped its central claim that training the system on its pictures broke copyright, because the training had taken place outside the United Kingdom. The ruling therefore does not decide whether training AI on copyrighted work in Britain is lawful.",
+                                        "The court also upheld a limited trademark finding for Getty, relating to versions of its watermark that appeared on some generated images.",
+                                        "Christian Dowell, Stability AI\u0027s general counsel, said the judgment resolved the copyright concerns at the core of the case. Getty said its separate copyright action in the United States remained active. It had not said whether it would seek to appeal to the Supreme Court.",
+                                        "The outcome will add to pressure on ministers, who have been weighing how copyright law should treat AI. Developers want access to large amounts of material, while publishers, artists and musicians want permission and payment.",
+                                        "The distinction the judges drew is technical but important. A trained model is a very large set of numerical values, often called weights, adjusted as the system learns patterns from examples. It is not a folder of the original pictures. Courts and lawmakers around the world are still working out how laws written for books, films and photocopies apply to that process. In the United States much of the argument turns on whether training counts as fair use, a defence with no exact equivalent in British law, where the exception for text and data analysis is limited to non-commercial research.",
+                                        "For now, the lesson for rights holders is that where a model is trained may matter as much as what it was trained on."
+                                    ],
+                        "context":  "Stable Diffusion creates pictures from text descriptions after learning patterns from a very large number of images. Similar disputes are before courts in several countries.",
+                        "perspectives":  "Stability AI says the ruling settles the main copyright concerns. Creative industries have argued that existing law leaves their work exposed and that Parliament should act.",
+                        "image":  {
+                                      "caption":  "The Royal Courts of Justice, home of the Court of Appeal (file photo).",
+                                      "alt":  "The Gothic stone facade of the Royal Courts of Justice",
+                                      "url":  "images/2026-12-10-evening/getty.jpg",
+                                      "credit":  "David Castor, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A test grid made with Stable Diffusion, the system at the centre of the case (file image).",
+                                       "alt":  "A grid of computer-generated pictures of a rhinoceros",
+                                       "url":  "images/2026-12-10-evening/getty-2.png",
+                                       "credit":  "Stable Diffusion WebUI - Automatic1111, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News UK (Reuters)",
+                                            "url":  "https://uk.news.yahoo.com/getty-images-loses-appeal-uk-114548161.html"
+                                        },
+                                        {
+                                            "name":  "The Next Web",
+                                            "url":  "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "taylor",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "boxing",
+                                     "sports personality",
+                                     "women in sport"
+                                 ],
+                        "headline":  "Katie Taylor to Receive BBC Lifetime Achievement Award",
+                        "deck":  "The Irish boxer, who retired after a farewell win at Croke Park, will be honoured in Manchester on Sunday",
+                        "body":  [
+                                     "Katie Taylor will receive the Lifetime Achievement Award at Sunday\u0027s BBC Sports Personality of the Year ceremony in Manchester.",
+                                     "She will be only the fourth woman to receive it, following Martina Navratilova, Jessica Ennis-Hill and Simone Biles."
+                                 ],
+                        "article":  [
+                                        "Few athletes have changed their sport as visibly as Katie Taylor. The BBC announced today that she will be recognised with its Lifetime Achievement Award, putting her in a small group of women to have received it.",
+                                        "Taylor, from Bray in County Wicklow, was a dominant amateur before turning professional. She won Olympic gold at London 2012 at the first Games to include women\u0027s boxing, an event she had campaigned to see added. Reports differ on the precise count of her major amateur medals, but it runs to around 19.",
+                                        "As a professional she became only the third boxer, man or woman, to be the undisputed world champion in two weight divisions in the era of four recognised belts.",
+                                        "She ended her career in September with a victory over Flora Pili at Croke Park in Dublin, fulfilling a long-held ambition to box at the home of Gaelic games. Reports put the crowd at between 80,000 and 83,000, an extraordinary figure for a boxing card.",
+                                        "Her influence is often measured beyond the ring. Women\u0027s bouts now headline major shows and draw large television audiences, which was rare when she began.",
+                                        "The ceremony will be shown on BBC One from 5.45pm on Sunday. The main award shortlist includes the footballer Harry Kane, the darts champion Luke Littler and the sprinter Amy Hunt.",
+                                        "The award has previously gone to figures whose influence stretched beyond their results, and it is presented alongside the main public vote and other honours including young personality, coach and team of the year. Taylor played football for Ireland as well as boxing as a young woman, and as a girl had to compete in the ring at a time when female bouts were not officially sanctioned in her country. Known for guarding her private life and speaking about her Christian faith, she has often let her performances speak for her. Her rivalry with the Puerto Rican fighter Amanda Serrano, which included a bout at Madison Square Garden, is widely seen as a landmark for the women\u0027s game.",
+                                        "For many in Ireland and Britain, the honour will be seen as a fitting full stop to a career that opened doors for the fighters who followed."
+                                    ],
+                        "context":  "Women\u0027s boxing was not an Olympic sport until 2012, and professional opportunities for women were limited for decades.",
+                        "image":  {
+                                      "caption":  "Katie Taylor at the London 2012 Olympics (file photo).",
+                                      "alt":  "Katie Taylor at the 2012 Games",
+                                      "url":  "images/2026-12-10-evening/taylor.jpg",
+                                      "credit":  "cormac70 from London, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Croke Park in Dublin, where she fought for the last time (file photo).",
+                                       "alt":  "The stands of Croke Park stadium",
+                                       "url":  "images/2026-12-10-evening/taylor-2.jpg",
+                                       "credit":  "Metro Centric, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/sport/boxing/2026/1210/1602447-taylor-set-to-receive-bbc-lifetime-achievement-award/"
+                                        },
+                                        {
+                                            "name":  "Irish Times",
+                                            "url":  "https://www.irishtimes.com/sport/boxing/2026/12/10/katie-taylor-to-receive-lifetime-achievement-award-at-bbc-sports-personality-of-the-year-ceremony/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "yangmills",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "ai",
+                                     "mathematics",
+                                     "physics"
+                                 ],
+                        "headline":  "AI Helps Crack Part of a Million-Dollar Physics Puzzle",
+                        "deck":  "Two teams working with AI models have built rigorous mathematics beneath a theory physicists have used for decades",
+                        "body":  [
+                                     "Two groups of mathematicians, working with AI models from OpenAI and Anthropic, say they have rigorously constructed the Yang-Mills field, central to modern particle physics.",
+                                     "It is a major advance but not a full solution of the related Millennium Prize problem, which carries a $1m reward. The second half remains open."
+                                 ],
+                        "article":  [
+                                        "Yang-Mills theory underpins the Standard Model, physics\u0027 account of the fundamental particles and most of the forces between them. It works superbly in practice. What has been missing is proof that it makes complete mathematical sense.",
+                                        "Quanta Magazine reported this week that two teams have now supplied constructions that do much of that job. OpenAI narrowly got there ahead of Tristan Buckmaster of New York University and Levent Alpoge of Anthropic, who had been closing in using Anthropic\u0027s Claude model.",
+                                        "The Clay Mathematics Institute named the problem in 2000 as one of seven Millennium Prize Problems. Solving it requires two things: showing that the theory exists in a rigorous sense, and proving that it has a \u0027mass gap\u0027, meaning that the lightest particle it describes has a mass above zero. The new work addresses the first. The mass gap has not been proved.",
+                                        "As Quanta put it, the results reassure physicists that they have been thinking about quantum field theory in the right way.",
+                                        "The advance follows an OpenAI announcement in October of a solution to a simpler warm-up problem known as the sigma model.",
+                                        "As with any large mathematical claim, specialists will now want to check the arguments in detail. Some secondary accounts say parts have been verified by computer proof software, which we could not confirm.",
+                                        "Quantum field theory describes particles as ripples in fields that fill all of space, and it has produced some of the most precisely tested predictions in science. Yet physicists often use calculating methods that mathematicians cannot fully justify, including ways of handling quantities that appear to become infinite. Yang-Mills fields are the part of the theory that describes the strong force holding atomic nuclei together and, with other ingredients, the weak force behind some radioactivity. The Clay Institute has so far awarded only one of its seven prizes, for the Poincare conjecture, and the winner, Grigori Perelman, turned it down. Any award for Yang-Mills would require published work to be accepted by the mathematical community over time.",
+                                        "The episode adds to a run of claims this month that AI systems are contributing to open problems, and to a debate about who deserves credit when they do."
+                                    ],
+                        "context":  "The theory is named after Chen Ning Yang and Robert Mills, who proposed it in 1954.",
+                        "image":  {
+                                      "caption":  "Chen Ning Yang, co-author of the Yang-Mills theory, at the 1957 Nobel festivities.",
+                                      "alt":  "Black and white photograph of Chen Ning Yang in evening dress with a companion",
+                                      "url":  "images/2026-12-10-evening/yangmills.jpg",
+                                      "credit":  "Unknown (Svenska Daglabdet), Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Robert Mills, the theory\u0027s other author (file photo).",
+                                       "alt":  "Portrait of Robert Mills",
+                                       "url":  "images/2026-12-10-evening/yangmills-2.jpg",
+                                       "credit":  "Peter A. Frisch, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Quanta Magazine",
+                                            "url":  "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+                                        },
+                                        {
+                                            "name":  "MLQ News",
+                                            "url":  "https://mlq.ai/news/openai-and-anthropic-ai-models-partially-solve-yang-mills-physics-problem/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "clement",
+                        "topic":  "Sport",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "championship",
+                                     "norwich",
+                                     "cancer"
+                                 ],
+                        "headline":  "Norwich Coach Philippe Clement Reveals Pancreatic Cancer",
+                        "deck":  "The Belgian will take extended medical leave for chemotherapy and surgery, telling supporters he is ready to fight",
+                        "body":  [
+                                     "Norwich City\u0027s head coach, Philippe Clement, has announced that he has pancreatic cancer and will step away for treatment.",
+                                     "In an open letter to supporters he said he would have chemotherapy followed by surgery, and asked for privacy for his family."
+                                 ],
+                        "article":  [
+                                        "Norwich confirmed the news that their head coach is to take extended medical leave after being diagnosed with pancreatic cancer.",
+                                        "In a letter to fans, Clement said he would undergo chemotherapy, with surgery to follow in the coming months. He wrote that he was ready to give everything to win the battle, thanked supporters for standing by him and asked that his family be given space to deal with the situation privately.",
+                                        "The 52-year-old had been admitted to hospital in Norwich late last week before returning to Belgium for further tests. He missed Saturday\u0027s 1-1 draw with Wrexham at Carrow Road.",
+                                        "His assistant, Ryan Garry, and the coaching staff are running the first team in his absence.",
+                                        "Clement joined the Championship club about 13 months ago and is credited with reviving their fortunes. He previously managed Club Brugge, with whom he won Belgian titles, as well as Monaco and Rangers. As a player he won caps for Belgium.",
+                                        "Pancreatic cancer is often hard to detect early because symptoms can be vague. Surgery is an option in a minority of cases, usually where the disease is found before it has spread, and it is frequently combined with chemotherapy.",
+                                        "The Championship is one of the most demanding divisions in European football, with 46 league matches and a crowded winter programme, and Norwich will now face the Christmas period without their head coach. Clubs in this position usually keep the existing staff in charge to maintain continuity, as Norwich have done. News of the diagnosis is likely to bring messages from his former clubs in Belgium, France and Scotland as well as from supporters at Carrow Road. In Britain, charities including Pancreatic Cancer UK offer information and support to patients and families, and campaign for earlier detection of a disease whose survival rates have improved more slowly than those of many other cancers.",
+                                        "Anyone worried about symptoms such as unexplained weight loss, jaundice or persistent pain in the abdomen or back is advised to see a doctor."
+                                    ],
+                        "context":  "Several football figures have in recent years spoken publicly about serious illness, often prompting support from rival clubs as well as their own.",
+                        "image":  {
+                                      "caption":  "Philippe Clement (file photo).",
+                                      "alt":  "Portrait of Philippe Clement",
+                                      "url":  "images/2026-12-10-evening/clement.jpg",
+                                      "credit":  "Tom Pelgrims, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Carrow Road, Norwich City\u0027s home ground (file photo).",
+                                       "alt":  "Carrow Road football stadium",
+                                       "url":  "images/2026-12-10-evening/clement-2.jpg",
+                                       "credit":  "Simon Burchell, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Pink Un",
+                                            "url":  "https://www.pinkun.com/sport/norwich-city/26804182.norwich-city-boss-philippe-clement-diagnosed-cancer/"
+                                        },
+                                        {
+                                            "name":  "Goal",
+                                            "url":  "https://www.goal.com/en/news/philippe-clement-reveals-pancreatic-cancer-diagnosis-norwich-city/blt4cc9b664cc3331e6"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "markets",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "markets",
+                                     "interest rates",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Shares Slip From Record as Traders Bet on Bank Rate Rise",
+                        "deck":  "The FTSE 100 fell back after Wednesday\u0027s high, while Switzerland held its interest rate at zero",
+                        "body":  [
+                                     "London shares retreated today from the previous day\u0027s record close, with banks and energy firms leading the fall, as markets priced a likely Bank of England rate rise next week.",
+                                     "The Swiss National Bank, by contrast, left its rate at 0 per cent."
+                                 ],
+                        "article":  [
+                                        "A day after the FTSE 100 closed at a record 10,978, the index moved the other way. By the afternoon it was reported down about 0.9 per cent at around 10,877. A final closing figure had not been confirmed when this edition was prepared.",
+                                        "Financial and commodity companies were the main drag, with banks off by about 1.1 per cent in earlier trading. The pound was around $1.30.",
+                                        "The backdrop is interest rates. Markets were putting the chance of a Bank of England increase at its meeting next week at about 89 per cent, according to LSEG data. That followed the US Federal Reserve\u0027s quarter-point rise on Wednesday, which signalled that more could come.",
+                                        "For households, a further increase would feed through to many mortgages and loans, while savers could see slightly better returns. The Bank\u0027s deputy governor Sarah Breeden has said a rise was in play but not assured. Energy bills are also due to climb: the regulator\u0027s price cap rises by 26 per cent in January.",
+                                        "Switzerland offered a contrast. Its central bank kept the policy rate at zero, as markets had expected, while sounding somewhat more watchful about inflation than in September. The franc weakened after the announcement.",
+                                        "The European Central Bank meets on 17 December, when economists widely expect it to raise rates.",
+                                        "A record on the FTSE 100 says less about the British economy than the headline suggests. Many of its largest members, in oil, mining, banking and medicines, earn most of their money abroad, so the index can rise when the pound is weak or when commodity prices are high, even if households at home are feeling squeezed. Pension savers are often exposed to these shares through their funds. A rise in Bank Rate affects people unevenly. Those on tracker mortgages see the change quickly, while those on fixed deals feel it only when the term ends and they have to arrange a new one.",
+                                        "Next for Britain are official figures on economic growth, due on Friday, which will be among the last major pieces of evidence before the Bank decides."
+                                    ],
+                        "context":  "Central banks raise interest rates to cool inflation. Higher energy costs linked to conflict in the Middle East have pushed price rises back up this year.",
+                        "image":  {
+                                      "caption":  "The London Stock Exchange in Paternoster Square (file photo).",
+                                      "alt":  "The London Stock Exchange building",
+                                      "url":  "images/2026-12-10-evening/markets.jpg",
+                                      "credit":  "London Stock Exchange, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Swiss National Bank headquarters in Bern (file photo).",
+                                       "alt":  "A stone bank building in Bern",
+                                       "url":  "images/2026-12-10-evening/markets-2.jpg",
+                                       "credit":  "Ank Kumar, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters via BBC Bermuda",
+                                            "url":  "https://bbc.bm/ftse-100-slips-as-financials-energy-stocks-drag"
+                                        },
+                                        {
+                                            "name":  "Swiss National Bank",
+                                            "url":  "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nkorea",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "north korea",
+                                     "missiles",
+                                     "china"
+                                 ],
+                        "headline":  "North Korea Fires Missiles for a Second Day Running",
+                        "deck":  "The launches come days after Kim Jong Un met China\u0027s leader and ahead of a Trump-Xi summit in Miami",
+                        "body":  [
+                                     "North Korea launched short-range ballistic missiles towards the sea on Wednesday and again today, according to South Korea\u0027s military.",
+                                     "Analysts see a message to Washington before President Trump hosts President Xi later this month."
+                                 ],
+                        "article":  [
+                                        "For the second day in a row, missiles were fired from the area around Pyongyang. Japan\u0027s defence ministry also reported detecting a suspected ballistic launch.",
+                                        "South Korea\u0027s military said Wednesday\u0027s firing was the North\u0027s 19th known ballistic missile launch of the year and the first since 31 October. Reports of the distance flown vary: figures of around 800 to 900 kilometres, or more than 500 miles, have been given. South Korean officials suspect an upgraded version of the KN-23, a short-range missile that can manoeuvre in flight.",
+                                        "The timing is the focus of attention. Kim Jong Un has just completed his first state visit to China, and Mr Trump is due to receive Xi Jinping at a summit in Miami around the G20 meeting later in December.",
+                                        "One analyst described the first launch as a diplomatic gesture meant to draw international notice before that gathering, rather than a step to improve the weapons. Another view is that Mr Kim is underlining to the United States and its allies that he cannot be ignored.",
+                                        "Experts say Pyongyang is effectively demanding that Washington accept it as a nuclear-armed state before any new talks. Mr Trump has signalled that he would like to meet Mr Kim again.",
+                                        "North Korea is barred by United Nations Security Council resolutions from testing ballistic missiles, though it has repeatedly done so.",
+                                        "North Korea has tested nuclear weapons six times, most recently in 2017, and has since developed a range of missiles, from short-range weapons aimed at the South to intercontinental ones that could in theory reach the United States. Short-range tests like these are generally treated as less provocative than long-range launches, but they matter greatly to South Korea and to the American forces based there. In recent years Pyongyang has drawn much closer to Russia, supplying troops and munitions for the war in Ukraine, which analysts say has given it new money and technology and reduced its need to bargain with Washington.",
+                                        "South Korea and Japan are expected to coordinate with the United States on their response."
+                                    ],
+                        "context":  "Mr Trump and Mr Kim met three times between 2018 and 2019, but talks collapsed without an agreement on nuclear weapons.",
+                        "image":  {
+                                      "caption":  "Kim Jong Un in 2025 (file photo).",
+                                      "alt":  "Portrait of Kim Jong Un",
+                                      "url":  "images/2026-12-10-evening/nkorea.jpg",
+                                      "credit":  "President of Russia, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Mr Kim meeting President Putin in 2025 (file photo).",
+                                       "alt":  "Kim Jong Un and Vladimir Putin at a meeting",
+                                       "url":  "images/2026-12-10-evening/nkorea-2.jpg",
+                                       "credit":  "President of Russia, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/"
+                                        },
+                                        {
+                                            "name":  "Korea Herald",
+                                            "url":  "https://www.koreaherald.com/article/10964590"
+                                        },
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nsa",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "cyber security",
+                                     "encryption"
+                                 ],
+                        "headline":  "AI Firms Pause Code-Breaking Research at US Spy Agency\u0027s Request",
+                        "deck":  "Unreleased models found weaknesses in some internet encryption, and officials are weighing new controls",
+                        "body":  [
+                                     "Google, OpenAI and Anthropic have paused research that uses AI to probe encryption, at the request of the US National Security Agency, Reuters reports.",
+                                     "It follows the companies\u0027 disclosure that unreleased models had found weaknesses in some of the cryptography that protects internet traffic."
+                                 ],
+                        "article":  [
+                                        "Encryption keeps bank transfers, messages and medical records private. This month two AI developers said their newest, unreleased systems had found flaws in some of it, and Washington has taken notice.",
+                                        "According to Reuters, citing unnamed sources, the NSA is considering sweeping limits on AI-assisted cryptography research. Ideas include requiring government security clearances for sensitive work and restricting the ability of commercial AI tools to hunt for weaknesses in encryption methods.",
+                                        "Reuters reported that the three companies had already halted such work. Anthropic was said to have been on hold since October, and Google to have effectively stopped in November.",
+                                        "OpenAI and Anthropic announced the findings on 5 December. OpenAI has pointed to a joint statement saying the labs added safeguards to limit the use of their systems for finding cryptography flaws. Reuters said the NSA, Anthropic and Google did not respond to its questions, and we found no official confirmation of the proposed rules.",
+                                        "Cybersecurity experts quoted by Reuters doubted that such restrictions would work, since mathematics is studied openly around the world.",
+                                        "The argument cuts both ways. Finding a flaw early allows it to be fixed before criminals or hostile states exploit it. But the same capability in the wrong hands could undermine systems that billions of people rely on.",
+                                        "The history of code-breaking is full of such dilemmas. Intelligence agencies have often kept knowledge of weaknesses to themselves so that they could use it, while others have argued that flaws should be disclosed and fixed because adversaries may find them too. At Bletchley Park, success against the German Enigma system was kept secret for decades after the war. The difference now is the possibility that automated systems could search for weaknesses far faster than small teams of specialists, and that such systems are built by private companies rather than governments. None of the reporting suggests that ordinary users need to change how they bank or shop online at present.",
+                                        "It remains unclear whether the proposals will become formal rules, or how they would be enforced."
+                                    ],
+                        "context":  "Governments and technology firms have for several years been moving to new \u0027post-quantum\u0027 encryption, designed to withstand future computers. The new findings add urgency to checking such methods.",
+                        "perspectives":  "Officials are concerned about powerful tools exposing weaknesses before they can be fixed. Critics argue that limiting research could slow defenders more than attackers.",
+                        "image":  {
+                                      "caption":  "The National Security Agency headquarters at Fort Meade, Maryland (file photo).",
+                                      "alt":  "Aerial view of the NSA headquarters buildings",
+                                      "url":  "images/2026-12-10-evening/nsa.jpg",
+                                      "credit":  "National Security Agency, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A German Enigma machine, whose code was famously broken in the Second World War (museum piece).",
+                                       "alt":  "An Enigma cipher machine",
+                                       "url":  "images/2026-12-10-evening/nsa-2.jpg",
+                                       "credit":  "Museum für Kommunikation Berlin, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "SiliconANGLE",
+                                            "url":  "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/"
+                                        },
+                                        {
+                                            "name":  "The Next Web",
+                                            "url":  "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cartagena",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "archaeology",
+                                     "roman history",
+                                     "history"
+                                 ],
+                        "headline":  "Hundreds of Skulls Found Beneath a Roman Arena in Spain",
+                        "deck":  "The remains of young men and horses may date from the wars between Rome and Hannibal\u0027s Carthage",
+                        "body":  [
+                                     "Excavators under the Roman amphitheatre in Cartagena have found the remains of about 390 young men and 22 horses, packed into a small space.",
+                                     "The leading idea is that they died during the Second Punic War, possibly when Rome seized the city in 209 BC, but that is not yet proven."
+                                 ],
+                        "article":  [
+                                        "The first skulls appeared on 24 June, near one of the exits of the later arena. By the time the city issued its report this month, the excavators had counted hundreds.",
+                                        "The remains were stacked in three layers in a space measuring roughly 5 metres by 4. They belong to about 390 young men, along with 22 horses. Accounts differ on how complete the skeletons are, with some describing mainly skulls, so the figures should be treated as preliminary.",
+                                        "Several clues point to the late third or early second century BC: fragments of pottery, a Carthaginian coin struck around 220 to 215 BC, and an early radiocarbon date from a horse bone.",
+                                        "That was the era of the Second Punic War, when Rome fought Carthage across the western Mediterranean and Hannibal marched on Italy. Cartagena, then called New Carthage, was Carthage\u0027s main base in Spain until the Roman general Scipio stormed it in 209 BC.",
+                                        "The excavation director, Jose Miguel Noguera Celdran, and colleagues are not yet drawing firm conclusions. The human bones themselves have not been radiocarbon dated, and other explanations are still being considered.",
+                                        "If the link holds, the deposit would be rare physical evidence of one of the ancient world\u0027s most famous conflicts, which is known mostly from writers working after the events.",
+                                        "New Carthage was founded around 227 BC by the Carthaginian commander Hasdrubal and had one of the finest harbours on the Mediterranean coast, close to rich silver mines that helped pay for Carthage\u0027s armies. Its capture was a turning point: it deprived Hannibal\u0027s side of money, ships and supplies. Ancient writers, among them Polybius and Livy, describe fierce fighting when the Romans broke in, including an attack across a lagoon whose waters had fallen. Archaeologists are generally careful about matching a deposit of bones to an event in a text, because cities saw many episodes of violence and disease, and later disturbance can mix material from different periods.",
+                                        "Laboratory work on the bones could reveal the men\u0027s ages, injuries, diet and where they grew up."
+                                    ],
+                        "context":  "The amphitheatre was built long after the war, and a bullring was later raised over it. The site has been the subject of a restoration project in recent years.",
+                        "image":  {
+                                      "caption":  "Part of the Roman amphitheatre in Cartagena, photographed in 2024.",
+                                      "alt":  "Excavated stonework inside the Roman amphitheatre",
+                                      "url":  "images/2026-12-10-evening/cartagena.jpg",
+                                      "credit":  "P4K1T0, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The amphitheatre site in Cartagena (file photo).",
+                                       "alt":  "Remains of the amphitheatre in Cartagena",
+                                       "url":  "images/2026-12-10-evening/cartagena-2.jpg",
+                                       "credit":  "Nanosanchez, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tube",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "tube strikes",
+                                     "london",
+                                     "transport"
+                                 ],
+                        "headline":  "Christmas Tube Strikes Still On as Talks Continue",
+                        "deck":  "Drivers in the RMT union are due to walk out on 17 and 19 December unless Monday\u0027s meeting finds a deal",
+                        "body":  [
+                                     "Two 24-hour strikes by London Underground drivers in the RMT union remain set to start at noon on Thursday 17 and Saturday 19 December.",
+                                     "Talks at the conciliation service Acas made some progress on Wednesday. Transport for London and the union meet again on Monday."
+                                 ],
+                        "article":  [
+                                        "Christmas shoppers and partygoers in London still face disruption next week. The RMT\u0027s walkouts have not been called off, despite what was described as some progress at Acas on 9 December.",
+                                        "The first strike is due to begin at noon on Thursday 17 December and the second at noon on Saturday 19 December. Transport for London warns that disruption will last beyond each 24-hour period while services are restored.",
+                                        "The dispute is over plans for a voluntary four-day week for Tube drivers. The RMT argues that the changes would mean longer stretches of driving and shifts altered at short notice. Transport for London says drivers would face no cut in pay.",
+                                        "The unions are divided. Aslef, which also represents many drivers, has accepted the proposals and its members are not striking. That means some trains may run: during an earlier walkout more drivers reported for work than expected.",
+                                        "Business groups in the capital have asked the RMT to scrap the December dates, citing the importance of the final shopping weekends to shops, pubs and restaurants.",
+                                        "Further strike dates have been listed for early 2027, including 4 and 6 January and several days in February, although these could change if the talks succeed.",
+                                        "London Underground strikes have often been settled or suspended at short notice, so travellers may find plans changing right up to the day. Even where strikes go ahead, other services usually keep running, including the Elizabeth line, the London Overground, the Docklands Light Railway, trams and buses, although all tend to be far busier than usual. Cycle hire and walking are alternatives for shorter central journeys. Ticket holders for theatre and other events may want to check whether venues are offering changes. Debates about drivers\u0027 hours are sensitive because fatigue is a safety matter, while the employer also has to plan a timetable that covers long days, nights and weekends.",
+                                        "Passengers are advised to check Transport for London\u0027s updates before travelling. Those heading to Heathrow should also note that the Heathrow Express is due to be closed for engineering work from 26 to 30 December."
+                                    ],
+                        "context":  "The Underground carries millions of journeys on a busy day, so even partial strikes have a wide effect on the capital.",
+                        "perspectives":  "The RMT says the new pattern would worsen drivers\u0027 working conditions. Transport for London says the offer is voluntary and carries no loss of pay.",
+                        "image":  {
+                                      "caption":  "Piccadilly line trains at Northfields depot (file photo).",
+                                      "alt":  "Underground trains lined up at a depot",
+                                      "url":  "images/2026-12-10-evening/tube.jpg",
+                                      "credit":  "Spsmiler, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The view from an Underground driver\u0027s cab (file photo).",
+                                       "alt":  "Controls inside a train driver\u0027s cab",
+                                       "url":  "images/2026-12-10-evening/tube-2.jpg",
+                                       "credit":  "maggie jones., Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Time Out",
+                                            "url":  "https://www.timeout.com/london/news/december-2026-tube-strikes-how-to-travel-121026"
+                                        },
+                                        {
+                                            "name":  "London Now",
+                                            "url":  "https://www.london-now.co.uk/news/26785373.london-tube-strike-talks-held-ahead-december-walkouts/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hoard",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "roman history",
+                                     "museums"
+                                 ],
+                        "headline":  "Public Appeal Saves Hoard of 1,368 Coins for Worcestershire",
+                        "deck":  "Silver from the time of the Roman conquest will stay in the county after donors helped raise nearly £200,000",
+                        "body":  [
+                                     "Worcestershire\u0027s museum service has bought a hoard of about 1,368 Iron Age and Roman coins, found in 2023, for just under £200,000.",
+                                     "It is described as the largest hoard from Nero\u0027s reign yet found in Britain. The public will be able to see it from June next year."
+                                 ],
+                        "article":  [
+                                        "A two-year fundraising effort has secured one of the most important recent finds in the west Midlands. The Worcestershire Conquest Hoard now belongs to the county.",
+                                        "The coins were unearthed in 2023 by members of the public, reported through the Portable Antiquities Scheme and declared treasure by the coroner in June 2024. An independent committee valued them at just under £199,895.",
+                                        "Most are silver denarii. There is also a single gold coin minted for a British people living in the area at the time. The museum service says it is among the largest hoards of the conquest period, roughly AD 43 to 84, and the biggest of Nero\u0027s reign found in Britain.",
+                                        "The money came from public donations and grants, including support from Art Fund, Arts Council England, the Museums Association and the Headley Trust.",
+                                        "The hoard is due to feature in an exhibition called Treasure at Worcester City Art Gallery and Museum from 26 June to 5 September 2027. In the longer term the aim is a permanent gallery at the Worcestershire County Museum.",
+                                        "Hoards from this period are valuable to historians because they capture a society in the middle of upheaval, when Roman authority was spreading westward and local coinage was giving way to Roman money. Why someone buried this collection and never returned for it is unknown.",
+                                        "The Roman invasion of AD 43 did not bring the whole island under control at once. The west Midlands lay on a moving frontier for some years, with military roads and forts pushing towards Wales, and local communities adjusting to a new power. A silver denarius was a substantial sum, roughly a day\u0027s pay or more for a soldier, so more than a thousand of them represented serious wealth. People buried money for safekeeping in an age without banks as we know them, and some also left valuables as religious offerings. Finds reported through the Portable Antiquities Scheme have transformed knowledge of where and how coins circulated.",
+                                        "Earlier estimates of the hoard\u0027s value were much lower, at upwards of £100,000, before specialists studied it fully."
+                                    ],
+                        "context":  "Under the Treasure Act, museums can acquire significant finds by paying a reward based on market value, usually shared between finders and landowners.",
+                        "image":  {
+                                      "caption":  "Roman silver denarii from a different hoard, found in Suffolk (illustrative file photo).",
+                                      "alt":  "Rows of Roman silver coins",
+                                      "url":  "images/2026-12-10-evening/hoard.jpg",
+                                      "credit":  "Suffolk County Council, Andrew Brown, 2011-04-13 12:37:12, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Worcester City Art Gallery and Museum, where the hoard will go on show (file photo).",
+                                       "alt":  "The museum building in Worcester",
+                                       "url":  "images/2026-12-10-evening/hoard-2.jpg",
+                                       "credit":  "No Swan So Fine, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Museums Association",
+                                            "url":  "https://www.museumsassociation.org/museums-journal/news/2026/12/worcestershire-conquest-hoard-acquired-for-county/"
+                                        },
+                                        {
+                                            "name":  "Museums Worcestershire",
+                                            "url":  "https://www.museumsworcestershire.org.uk/support-us/worcestershire-heritage-art-museums-charity/worcestershire-heritage-art-museums-charity-worcestershire-conquest-hoard/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fish",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "rivers",
+                                     "wildlife",
+                                     "environment"
+                                 ],
+                        "headline":  "England\u0027s Rivers Hold More Kinds of Fish Than in 2000",
+                        "deck":  "A survey of two decades finds recovery for many species, but salmon and eels are still falling",
+                        "body":  [
+                                     "Fish diversity in England\u0027s rivers and estuaries rose between 2000 and 2023, according to a study drawing on more than 25,000 surveys.",
+                                     "The good news has a clear limit: Atlantic salmon and European eels, which migrate between rivers and the sea, declined significantly."
+                                 ],
+                        "article":  [
+                                        "England\u0027s waterways are often in the news for sewage and pollution, so a long-term measure showing improvement stands out. Researchers analysed Environment Agency fish surveys from 2,590 sites and were able to estimate reliable trends for 37 native species.",
+                                        "Resident freshwater and coastal fish generally increased, and herring were reported to be among the strongest gainers. The university release presents this as encouraging evidence that conditions in many waters are improving.",
+                                        "Migratory fish tell a different story. Salmon and eels showed marked declines, particularly since 2015. These species face dangers in both rivers and the ocean, including barriers, changing water temperatures and pressures far out at sea.",
+                                        "The lead author, Professor Iwan Jones of Queen Mary University of London, said the study was not designed to identify why the migratory species were falling. It also does not establish how sewage discharges affect the trends.",
+                                        "The findings sit alongside a gloomier picture from The Rivers Trust, whose State of Our Rivers report this year said that none of England\u0027s nearly 4,000 river stretches was in good overall health, and only 15 per cent reached good ecological status. More fish species and poor water quality can both be true: the measures look at different things.",
+                                        "There are local signs of hope. The same trust noted that after 25 years of restoration and new fish passes, the River Don, once described as ecologically dead, has produced its first wild-born young salmon.",
+                                        "The study shows the value of dull-sounding routine monitoring. Environment Agency teams have for years recorded which fish they catch and release at sites across the country, often by electrofishing, which briefly stuns them so they can be counted unharmed. Those records were collected for management purposes rather than to measure biodiversity, and the researchers\u0027 contribution was to find a sound way of drawing long-term trends from them. The European eel is classed as critically endangered internationally, and it has one of the strangest life cycles of any fish, hatching far out in the Atlantic and spending years in rivers before returning to the ocean to breed.",
+                                        "The research appears in the Journal of Applied Ecology."
+                                    ],
+                        "context":  "Many English rivers were severely polluted by industry in the 19th and 20th centuries. Cleaner discharges and habitat work have allowed fish to return to some of them.",
+                        "image":  {
+                                      "caption":  "An Atlantic salmon, one of the species still in decline (file image).",
+                                      "alt":  "An Atlantic salmon",
+                                      "url":  "images/2026-12-10-evening/fish.jpg",
+                                      "credit":  "Timothy Knepp, U.S. Fish and Wildlife Service, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A European eel, another migratory fish that has fallen in number (file photo).",
+                                       "alt":  "A European eel",
+                                       "url":  "images/2026-12-10-evening/fish-2.jpg",
+                                       "credit":  "vranken martin, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-fish-diversity-english-rivers-survey.html"
+                                        },
+                                        {
+                                            "name":  "Journal of Applied Ecology",
+                                            "url":  "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70674"
+                                        },
+                                        {
+                                            "name":  "Missing Salmon Alliance",
+                                            "url":  "https://www.missingsalmonalliance.org/news/the-rivers-trust-launch-the-state-of-our-rivers-report-2026-with-a-deep-dive-on-wild-atlantic-salmon"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "xiongnu",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "mongolia",
+                                     "history"
+                                 ],
+                        "headline":  "A Roman Glass Cup Surfaces in a Nomad\u0027s Tomb in Mongolia",
+                        "deck":  "The largest Xiongnu burial yet identified in the country held more than 400 objects from across Asia and perhaps beyond",
+                        "body":  [
+                                     "Korean and Mongolian archaeologists have recovered 413 objects from the largest Xiongnu elite tomb yet found in Mongolia, including jade, silver horse fittings and a glass cup that may be Roman.",
+                                     "The finds show how far goods travelled to reach the steppe about 2,000 years ago. Who was buried there is unknown."
+                                 ],
+                        "article":  [
+                                        "The Xiongnu were mounted herders who built a powerful state on the eastern steppe and troubled China\u0027s Han dynasty for centuries. They left no histories of their own, so their tombs are among the best witnesses to their world.",
+                                        "Tomb 160 at Duurlig Nars is a large example. Including its entrance ramp it stretches about 240 feet, and reports describe it as descending through nine levels. Excavation began in 2023 as a joint project of the National Museum of Korea and Mongolian partners.",
+                                        "Among the 413 objects are jade ornaments in styles inspired by Han China, silver fittings for horses and a lacquered carriage wheel, a mark of high rank. One silver harness pendant closely resembles examples from a tomb at Pyongyang, hinting at links to the Korean peninsula.",
+                                        "The most striking item is a glass cup that may have been made in the Roman world, thousands of miles to the west. Specialists urge care: a Roman object in Mongolia does not mean that Romans and Xiongnu ever met. Goods could pass through many hands along the trade routes.",
+                                        "Live Science reports that the tomb was built in the late first or second century AD, and suggests that its relatively small burial chamber may reflect a time when Xiongnu power was waning.",
+                                        "Despite the wealth of the grave, its occupant has not been identified. The cemetery contains about 300 burials, so there is more to learn.",
+                                        "The Xiongnu state arose in the late third century BC and at its height dominated a vast sweep of Inner Asia. Chinese records describe wars, treaties, diplomatic marriages and large gifts of silk sent north to keep the peace, and parts of what became the Great Wall system were built with this frontier in mind. Archaeology has filled out that picture, showing that the steppe people had settlements, craft workshops and some farming as well as herds. Elite tombs with sloping entrance ramps and deep shafts have been found at several sites in Mongolia and southern Siberia, though many were robbed in antiquity.",
+                                        "Study of the materials, including the glass, should help show where the objects were made."
+                                    ],
+                        "context":  "The exchange networks often called the Silk Roads linked China, Central Asia and the Mediterranean, mostly through chains of intermediaries.",
+                        "image":  {
+                                      "caption":  "A textile from the Xiongnu burials at Noin-Ula in Mongolia (museum piece, not from this tomb).",
+                                      "alt":  "An ancient embroidered textile in a museum",
+                                      "url":  "images/2026-12-10-evening/xiongnu.jpg",
+                                      "credit":  "Gary Todd, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A gold Xiongnu dress ornament in the shape of a tiger, held in Stockholm (not from this tomb).",
+                                       "alt":  "A small gold ornament shaped like a tiger",
+                                       "url":  "images/2026-12-10-evening/xiongnu-2.jpg",
+                                       "credit":  "Daderot, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/archaeology/2-000-year-old-tomb-of-an-elite-nomad-in-mongolia-contained-a-roman-glass-cup-and-han-dynasty-inspired-jade-decorations"
+                                        },
+                                        {
+                                            "name":  "Heritage Daily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/largest-xiongnu-elite-tomb-in-mongolia-yields-more-than-400-grave-goods/160290"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "townsend",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "rugby union",
+                                     "scotland"
+                                 ],
+                        "headline":  "Townsend to Leave Scotland After Next Year\u0027s World Cup",
+                        "deck":  "A worldwide search for the head coach\u0027s successor has begun, and the performance director is also going",
+                        "body":  [
+                                     "Gregor Townsend will step down as Scotland\u0027s rugby head coach after the 2027 World Cup in Australia, Scottish Rugby has confirmed.",
+                                     "The union says a successor will be named before the tournament. Its performance director, David Nucifora, will also leave."
+                                 ],
+                        "article":  [
+                                        "One of the longest coaching reigns in Scottish rugby now has an end date. Townsend\u0027s contract runs to the close of the 2027 World Cup, and he will not continue beyond it.",
+                                        "The former Scotland and Lions back has taken charge of 110 Tests and won 62 of them, a success rate of about 56 per cent.",
+                                        "Supporters point to a period in which Scotland became far more competitive, with memorable wins in the Six Nations and an attacking style that drew praise. Critics note that the team failed to get beyond the pool stage at either the 2019 or 2023 World Cup.",
+                                        "David Nucifora, brought in to oversee performance, has also confirmed that he will not remain after next year.",
+                                        "The interim chief executive, David White, said a new head coach would be appointed before the World Cup, giving the incoming figure time to plan. The union has described the search as global, and reporters have already begun suggesting candidates, among them the former Wales coach Warren Gatland.",
+                                        "The announcement sets up a final stretch in which Townsend will lead the side through another Six Nations and into the tournament in Australia.",
+                                        "Scotland will go into the World Cup in Australia hoping to end a disappointing run in the competition, which has brought only one semi-final appearance, in 1991. Rugby unions increasingly like to name successors well in advance, so that the incoming coach can watch players and plan staff before taking over. It can also help to keep promising players committed. Any replacement will inherit a squad with experienced leaders and a deep rivalry with England for the Calcutta Cup, which Scotland won more often than not during Townsend\u0027s time. Whether the next coach comes from within Scotland or abroad is likely to be the subject of much debate over the coming months.",
+                                        "Handled well, an early decision allows an orderly handover. The risk is that attention drifts to who comes next while important matches are still to be played."
+                                    ],
+                        "context":  "Townsend became head coach in 2017, having previously led Glasgow Warriors to a league title.",
+                        "image":  {
+                                      "caption":  "Gregor Townsend in 2022 (file photo).",
+                                      "alt":  "Gregor Townsend",
+                                      "url":  "images/2026-12-10-evening/townsend.jpg",
+                                      "credit":  "Cs-wolves, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Murrayfield in Edinburgh, home of Scottish rugby (file photo).",
+                                       "alt":  "Murrayfield stadium",
+                                       "url":  "images/2026-12-10-evening/townsend-2.jpg",
+                                       "credit":  "N Chadwick, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Star (Reuters)",
+                                            "url":  "https://www.thestar.com.my/sport/rugby/2026/12/09/rugby-scotland-coach-townsend-to-step-down-after-2027-world-cup"
+                                        },
+                                        {
+                                            "name":  "Planet Rugby",
+                                            "url":  "https://www.planetrugby.com/news/scotland-confirm-gregor-townsends-fate-as-global-search-for-his-successor-begins"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "vaccine",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "vaccines",
+                                     "medical research"
+                                 ],
+                        "headline":  "Experimental mRNA Vaccine Shrinks a Childhood Cancer in Mice",
+                        "deck":  "Irish and Northern Irish researchers report early success against neuroblastoma, with human trials still some way off",
+                        "body":  [
+                                     "A vaccine built with mRNA technology reduced neuroblastoma tumours by about 70 per cent in mice and delayed their appearance, researchers in Dublin and Belfast report.",
+                                     "It is a pilot study. No patients have received the vaccine."
+                                 ],
+                        "article":  [
+                                        "Neuroblastoma is a cancer of immature nerve cells that mainly affects young children. High-risk forms are among the hardest childhood cancers to treat, which is why new approaches attract attention.",
+                                        "Researchers at RCSI University of Medicine and Health Sciences, working with the School of Pharmacy at Queen\u0027s University Belfast, designed a vaccine against a protein called GPC2 that sits on the surface of neuroblastoma cells. The aim is to teach the immune system to recognise and attack cells carrying it.",
+                                        "As in some Covid vaccines, the instructions were delivered as messenger RNA. Instead of the usual fatty particles, the team packaged them in tiny structures made from peptides, short chains of amino acids.",
+                                        "In mice the vaccine delayed the onset of tumours by 10 to 11 days and cut their volume by about 70 per cent. The measures examined showed no signs of toxicity.",
+                                        "The lead researcher, Dr Olga Piskareva, described the work as a pilot and said the team was at the beginning of the road in developing such a vaccine. Results in mice frequently fail to carry over to people, and much further testing would be needed before any trial in children.",
+                                        "The target protein is also found on several other cancers, which raises the possibility that the same idea could be adapted more widely, though that has not been tested.",
+                                        "Treatment for high-risk neuroblastoma is currently demanding, often combining chemotherapy, surgery, radiotherapy, stem cell transplant and immunotherapy, and many children who survive live with long-term effects. Relapse remains common. That is why researchers are looking for approaches that are both more precise and gentler. A vaccine of this type would be a treatment, designed to help the body fight a cancer that exists or to stop it coming back, rather than something given to healthy children to prevent disease. Moving from animal studies to a first human trial typically takes several years of work on safety, dosing and manufacturing, and needs regulatory approval.",
+                                        "The study was published in Molecular Therapy Oncology in June and has drawn renewed coverage this month."
+                                    ],
+                        "context":  "mRNA technology became widely known during the pandemic. Researchers are now testing it against a range of cancers, mostly at early stages.",
+                        "image":  {
+                                      "caption":  "Neuroblastoma tissue seen under a microscope (file image).",
+                                      "alt":  "Stained cancer cells under a microscope",
+                                      "url":  "images/2026-12-10-evening/vaccine.jpg",
+                                      "credit":  "Ed Uthman from Houston, TX, USA, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The RCSI building on St Stephen\u0027s Green in Dublin (file photo).",
+                                       "alt":  "A building on St Stephen\u0027s Green",
+                                       "url":  "images/2026-12-10-evening/vaccine-2.jpg",
+                                       "credit":  "CoatsAndColours, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RCSI",
+                                            "url":  "https://www.rcsi.com/dublin/news-and-events/news/news-article/2026/06/new-approach-in-anticancer-vaccine-development-shows-early-success"
+                                        },
+                                        {
+                                            "name":  "News-Medical",
+                                            "url":  "https://www.news-medical.net/news/20260618/New-mRNA-vaccine-shrinks-neuroblastoma-tumors-in-preclinical-study.aspx"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "glowworm",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "conservation",
+                                     "insects"
+                                 ],
+                        "headline":  "Glowworms Shine in Yorkshire Again After a Century",
+                        "deck":  "Larvae reared by a volunteer in a Bristol shed have grown into the first glowing females at a nature reserve",
+                        "body":  [
+                                     "Glowworms have been seen glowing at Nosterfield Nature Reserve in North Yorkshire, where they had been absent for about 100 years.",
+                                     "Volunteers counted up to 12 females this summer, from larvae released in 2024. Whether a lasting population has taken hold will not be known for several years."
+                                 ],
+                        "article":  [
+                                        "A few small green lights in the grass have marked an unusual conservation success. At Nosterfield, near West Tanfield, volunteers spent summer evenings counting glowworms where there had been none within living memory.",
+                                        "The insects were bred by Pete Cooper, a volunteer ecologist, who raised larvae in a garden shed in Bristol. Some accounts say he used a flat. The first batch was released at the reserve in 2024.",
+                                        "Glowworms take about two years to reach adulthood, so only this summer could anyone tell whether the release had worked. Up to 12 glowing females were counted over several weeks.",
+                                        "Despite the name, the glowworm is a beetle. The wingless female glows to attract flying males. The larvae feed mainly on small snails, while adults do not eat and live only a short time after emerging.",
+                                        "Mr Cooper has since bred a further 1,900 larvae for release at the reserve, with help from volunteers connected to the Westbury Wildlife Park Foundation.",
+                                        "He and others are careful not to declare victory. The real test is whether the released insects have bred and whether their offspring mature and glow, which is expected around 2030.",
+                                        "Britain\u0027s glowworm, known to scientists as Lampyris noctiluca, was once a familiar enough summer sight to appear often in poetry. The best time to look is on warm, still nights in June and July, in unlit grassland, along old railway lines and on chalk downs, including parts of southern England. Anyone searching is asked not to pick them up or move them. Because the females cannot fly, populations spread very slowly, which is why a site that loses them may never be recolonised without help. Turning off or shading outdoor lights near suitable habitat is one of the simplest things that can be done for them.",
+                                        "Glowworms are thought to have declined in many parts of Britain as meadows and verges were lost and as artificial light made it harder for males to find females."
+                                    ],
+                        "context":  "Reintroducing insects gets less attention than returning beavers or eagles, but the loss of invertebrates affects whole food chains.",
+                        "image":  {
+                                      "caption":  "A pair of glowworms mating (file photo, not taken at the reserve).",
+                                      "alt":  "Two glowworms on a stem",
+                                      "url":  "images/2026-12-10-evening/glowworm.jpg",
+                                      "credit":  "Timo Newton-Syms, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The main lake at Nosterfield Nature Reserve (file photo).",
+                                       "alt":  "A lake surrounded by grassland at a nature reserve",
+                                       "url":  "images/2026-12-10-evening/glowworm-2.jpg",
+                                       "credit":  "Chris Heaton, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Good News Network",
+                                            "url":  "https://www.goodnewsnetwork.org/glowworms-shine-again-in-the-uk-from-larvae-reared-pro-bono-in-garden-shed/"
+                                        },
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://www.theukpulse.co.uk/news/uk/glowworms-glow-again-in-north-yorkshire-after-century-long-absence"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "globes",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "film",
+                                     "television",
+                                     "awards"
+                                 ],
+                        "headline":  "Nolan\u0027s Odyssey Leads Golden Globe Race With Nine Nods",
+                        "deck":  "The Invite follows with seven, while Beef tops the television list and British stars feature",
+                        "body":  [
+                                     "Christopher Nolan\u0027s The Odyssey leads this year\u0027s Golden Globe nominations with nine, announced on Monday.",
+                                     "The Invite received seven. In television, Beef led with five. The ceremony is on 10 January."
+                                 ],
+                        "article":  [
+                                        "Awards season is under way, and the British director Christopher Nolan has the early advantage. His adaptation of Homer\u0027s epic collected nine Golden Globe nominations, including best drama and best score for Ludwig Goransson. It is the most any of his films has received at these awards.",
+                                        "The Invite came next with seven. Its director, Olivia Wilde, is nominated alongside Nolan, as are Alejandro Inarritu for Digger and Martin McDonagh for Wild Horse Nine, among others.",
+                                        "British performers are in the running too. Emily Blunt is nominated for best actress in a drama for Disclosure Day, and Andrew Scott for best actor in a drama for Elsinore.",
+                                        "In television, the second series of Beef earned five nominations, including best limited series, with acting nods for Oscar Isaac, Carey Mulligan, Charles Melton and Cailee Spaeny. The Diplomat followed with four.",
+                                        "Deadline noted a number of first-time nominees, including Tom Hardy, Robert Pattinson and Lea Seydoux.",
+                                        "The 84th Golden Globes will be held on Sunday 10 January 2027. For British viewers the broadcast, which starts at 7.30pm on the US East Coast, falls in the early hours of Monday.",
+                                        "The nominations matter commercially as well as for prestige, since films often return to cinemas or get wider releases on the strength of awards attention. The Golden Globes have been through a period of change. The organisation that used to run them, the Hollywood Foreign Press Association, was wound up after criticism of its membership and ethics, and the awards now have new owners and a much larger international pool of voters. After the Globes, attention will turn to the BAFTA film awards in London and then the Oscars, where nominations are announced early in the new year. Studios and streaming services will spend the coming weeks campaigning for their contenders, with screenings and interviews timed to the voting calendar.",
+                                        "The Globes are often watched as an early guide to the Oscars, though the two are voted on by different people and do not always agree."
+                                    ],
+                        "context":  "The Golden Globes honour both film and television, and split several film categories between drama and musical or comedy.",
+                        "image":  {
+                                      "caption":  "Christopher Nolan in 2018 (file photo).",
+                                      "alt":  "Portrait of Christopher Nolan",
+                                      "url":  "images/2026-12-10-evening/globes.jpg",
+                                      "credit":  "Georges Biard, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Carey Mulligan, nominated for Beef (file photo from 2025).",
+                                       "alt":  "Portrait of Carey Mulligan",
+                                       "url":  "images/2026-12-10-evening/globes-2.jpg",
+                                       "credit":  "Everwest, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PBS (AP)",
+                                            "url":  "https://www.pbs.org/newshour/arts/heres-the-full-list-of-nominees-for-the-2027-golden-globes"
+                                        },
+                                        {
+                                            "name":  "Golden Globes",
+                                            "url":  "https://goldenglobes.com/nominations/2027"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "andrew",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "royals",
+                                     "courts"
+                                 ],
+                        "headline":  "Andrew to Give High Court Evidence by Video Next Week",
+                        "deck":  "A judge allowed the remote appearance on security grounds but refused a request to see questions in advance",
+                        "body":  [
+                                     "Andrew Mountbatten-Windsor has been given permission to give evidence by video link when he appears in a High Court case on 14 December.",
+                                     "The civil case is brought by a Turkish woman, Nebahat Isbilen, against a businessman, Selman Turk. Mr Turk denies her allegations."
+                                 ],
+                        "article":  [
+                                        "The former prince is due to be questioned on Monday in a civil dispute in London. A judge has agreed that he may do so remotely, citing security.",
+                                        "The claim is brought by Nebahat Isbilen against Selman Turk. Among other things it concerns a payment of £750,000 made to the former prince in 2019. Mrs Isbilen alleges the money was obtained by misleadingly presenting it as a gift. Mr Turk denies the claim, and the court has yet to rule.",
+                                        "The judge, Mr Justice Adam Johnson, turned down a request for the questions to be provided before cross-examination, describing the application as unusual and perhaps unprecedented.",
+                                        "Mr Mountbatten-Windsor appears as a witness. His barrister acknowledged that he is also the subject of a continuing criminal investigation by Thames Valley Police into allegations of misconduct in public office. He has not been charged with any offence in that matter.",
+                                        "The existence of that inquiry may affect what he can be asked, or what he chooses to answer, since witnesses are generally entitled not to incriminate themselves.",
+                                        "He lost his royal titles after years of controversy, much of it linked to his association with the convicted sex offender Jeffrey Epstein. He has denied wrongdoing.",
+                                        "Civil fraud cases of this kind can turn on detailed records of who paid what, when and why, and on how a recipient understood a payment. A witness is there to give factual evidence and is not on trial. Judges give a written ruling later, often weeks or months after the hearing ends. The former prince has rarely answered questions in public about his finances or associations since a widely criticised television interview in 2019, shortly after which he stepped back from royal duties. Buckingham Palace has previously sought to keep its distance from his private legal affairs.",
+                                        "Monday\u0027s hearing is expected to draw wide attention, as appearances by members or former members of the Royal Family in the witness box are rare."
+                                    ],
+                        "context":  "A civil case decides a dispute between parties on the balance of probabilities. It is separate from any criminal investigation.",
+                        "image":  {
+                                      "caption":  "Andrew Mountbatten-Windsor, then Duke of York, in an earlier file photo.",
+                                      "alt":  "Portrait of Andrew Mountbatten-Windsor",
+                                      "url":  "images/2026-12-10-evening/andrew.jpg",
+                                      "credit":  "Titanic Belfast, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Rolls Building in London, which houses High Court business and property courts (file photo).",
+                                       "alt":  "A modern court building in London",
+                                       "url":  "images/2026-12-10-evening/andrew-2.jpg",
+                                       "credit":  "Muhammad Karns, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News",
+                                            "url":  "https://nz.news.yahoo.com/andrew-mountbatten-windsor-evidence-high-121653349.html"
+                                        },
+                                        {
+                                            "name":  "Royal Central",
+                                            "url":  "https://royalcentral.co.uk/uk/andrew-court-request-denied-220045/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "colombia",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "colombia",
+                                     "armed conflict"
+                                 ],
+                        "headline":  "Colombia Sends Troops to Pasto After Deadly Drone Attack",
+                        "deck":  "President de la Espriella blames a rebel faction for a strike he says was aimed at his helicopter",
+                        "body":  [
+                                     "Colombia\u0027s president, Abelardo de la Espriella, has sent reinforcements to the southern city of Pasto after an explosive drone missed his helicopter and hit a building.",
+                                     "Later reports say two civilians were killed. He blamed a FARC dissident group but has not published evidence."
+                                 ],
+                        "article":  [
+                                        "The drone came down a few blocks from the helipad where the president was arriving on Wednesday. According to later reports it struck a sewing workshop, killing a woman and her 87-year-old father. Early accounts had spoken of one death and another person critically hurt.",
+                                        "Mr de la Espriella was unharmed. In a video he said the drone had been sent towards his helicopter and security detail.",
+                                        "He said the Jacobo Arenas Western Bloc, a faction of former FARC rebels who rejected or abandoned the 2016 peace deal, was most likely responsible. He did not offer evidence, and we found no claim of responsibility.",
+                                        "The government said it would send 300 military police to patrol Pasto, the capital of Narino department near the border with Ecuador. The region has long been affected by armed groups and drug trafficking routes.",
+                                        "The US Secretary of State, Marco Rubio, said he was deeply concerned.",
+                                        "Small drones carrying explosives have become an increasing threat in Colombia, as in other conflicts. They are cheap, hard to detect and can be flown from a distance.",
+                                        "Violence has remained a stubborn problem despite the hopes raised by the peace accord. The previous government under Gustavo Petro pursued negotiations with several armed groups at once, a policy it called total peace, with limited results, and critics said ceasefires allowed some factions to grow. Mr de la Espriella, a lawyer who came to politics as an outsider, argued during the campaign that the state needed to confront them with force. Attacks near a head of state are likely to sharpen that debate. Security around the president and in the south-west is expected to be tightened while investigations continue. Residents of Pasto have meanwhile been left to mourn two of their neighbours and to repair the damage to the building that was struck.",
+                                        "The president, who took office in August, campaigned on a promise to take a tougher line against armed groups. Investigators will now try to establish who launched the device and what it was aimed at."
+                                    ],
+                        "context":  "The 2016 agreement ended the FARC\u0027s war as a single organisation, but splinter groups and other armed factions continue to fight in parts of the country.",
+                        "image":  {
+                                      "caption":  "President Abelardo de la Espriella (file photo).",
+                                      "alt":  "Portrait of Abelardo de la Espriella",
+                                      "url":  "images/2026-12-10-evening/colombia.png",
+                                      "credit":  "Abelardo de la Espriella, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Narino Park, the main square in Pasto (file photo).",
+                                       "alt":  "The central square of Pasto",
+                                       "url":  "images/2026-12-10-evening/colombia-2.jpg",
+                                       "credit":  "Autor:Henry Ernesto Escobar Meneses, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Courthouse News (AFP)",
+                                            "url":  "https://www.courthousenews.com/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/"
+                                        },
+                                        {
+                                            "name":  "Latin Times",
+                                            "url":  "https://www.latintimes.com/pasto-drone-attack-kills-family-members-602502"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hawaii",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "surfing",
+                                     "weather",
+                                     "oceans"
+                                 ],
+                        "headline":  "Hawaii\u0027s Biggest Waves in Years Prompt 120 Rescues",
+                        "deck":  "Surf was so large that even a famous big-wave contest had to postpone its opening day",
+                        "body":  [
+                                     "Lifeguards on Oahu pulled 120 swimmers from the sea as an exceptional swell hit Hawaii this week.",
+                                     "Organisers of the Pipe Masters surfing contest held back its first day because waves were breaking too far offshore."
+                                 ],
+                        "article":  [
+                                        "Hawaii\u0027s North Shore is famous for enormous winter surf, but this week\u0027s was exceptional even by its standards. Lifeguards on Oahu carried out about 120 rescues, according to Hawaii News Now.",
+                                        "Opening day of the Lexus Pipe Masters, held off Ehukai Beach Park, was postponed. The contest relies on waves breaking over a shallow reef close to shore. A swell of this size breaks much further out, spoiling the hollow, tube-shaped waves for which Pipeline is known.",
+                                        "Estimates of the size differ, partly because there are several ways to measure a wave. Official buoys recorded heights of up to 21 feet offshore on Tuesday, with 19 feet at Waimea Bay. Surfer Magazine described a 50-foot swell, and other accounts put it at 30 to 40 feet.",
+                                        "A high surf advisory remained in place for east-facing shores into Wednesday evening, with waves of 8 to 12 feet forecast there.",
+                                        "Large swells reach Hawaii from powerful storms far away in the North Pacific. Because the waves travel long distances, they can arrive under sunny skies, catching visitors unaware.",
+                                        "The usual advice from lifeguards is to stay out of the water and well back from the shoreline when warnings are in force, since sudden surges can sweep people off rocks and beaches.",
+                                        "Waimea Bay, further along the same coast, is known for the Eddie Aikau Big Wave Invitational, a contest held only when the surf is consistently huge, which has meant that in most years it does not run at all. It honours a celebrated Hawaiian lifeguard who was lost at sea in 1978. Surfing itself has deep roots in the islands, where it was practised long before Europeans arrived. Modern lifeguards on the North Shore patrol with jet skis and rescue sleds, and their work during big swells includes preventing trouble by warning people away from the water\u0027s edge before they are swept in.",
+                                        "The contest is expected to run once the swell eases into a more suitable size."
+                                    ],
+                        "context":  "Pipeline, off Oahu\u0027s North Shore, is regarded as one of the most celebrated and dangerous surf breaks in the world.",
+                        "image":  {
+                                      "caption":  "A wave at Banzai Pipeline (file photo, not from this week).",
+                                      "alt":  "A large curling wave off Oahu",
+                                      "url":  "images/2026-12-10-evening/hawaii.png",
+                                      "credit":  "Fosterand sons, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A big-wave contest at Waimea Bay in 2016 (file photo).",
+                                       "alt":  "Crowds watching huge surf at Waimea Bay",
+                                       "url":  "images/2026-12-10-evening/hawaii-2.jpg",
+                                       "credit":  "Anthony Quintano from Honolulu, HI, United States, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "UPI",
+                                            "url":  "https://www.upi.com/Top_News/US/2026/12/09/hawaii-waves-weather/3671796849603/"
+                                        },
+                                        {
+                                            "name":  "AccuWeather",
+                                            "url":  "https://www.accuweather.com/en/weather-news/hawaiis-biggest-waves-in-years-force-120-rescues-delay-pipe-masters/1971190"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Health",
+                       "tone":  "negative",
+                       "headline":  "Flu in Hospitals at Record Weekly Level",
+                       "text":  "NHS England says an average of 5,793 flu patients a day were in hospital last week, up 51 per cent and the highest weekly figure it has recorded.",
+                       "source":  {
+                                      "name":  "NHS England",
+                                      "url":  "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Turner Prize Due Tonight",
+                       "text":  "The winner of the £25,000 award is to be named in Middlesbrough by the singer Skin. The shortlist is Simeon Barclay, Kira Freije, Marguerite Humeau and Tanoa Sasraku.",
+                       "source":  {
+                                      "name":  "Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/turner-prize-winner-announced-skunk-082627562.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "BBC Funding Row Reaches the Commons",
+                       "text":  "Andy Burnham declined to rule out a household charge to fund the BBC, saying plans would follow shortly. The Conservative leader, Kemi Badenoch, attacked the idea.",
+                       "source":  {
+                                      "name":  "Peeblesshire News",
+                                      "url":  "https://www.peeblesshirenews.com/leisure/national/26803742.burnham-promises-fair-deal-bbc-licence-fee-declines-rule-poll-tax/"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Eritrea Visit Visas Suspended",
+                       "text":  "The government has barred new visit visas for Eritreans, saying the country will not take back people removed from Britain. The Refugee Council criticised the move.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/10/uk-imposes-sweeping-visa-ban-on-eritrea-over-refusal-to-accept-migrant-returns"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Riyadh Tower Strike Condemned",
+                       "text":  "The UAE and France condemned Wednesday\u0027s Houthi attack that damaged the Kingdom Centre in the Saudi capital. Saudi officials said 13 people were injured.",
+                       "source":  {
+                                      "name":  "Gulf News",
+                                      "url":  "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Iran Closes Offices to Save Gas",
+                       "text":  "Tehran ordered a nationwide shutdown to conserve fuel as the US blockade and sanctions squeeze its economy.",
+                       "source":  {
+                                      "name":  "CBS News",
+                                      "url":  "https://www.cbsnews.com/world/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "World Darts Opens Tomorrow",
+                       "text":  "Champion Luke Littler plays Christian Kist on the first night at Alexandra Palace, with the tournament moving to the Great Hall.",
+                       "source":  {
+                                      "name":  "PDC",
+                                      "url":  "https://www.pdc.tv/news/2026/december/10/2026-27-paddy-power-world-darts-championship-preview"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Real Madrid Defeat Extends Arsenal Slump",
+                       "text":  "Kylian Mbappe scored twice as Real won 4-2 on Wednesday, leaving Arsenal without a win in six matches.",
+                       "source":  {
+                                      "name":  "World Soccer Talk",
+                                      "url":  "https://worldsoccertalk.com/news/real-madrid-news-and-rumors-today-december-10-2026/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "English Clubs in Europe Tonight",
+                       "text":  "Crystal Palace visit Jagiellonia in the Europa League and Bournemouth host Viktoria Plzen. Results were not in at press time.",
+                       "source":  {
+                                      "name":  "UEFA",
+                                      "url":  "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Geminid Meteors Peak on Sunday Night",
+                       "text":  "One of the year\u0027s richest meteor showers is at its best on the night of 13 December, with little moonlight to spoil the view.",
+                       "source":  {
+                                      "name":  "Sky \u0026 Telescope",
+                                      "url":  "https://skyandtelescope.org/astronomy-news/"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Drug Clears Aged Cells From Skin",
+                       "text":  "Boston University researchers report that a treatment removing worn-out \u0027senescent\u0027 cells reduced several markers of skin ageing and aided healing, though it briefly raised inflammation.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261209014531.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Rare Kingfishers Keep Nesting on Pacific Atoll",
+                       "text":  "Guam kingfishers, once extinct in the wild, are laying eggs on Palmyra Atoll, where keepers hope to see the first wild chicks in nearly 40 years.",
+                       "source":  {
+                                      "name":  "National Aviary",
+                                      "url":  "https://www.aviary.org/news/newly-released-guam-kingfishers-produce-eggs-in-the-wild-for-the-first-time-in-40-years/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Mortgage Bills Set to Climb",
+                       "text":  "The Bank of England\u0027s latest stability report says households moving to higher rates will typically pay about £100 a month more, and around 430,000 face rises of £500 or more.",
+                       "source":  {
+                                      "name":  "Leamington Observer",
+                                      "url":  "https://leamingtonobserver.co.uk/news/millions-of-homeowners-face-steep-mortgage-rises-as-cost-of-living-pressures-mount-national-news-66338/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "California Weighs Tighter AI Oversight",
+                       "text":  "A bill introduced this week would give state officials emergency power to suspend AI models judged to pose serious risks.",
+                       "source":  {
+                                      "name":  "Crypto Briefing",
+                                      "url":  "https://cryptobriefing.com/california-bill-state-oversight-anthropic-openai/"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "German State Gets First AfD Premier",
+                       "text":  "Ulrich Siegmund of the far-right Alternative for Germany has secured the premiership of Saxony-Anhalt, a first for the party.",
+                       "source":  {
+                                      "name":  "CBS News",
+                                      "url":  "https://www.cbsnews.com/world/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Greek Tomb Under Study in Romania",
+                       "text":  "Archaeologists are investigating an elaborate ancient Greek tomb at Dulcesti in Romania.",
+                       "source":  {
+                                      "name":  "Archaeology Magazine",
+                                      "url":  "https://archaeology.org/news/"
+                                  }
+                   }
+               ]
+}
