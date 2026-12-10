@@ -1,0 +1,1715 @@
+{
+    "label":  "Midday Edition",
+    "number":  5,
+    "publishedAt":  "2026-12-10T12:10:22+00:00",
+    "stories":  [
+                    {
+                        "id":  "elephant",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "human evolution",
+                                     "fossils"
+                                 ],
+                        "headline":  "An Elephant Dinner 2.6 Million Years Ago Rewrites Our Story",
+                        "deck":  "Stone tools found around a single carcass in Ethiopia are the oldest known sign of our ancient relatives butchering an elephant",
+                        "body":  [
+                                     "Scientists in Ethiopia have uncovered the oldest known elephant butchery: one adult animal surrounded by hundreds of stone tools, buried about 2.6 million years ago.",
+                                     "A cut-marked rib suggests early hominins took meat and marrow, while tooth marks show they were sharing the scene with formidable rivals, including hyenas and crocodiles."
+                                 ],
+                        "article":  [
+                                        "A single elephant, a scatter of sharp stones and one telltale cut on a rib have given scientists a remarkably early glimpse of our relatives at work. In a study published in Nature on Wednesday, researchers describe a site in Ethiopia\u0027s Afar region where hominins butchered an elephant about 2.6 million years ago. The authors say it is the oldest elephant butchery yet known.",
+                                        "The site, called Ali Toyta 2, lies in the Ledi-Geraru research area in north-eastern Ethiopia. The team dated the layer using geological and magnetic evidence. It holds the remains of one adult of an extinct species, Elephas shungurensis, together with more than 500 flaked stone tools and a couple of hammerstones used to make them.",
+                                        "Because the site was buried quickly, researchers say it preserves something close to a single moment. The authors argue that tools were being made right beside the carcass, which they say links toolmaking directly to butchery. These tools belong to the Oldowan tradition, the simple but effective sharp flakes and cores that are among the earliest technologies made by human ancestors.",
+                                        "The meal was not a quiet one. Cut marks on a rib show hominins processing the body, while tooth marks on other bones, along with fossilised droppings, indicate that predators such as hyenas and crocodiles were competing for the same food.",
+                                        "The study does not show that the elephant was hunted. Some coverage has described it as a hunt, but the evidence points to the extraction of meat and marrow, and it does not say how the animal died. There are other limits too: the case rests on one carcass and one cut-marked rib, and no hominin bones were found, so nobody knows which species did the work.",
+                                        "Meat and marrow are rich sources of energy, and the question of when our ancestors began using large animals matters to debates about how bigger brains and new ways of living emerged. A site like this suggests that by 2.6 million years ago, at least some hominins could take advantage of the largest animals on the landscape.",
+                                        "Ledi-Geraru is already known to students of human origins. A jawbone found there, dated to about 2.8 million years ago, is among the earliest fossils assigned to our own genus, Homo, and stone tools of similar age to the new site have been found nearby."
+                                    ],
+                        "context":  "Evidence for early butchery usually comes from scattered cut-marked bones. Finding a single large animal with the tools made to process it is rare, and it pushes this behaviour back to the very start of the known stone-tool record.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/elephant.jpg",
+                                      "caption":  "A stone tool from Bokol Dora, another 2.6 million-year-old Oldowan site in the same Ledi-Geraru area of Ethiopia (file photo).",
+                                      "credit":  "David R. Braun, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A flaked stone tool"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/elephant-2.jpg",
+                                       "caption":  "Fossil of Elephas recki, an extinct African elephant closely related to the kind found at the site (museum file photo).",
+                                       "credit":  "Ghedo, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A fossil elephant specimen in a museum"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Nature",
+                                            "url":  "https://www.nature.com/articles/s41586-026-11386-7"
+                                        },
+                                        {
+                                            "name":  "EurekAlert",
+                                            "url":  "https://www.eurekalert.org/news-releases/1155068"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeologymag.com/2026/12/earliest-known-elephant-butchery-found-in-ethiopia/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "israel",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "middle east",
+                                     "elections"
+                                 ],
+                        "headline":  "Israel\u0027s Parliament Votes on Government That Would Unseat Netanyahu",
+                        "deck":  "Former army chief Gadi Eisenkot is expected to win a narrow confidence vote this afternoon",
+                        "body":  [
+                                     "The Knesset is due to vote at 3.30pm UK time on a minority government led by Gadi Eisenkot, a former chief of the Israeli military.",
+                                     "If it passes, Mr Eisenkot would replace Benjamin Netanyahu, who has urged supporters to do everything possible to stop him."
+                                 ],
+                        "article":  [
+                                        "Israel could have a new prime minister by this evening. The Knesset is scheduled to hold a confidence vote at 5.30pm local time, 3.30pm in Britain, on the government assembled by Gadi Eisenkot after an election in October produced no clear winner.",
+                                        "Al Jazeera and the Times of Israel both report that Mr Eisenkot is expected to win narrowly. The margin matters because his would be a minority government. According to Al Jazeera, the ultra-Orthodox United Torah Judaism party\u0027s decision to join took his coalition to 54 members of the 120-seat parliament, against 46 for Mr Netanyahu\u0027s bloc.",
+                                        "A majority of seats would be 61, so the outcome depends on how the remaining members vote, and whether any abstain. The Times of Israel reports that some members of Mr Eisenkot\u0027s own bloc had planned to vote against or abstain, and that one MP from his Yashar party, Chili Tropper, quit the Knesset after coming under pressure not to vote against the government.",
+                                        "The run-up has been tense. Mr Netanyahu, who is serving as caretaker prime minister, said in a video address that his supporters \"must do everything to stop\" the new government, and right-wing demonstrators gathered outside the Knesset.",
+                                        "Mr Eisenkot served as chief of staff of the Israel Defence Forces from 2015 to 2019 before moving into politics. He now leads the Yashar party.",
+                                        "The vote had not taken place when this edition went to press. If it passes, the new ministers would take office and Mr Netanyahu would move to the opposition. If it fails, Israel\u0027s political deadlock continues.",
+                                        "Under Israel\u0027s system, voters choose party lists rather than a prime minister directly, and a government needs the confidence of the Knesset to take office. With dozens of seats split among many parties, small groups can decide who governs, and coalition agreements often turn on issues such as religious affairs, military service and budgets.",
+                                        "A minority government can be sworn in if more members vote for it than against it, but it may then find it hard to pass laws and, in particular, a budget. How long such an arrangement lasts would depend on whether parties outside the coalition choose to bring it down."
+                                    ],
+                        "context":  "Mr Netanyahu is Israel\u0027s longest-serving prime minister and has dominated its politics for most of the past two decades. A change of government would come during a period of conflict across the region.",
+                        "perspectives":  "Mr Eisenkot\u0027s allies present his government as a way out of the deadlock left by October\u0027s election. Mr Netanyahu and his supporters oppose it strongly and have called for it to be blocked.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/israel.jpg",
+                                      "caption":  "Gadi Eisenkot (file photo).",
+                                      "credit":  "Ronen Horesh, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Gadi Eisenkot"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/israel-2.jpg",
+                                       "caption":  "The Knesset building in Jerusalem, where the vote is due to be held (file photo).",
+                                       "credit":  "Clema12, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The front of the Israeli parliament building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Times of Israel",
+                                            "url":  "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "flu",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "flu",
+                                     "winter"
+                                 ],
+                        "headline":  "Flu Patients in English Hospitals Jump by Half in a Week",
+                        "deck":  "An average of 5,793 beds a day were filled by flu patients, close to the highest level on record",
+                        "body":  [
+                                     "The number of people in hospital in England with flu rose 51% in a week, to an average of 5,793 a day, NHS figures published today show.",
+                                     "The health service said it is the highest level recorded for this point in the winter, with ambulance delays and busy A\u0026E departments adding to the pressure."
+                                 ],
+                        "article":  [
+                                        "Flu is hitting English hospitals early and hard. Weekly figures released by NHS England today show an average of 5,793 patients a day in beds with the virus last week, up from 3,834 the week before. Of those, 212 were in critical care.",
+                                        "Reports differ on how to describe the record. NHS-based coverage says it is the highest figure ever recorded for this time of year. One outlet notes it is just below the all-time weekly peak of 5,868, set in early January 2023, while another account calls it the highest weekly average the service has recorded. On either reading, the level is exceptionally high for early December.",
+                                        "Other measures are also under strain. About 13% of ambulance handovers last week, covering 12,498 patients, took more than an hour. In November, A\u0026E departments saw an average of 82,365 patients a day, the highest since comparable records began in 2010.",
+                                        "Covid has not gone away either. Patients with Covid in hospital averaged 2,203 a day, up 16% on the previous week.",
+                                        "The NHS says it has given more than 18 million flu vaccinations this autumn and winter, and is urging those who are eligible and have not yet had one to come forward. Vaccines are offered free to groups including older people, pregnant women, those with certain long-term conditions and young children.",
+                                        "Hospitals usually face their heaviest flu pressure around the new year, so health leaders will be watching whether the current climb levels off or continues into the Christmas period. Anyone who is seriously unwell is still advised to seek help, using 999 in emergencies and NHS 111 for other urgent concerns.",
+                                        "Flu spreads easily through coughs, sneezes and contaminated surfaces. For most healthy people it means a week or so of fever, aches and exhaustion, but it can lead to pneumonia and other serious complications, particularly in the very young, the old and those with existing illnesses.",
+                                        "The pressure on beds affects more than flu patients. When wards are full, people can wait longer in emergency departments to be admitted, and ambulances queue to hand over. The NHS advises people with symptoms to rest, drink plenty of fluids and avoid close contact with those at higher risk."
+                                    ],
+                        "context":  "Flu waves vary greatly from year to year. An early surge leaves less time for vaccination to build protection before the busiest weeks, when hospitals are also dealing with cold weather and staff sickness.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/flu.jpg",
+                                      "caption":  "Ambulances outside an English hospital, Darent Valley in Kent (file photo).",
+                                      "credit":  "Elshad, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Ambulances parked outside a hospital"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/flu-2.jpg",
+                                       "caption":  "A flu vaccine of the kind offered by the NHS (file photo).",
+                                       "credit":  "Whispyhistory, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A flu vaccine syringe and box"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NHS England",
+                                            "url":  "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/record-high-flu-hospitalisations-england-101424783.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fed",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "interest rates",
+                                     "us economy",
+                                     "markets"
+                                 ],
+                        "headline":  "US Raises Interest Rates and Signals More, Defying Trump",
+                        "deck":  "The Federal Reserve voted unanimously for a quarter-point rise despite a White House push for cuts",
+                        "body":  [
+                                     "America\u0027s central bank raised its main interest rate to between 4% and 4.25% last night and indicated at least two further increases in 2027.",
+                                     "President Trump accused the Federal Reserve of doing everything possible to damage the economy. Its chair, Kevin Warsh, said the decision was taken independently."
+                                 ],
+                        "article":  [
+                                        "The US Federal Reserve raised its benchmark interest rate by a quarter of a percentage point on Wednesday, to a range of 4% to 4.25%. It was the second increase since September, and every voting member backed it.",
+                                        "The signal about the future drew as much attention as the move. Officials\u0027 projections point to at least two more rises next year, which was more than some investors had hoped for.",
+                                        "The decision came after unusual pressure from the White House. In the days beforehand, an aide to President Trump emailed members of the Fed\u0027s board urging a cut. Mr Warsh, who was sworn in as chair in May, confirmed that board members had received the message, though he said he had not received it himself.",
+                                        "At his news conference Mr Warsh said he had a \"very good relationship\" with the president and played down concerns about the bank\u0027s independence. He described the rise as removing a further dose of support for the economy.",
+                                        "Mr Trump was blunt. \"The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America,\" he wrote on Truth Social, without naming Mr Warsh.",
+                                        "Markets reacted cautiously. US share indices and futures slipped, with technology stocks weakest. Government bond yields fell, an unusual response to a rate rise, which some traders took as a sign that they believe the bank will bring inflation under control.",
+                                        "The Bank of England announces its own decision next Thursday, 17 December, and markets expect a rise from 4% to 4.25%. The Fed has two goals set by Congress: stable prices and high employment. When inflation runs above its 2% target, it usually raises rates, which makes loans and credit cards more expensive and cools spending. The effects take many months to feed through.",
+                                        "For British readers, a higher US rate tends to support the dollar and can raise the cost of goods priced in it, including oil. It can also push up borrowing costs in global markets that influence the pricing of UK fixed-rate mortgages."
+                                    ],
+                        "context":  "Central banks raise interest rates to slow price rises, at the cost of making borrowing dearer. US rates influence borrowing costs and currencies around the world, including in Britain.",
+                        "perspectives":  "The president argues that higher rates hold back growth. The Fed\u0027s officials judge that further tightening is needed and say their decisions are made independently of politics.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/fed.jpg",
+                                      "caption":  "Federal Reserve chair Kevin Warsh at his swearing-in, May 2026.",
+                                      "credit":  "The White House, Public domain, via Wikimedia Commons",
+                                      "alt":  "Kevin Warsh speaking"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/fed-2.jpg",
+                                       "caption":  "The Federal Reserve\u0027s Eccles Building in Washington (file photo).",
+                                       "credit":  "Federalreserve, Public domain, via Wikimedia Commons",
+                                       "alt":  "A white stone government building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+                                        },
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804"
+                                        },
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dogs",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "dogs",
+                                     "dna",
+                                     "history",
+                                     "animals"
+                                 ],
+                        "headline":  "Sausage Dogs\u0027 Family Tree Reaches Back to the Middle Ages",
+                        "deck":  "Ancient DNA shows the lines behind many European breeds had split centuries before the Victorians",
+                        "body":  [
+                                     "The Victorians are often credited with creating modern dog breeds, but ancient DNA shows the roots of several go back to at least the 12th and 13th centuries.",
+                                     "A 16th-century dog from Germany even carried the short-leg gene variant seen in today\u0027s dachshunds."
+                                 ],
+                        "article":  [
+                                        "If your dog looks as though it belongs in a medieval tapestry, it may have a point. A study in Nature finds that the genetic lines leading to many modern European breeds had already begun to separate by the high Middle Ages, hundreds of years before kennel clubs wrote down breed standards.",
+                                        "The team, led by Laura Botigué of Spain\u0027s CSIC and the Centre for Research in Agricultural Genomics, sequenced the genomes of 51 ancient dogs excavated in Spain, Germany and Hungary. They compared them with 30 previously published ancient genomes and with 331 modern breeds and village dogs.",
+                                        "Dogs from before about 1200 showed no strong connection to any particular modern breed. After that, distinct lines appear. Greyhounds, pointers and mastiffs all show close ties to medieval animals, and a 16th-century German dog carried the variant for short legs that dachshunds still have.",
+                                        "What drove the change? The authors point to trade and social networks. Dr Botigué suggests that the exchange of hunting dogs between European courts may have encouraged people to breed them more deliberately. Hunting was a prized aristocratic pursuit, and specialised dogs for chasing, scenting or pulling down game were valuable.",
+                                        "None of this means medieval dogs were identical to today\u0027s pedigrees. The intense breeding of the 19th century did much to fix the shapes and coats we recognise now. The new work suggests it built on lines that were already old.",
+                                        "There are gaps. The samples are unevenly spread, with little from France or Britain, and few from the early Middle Ages. The researchers say further ancient DNA could push some origins back further still.",
+                                        "Ancient DNA has transformed the study of animal history. By reading genetic material preserved in bones and teeth, researchers can see which traits existed at a given time, rather than guessing from modern animals or from artworks. Paintings and manuscripts show dogs of many shapes, but cannot say whether they are the ancestors of any living breed.",
+                                        "Understanding when breeds formed also has practical interest. Centuries of selection, and especially the closed pedigrees of recent times, have left some breeds with inherited health problems linked to the very features they were bred for."
+                                    ],
+                        "context":  "Dogs were the first animals people domesticated, many thousands of years ago. Most of the hundreds of breeds recognised today were formally defined only in the past two centuries.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/dogs.jpg",
+                                      "caption":  "Hunting dogs in a medieval manuscript of the Book of the Hunt.",
+                                      "credit":  "Meister des Livre de la Chasse, Public domain, via Wikimedia Commons",
+                                      "alt":  "A medieval illustration of hunters and dogs"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/dogs-2.jpg",
+                                       "caption":  "A modern dachshund (file photo).",
+                                       "credit":  "Canarian, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A short-legged dachshund"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Nature",
+                                            "url":  "https://www.nature.com/articles/s41586-026-11383-w"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-dna-rewrites-history-dogs-roots.html"
+                                        },
+                                        {
+                                            "name":  "Scientific American",
+                                            "url":  "https://www.scientificamerican.com/article/sausage-dogs-and-other-breeds-have-a-far-more-ancient-lineage-than-we-thought/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "eritrea",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "immigration",
+                                     "uk politics",
+                                     "home office"
+                                 ],
+                        "headline":  "Britain Bans All Eritrean Visitors in Row Over Deportations",
+                        "deck":  "It is the first time the UK has suspended visit visas for an entire country",
+                        "body":  [
+                                     "Eritrean nationals can no longer get visas to visit Britain, the Home Office announced today, because their government will not take back people with no right to remain.",
+                                     "Home Secretary Shabana Mahmood said Eritrea had had every chance to cooperate. Rights groups criticised the move, citing the country\u0027s record of repression."
+                                 ],
+                        "article":  [
+                                        "The Government has closed Britain\u0027s door to Eritrean visitors. The ban announced today covers all visits, including holidays, family trips and business travel, and the Home Office says it is the first time UK visas have been suspended for a whole country.",
+                                        "Ministers say Eritrea has refused to accept the return of its nationals who have committed crimes or had asylum claims rejected. \"Eritrea has had every chance to accept the return of criminals and those with no right to be in the UK,\" Ms Mahmood said. The restriction will stay until the country cooperates, including accepting escorted returns.",
+                                        "Ms Mahmood first threatened the step in October. Eritrea\u0027s embassy in London then dismissed the warning as a \"perfunctory political gimmick\".",
+                                        "Government figures show 6,952 Eritrean asylum seekers arrived in the year to June 2026, the second-highest of any nationality after Pakistan, and 5,875 of them came by small boat. Some 84% of Eritrean asylum claims were accepted, a rate second only to Sudan\u0027s.",
+                                        "The direct effect on visitors is small. Eritreans received 269 of the 2.2 million visit visas issued over the period, along with 77 work visas and 33 study visas.",
+                                        "Britain has used the threat before. Angola and Namibia agreed to cooperate after warnings in 2025, and the Democratic Republic of Congo reached an agreement in February after its officials lost preferential visa treatment. A Home Office source indicated that other countries could face similar action.",
+                                        "Eritrea has been led by President Isaias Afwerki since independence in 1993 and has not held national elections. Open-ended compulsory national service is one of the main reasons many people give for leaving, and it has been criticised by UN investigators.",
+                                        "The ban applies to people seeking to visit. It does not by itself change the legal position of Eritreans already in Britain or the duty to consider asylum claims, which are decided on whether a person faces a real risk if returned."
+                                    ],
+                        "context":  "Returning people who have no right to stay depends on their home country agreeing to accept them. Eritrea, in the Horn of Africa, is widely described by human rights organisations as one of the world\u0027s most repressive states.",
+                        "perspectives":  "Ministers argue visa penalties are a fair lever on governments that will not take back their citizens. Critics say the ban punishes ordinary people, and note that most Eritreans who claim asylum in Britain are found to need protection.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/eritrea.jpg",
+                                      "caption":  "Home Secretary Shabana Mahmood (file photo).",
+                                      "credit":  "UK Home Office, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Shabana Mahmood"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/eritrea-2.jpg",
+                                       "caption":  "The Home Office in Marsham Street, London (file photo).",
+                                       "credit":  "Stephen Richards, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "The Home Office building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/eritreans-banned-entering-uk-over-104633074.html"
+                                        },
+                                        {
+                                            "name":  "AOL UK",
+                                            "url":  "https://www.aol.co.uk/articles/eritrean-nationals-blocked-visiting-uk-110103000.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "maternity",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "nhs",
+                                     "maternity",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Every Pregnant Woman in England to Be Offered Named Midwife",
+                        "deck":  "A £70m plan follows a series of maternity care scandals, with full rollout targeted for 2029",
+                        "body":  [
+                                     "Health Secretary Yvette Cooper has set out plans to give each expectant mother a named midwife and team, offering continuity before and after birth.",
+                                     "The £70m package also covers faster assessment of urgent concerns, bereavement suites and mental health support. Some bereaved families have said it does not go far enough."
+                                 ],
+                        "article":  [
+                                        "The Government has promised to change how women are looked after during pregnancy. Under plans announced by Health Secretary Yvette Cooper, every pregnant woman in England would be offered a named midwife, backed by a dedicated team, and a named obstetrician where needed.",
+                                        "The aim is continuity: one familiar point of contact before and after the birth. The named midwife would not be guaranteed to attend the delivery itself.",
+                                        "Of the £70m announced, up to £50m is for better triage and safety, including trials of a standard under which women who raise concerns are assessed within 15 minutes. A further £5m would put a midwifery leader in every unit to support the new model, and £15m would go on bereavement suites and expanded perinatal mental health services.",
+                                        "Ministers have set a target of rolling out the named-midwife model across England by 2029. They also want to halve the gap in outcomes for black and Asian women and those from the poorest areas within five years, and to close it within ten. A National Maternity and Neonatal Commissioner is promised.",
+                                        "The idea is not new. Continuity of carer was set out as long ago as 1993 but has never been fully delivered, largely because of staffing and funding pressures. Some outlets note that ministers have not yet said where the 15-minute standard will be tried, or when every woman will be able to have a named midwife.",
+                                        "This is described as the first phase. Wider reforms, including new national standards for maternity and neonatal care, are expected in summer 2027.",
+                                        "Research has generally linked continuity of carer with better experiences and, in some trials, fewer early births. It also asks more of midwives, who may need to work in small teams with flexible hours, which is one reason earlier attempts to extend it stalled.",
+                                        "For families expecting a baby now, little changes immediately. Care continues as at present while trials are set up and the wider plan is written, and anyone worried about their pregnancy, such as a change in the baby\u0027s movements, should contact their maternity unit straight away."
+                                    ],
+                        "context":  "Maternity services in England have faced repeated inquiries into avoidable deaths and injuries. Reviews have often highlighted women\u0027s concerns not being heard and care being fragmented between many different staff.",
+                        "perspectives":  "Ministers say the plan is a first step towards safer, more personal care. Some bereaved families have criticised it, and questions remain over whether there will be enough midwives to deliver it.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/maternity.jpg",
+                                      "caption":  "Health Secretary Yvette Cooper (official portrait, 2024).",
+                                      "credit":  "Simon Dawson / No10 Downing Street, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Portrait of Yvette Cooper"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/maternity-2.jpg",
+                                       "caption":  "The maternity unit at Bradford Royal Infirmary (file photo).",
+                                       "credit":  "Stephen Armstrong, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A hospital maternity unit building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "AOL UK",
+                                            "url":  "https://www.aol.co.uk/articles/nhs-pregnant-women-named-midwife-224429000.html"
+                                        },
+                                        {
+                                            "name":  "MadeForMums",
+                                            "url":  "https://www.madeformums.com/news/health-news/nhs-maternity-care-reforms-named-midwife/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "telnami",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient history",
+                                     "underwater"
+                                 ],
+                        "headline":  "Divers Map a Drowned Bronze Age Port Off Israel",
+                        "deck":  "Houses, tombs and an anchorage from more than 3,000 years ago lie beneath the shallows",
+                        "body":  [
+                                     "Archaeologists have documented stone houses, graves and a coastal structure under the sea at Tel Nami, south of Haifa.",
+                                     "The drowned remains belong to a trading town that prospered about 3,300 years ago, and may offer a rare complete picture of an ancient harbour."
+                                 ],
+                        "article":  [
+                                        "Beneath the clear shallows of Israel\u0027s Mediterranean coast lie the foundations of a town where merchants once unloaded goods. Surveys carried out between 2017 and 2025 by teams from the University of Haifa and the University of California San Diego have recorded submerged stone houses, tombs and a coastal structure in Neve Yam Bay.",
+                                        "They belong to Tel Nami, a settlement occupied about 4,000 years ago that had become a prosperous coastal city by about 3,300 years ago, around the age of the Egyptian pharaoh Ramesses II. Part of it now forms a small peninsula. The rest is under water.",
+                                        "The layout of the drowned houses closely matches that of homes excavated earlier on land, helping researchers join the two halves of the site. Divers also recorded three stone-lined graves north-east of the settlement, as well as anchors.",
+                                        "Michal Artzy, who led earlier excavations, interpreted Tel Nami as a trading hub where sea and overland routes met.",
+                                        "Researchers say the south-eastern Mediterranean has lacked an ancient port where houses, docks, storage, wrecks and anchors all survive together, and that this site may help to fill the gap. Whether the town had purpose-built harbour works is still an open question.",
+                                        "One study suggests the sea was at least two metres lower at the end of the Bronze Age than it is today, which would explain how streets and homes came to be underwater.",
+                                        "Underwater sites bring their own difficulties. Waves and shifting sand can expose remains one season and bury them the next, which is why researchers return over many years and record what they see with measured drawings, photographs and digital models.",
+                                        "They also offer rewards. Material that would have been ploughed up, built over or robbed on land can survive on the seabed. As coasts continue to change with rising seas and development, archaeologists are keen to document such places while they can."
+                                    ],
+                        "context":  "The Late Bronze Age saw a web of trade linking Egypt, the Levant, Cyprus and Greece. Much of that world collapsed around 1200 BC.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/telnami.jpg",
+                                      "caption":  "Atlit Bay at Neve Yam, the stretch of coast where the surveys took place (file photo).",
+                                      "credit":  "משה ענבר, CC BY 2.5, via Wikimedia Commons",
+                                      "alt":  "A rocky Mediterranean bay"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/telnami-2.jpg",
+                                       "caption":  "The Neve Yam shoreline seen from the sea in an archive photograph by Zoltan Kluger.",
+                                       "credit":  "Zoltan Kluger, Public domain, via Wikimedia Commons",
+                                       "alt":  "Black and white view of a coast from the sea"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GreekReporter",
+                                            "url":  "https://greekreporter.com/2026/12/10/submerged-bronze-age-city-israel/"
+                                        },
+                                        {
+                                            "name":  "La Brujula Verde",
+                                            "url":  "https://www.labrujulaverde.com/en/2026/12/underwater-discovery-off-israels-coast-reveals-houses-tombs-and-anchorage-of-a-port-more-than-3000-years-old-from-the-time-of-ramesses-ii/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "shutdown",
+                        "topic":  "Politics",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "us politics",
+                                     "iran war",
+                                     "government"
+                                 ],
+                        "headline":  "US Government Shutdown Looms After Senate Vote Fails",
+                        "deck":  "Funding runs out on Friday, with Democrats seeking limits on money for the war with Iran",
+                        "body":  [
+                                     "The US Senate failed on Wednesday to advance a sweeping funding bill, leaving little time to prevent parts of the federal government from closing.",
+                                     "The House of Representatives has passed a simpler stopgap, but Senate leaders say they are sticking with their own package."
+                                 ],
+                        "article":  [
+                                        "Washington is again close to a shutdown. Current federal funding expires on Friday, and without a new law a gap would begin on Saturday, forcing affected agencies to halt some work.",
+                                        "On Wednesday a procedural vote in the Senate fell short of the 60 needed to move forward. Republicans lead the chamber but need Democratic support to reach that threshold.",
+                                        "The Senate package is large. It would fund agencies until 19 March and also carry major legislation, including the annual defence policy bill, a farm bill, healthcare measures and the renewal of a foreign surveillance programme.",
+                                        "The House has taken a narrower route, passing a stopgap by 344 votes to 74 that would keep money flowing until March. The war with Iran is at the heart of the dispute. Democrats want restrictions on funding for it, and reporting says their opposition sank the Senate vote. The House bill contains no such limits.",
+                                        "Senate Majority Leader John Thune said on Wednesday that the Senate remained focused on its own package and was not negotiating with the House. That leaves several possibilities: a last-minute compromise, the Senate accepting the House bill, or a lapse in funding.",
+                                        "During a shutdown, many federal workers are sent home or work without pay until it ends, while services considered essential, such as air traffic control and the military, continue.",
+                                        "Not every shutdown is the same. If Congress has already funded some departments for the full year, they carry on as normal. Social Security pensions are paid from permanent funding and continue, but national parks, some research and many administrative services can be reduced or paused.",
+                                        "Federal employees are normally given back pay once funding is restored, although contractors may not be. The longer a closure lasts, the more visible the effects become, including delays at airports if unpaid staff are absent. That pressure usually pushes both parties towards an agreement."
+                                    ],
+                        "context":  "US government agencies need regular approval from Congress to spend money. Disputes over those bills have caused several shutdowns in recent years.",
+                        "perspectives":  "Democrats say any funding deal should place limits on spending for the Iran war. Republican leaders want their package passed, while some in the House favour a straightforward extension.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/shutdown.jpg",
+                                      "caption":  "The US Capitol in Washington (file photo).",
+                                      "credit":  "Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The US Capitol building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/shutdown-2.jpg",
+                                       "caption":  "Senate Majority Leader John Thune (official portrait).",
+                                       "credit":  "U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons",
+                                       "alt":  "Portrait of John Thune"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+                                        },
+                                        {
+                                            "name":  "US News (AP)",
+                                            "url":  "https://www.usnews.com/news/politics/articles/2026-12-09/us-senate-fails-to-advance-its-own-government-funding-bill-to-avert-a-shutdown"
+                                        },
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "metoffice",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "weather",
+                                     "el nino"
+                                 ],
+                        "headline":  "2027 Is Very Likely to Be Hottest Year on Record",
+                        "deck":  "The Met Office forecast comes as data confirm November was the first month more than 2C above pre-industrial levels",
+                        "body":  [
+                                     "The Met Office expects next year to be about 1.7C warmer than the late 19th century, which would make it the hottest since records began in 1850.",
+                                     "Separately, the EU\u0027s Copernicus service confirmed that November averaged 2.05C above that baseline, a first for any calendar month."
+                                 ],
+                        "article":  [
+                                        "Next year is on course to set a new global temperature record. The Met Office forecasts an average for 2027 of between 1.58C and 1.82C above the 1850 to 1900 level, with a central estimate of 1.70C.",
+                                        "The office says 2027 is very likely to be the warmest year on record. Professor Adam Scaife, who leads the forecasting team, went further, describing it as virtually certain.",
+                                        "A powerful El Niño is a major reason. This natural warming of the tropical Pacific releases heat into the atmosphere, and its biggest effect on global temperature tends to be felt the following year. The World Meteorological Organization says the current event, the strongest since modern records began in 1950, should peak between December and January and last at least until March.",
+                                        "But the Met Office stresses that El Niño is only part of the story. Even without it, greenhouse gases would keep 2027 among the warmest years recorded. If the forecast is right, it will be the fifth year in a row at least 1.4C above the pre-industrial average.",
+                                        "Today\u0027s monthly bulletin from Copernicus shows how warm things already are. November\u0027s global average was 2.05C above the baseline, daily temperatures stayed at or above 2C for the last 12 days of the month, and sea surfaces set a November record. The service puts the chance of 2026 matching or beating 2024, the current hottest year, at more than 70%.",
+                                        "One month above 2C does not mean the Paris Agreement limits have been broken, because those are judged on averages over many years.",
+                                        "Hotter global averages do not mean every place has a record year, or that Britain cannot have cold snaps. They do raise the odds of severe heatwaves, heavier downpours and marine heat that damages coral reefs and fisheries.",
+                                        "El Niño also shifts rainfall around the world, tending to bring drought to some regions and floods to others. Aid agencies use forecasts like this one to prepare supplies in places likely to be hit, and farmers and governments use them to plan planting and water storage."
+                                    ],
+                        "context":  "The 2015 Paris Agreement aims to keep long-term warming well below 2C and to pursue efforts to limit it to 1.5C. Individual hot months and years are warning signs of how close the long-term average is getting.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/metoffice.jpg",
+                                      "caption":  "The Met Office headquarters in Exeter (file photo).",
+                                      "credit":  "Derek Harper, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A large glass office building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/metoffice-2.jpg",
+                                       "caption":  "How El Niño warms the Pacific: NOAA maps of the major 1997 event (file image).",
+                                       "credit":  "NOAA, Public domain, via Wikimedia Commons",
+                                       "alt":  "Maps showing warm Pacific sea temperatures"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Met Office",
+                                            "url":  "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+                                        },
+                                        {
+                                            "name":  "STV News",
+                                            "url":  "https://news.stv.tv/world/2027-set-to-be-hottest-year-on-record-says-met-office"
+                                        },
+                                        {
+                                            "name":  "Eco-Business",
+                                            "url":  "https://www.eco-business.com/news/november-becomes-first-month-to-exceed-2c-above-pre-industrial-levels-copernicus/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cyber",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cyber security",
+                                     "ai",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Ransom Payments to Hackers to Be Banned for Public Bodies",
+                        "deck":  "A national cyber plan would bar hospitals, councils, schools and key infrastructure firms from paying",
+                        "body":  [
+                                     "Ministers plan to make it illegal for public bodies and operators of critical infrastructure to pay hackers who lock up their computer systems.",
+                                     "Medium and large businesses would have to report ransomware attacks, under a National Cyber Action Plan that also funds a new AI-powered Cyber Shield."
+                                 ],
+                        "article":  [
+                                        "Britain intends to take away the payday for hackers who target public services. The National Cyber Action Plan, launched by Security Minister Dan Jarvis on Wednesday, proposes a ban on ransom payments by public bodies and the operators of critical national infrastructure. Ministers call it a world first.",
+                                        "Ransomware is software that scrambles an organisation\u0027s files or systems until a fee is paid. Under the plan, hospitals, schools and councils would be covered, as would firms running essential services such as power stations and transport hubs.",
+                                        "Private companies would not be banned from paying, but medium and large businesses would have to report attacks, reportedly within 72 hours, and tell the authorities about payments.",
+                                        "The package includes more than 40 measures. It sets aside £60m for the first phase of a UK Cyber Shield, which would develop AI systems to help detect and block attacks, working with British security firms. A £90m programme is intended to help small and medium-sized companies, though it is not clear how much of that sum is new.",
+                                        "Mr Jarvis described the moment as one of \"national reckoning\" on cyber security, and the Government has asked AI companies to help with national cyber defence.",
+                                        "The bans need legislation and are not yet in force, and sources differ on which bill will carry them. Supporters argue that refusing to pay makes targets less attractive. A common concern about such bans is what happens to a victim whose services cannot easily be restored.",
+                                        "Paying a ransom offers no guarantee. Criminals may fail to restore systems, keep copies of stolen data or return with fresh demands, and official advice has long discouraged payment. The new step would turn that advice into law for the public sector and essential services.",
+                                        "Organisations can reduce the damage by keeping separate backups that attackers cannot reach, updating software promptly, requiring a second check when staff log in and rehearsing how they would keep running without their computers."
+                                    ],
+                        "context":  "Recent attacks on British retailers, councils and health service suppliers have caused weeks of disruption. Australia is dealing with its own wave of breaches this month.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/cyber.jpg",
+                                      "caption":  "Security Minister Dan Jarvis (official portrait).",
+                                      "credit":  "UK Home Office, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Dan Jarvis"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/cyber-2.jpg",
+                                       "caption":  "GCHQ in Cheltenham, the parent body of the National Cyber Security Centre (file photo).",
+                                       "credit":  "Ian S, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Aerial or ground view of the GCHQ building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban"
+                                        },
+                                        {
+                                            "name":  "Computer Weekly",
+                                            "url":  "https://www.computerweekly.com/news/366641790/UK-to-build-national-cyber-shield-to-protect-against-AI-cyber-threats"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "incense",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "arabia",
+                                     "history"
+                                 ],
+                        "headline":  "World\u0027s Oldest Incense Burned in a Desert Monument",
+                        "deck":  "Resin residues show fragrant smoke rose in northern Arabia nearly 7,000 years ago",
+                        "body":  [
+                                     "Chemical traces in a stone monument in Saudi Arabia show people were burning aromatic resins there nearly 7,000 years ago.",
+                                     "That is more than 1,000 years before the earliest previously documented use of incense, researchers report."
+                                 ],
+                        "article":  [
+                                        "Long before temples and cathedrals filled with fragrant smoke, people in the Arabian desert were doing something remarkably similar. Researchers have found the burned remains of aromatic resins inside a Neolithic stone structure at Jebel Dhaya in northern Saudi Arabia.",
+                                        "The structure is a mustatil, one of the many long rectangular monuments built of stone across north-western Arabia. They are older than Stonehenge and the Egyptian pyramids, and are thought to have been used for ritual gatherings.",
+                                        "Chemical analysis identified material from conifers and from Pistacia, the group of trees and shrubs that includes the source of mastic. Radiocarbon dating places the burning between about 4938 and 4728 BC. The team says this pushes the known history of incense back by more than a millennium.",
+                                        "The resins were not burned alone. At the same time, people placed partly burned cattle skulls and horns in the structure, suggesting that scent and offerings were part of the same ceremony.",
+                                        "The authors, whose work appears in the journal PNAS and involves Australia\u0027s Griffith University among others, argue that the practice grew out of customs already established among local Neolithic communities rather than being brought in from elsewhere.",
+                                        "One caution is worth keeping in mind. The evidence comes from a single niche in a single monument, and the ash suggests burning over a short period. Testing other mustatils will show whether incense was a common part of life among their builders.",
+                                        "Mustatils take their name from the Arabic word for rectangle. Large numbers have been identified, many from the air and from satellite images, and they range from modest outlines to structures hundreds of metres long. Excavations at some have turned up animal remains placed near an upright stone, which is why researchers link them to ceremony.",
+                                        "Detecting incense so long after the fact relies on molecules that survive in ash and soot. By matching these chemical fingerprints to plant families, scientists can tell resins deliberately heated for their smell from ordinary firewood."
+                                    ],
+                        "context":  "Arabia later became famous for its incense trade, with frankincense and myrrh carried by camel caravans to the Mediterranean. The new evidence is thousands of years older than that trade.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/incense.png",
+                                      "caption":  "A mustatil, one of Arabia\u0027s ancient stone monuments, from a published study (file image).",
+                                      "credit":  "Kennedy et al., CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A rectangular stone structure in desert landscape"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/incense-2.jpg",
+                                       "caption":  "Resin incense burning in Oman (file photo; the ancient residues were from conifer and Pistacia resins).",
+                                       "credit":  "\"dronepicr\", CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Smoke rising from burning incense"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PNAS",
+                                            "url":  "https://www.pnas.org/doi/10.1073/pnas.2620708123"
+                                        },
+                                        {
+                                            "name":  "Griffith University",
+                                            "url":  "https://news.griffith.edu.au/2026/12/09/worlds-oldest-known-incense-burned-nearly-7000-years-ago/"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-world-oldest-incense-years.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nobel",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "nobel",
+                                     "human rights",
+                                     "international law"
+                                 ],
+                        "headline":  "Navi Pillay Receives Nobel Peace Prize as Israel Boycotts",
+                        "deck":  "The South African judge was honoured in Oslo for work on peace and international law",
+                        "body":  [
+                                     "Navi Pillay, 85, a South African judge and former UN human rights chief, received the Nobel Peace Prize in Oslo today.",
+                                     "Israel declined to attend and President Trump criticised the choice, reflecting her role chairing a UN inquiry that accused Israel of genocide in Gaza."
+                                 ],
+                        "article":  [
+                                        "Navi Pillay collected the Nobel Peace Prize at Oslo City Hall today, 10 December, the anniversary of Alfred Nobel\u0027s death. The Norwegian Nobel Committee chose her for her efforts to promote peace and international law. She is the first South African woman to win it.",
+                                        "Ms Pillay built her career as a lawyer in apartheid South Africa before serving as a judge on the international tribunal for Rwanda and at the International Criminal Court, and as UN High Commissioner for Human Rights from 2008 to 2014. More recently she sat as a judge in the case that found Myanmar responsible for genocide against the Rohingya.",
+                                        "The award has been contentious. Ms Pillay chaired the UN Independent International Commission of Inquiry on the Occupied Palestinian Territory, which last year accused Israel of committing genocide in Gaza. Israel rejects that accusation.",
+                                        "The Israeli embassy in Oslo declined its invitation, and Israel\u0027s diaspora ministry had recommended that Ms Pillay be denied entry to Israel. Mr Trump also attacked the committee\u0027s recent choices on Truth Social. Ms Pillay called his criticism \"irresponsible\".",
+                                        "On the eve of the ceremony she said she believed the international legal order built after the Second World War would survive its present challenges.",
+                                        "The ceremony also came amid questions over the committee itself, whose chairman, Jørgen Watne Frydnes, is due to leave at the end of the month. The other Nobel prizes are presented in Stockholm this afternoon.",
+                                        "Nobel\u0027s will directed that the peace prize should honour work for fraternity between nations, the reduction of armies and the promotion of peace. It is chosen by a five-member committee appointed by the Norwegian parliament, separately from the Swedish bodies that select the other winners.",
+                                        "Laureates receive a medal, a diploma and prize money, and traditionally deliver a lecture at the ceremony. The prize carries no legal weight, but it often raises the profile of the winner\u0027s work and of the institutions they have served, in this case international courts and UN human rights bodies, several of which are under political and financial pressure."
+                                    ],
+                        "context":  "The Peace Prize is the only Nobel awarded in Norway rather than Sweden. It has often gone to figures whose work is politically disputed.",
+                        "perspectives":  "The committee and Ms Pillay\u0027s supporters see the award as backing for international law at a difficult moment. Israel and Mr Trump object, pointing to her inquiry\u0027s findings, which Israel says are false and biased.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/nobel.jpg",
+                                      "caption":  "Navi Pillay in 2023 (file photo).",
+                                      "credit":  "Wayamo Foundation, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Navi Pillay"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/nobel-2.jpg",
+                                       "caption":  "Oslo City Hall, where the prize is presented (file photo).",
+                                       "credit":  "Yair Haklai, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The brick towers of Oslo City Hall"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261210-navi-pillay-to-receive-nobel-peace-prize-at-ceremony-snubbed-by-israel"
+                                        },
+                                        {
+                                            "name":  "IOL",
+                                            "url":  "https://iol.co.za/news/south-africa/2026-12-10-navi-pillay-receives-nobel-peace-prize-in-oslo-amid-israeli-boycott-and-trump-criticism/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "houses",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "house prices",
+                                     "cost of living",
+                                     "mortgages"
+                                 ],
+                        "headline":  "House Price Falls Spread as Buyers Hold Back",
+                        "deck":  "Surveyors report the weakest price reading since late 2023, with mortgage rates near 6%",
+                        "body":  [
+                                     "Falling house prices became more widespread in November, according to the Royal Institution of Chartered Surveyors.",
+                                     "Interest from new buyers dropped for a third month. Scotland, Northern Ireland and North West England bucked the trend with price rises."
+                                 ],
+                        "article":  [
+                                        "Britain\u0027s housing market lost more momentum last month. The RICS house price balance, which measures the gap between surveyors reporting rises and falls, dropped to minus 41% from minus 37% in October, its lowest since late 2023.",
+                                        "A negative figure means more surveyors are seeing falls than rises. It does not mean prices are down 41%.",
+                                        "Demand weakened sharply. The balance for new buyer enquiries slid to minus 38% from minus 27%, with every English region negative. Agreed sales also slipped, and expectations for sales over the next three months fell to their lowest since March.",
+                                        "London and the South of England reported more downward pressure than average. Scotland, Northern Ireland and the North West still recorded increases. RICS economist Tarrant Parsons pointed to affordability, with typical fixed mortgage rates close to 6%. Markets expect the Bank of England to raise Bank Rate to 4.25% next week.",
+                                        "There was a glimmer of optimism further out, as expectations for the coming year improved. The number of homes being put up for sale was broadly stable. Other measures tell a similar story of a flat market. Nationwide said prices stagnated in November, while Halifax reported them 0.7% lower than a year earlier.",
+                                        "For homeowners, a gentle fall matters mainly if they need to sell or remortgage soon, especially those who bought recently with a small deposit. For first-time buyers, softer prices can improve the chance of negotiating, but monthly repayments depend heavily on the interest rate offered.",
+                                        "Many households coming off older fixed deals are likely to face higher payments. Lenders and debt advisers urge anyone expecting difficulty to speak to their lender early, since options such as extending the term of a loan may be available.",
+                                        "The RICS findings are based on surveyors\u0027 and estate agents\u0027 reports of what they see locally, so they indicate direction and breadth, not the exact size of price changes. Official figures based on completed sales arrive later and can paint a slightly different picture."
+                                    ],
+                        "context":  "The RICS survey is closely watched because surveyors often detect changes before they show up in completed sales figures. Lower prices can help first-time buyers, but high borrowing costs offset much of the benefit.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/houses.jpg",
+                                      "caption":  "Estate agents\u0027 boards in Oughtibridge, South Yorkshire (file photo).",
+                                      "credit":  "Terry Robinson, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A cluster of for sale signs"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/houses-2.jpg",
+                                       "caption":  "Victorian terraced homes in London (file photo).",
+                                       "credit":  "N Chadwick, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A row of terraced houses"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Mortgage Solutions",
+                                            "url":  "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/10/buyer-retreat-causes-widespread-house-price-falls-rics/"
+                                        },
+                                        {
+                                            "name":  "Estate Agent Today",
+                                            "url":  "https://www.estateagenttoday.co.uk/breaking-news/2026/12/alarm-bells-ring-as-rics-warns-of-more-widespread-price-falls/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "geminids",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "astronomy",
+                                     "meteors"
+                                 ],
+                        "headline":  "Look Up Sunday Night for the Year\u0027s Finest Meteors",
+                        "deck":  "The Geminids peak with an early-setting Moon, giving Britain a dark sky if clouds allow",
+                        "body":  [
+                                     "The Geminid meteor shower reaches its peak on the night of 13 to 14 December, and this year the Moon will not get in the way.",
+                                     "Under dark skies, watchers might see dozens of shooting stars an hour. No telescope is needed."
+                                 ],
+                        "article":  [
+                                        "One of the most reliable shows in the night sky arrives this weekend. The Geminids peak on Sunday night into Monday morning, with the best viewing in the UK between about 10pm and 4am and the highest rates around 2am.",
+                                        "Conditions are unusually kind. A slim crescent Moon, about a fifth lit, sets at around 8pm, leaving the sky dark for the main window.",
+                                        "How many you see depends on where you are. One estimate puts it at 40 to 50 an hour under dark rural skies. The often quoted figure of up to 150 is a theoretical maximum that few observers will reach, and street lights will cut the number considerably.",
+                                        "The advice is simple. Find somewhere away from lights, wrap up warmly, lie back and give your eyes about half an hour to adjust. Meteors can appear anywhere, so there is no need to stare at one spot, and binoculars only narrow your view.",
+                                        "The streaks appear to radiate from the constellation Gemini, which gives the shower its name. Unusually, their source is not a comet but an object called 3200 Phaethon, which behaves much like an asteroid. Each December Earth passes through the stream of debris it has left, and the grains burn up high in the atmosphere.",
+                                        "If Sunday is cloudy, it is worth trying the nights on either side, as the shower stays active for about a week.",
+                                        "Meteors are usually no bigger than grains of sand or small pebbles. They hit the atmosphere at tens of kilometres a second and glow as they vaporise, mostly far above the height of aircraft. Phone cameras can sometimes catch the brightest ones if held steady on a long exposure.",
+                                        "Patience pays. Meteors tend to arrive in bursts with quiet gaps between them, so it is worth staying out for at least an hour. Avoid looking at your phone, which will undo your eyes\u0027 adjustment to the dark, and take a hot drink: clear December nights are usually cold ones."
+                                    ],
+                        "context":  "Most meteor showers come from dusty comets. The Geminids\u0027 rocky parent makes them something of a puzzle, and their meteors are often bright and relatively slow.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/geminids.jpg",
+                                      "caption":  "The Geminid meteor shower (file photo from an earlier year).",
+                                      "credit":  "Amir shahcheraghian, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A bright meteor streaking across a night sky"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/geminids-2.jpg",
+                                       "caption":  "Asteroid 3200 Phaethon, source of the Geminids, in a stacked image from 2010.",
+                                       "credit":  "Marcoaliaslama, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A faint point of light among star trails"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/34921-geminid-meteor-shower-guide.html"
+                                        },
+                                        {
+                                            "name":  "Watch The Stars",
+                                            "url":  "https://watchthestars.co.uk/geminids-meteor-shower/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bbc",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bbc",
+                                     "uk politics",
+                                     "cost of living"
+                                 ],
+                        "headline":  "BBC Fee Could Move to Council Tax Under Idea Being Weighed",
+                        "deck":  "Ministers have not ruled out a household levy to replace the £180 licence fee, though nothing is decided",
+                        "body":  [
+                                     "A household charge to fund the BBC, possibly collected with council tax, is among options the Government is considering, according to reports.",
+                                     "Figures of about £150 a year have been suggested. Councils have warned that adding it to their bills could increase non-payment."
+                                 ],
+                        "article":  [
+                                        "The way Britain pays for the BBC could change fundamentally. Culture Secretary Lisa Nandy has confirmed that a household levy is on the table, despite earlier signalling a preference for extending the licence fee to people who use streaming services such as Netflix, Amazon Prime Video and Disney+.",
+                                        "One version being discussed would add a flat charge to council tax. Broadband or utility bills have also been mentioned. Reports put a possible figure at about £150 a year, lower than the licence fee, but no amount has been decided and much of the detail comes from unnamed sources.",
+                                        "The current fee is £174.50 and is due to rise to £180 on 1 April. It is guaranteed until the end of 2027, when the BBC\u0027s royal charter expires.",
+                                        "A levy would be simpler to collect and harder to avoid. That is also why it is controversial: households that do not watch the BBC would still pay. Councils have warned that adding the charge to their bills could lead more people to fall behind on council tax.",
+                                        "The earlier idea of widening the licence fee to streaming viewers has itself met a backlash.",
+                                        "The Government is expected to set out its next steps before Parliament breaks for Christmas, and Ms Nandy has said the 2027 charter review will be the moment to consider funding with viewers and others.",
+                                        "Collecting through council tax would end the need for a separate licensing system, along with enforcement visits and prosecutions for non-payment, which have long been criticised. It would also raise questions about who is exempt or gets a discount, since council tax already varies by property band and household circumstances, and about how it would work across the devolved nations.",
+                                        "Other countries have taken different routes. Germany charges a flat household broadcasting contribution, while several others pay for public broadcasters from general taxation. Each option carries a different balance between reliable funding and distance from government."
+                                    ],
+                        "context":  "The licence fee has funded the BBC for about a century. The rise of streaming means fewer households watch live television, putting the model under strain.",
+                        "perspectives":  "Supporters of a levy say it would give the BBC stable income and could cost households less. Opponents argue it would force non-viewers to pay and burden council tax collection.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/bbc.jpg",
+                                      "caption":  "BBC Broadcasting House in London (file photo).",
+                                      "credit":  "No Swan So Fine, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "The curved front of Broadcasting House"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/bbc-2.jpg",
+                                       "caption":  "Culture Secretary Lisa Nandy (official portrait).",
+                                       "credit":  "Lauren Hurley / No 10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Portrait of Lisa Nandy"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "LADbible",
+                                            "url":  "https://www.ladbible.com/ladwallet/bbc-license-fee-council-tax-netflix-870440-20261209"
+                                        },
+                                        {
+                                            "name":  "AOL",
+                                            "url":  "https://www.aol.com/news/much-bbc-licence-fee-could-155526922.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "australia",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cyber security",
+                                     "australia"
+                                 ],
+                        "headline":  "Australia Warns of New Era as Cyberattacks Hit Major Firms",
+                        "deck":  "Supermarkets, banks and health providers are among at least 11 companies caught in a wave of breaches",
+                        "body":  [
+                                     "Australia\u0027s government says the country is entering an era of constant cyberattacks, after breaches affecting at least 11 companies in recent days.",
+                                     "Woolworths took its online shopping offline, a bank suspended internet banking and a fertility clinic group said patient information had been copied."
+                                 ],
+                        "article":  [
+                                        "A string of attacks on household names has put Australia on alert. Home Affairs Minister Tony Burke said the country was entering a new era of constant cyberattacks after data breaches affected at least 11 companies.",
+                                        "Woolworths, the biggest supermarket chain, shut its online platforms after detecting incidents, disrupting online shopping in Australia and New Zealand. Last week it said criminals had accessed a customer database holding about 14 million records, although the number of people affected was still being assessed. It said bank details were not compromised.",
+                                        "The hardware chain Bunnings reported that tens of thousands of customer and supplier records had been accessed. National Australia Bank took online banking offline after an attack. Monash IVF said attackers had copied patients\u0027 health and treatment information, and Australia Post is also among the organisations named.",
+                                        "The Australian Signals Directorate, the national cyber intelligence agency, has warned that attackers are actively exploiting a newly disclosed weakness in Microsoft\u0027s .NET software framework, and companies were called to an emergency meeting.",
+                                        "It is not clear that all the incidents are connected. Accounts differ on the scale of some of them, and claims by an extortion group that it will publish stolen files have not been verified.",
+                                        "Customers of affected firms are being urged to be wary of unexpected calls, texts and emails, particularly those claiming to be technical support. Stolen contact details are often used for follow-up scams.",
+                                        "Attacks of this kind often aim to steal personal information that can be sold or used for extortion. Even basic details such as names, email addresses and phone numbers help criminals write convincing messages in the name of a trusted company.",
+                                        "Security specialists advise changing any password that has been reused across different accounts, switching on two-step verification and contacting a company only through its official website or app, not through links in a message. The government\u0027s response, and whether new obligations on firms follow, will be watched in Britain and elsewhere."
+                                    ],
+                        "context":  "Australia suffered large breaches at the telecoms firm Optus and the insurer Medibank in 2022, which led to tougher penalties. This week Britain proposed its own new rules on ransomware.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/australia.jpg",
+                                      "caption":  "A Woolworths supermarket in Western Australia, 2026 (file photo).",
+                                      "credit":  "Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A Woolworths supermarket entrance"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/australia-2.jpg",
+                                       "caption":  "Home Affairs Minister Tony Burke (file photo).",
+                                       "credit":  "UK Home Office, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Portrait of Tony Burke"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News Australia",
+                                            "url":  "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+                                        },
+                                        {
+                                            "name":  "Yahoo Finance",
+                                            "url":  "https://nz.finance.yahoo.com/news/australia-warns-era-cyberattacks-11-063913925.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fury",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "boxing",
+                                     "fury",
+                                     "joshua"
+                                 ],
+                        "headline":  "Fury and Joshua\u0027s Ten-Year Wait Ends in Cardiff Tomorrow",
+                        "deck":  "The heavyweights meet at the Principality Stadium, with ring walks expected about 1am",
+                        "body":  [
+                                     "Britain\u0027s most anticipated fight in years takes place on Friday night, when Tyson Fury meets Anthony Joshua for the WBA \"super\" heavyweight title.",
+                                     "The main event is expected to begin in the early hours of Saturday and will be shown on Netflix."
+                                 ],
+                        "article":  [
+                                        "After a decade of talk, near-misses and arguments, Tyson Fury and Anthony Joshua are about to share a ring. They meet on Friday night at the Principality Stadium in Cardiff with the WBA \"super\" heavyweight title on the line.",
+                                        "Ring walks are expected at about 1am on Saturday UK time. Netflix is carrying the main card, and Cardiff Council has approved a late licence allowing the stadium to stay open until 3.30am.",
+                                        "The build-up has been largely good-natured by boxing standards, though not entirely. Fury said that in his mind Joshua is nothing to him. Joshua, 37, was direct about his plan: \"My key to victory is for a knockout.\"",
+                                        "There had been a question over Fury\u0027s paperwork, but the British Boxing Board of Control said his up-to-date medical checks were cleared on 26 November.",
+                                        "Both men have held versions of the world heavyweight title. Fury, unorthodox and elusive for a man of his size, won his first by beating Wladimir Klitschko in 2015. Joshua, the 2012 Olympic champion, built his reputation on power and defeated Klitschko at Wembley in 2017.",
+                                        "Previous attempts to match them fell apart over contracts, rival obligations and defeats. Whatever happens on Friday, it settles one of the longest-running questions in British sport. Rail and road travel to and from Cardiff is likely to be busy.",
+                                        "Styles make this an intriguing match. Fury is the taller man and relies on movement, feints and a long jab, and has recovered from knockdowns to win. Joshua carries heavy punching power and an amateur pedigree, and has rebuilt after defeats, including two to Oleksandr Usyk.",
+                                        "Fury too lost twice to Usyk, so neither arrives unbeaten. That has not dimmed interest: a stadium contest between two British former champions is a rare spectacle, and the result is likely to shape whether either man fights for another world title or considers retirement."
+                                    ],
+                        "context":  "An all-British heavyweight contest of this scale is very rare. Many fans feel it should have happened years ago, when both were unbeaten.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/fury.jpg",
+                                      "caption":  "Tyson Fury (file photo from 2017).",
+                                      "credit":  "Mike DiDomizio, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Tyson Fury"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/fury-2.png",
+                                       "caption":  "Anthony Joshua (file photo from 2017).",
+                                       "credit":  "Jumeirah, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Anthony Joshua"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/sports/2026/12/8/fury-vs-joshua-boxers-heat-up-fight-talk-before-historic-cardiff-bout"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/boxing/live-blog/13596038/fury-vs-joshua-latest-news-live-updates-predictions-and-video-ahead-of-december-heavyweight-fight-in-cardiff"
+                                        },
+                                        {
+                                            "name":  "DAZN",
+                                            "url":  "https://www.dazn.com/en-US/news/boxing/tyson-fury-vs-anthony-joshua-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/1t01l3ixg4iym1a9oql06fxhev"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "neutrino",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "nobel",
+                                     "physics",
+                                     "space",
+                                     "neuroscience"
+                                 ],
+                        "headline":  "Nobel Day Honours Telescope Buried in Antarctic Ice",
+                        "deck":  "Stockholm\u0027s prizes also reward the discovery that lets scientists switch brain cells on with light",
+                        "body":  [
+                                     "This afternoon in Stockholm, physicist Francis Halzen is due to receive a Nobel Prize for IceCube, an observatory that uses a vast block of South Pole ice to catch ghostly particles from space.",
+                                     "The medicine prize goes to three scientists behind optogenetics, which controls nerve cells with light."
+                                 ],
+                        "article":  [
+                                        "Some of the strangest science of recent decades takes centre stage today as the 2026 Nobel laureates gather in Stockholm for the annual ceremony, due at the Concert Hall this afternoon.",
+                                        "The physics prize goes to Francis Halzen of the University of Wisconsin for his decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos from beyond our solar system.",
+                                        "Neutrinos are particles with almost no mass that pass through nearly everything. Trillions go through your body every second. To catch a tiny fraction, IceCube strings more than 5,000 light sensors deep into a cubic kilometre of clear Antarctic ice. When a neutrino occasionally strikes, it produces a faint blue flash that the sensors record. In 2013 the team reported the first evidence of high-energy neutrinos from deep space, opening a new way to study the most violent objects in the universe.",
+                                        "The prize for physiology or medicine is shared by Karl Deisseroth, Peter Hegemann and Georg Nagel for discoveries concerning light-gated ion channels and optogenetics. Dr Hegemann and Dr Nagel showed how proteins from pond algae respond to light by letting charged particles into cells. Dr Deisseroth\u0027s laboratory used them to make nerve cells fire when light shines on them, giving researchers an exceptionally precise tool for working out what particular brain circuits do.",
+                                        "Elsewhere, the chemistry prize goes to Henri Kagan and Kenso Soai for work on why molecules can favour one mirror-image form over another. The Canadian poet Anne Carson receives the literature prize, and Robert Hall and Michael Woodford share the economics award.",
+                                        "Each prize carries 12 million Swedish kronor, divided where it is shared. A banquet follows at Stockholm City Hall this evening.",
+                                        "IceCube\u0027s sensors are strung down holes melted into the ice, between about 1.5 and 2.5 kilometres below the surface, where the ice is dark and exceptionally clear. The observatory was completed in 2010. In 2017 it detected a neutrino whose direction matched a distant galaxy with an active black hole, a landmark in tracing where such particles come from."
+                                    ],
+                        "context":  "The prizes were founded under the will of Alfred Nobel, the inventor of dynamite, and are handed out on the anniversary of his death in 1896.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/neutrino.jpg",
+                                      "caption":  "The IceCube Neutrino Observatory\u0027s laboratory at the South Pole, 2023 (file photo).",
+                                      "credit":  "Christopher Michel, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A research building on a snow plain"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/neutrino-2.jpg",
+                                       "caption":  "Stockholm Concert Hall, where the prizes are presented (file photo).",
+                                       "credit":  "Jonas Bergsten, Public domain, via Wikimedia Commons",
+                                       "alt":  "A blue concert hall with columns"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NobelPrize.org",
+                                            "url":  "https://www.nobelprize.org/all-nobel-prizes-2026/"
+                                        },
+                                        {
+                                            "name":  "TIME",
+                                            "url":  "https://time.com/article/2026/10/05/nobel-prize-2026-winners/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "iran",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "iran war",
+                                     "energy"
+                                 ],
+                        "headline":  "Iran Shuts Offices for a Day as Fuel and Flu Bite",
+                        "deck":  "Schools and universities moved online as the government sought to save gas",
+                        "body":  [
+                                     "Iran closed government offices on Wednesday and moved classes online, blaming an influenza outbreak and the need to conserve energy.",
+                                     "The country faces a severe fuel and gas shortfall, which officials say has been worsened by the war and the US blockade."
+                                 ],
+                        "article":  [
+                                        "Iran paused much of its public life for a day. Government offices and public facilities closed on Wednesday, schools and universities switched to online lessons, and some banks moved to rotating arrangements. Accounts differ on how far banks in Tehran were shut.",
+                                        "Government spokeswoman Fatemeh Mohajerani cited the influenza outbreak and the need to save energy. Several outlets say the shortage of gas and fuel appeared to be the main reason.",
+                                        "Reports put the daily gas shortfall at 250 million to 300 million cubic metres, rising to as much as 430 million on the coldest days. Iran has vast gas reserves, but demand for winter heating and ageing infrastructure have caused shortages in previous years too.",
+                                        "Officials say matters have been made worse by the conflict with the United States, which began with American and Israeli air strikes on 28 February. A US blockade has squeezed trade, and Washington said this week that Iran\u0027s economic collapse was accelerating.",
+                                        "Tension at sea remains high. Bloomberg reported this week that Iran has been attacking shipping near the Strait of Hormuz almost daily, and Iranian commanders have warned they would hit the region\u0027s oil terminals if their own refineries were attacked.",
+                                        "Iran has used short closures before to manage energy demand. Colder weather in the coming weeks is likely to test supplies further.",
+                                        "Ordinary Iranians have faced rising prices alongside the shortages. Cuts to gas supplies in winter can affect heating in homes and force factories to burn dirtier fuels or stop production, and burning heavy oil in power stations worsens the smog that already troubles Tehran and other cities.",
+                                        "Whether a single day of closure saves much energy is uncertain, since people still heat their homes. It does, however, reduce travel and the use of large public buildings, and may slow the spread of flu in classrooms and offices."
+                                    ],
+                        "context":  "The Strait of Hormuz is one of the world\u0027s most important routes for oil and gas, so the conflict has effects on energy prices far beyond the region.",
+                        "perspectives":  "Iranian officials blame illness and the war for the pressure on energy. US officials argue that sanctions and the blockade are working. Independent verification of conditions inside Iran is limited.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/iran.jpg",
+                                      "caption":  "Gas processing facilities at the South Pars field in southern Iran (file photo).",
+                                      "credit":  "Hamed Malekpour, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "An industrial gas plant"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/iran-2.jpg",
+                                       "caption":  "Government spokeswoman Fatemeh Mohajerani (file photo).",
+                                       "credit":  "Seyed Saeed Reza Razavi, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Portrait of Fatemeh Mohajerani"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
+                                        },
+                                        {
+                                            "name":  "RFE/RL",
+                                            "url":  "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mands",
+                        "topic":  "Business",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "retail",
+                                     "food",
+                                     "marks and spencer"
+                                 ],
+                        "headline":  "M\u0026S and Ocado End £190m Row and Reset Partnership",
+                        "deck":  "A new contract includes a robot-powered Merseyside warehouse due in 2029",
+                        "body":  [
+                                     "Marks \u0026 Spencer and Ocado have signed a new agreement for their online grocery business, ending a dispute over a final payment of about £190m.",
+                                     "Ocado has dropped its claim. The joint venture plans a new warehouse to serve northern England."
+                                 ],
+                        "article":  [
+                                        "Two of the best-known names in British grocery have patched things up. M\u0026S and Ocado, which each own half of Ocado Retail, announced a new contract today that ends a long standoff.",
+                                        "At issue was a final instalment of £190.7m from the original deal. It was conditional on the joint business meeting an undisclosed performance target, which it missed. M\u0026S resisted paying, and Ocado chief executive Tim Steiner had at one point threatened legal action. Under today\u0027s reset Ocado Group gives up the claim.",
+                                        "The new multi-year plan includes a warehouse on Merseyside using Ocado\u0027s robotic picking system. It is due to open in 2029 to serve the north of England, and Ocado says it could add about £700m of annual sales capacity. Fees linked to the closed Hatfield warehouse will end once the new site is running.",
+                                        "M\u0026S chief executive Stuart Machin called it \"an important moment for Ocado Retail, making the business sustainable and investable\". Mr Steiner said it marked a significant moment in the evolution of the venture.",
+                                        "The partnership began six years ago with a £750m deal that put M\u0026S food on Ocado\u0027s website in place of Waitrose products, giving M\u0026S its first way to sell groceries online.",
+                                        "Reports during the summer had suggested the payment row would be settled without money changing hands, while the two sides continued to negotiate over warehouse capacity.",
+                                        "Ocado began as an online grocer and now describes itself mainly as a technology company, selling its warehouse systems to supermarkets abroad. In these centres, fleets of robots move across grids to fetch crates of goods, which are then packed for home delivery.",
+                                        "For shoppers, nothing changes immediately: M\u0026S food remains available through Ocado. The longer-term test is whether the extra capacity in the North can win enough customers in a competitive market where Tesco, Sainsbury\u0027s and others also deliver."
+                                    ],
+                        "context":  "Online grocery shopping surged during the pandemic and has since settled, leaving retailers to work out how much warehouse capacity they need.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/mands.jpg",
+                                      "caption":  "An M\u0026S Foodhall (file photo).",
+                                      "credit":  "Norman Caesar, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A Marks and Spencer food store"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/mands-2.jpg",
+                                       "caption":  "An Ocado home delivery van (file photo).",
+                                       "credit":  "David Hawgood, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "An Ocado delivery van"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PA via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/m-ocado-strike-partnership-ending-104018940.html"
+                                        },
+                                        {
+                                            "name":  "Retail Gazette",
+                                            "url":  "https://www.retailgazette.co.uk/blog/2026/07/ocado-drops-191m-ms-payout-fight-as-warehouse-talks-continue/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wreck",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient rome",
+                                     "shipwrecks"
+                                 ],
+                        "headline":  "Roman Wreck With 350 Jars Still Stacked in Rows",
+                        "deck":  "A cargo ship that sank off a Croatian island more than 1,600 years ago has kept much of its load",
+                        "body":  [
+                                     "Divers have recorded about 350 North African storage jars, most intact, on the seabed off the island of Šćedro.",
+                                     "A local resident first reported the site. Archaeologists want to leave the cargo where it lies and protect it."
+                                 ],
+                        "article":  [
+                                        "Lying in three neat rows on the floor of the Adriatic are hundreds of clay jars that never reached their destination. Divers surveying a wreck off the north coast of Šćedro, a small island south of Hvar, have recorded about 350 amphorae, most of them still whole.",
+                                        "The ship is provisionally dated to the fourth century AD from the shape of the jars. Most are of a type known as Africana III, made mainly in what is now Tunisia. Such containers carried wine, olive oil and fish products, and laboratory tests on residues are planned to find out what these held.",
+                                        "The jars cover an area of about 16 metres by nine. Divers also found an iron anchor 2.2 metres long and a smaller oval jar of a different kind.",
+                                        "An island resident first reported the wreck, and the Croatian Coast Guard and conservation officials confirmed its position in December 2025. The survey last month was organised and funded by a local group, Friends of Šćedro, with help from a Hvar archaeology firm and divers from Komiža. They built a three-dimensional model from photographs, allowing the jars to be counted without moving them.",
+                                        "The team says the depth and the good condition of the finds are reasons to leave the cargo in place. Protecting the site is the immediate priority; later work may establish how much is still buried and whether any of the hull survives.",
+                                        "Šćedro has given up ancient cargo before: a wreck found there in 2017 carried wine jars from around 2,100 years ago and is now protected by a steel cage.",
+                                        "Amphorae were the shipping containers of the ancient world. Their shapes varied by region and period, which lets specialists work out where and roughly when they were made, and so trace the routes along which food and drink travelled."
+                                    ],
+                        "context":  "The Adriatic was a busy highway of the Roman world. Wrecks with their cargoes in position are valuable because they preserve a snapshot of trade.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/wreck.jpg",
+                                      "caption":  "The island of Šćedro, Croatia (file photo).",
+                                      "credit":  "Ante Pletikosić, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A wooded island in a blue sea"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/wreck-2.jpg",
+                                       "caption":  "A Roman North African oil amphora in a Spanish museum (file photo, not from this wreck).",
+                                       "credit":  "Joanbanjo, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "An ancient clay storage jar"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "DIVE Magazine",
+                                            "url":  "https://divemagazine.com/scuba-diving-news/late-roman-shipwreck-scedro-croatia-350-amphorae"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "patel",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "russia",
+                                     "intelligence"
+                                 ],
+                        "headline":  "FBI Director Made Unannounced Trip to Moscow, Report Says",
+                        "deck":  "Axios says Kash Patel met the head of Russia\u0027s security service, the first such visit since 2013",
+                        "body":  [
+                                     "Kash Patel flew to Moscow for an unpublicised visit from 6 to 8 December, according to the news site Axios, which cited four sources.",
+                                     "It reported that he met Alexander Bortnikov, head of the FSB. The purpose is unclear."
+                                 ],
+                        "article":  [
+                                        "The director of the FBI has been to Moscow without any public announcement, according to a report that has raised questions in Washington. Axios, citing four people with knowledge of the matter, says Kash Patel arrived on a US government aircraft on 6 December and left on 8 December.",
+                                        "Two of its sources said he met Alexander Bortnikov, the director of the FSB, Russia\u0027s domestic security service and a successor to the Soviet KGB. One said Washington asked Ukraine not to strike Moscow while Mr Patel was there.",
+                                        "Neither the FBI nor the Justice Department announced the trip. The White House and Justice Department declined to comment to Axios, and Russia has not confirmed the visit. What was discussed is not known.",
+                                        "Axios says it was the first visit to Moscow by an FBI director since Robert Mueller went in 2013. It reports that the journey had been planned for October and was postponed.",
+                                        "Before then, two senior Democrats, Representatives Jim Himes and Jamie Raskin, had urged Mr Patel to cancel, citing concerns about sharing intelligence.",
+                                        "The core details rest on one outlet\u0027s reporting from anonymous sources, which others have relayed. The visit comes as American envoys are said to be working on a large prisoner exchange between Russia and Ukraine before Christmas.",
+                                        "The FBI is chiefly a domestic law enforcement and counter-intelligence agency, so a visit by its director to Moscow is more unusual than contact by diplomats or by the CIA, which traditionally manages relations with foreign intelligence services.",
+                                        "Russian and American officials have discussed several matters this year, including the war in Ukraine and detained citizens. Members of Congress may seek an explanation of what Mr Patel discussed. Until officials comment, the reasons for the trip remain a matter of speculation."
+                                    ],
+                        "context":  "Contacts between US and Russian security agencies have been rare and sensitive since Russia\u0027s full-scale invasion of Ukraine in 2022.",
+                        "perspectives":  "Contacts between security services can serve practical aims such as prisoner exchanges or counter-terrorism. Critics have warned of risks in sharing intelligence with Russia. The administration had not explained the visit.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/patel.jpg",
+                                      "caption":  "Kash Patel (file photo from before he led the FBI).",
+                                      "credit":  "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Kash Patel"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/patel-2.jpg",
+                                       "caption":  "The Lubyanka building in Moscow, headquarters of the FSB (file photo).",
+                                       "credit":  "A.Savin, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A large yellow stone building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Axios",
+                                            "url":  "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+                                        },
+                                        {
+                                            "name":  "Meduza",
+                                            "url":  "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "halo",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "astronomy",
+                                     "galaxies"
+                                 ],
+                        "headline":  "A \u0027Dead\u0027 Galaxy From the Dawn of Time Still Has Fuel",
+                        "deck":  "Astronomers find a huge cloud of cold gas around a galaxy that had stopped making stars",
+                        "body":  [
+                                     "The earliest known galaxy to have stopped forming stars is surrounded by a vast reservoir of gas, observations from the ALMA telescope in Chile show.",
+                                     "The finding deepens a mystery: it had raw material for new stars, yet had fallen quiet only 700 million years after the Big Bang."
+                                 ],
+                        "article":  [
+                                        "Galaxies stop making stars when their supply of cold gas runs out, or so the simple story goes. A galaxy catalogued as RUBIES-UDS-QG-z7 complicates it.",
+                                        "It is the earliest known quiescent, or \"dead\", galaxy, seen as it was about 700 million years after the Big Bang. Using the Atacama Large Millimeter/submillimeter Array in Chile, astronomers led by Francesco Valentino found that it still has a large store of cold gas.",
+                                        "Most of that gas is not in the galaxy itself but in an enormous cloud around it, reaching some 40 times farther out than its stars. The team calculates that this halo holds about twice as much gas as the galaxy does.",
+                                        "The gas appears to be moving in a way consistent with an outflow, fitting an earlier hint from the James Webb Space Telescope. One possibility is that a supermassive black hole at the centre pushed it out, though that link has not been confirmed.",
+                                        "The researchers think the gas is unlikely to escape the galaxy\u0027s gravity altogether. If so, it could fall back in and start a new round of star birth, meaning the galaxy may only be resting.",
+                                        "It also shows that early quiet galaxies are not all alike. A 2024 study of another, seen at a later epoch, found it almost empty of gas.",
+                                        "ALMA is an array of 66 dishes high in the Atacama Desert that observes millimetre-wavelength light, ideal for detecting cold gas that optical telescopes cannot see. Because light from such a distant object has taken more than 13 billion years to arrive, astronomers are looking at it as it was in the universe\u0027s youth.",
+                                        "The next step is to find whether other early quiet galaxies are wrapped in similar clouds. If many are, theories of how galaxies stop forming stars may need to allow for pauses as well as permanent shutdowns."
+                                    ],
+                        "context":  "Finding mature galaxies that had already shut down so soon after the Big Bang has surprised astronomers, because there was little time for them to grow and then stop.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/halo.jpg",
+                                      "caption":  "Antennas of the ALMA observatory on the Chajnantor plateau in Chile (file photo).",
+                                      "credit":  "ESO/B. Tafreshi (twanight.org), CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Radio dishes on a high desert plateau"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/halo-2.jpg",
+                                       "caption":  "The James Webb Space Telescope\u0027s mirror before launch; Webb gave an earlier hint of gas flowing from the galaxy.",
+                                       "credit":  "NASA/MSFC/David Higginbotham, Public domain, via Wikimedia Commons",
+                                       "alt":  "A large gold segmented telescope mirror"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ESO",
+                                            "url":  "https://www.eso.org/public/news/eso2615/"
+                                        },
+                                        {
+                                            "name":  "Courthouse News",
+                                            "url":  "https://www.courthousenews.com/earliest-known-dead-galaxy-may-have-a-second-life/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tpe",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "rail",
+                                     "strikes",
+                                     "christmas travel"
+                                 ],
+                        "headline":  "TransPennine Rail Strikes Set for Christmas and New Year Week",
+                        "deck":  "Conductors will walk out for four days, including Christmas Eve and New Year\u0027s Eve",
+                        "body":  [
+                                     "Passengers across northern England and into Scotland face festive disruption after the RMT union announced strikes by TransPennine Express conductors.",
+                                     "The 24-hour walkouts are listed for 20, 24, 27 and 31 December."
+                                 ],
+                        "article":  [
+                                        "Festive rail travel in the North is in doubt. The RMT says conductors at TransPennine Express will strike on Sunday 20 December, Christmas Eve, Sunday 27 December and New Year\u0027s Eve.",
+                                        "One report gave different dates in mid-December, but most outlets agree on the four days above. Passengers should check with the operator before travelling.",
+                                        "TransPennine Express runs services linking cities including Liverpool, Manchester, Leeds, York, Newcastle and Edinburgh. The company said it was assessing the likely effect and had not yet published a reduced timetable. As is usual, there will be no trains on Christmas Day or Boxing Day, which narrows the options further for people making holiday journeys.",
+                                        "The dispute concerns conductors\u0027 terms and conditions. Action planned for October was called off after the company agreed to resume talks on productivity. The union says those talks have made no progress.",
+                                        "RMT general secretary Eddie Dempsey has said the union will remain in dispute until it reaches a satisfactory agreement. Further negotiations could still lead to the strikes being called off. In the meantime, travellers with fixed plans may want to consider other dates, routes or operators.",
+                                        "If strikes go ahead, operators usually run a limited timetable on the busiest routes, often concentrated in the middle of the day, with some stations receiving no service at all. Trains that do run can be crowded, and rail replacement buses may be limited.",
+                                        "Passengers holding advance tickets for affected dates are normally offered refunds or the chance to travel on a different day, though the exact arrangements will be set by the company. Other operators serving some of the same towns and cities are not part of this dispute, which may provide an alternative for part of a journey.",
+                                        "Businesses in city centres, particularly pubs and restaurants that rely on Christmas Eve and New Year\u0027s Eve trade, will be hoping for a settlement before then."
+                                    ],
+                        "context":  "Christmas Eve is one of the busiest days for long-distance travel. Industrial action on individual operators has continued since the national rail disputes of 2022 to 2024 were settled.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/tpe.jpg",
+                                      "caption":  "A TransPennine Express train at Manchester Victoria, 2025 (file photo).",
+                                      "credit":  "S5A-0043, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "A TransPennine train at a platform"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/tpe-2.jpg",
+                                       "caption":  "A TransPennine service at Leeds station (file photo).",
+                                       "credit":  "Stephen Armstrong, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A train at Leeds station"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RMT",
+                                            "url":  "https://www.rmt.org.uk/news/rmt-conductors-on-tpe-to-take-strike-action/"
+                                        },
+                                        {
+                                            "name":  "Yorkshire Evening Post",
+                                            "url":  "https://www.yorkshireeveningpost.co.uk/news/traffic-and-travel/christmas-travel-warning-for-leeds-rail-passengers-9496015"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "turner",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "art",
+                                     "turner prize",
+                                     "middlesbrough"
+                                 ],
+                        "headline":  "Turner Prize Winner to Be Named in Middlesbrough Tonight",
+                        "deck":  "Four artists are in the running for the £25,000 award, presented by the singer Skin",
+                        "body":  [
+                                     "Simeon Barclay, Kira Freije, Marguerite Humeau and Tanoa Sasraku will learn tonight who has won this year\u0027s Turner Prize.",
+                                     "The exhibition at the Middlesbrough Institute of Modern Art is free and runs until March."
+                                 ],
+                        "article":  [
+                                        "Contemporary art\u0027s most talked-about award reaches its climax on Teesside this evening. The winner of the 2026 Turner Prize will be announced at a ceremony at the Middlesbrough Institute of Modern Art, known as MIMA, with Skin, the singer of Skunk Anansie, presenting.",
+                                        "The shortlisted artists are Simeon Barclay, Kira Freije, Marguerite Humeau and Tanoa Sasraku. It is a line-up in which sculpture features strongly. The winner receives £25,000.",
+                                        "Bookmakers\u0027 views have shifted. Barclay was made the clear favourite about a month ago, while a later update had Sasraku ahead. Judges, of course, are not bound by the odds.",
+                                        "MIMA is part of Teesside University, and organisers note that this is the first time the Turner Prize exhibition has been staged in a university setting. The show opened on 26 September and runs until 29 March 2027, with free entry by booking.",
+                                        "The prize has increasingly been held outside London, bringing national attention and visitors to host cities. Previous hosts have included Hull, Margate, Coventry, Eastbourne and Bradford.",
+                                        "The winner had not been announced when this edition went to press.",
+                                        "The prize has a habit of starting arguments. Past winners include Damien Hirst, Grayson Perry, Steve McQueen and Antony Gormley, and exhibits over the years have prompted debate about what counts as art, which is partly why it attracts attention far beyond galleries.",
+                                        "For Middlesbrough, the hope is that the spotlight brings visitors and gives local people, particularly students and young artists, a close look at work that would usually be shown in larger cities. Museum sector observers have been asking what lasting effect the show will have on Teesside, a question that will be easier to answer after it closes in the spring. Visitors have until the end of March to judge for themselves, whichever artist takes the prize tonight."
+                                    ],
+                        "context":  "Founded in 1984 and organised by Tate, the Turner Prize goes to an artist born or working in Britain for an outstanding exhibition or presentation in the previous year. It is named after the painter J M W Turner.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/turner.jpg",
+                                      "caption":  "The Middlesbrough Institute of Modern Art (file photo).",
+                                      "credit":  "Francis Hannaway, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "A modern glass-fronted gallery"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/turner-2.jpg",
+                                       "caption":  "Inside MIMA (file photo, not of this year\u0027s exhibition).",
+                                       "credit":  "Stinglehammer, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A gallery interior"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Tate",
+                                            "url":  "https://www.tate.org.uk/press/press-releases/turner-prize-2026-opens-in-middlesbrough"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/turner-prize-winner-announced-skunk-082627562.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "colombia",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "colombia",
+                                     "security"
+                                 ],
+                        "headline":  "Colombian President Says Drone Attack Targeted His Helicopter",
+                        "deck":  "The device missed and struck a home in Pasto, killing at least one person",
+                        "body":  [
+                                     "President Abelardo de la Espriella says an explosive drone was aimed at his helicopter as it approached the southern city of Pasto on Wednesday.",
+                                     "He was unhurt, but the device hit a house. Most reports say one person died; one agency puts the toll at two."
+                                 ],
+                        "article":  [
+                                        "Colombia\u0027s president says he has survived an attempt on his life. According to Abelardo de la Espriella, a drone carrying explosives was directed at his helicopter as it flew into Pasto, capital of Nariño province near the border with Ecuador.",
+                                        "The drone narrowly missed and came down on a house, where residents reported an explosion. Euronews reports that one person was killed and another seriously hurt. UPI puts the death toll at two, describing the victims as relatives of an employee of the national weather and environment institute.",
+                                        "The president called it a terrorist attack and said he believed a dissident faction of the former FARC rebel movement, known as the Jacobo Arenas Western Bloc, was responsible. Authorities were still verifying that, and the group had not claimed responsibility.",
+                                        "Mr de la Espriella said the attack was retaliation for his government\u0027s military offensive against armed groups. He ordered security forces to find those responsible and said 300 military police would be sent to patrol Pasto.",
+                                        "Drones have become an increasingly common weapon in Colombia\u0027s conflict. One research organisation counted a 95.8% rise in drone attacks in the first nine months of this year compared with the same period of 2025.",
+                                        "Mr de la Espriella took office in August after campaigning on a tough line on security.",
+                                        "Political violence has marked Colombia for decades, including attacks on candidates and officials. Armed groups today include FARC dissident factions, the ELN guerrillas and criminal organisations that compete for control of coca-growing areas and smuggling routes.",
+                                        "The previous government pursued negotiations with several of these groups under a policy it called total peace. Mr de la Espriella rejected that approach in his campaign and has promised military pressure instead. Nariño, with its mountains, Pacific coast and border with Ecuador, has long been one of the most contested regions."
+                                    ],
+                        "context":  "A 2016 peace agreement led most FARC fighters to disarm, but breakaway groups continue to operate, often in areas linked to drug trafficking.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/colombia.png",
+                                      "caption":  "President Abelardo de la Espriella (file photo).",
+                                      "credit":  "Abelardo de la Espriella, CC0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Abelardo de la Espriella"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/colombia-2.jpg",
+                                       "caption":  "Plaza de Nariño in Pasto, the city the president was flying into (file photo).",
+                                       "credit":  "Carlos A. Revelo Ris…, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A city square"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one"
+                                        },
+                                        {
+                                            "name":  "UPI",
+                                            "url":  "https://www.upi.com/Top_News/World-News/2026/12/10/latam-colombia-president-drone-attack/1161796876613"
+                                        },
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/world/2026/12/09/colombian-president-de-la-espriella-says-he-survived-attempted-drone-attack/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pfas",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "pollution",
+                                     "water",
+                                     "chemistry"
+                                 ],
+                        "headline":  "New Membrane Breaks Apart \u0027Forever Chemicals\u0027 in Water",
+                        "deck":  "A lab system using hydrogen and palladium removed more than 90% of six stubborn pollutants",
+                        "body":  [
+                                     "Researchers have built a filter-like membrane that does not just trap PFAS chemicals but breaks them down.",
+                                     "It worked over 58 days in the laboratory. Scaling it up and cutting the use of costly palladium are the next challenges."
+                                 ],
+                        "article":  [
+                                        "PFAS earn the nickname \"forever chemicals\" because the bond between carbon and fluorine is so hard to break. Most treatment methods capture them, leaving a concentrated waste that still has to be dealt with. A team led by Bruce Rittmann at Arizona State University reports a way to take them apart.",
+                                        "The device uses thin hollow polymer fibres coated with tiny particles of palladium. Hydrogen gas is fed through the inside of the fibres. On the surface, the metal turns it into highly reactive hydrogen atoms that strip fluorine off the pollutant molecules.",
+                                        "In a 58-day experiment, the system removed more than 90% of each of six PFAS compounds and released about 83% of their fluorine. The work, with colleagues from Rice University and universities in China and Singapore, was reported in the journal PNAS.",
+                                        "The caveats matter. This was a laboratory test, not a working water plant. The 83% figure does not prove every molecule was fully destroyed, or that everything left over is harmless. Palladium is rare and expensive, and the team says using less of it is a priority.",
+                                        "The researchers see the membrane as a partner to existing filters: conventional equipment could gather PFAS into a small volume of waste, which the new system would then destroy.",
+                                        "There are thousands of different PFAS compounds, which makes them hard to deal with. A method that works well on some may do less to others, particularly those with shorter chains, so testing against a wide range, and in real water containing minerals and other substances, is an important next step.",
+                                        "In the UK, water companies monitor for a number of these chemicals and campaigners have called for tighter legal limits. Technologies that destroy rather than move the pollution would help avoid contaminated filter material ending up in landfill or incinerators."
+                                    ],
+                        "context":  "PFAS have been used for decades in products such as non-stick coatings, waterproof clothing and firefighting foam. Some have been linked to health harms, and regulators are tightening limits.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/pfas.jpg",
+                                      "caption":  "Palladium, the metal that does the work in the new membrane (file photo).",
+                                      "credit":  "Hi-Res Images of Chemical Elements, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "A piece of silvery palladium metal"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/pfas-2.jpg",
+                                       "caption":  "The Biodesign Institute at Arizona State University, where the team is based (file photo).",
+                                       "credit":  "Rkalale, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A university research building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "SciTechDaily",
+                                            "url":  "https://scitechdaily.com/scientists-discover-a-powerful-new-way-to-destroy-toxic-forever-chemicals/"
+                                        },
+                                        {
+                                            "name":  "Interesting Engineering",
+                                            "url":  "https://interestingengineering.com/science/new-palladium-coated-membrane-destroys-over-90-of-forever-chemicals-in-water"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nvidia",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ai",
+                                     "nvidia",
+                                     "chips",
+                                     "china"
+                                 ],
+                        "headline":  "Nvidia Reveals Three US Investigations in Delayed Filing",
+                        "deck":  "The AI chip giant says it faces inquiries over export rules and its chief executive\u0027s conduct",
+                        "body":  [
+                                     "The world\u0027s best-known AI chipmaker disclosed that the Securities and Exchange Commission, Justice Department and Commerce Department are investigating.",
+                                     "The Attorney General has said there is no evidence that Nvidia or chief executive Jensen Huang committed a crime."
+                                 ],
+                        "article":  [
+                                        "Nvidia, the company whose chips power much of the artificial intelligence boom, has set out the scale of the official scrutiny it faces. In a delayed quarterly report filed on Wednesday, it said US agencies are looking into its ties to various customers, its compliance with export controls and the relationships and actions of its chief executive, Jensen Huang. It also reported inquiries by several state authorities.",
+                                        "Much attention is on Megaspeed, a Singapore-based company being investigated over the alleged diversion of restricted Nvidia chips to China. One report says federal prosecutors in northern California served a grand jury subpoena in December 2025.",
+                                        "Attorney General Todd Blanche has said the Justice Department has no evidence that Nvidia or Mr Huang committed any crime. He said Megaspeed was under investigation and that Nvidia was part of that case, but not a target.",
+                                        "CBS News has reported that the department was examining Alice Huang over possible offences connected to acting as an agent of a foreign government. She has not been charged with anything.",
+                                        "The company has warned investors that significant fines are possible, according to press accounts of the filing.",
+                                        "An investigation is not a finding of wrongdoing. Mr Huang told senators last week that some of the company\u0027s chips were being smuggled.",
+                                        "Nvidia began by making graphics chips for video games. Its processors turned out to be well suited to training AI systems, and demand from technology companies has made it one of the most valuable businesses in the world, so news about it can move whole stock markets.",
+                                        "The filing was delayed while Mr Huang was away from the company and then returned, according to CNBC\u0027s account. Shareholders have also begun lawsuits, one report says. The investigations could take many months, and may end with no action, with settlements and fines, or with charges against particular people or firms."
+                                    ],
+                        "context":  "The US restricts sales of its most advanced AI chips to China on national security grounds. Enforcing those limits has proved difficult as chips pass through third countries.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/nvidia.jpg",
+                                      "caption":  "Nvidia chief executive Jensen Huang at Stanford, April 2026.",
+                                      "credit":  "Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Jensen Huang speaking"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/nvidia-2.jpg",
+                                       "caption":  "Nvidia\u0027s headquarters in Santa Clara, California (file photo).",
+                                       "credit":  "Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A modern company headquarters"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+                                        },
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+                                        },
+                                        {
+                                            "name":  "Fortune",
+                                            "url":  "https://fortune.com/2026/12/09/doj-nvidia-indictments-intelligence-investigation-10-q-deadline/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "littler"
+                                 ],
+                        "headline":  "Littler Starts His Bid for a Third World Title Tomorrow",
+                        "deck":  "The champion opens against Christian Kist as 128 players gather at Alexandra Palace",
+                        "body":  [
+                                     "The PDC World Darts Championship begins on Friday, with Luke Littler facing the Dutchman Christian Kist on the opening night.",
+                                     "Littler is trying to become the first player since Phil Taylor to win three in a row."
+                                 ],
+                        "article":  [
+                                        "The festive season at Alexandra Palace begins on Friday, and the man to beat is on stage straight away. World number one Luke Littler opens his title defence against Christian Kist in the first evening session, which starts at 7pm.",
+                                        "History is within reach. A third successive title would make Littler the first player to manage that since Phil Taylor.",
+                                        "The field has 128 players and the tournament runs until 3 January. Should he get past Kist, Littler faces either Maik Kuivenhoven or Adam Sevada in the second round.",
+                                        "The second seed, Gian van Veen of the Netherlands, plays Fred Krueger and has been placed in the opposite half, so he cannot meet Littler again before the final. Third seed Gerwyn Price faces Raymond Smith, while Luke Humphries, the 2024 champion and fourth seed, meets Owen Bates.",
+                                        "Littler\u0027s rise has been extraordinary. He reached the world final as a 16-year-old on his debut at the end of 2023, losing to Humphries, then won the title a year later and retained it this January. His success has drawn new audiences to the sport and sent sales of dartboards soaring.",
+                                        "With Fury and Joshua fighting the same night, it makes for a crowded Friday for British sport fans.",
+                                        "The championship is decided in sets, with matches getting longer as the rounds progress, which tends to reward stamina and nerve as much as heavy scoring. Early rounds are short enough for a seeded player to be caught out by a quick start from an outsider.",
+                                        "Players compete for the Sid Waddell Trophy, named after the commentator whose colourful turns of phrase helped to popularise televised darts. Sessions are held in the afternoon and evening, with a short break over Christmas before the later rounds and the final in the new year. Television coverage means millions will follow from home."
+                                    ],
+                        "context":  "The championship at Alexandra Palace, known to fans as Ally Pally, is famous for its fancy dress and loud crowds, and has become a fixture of the British Christmas.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/darts.png",
+                                      "caption":  "Luke Littler in 2025 (file photo).",
+                                      "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Luke Littler"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/darts-2.jpg",
+                                       "caption":  "The World Darts Championship stage at Alexandra Palace (file photo from 2009).",
+                                       "credit":  "Greg Neate from Brighton, UK, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "A darts arena with a large crowd"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PDC",
+                                            "url":  "https://www.pdc.tv/news/2026/november/30/littler-to-play-kist-at-paddy-power-world-darts-championship/"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.com/darts/story/_/id/50644588/world-darts-championship-2027-draw-luke-littler"
+                                        },
+                                        {
+                                            "name":  "Alexandra Palace",
+                                            "url":  "https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "anfield",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "football",
+                                     "champions league",
+                                     "liverpool",
+                                     "arsenal"
+                                 ],
+                        "headline":  "Porto Stun Liverpool as Real Madrid Beat Arsenal",
+                        "deck":  "A difficult Champions League night for two English clubs",
+                        "body":  [
+                                     "Liverpool led until the 80th minute at Anfield but lost 2-1 to Porto on Wednesday.",
+                                     "In London, Real Madrid beat Arsenal 4-2, a result reported to have secured the Spanish side a place in the last 16."
+                                 ],
+                        "article":  [
+                                        "Two of England\u0027s leading clubs lost at home in the Champions League on Wednesday.",
+                                        "At Anfield, Florian Wirtz put Liverpool ahead around the hour. Porto turned the game late on: Pepê equalised in about the 80th minute and Borja Sainz scored the winner in the 89th.",
+                                        "Statisticians at The Analyst said it was the latest point at which Liverpool had led a major European match and gone on to lose. It was also reported as Porto\u0027s first win over them at the 11th attempt.",
+                                        "At the Emirates, Real Madrid beat Arsenal 4-2. Reports said the victory took Madrid into the last 16. The league stage continues in January, and both English sides still have matches in which to improve their position.",
+                                        "Porto\u0027s coach, Francesco Farioli, was angry about several refereeing decisions despite the victory, while Liverpool were frustrated by yellow cards shown to Trey Nyoni and Jeremy Jacquet, according to the supporters\u0027 site This Is Anfield. One report said Porto\u0027s equaliser took a deflection off Nyoni.",
+                                        "Elsewhere on Wednesday, Borussia Dortmund beat Inter Milan 2-1, Lens won 4-0 against Bodø/Glimt, Lille won 1-0 at Stuttgart and Shakhtar Donetsk beat Slovan Bratislava 3-0. PSV drew 1-1 with Atlético Madrid, Real Betis and Como played out a goalless draw, and LASK drew 2-2 with Fenerbahçe.",
+                                        "Manchester City were also beaten this week, losing 2-1 to Barcelona, according to several reports.",
+                                        "The format rewards consistency. Finishing in the top eight avoids an extra two-legged play-off in February, which matters to clubs facing crowded domestic schedules through the winter, while those at the bottom of the table go out with no second chance in Europe."
+                                    ],
+                        "context":  "Since 2024 the Champions League has used a single league table, with the top eight going straight to the last 16 and others entering play-offs.",
+                        "image":  {
+                                      "url":  "images/2026-12-10-midday/anfield.jpg",
+                                      "caption":  "The Emirates Stadium, home of Arsenal (file photo).",
+                                      "credit":  "Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+                                      "alt":  "Aerial view of the Emirates Stadium"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-10-midday/anfield-2.jpg",
+                                       "caption":  "Anfield, home of Liverpool, in 2024 (file photo).",
+                                       "credit":  "FYI2023, CC0, via Wikimedia Commons",
+                                       "alt":  "Anfield stadium"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700"
+                                        },
+                                        {
+                                            "name":  "Yahoo Sports",
+                                            "url":  "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Russia Says It Will Move on Zaporizhzhia",
+                       "text":  "President Putin said Russian forces would take the rest of the Zaporizhzhia region, which Ukraine\u0027s military disputes is within reach. A Ukrainian drone attack in Russia\u0027s Rostov region reportedly killed at least eight people.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Storm Kills at Least 12 in Paraguay",
+                       "text":  "A violent storm knocked out power to most of the capital, Asunción, and the government declared a 30-day emergency there and in five departments.",
+                       "source":  {
+                                      "name":  "Daily Maverick (Reuters)",
+                                      "url":  "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Cyclone Forces Evacuations in Sri Lanka",
+                       "text":  "Cyclone Kaani and heavy monsoon rain affected more than 23,000 people, with over 2,400 moved to shelters.",
+                       "source":  {
+                                      "name":  "AsiaOne",
+                                      "url":  "https://www.asiaone.com/asia/cyclone-kaani-affects-23000-sri-lankans-over-2400-evacuated"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Person Shot Dead in East London",
+                       "text":  "Police cordoned off roads in Mile End after a person was shot and pronounced dead at the scene on Wednesday evening.",
+                       "source":  {
+                                      "name":  "Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/mile-end-shooting-police-swoop-102231427.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Busiest Day of the Year for Channel Crossings",
+                       "text":  "Home Office figures show 823 people arrived in small boats on Saturday 5 December, the most in a day this year. Arrivals for 2026 so far remain 36% lower than last year.",
+                       "source":  {
+                                      "name":  "ByteWire News",
+                                      "url":  "https://bytewire.news/a-total-of-823-people-crossed-the-english-channel-in-13-small-boats-on-saturday/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Bank of England Rise Expected Next Week",
+                       "text":  "Markets see a quarter-point increase to 4.25% on 17 December as very likely. November inflation figures are due the day before.",
+                       "source":  {
+                                      "name":  "Yahoo Finance",
+                                      "url":  "https://finance.yahoo.com/economy/policy/articles/ubs-sees-bank-england-raising-113314988.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "AI Helps Spot Possible Dwarf Planet",
+                       "text":  "A University of Toronto student using Anthropic\u0027s Claude found a distant object perhaps 700 to 900 kilometres across in public telescope data; an MIT team found it independently. It is still only a candidate.",
+                       "source":  {
+                                      "name":  "Scientific American",
+                                      "url":  "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Snake in a Jar Since 1965 Is a New Species",
+                       "text":  "A museum specimen that puzzled experts for decades has been named as a new garter snake from the cloud forests of Mexico.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-12-undergraduate-student-snake-species-year.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Glowing Scorpion Found High in the Atacama",
+                       "text":  "Scientists searching at night with ultraviolet light have described a new scorpion species from volcanic ground in northern Chile.",
+                       "source":  {
+                                      "name":  "Live Science",
+                                      "url":  "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Electron Waves Trapped in a Metal",
+                       "text":  "Columbia University researchers have confirmed a nearly century-old quantum prediction by holding electron waves in place inside a layered metal.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-10-quantum-electron-metal.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Body\u0027s Inflammation \u0027Off Switch\u0027 Identified",
+                       "text":  "University College London researchers have described natural fat-derived molecules that help bring inflammation under control, a possible lead for future treatments.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261202040707.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Christmas Number One Race Takes Shape",
+                       "text":  "Wham!\u0027s Last Christmas is the bookmakers\u0027 favourite in some lists, with the Hawkstone Farmers Choir also prominent. The winner will be revealed on Christmas Day.",
+                       "source":  {
+                                      "name":  "Farmers Guardian",
+                                      "url":  "https://www.farmersguardian.com/news/4540015/christmas-2026-odds-hawkstone-farmers-choir-priced-uk-charts"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Colbert Takes Britain\u0027s Only Medal in Beijing",
+                       "text":  "Freya Colbert won bronze in the 200m freestyle in a British record at the World Short Course Swimming Championships, which ended on Sunday.",
+                       "source":  {
+                                      "name":  "World Aquatics",
+                                      "url":  "https://www.worldaquatics.com/news/4619837/record-breaking-night-in-beijing-marks-most-successful-short-course-championship-in-history"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "EU Agrees Faster Movement for Troops",
+                       "text":  "EU governments and the European Parliament reached a provisional deal on rules to speed the movement of military personnel and equipment across the bloc.",
+                       "source":  {
+                                      "name":  "Anadolu Agency",
+                                      "url":  "https://aa.com.tr/en/world/morning-briefing-dec-10-2026/4153846"
+                                  }
+                   }
+               ]
+}
