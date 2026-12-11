@@ -1,0 +1,1823 @@
+{
+    "label":  "Morning Edition",
+    "number":  7,
+    "publishedAt":  "2026-12-11T11:20:39+00:00",
+    "stories":  [
+                    {
+                        "id":  "mercury",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "mercury",
+                                     "europe"
+                                 ],
+                        "headline":  "One Spacecraft Becomes Two in Orbit Around Mercury",
+                        "deck":  "After eight years of travel, European and Japanese probes have parted company above the least explored rocky planet near the Sun",
+                        "body":  [
+                                     "BepiColombo, a joint mission of the European Space Agency and Japan\u0027s space agency, has split into two separate orbiters circling Mercury. Both were reported awake and talking to Earth.",
+                                     "It is only the second mission ever to orbit the planet. Full science work is due to begin in April 2027."
+                                 ],
+                        "article":  [
+                                        "Eight years after leaving Earth, the two halves of BepiColombo have gone their own ways. The European Space Agency\u0027s Mercury Planetary Orbiter and Japan\u0027s smaller craft, Mio, separated on the night of 9 December while flying high above the planet.",
+                                        "The first news from the flight controllers was brief and happy. \u0027MPO and JAXA\u0027s Mio are apart, awake and talking to Earth,\u0027 ESA\u0027s operations team wrote, adding: \u0027Now, the checks begin.\u0027 Engineers will spend the coming weeks making sure that both machines are healthy.",
+                                        "Mercury is a hard place to reach. A spacecraft falling towards the Sun picks up enormous speed, which has to be shed before it can be caught by the planet\u0027s weak gravity. BepiColombo, launched in October 2018, did this by swinging past Earth, Venus and Mercury itself. A problem with the thrusters on its transport module pushed back its arrival by a year.",
+                                        "There was one more scare last month, when a software glitch cut short the engine burn meant to put the craft into orbit. According to reports, about three quarters of the planned change in speed had been achieved, which was enough for Mercury to capture it.",
+                                        "The two orbiters carry 16 instruments between them. They will examine the planet\u0027s surface, craters and minerals, probe its interior, and study its magnetic bubble and how that responds to the stream of particles from the Sun. Working from two places at once should help scientists tell apart changes in space from differences between locations.",
+                                        "The next step is due on 16 December, when the European orbiter is to cast off the sunshield that protected Mio on the journey. The craft should reach their final orbits by March, with science beginning in April. The main mission is planned to last a year, with the chance of an extension.",
+                                        "The only earlier spacecraft to orbit Mercury was NASA\u0027s Messenger, which studied it from 2011 to 2015 and left a list of puzzles behind. Among them were why such a small planet has so large an iron core, and how deposits of ice can survive in shadowed craters on a world where sunlit ground is hot enough to melt lead."
+                                    ],
+                        "context":  "The European Space Agency has called BepiColombo the most complex mission ever sent to Mercury. It is named after Giuseppe \u0027Bepi\u0027 Colombo, an Italian scientist who worked out how spacecraft could use planetary flybys to study the planet.",
+                        "image":  {
+                                      "caption":  "Parts of BepiColombo in a clean room before launch (file photo).",
+                                      "alt":  "The BepiColombo spacecraft modules in a clean room",
+                                      "url":  "images/2026-12-11-morning/mercury.jpg",
+                                      "credit":  "European Space Agency, CC BY-SA 3.0 igo, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Mercury as seen by NASA\u0027s Messenger spacecraft (file image).",
+                                       "alt":  "The cratered globe of Mercury",
+                                       "url":  "images/2026-12-11-morning/mercury-2.jpg",
+                                       "credit":  "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Starlust",
+                                            "url":  "https://starlust.org/signal-acquired-europe-and-japans-bepicolombo-orbiters-separate-at-mercury/"
+                                        },
+                                        {
+                                            "name":  "Reuters via Yahoo",
+                                            "url":  "https://tech.yahoo.com/science/articles/bepicolombo-spacecraft-successfully-separates-two-160836404.html"
+                                        },
+                                        {
+                                            "name":  "IFLScience",
+                                            "url":  "https://www.iflscience.com/bepicolombo-mission-to-mercury-successfully-splits-into-two-spacecraft-now-going-their-separate-ways-around-the-planet-85414"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "israel",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "middle east",
+                                     "elections"
+                                 ],
+                        "headline":  "Eisenkot Sworn In as Israel\u0027s Prime Minister, Ousting Netanyahu",
+                        "deck":  "The former army chief\u0027s minority government won a confidence vote by 58 to 50, helped by abstentions from Arab lawmakers",
+                        "body":  [
+                                     "Gadi Eisenkot became Israel\u0027s prime minister on Thursday night after the Knesset backed his coalition by 58 votes to 50, with 11 abstentions.",
+                                     "Benjamin Netanyahu, who moves into opposition, said the new government rested on lies and vowed to return. President Trump said he thought Mr Eisenkot would be excellent."
+                                 ],
+                        "article":  [
+                                        "Israel has a new government. After hours of noisy debate, lawmakers approved the cabinet of Gadi Eisenkot, 66, leader of the Yashar party and a former chief of the military, and ministers were sworn in at once.",
+                                        "The margin was 58 to 50, with 11 abstentions and one member absent. The Arab party Ra\u0027am voted in favour, while the 11 members of the Joint List abstained, which meant Mr Eisenkot did not need an outright majority of the 120 seats. \u0027The votes that tipped the balance were the abstentions,\u0027 said Ahmad Tibi of the Joint List.",
+                                        "Avigdor Lieberman takes the defence ministry, Yair Lapid becomes foreign minister and Yair Golan replaces Itamar Ben-Gvir as national security minister. Mr Eisenkot will also run the interior ministry.",
+                                        "\u0027We must create unity in Israeli society,\u0027 the new prime minister said. He told Arab citizens they had come under ugly attack, warned that the war fronts were still open, and pledged to stop Iran gaining a nuclear weapon. He has previously said he sees no immediate need to resume strikes on Iran.",
+                                        "Mr Netanyahu attacked the coalition as beholden to the Arab minority. His supporters sang the national anthem and left the chamber before the result was announced. He now leads the opposition while continuing to face three corruption cases, which he contests.",
+                                        "Reaction abroad was mixed. Mr Trump telephoned to congratulate Mr Eisenkot and invited him to the White House. Iran\u0027s security chief welcomed Mr Netanyahu\u0027s defeat, while Hamas said the change of leader would not alter Israel\u0027s nature.",
+                                        "The government says it will move quickly to set up a committee of inquiry into the attacks of 7 October 2023. Its longer life is less certain: one analyst quoted by Al Jazeera described the cabinet as built out of contradictions, since its members disagree on much."
+                                    ],
+                        "context":  "October\u0027s election left neither Mr Netanyahu\u0027s bloc, with 53 seats, nor Mr Eisenkot\u0027s, with 48, in command of a majority. Mr Netanyahu is Israel\u0027s longest-serving prime minister.",
+                        "perspectives":  "Supporters of the new government say it offers a chance to heal divisions and examine past failures. Mr Netanyahu and his allies argue it lacks a true mandate because it depends on Arab parties.",
+                        "image":  {
+                                      "caption":  "Gadi Eisenkot (file photo).",
+                                      "alt":  "Portrait of Gadi Eisenkot",
+                                      "url":  "images/2026-12-11-morning/israel.jpg",
+                                      "credit":  "Ronen Horesh, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Knesset chamber in Jerusalem (file photo).",
+                                       "alt":  "The debating chamber of the Israeli parliament",
+                                       "url":  "images/2026-12-11-morning/israel-2.jpg",
+                                       "credit":  "he:משתמש:בית השלום, Attribution, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+                                        },
+                                        {
+                                            "name":  "UPI",
+                                            "url":  "https://www.upi.com/Top_News/World-News/2026/12/10/knesset-vote-for-new-coaltion-government/2701796894290"
+                                        },
+                                        {
+                                            "name":  "JNS",
+                                            "url":  "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "holmes",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "television",
+                                     "broadcasting",
+                                     "obituary"
+                                 ],
+                        "headline":  "Eamonn Holmes, Familiar Face of Breakfast Television, Dies at 67",
+                        "deck":  "The Belfast-born presenter\u0027s career took him from farming reports in Ulster to GMTV, Sky News, This Morning and GB News",
+                        "body":  [
+                                     "Eamonn Holmes, one of the best-known broadcasters in Britain and Ireland, has died in Belfast aged 67. He had suffered a stroke earlier this year.",
+                                     "His family said his career had lasted more than four and a half decades and that to them he would always be Dad, Papa and brother."
+                                 ],
+                        "article":  [
+                                        "For many households Eamonn Holmes was part of getting up in the morning. His family announced on Thursday that he had died in Belfast at the age of 67.",
+                                        "He began young. After a spell as farming correspondent for Ulster Television, he was presenting its Good Evening Ulster programme at 21. The BBC brought him to a wider audience with Open Air from 1986, and he went on to host the quiz Jet Set and a programme on Radio 5 Live.",
+                                        "His breakfast years began at GMTV, where he was a fixture from 1993 to 2005. He then spent 11 years fronting Sunrise on Sky News, and from 2006 to 2021 co-presented ITV\u0027s This Morning with Ruth Langsford. From 2022 he worked at GB News, most recently co-hosting its breakfast show with Ellie Costello.",
+                                        "In a statement, his children Declan, Rebecca, Niall and Jack and his brothers said he left behind a broadcasting legacy that had inspired generations of journalists, presenters and producers. They asked for privacy.",
+                                        "Ms Langsford, from whom he announced his separation in 2024, wrote that they had shared 26 years together and that the greatest gift of that time was their son, Jack. Kate Garraway, who worked with him at GMTV, was among former colleagues paying tribute.",
+                                        "Northern Ireland\u0027s deputy First Minister, Emma Little-Pengelly, called him a real Northern Ireland legend. Robert Jenrick of Reform UK also posted a farewell.",
+                                        "Holmes had spoken openly in recent years about his health, including long-running back trouble, spinal surgery and a double hip replacement, and had used a mobility scooter. His stroke came in April."
+                                    ],
+                        "context":  "Holmes worked for every major British broadcaster over a career that spanned the move from three or four channels to round-the-clock news.",
+                        "image":  {
+                                      "caption":  "Eamonn Holmes in 2009 (file photo).",
+                                      "alt":  "Portrait of Eamonn Holmes",
+                                      "url":  "images/2026-12-11-morning/holmes.jpg",
+                                      "credit":  "Garry Knight, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Eamonn Holmes (file photo).",
+                                       "alt":  "Eamonn Holmes smiling",
+                                       "url":  "images/2026-12-11-morning/holmes-2.jpg",
+                                       "credit":  "Eric The Fish, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/entertainment/2026/1210/1602493-broadcaster-eamonn-holmes-has-died-aged-67/"
+                                        },
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/broadcaster-eamonn-holmes-dies-aged-67-5HjdpHG_2/"
+                                        },
+                                        {
+                                            "name":  "Irish Times",
+                                            "url":  "https://www.irishtimes.com/world/uk/2026/12/10/broadcaster-eamonn-holmes-dies-aged-67/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "economy",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "economy",
+                                     "interest rates",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Economy Stood Still in October as Services Slipped",
+                        "deck":  "Growth was zero for the month, a touch below forecasts, days before the Bank of England decides on interest rates",
+                        "body":  [
+                                     "The UK economy did not grow in October, the Office for National Statistics said this morning. Economists had expected a rise of about 0.1 per cent.",
+                                     "A fall in services cancelled out gains in manufacturing and construction. Over the three months to October, output was up 0.6 per cent."
+                                 ],
+                        "article":  [
+                                        "After a 0.2 per cent rise the month before, Britain\u0027s economy flattened out in October. The official figures, published this morning, showed monthly growth of zero.",
+                                        "The services sector, which covers everything from shops and restaurants to finance and is by far the largest part of the economy, shrank by 0.1 per cent. Production grew by 0.3 per cent and construction by 0.7 per cent.",
+                                        "A single month can be noisy, and the ONS pointed to a steadier picture over three months. Output in the quarter to October was 0.6 per cent higher than in the three months before, only slightly slower than the previous reading of 0.7 per cent. Some economists described October as a pause rather than a downturn, while others warned that services were losing momentum.",
+                                        "The statisticians also flagged an error in construction data covering September 2025 to June 2026. Revised figures are due on 22 December, though they say headline growth, rounded to one decimal place, is unaffected.",
+                                        "The timing matters for borrowers. The Bank of England meets next week, and markets on Thursday were putting the chance of a rise in interest rates at close to nine in ten. The Bank\u0027s deputy governor, Sarah Breeden, has said a rise is in play but not assured.",
+                                        "Higher rates feed quickly into tracker mortgages and, in time, into new fixed deals. Households also face a 26 per cent increase in the energy price cap in January, which will squeeze spending further.",
+                                        "The next major signals will be the Bank\u0027s decision and its explanation of how it weighs weak monthly growth against rising prices."
+                                    ],
+                        "context":  "Gross domestic product measures the value of goods and services produced. Monthly estimates are early and are often revised.",
+                        "image":  {
+                                      "caption":  "The Office for National Statistics building in London (file photo).",
+                                      "alt":  "The ONS building",
+                                      "url":  "images/2026-12-11-morning/economy.jpg",
+                                      "credit":  "User:Londoneye, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Bank of England in the City of London (file photo).",
+                                       "alt":  "The stone facade of the Bank of England",
+                                       "url":  "images/2026-12-11-morning/economy-2.jpg",
+                                       "credit":  "Steve Daniels, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ONS",
+                                            "url":  "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/uk-economy-flatlines-october-no-071140587.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fury",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "boxing",
+                                     "fury",
+                                     "joshua"
+                                 ],
+                        "headline":  "Fight Night at Last for Fury and Joshua in Cardiff",
+                        "deck":  "Fury weighed in 18 pounds heavier and refused a handshake on the eve of a meeting ten years in the talking",
+                        "body":  [
+                                     "Tyson Fury and Anthony Joshua box tonight at the Principality Stadium in Cardiff for the vacant WBA \u0027super\u0027 heavyweight title.",
+                                     "Fury weighed 270 pounds, about 19 stone 4 pounds, and Joshua 252 pounds, exactly 18 stone. Netflix is showing the fight, with ring walks expected around 1am."
+                                 ],
+                        "article":  [
+                                        "British boxing\u0027s longest wait ends tonight. Fury and Joshua, both former world heavyweight champions, meet for the first time before what is expected to be a vast crowd at the Principality Stadium.",
+                                        "Thursday\u0027s weigh-in set the tone. Fury came in at 270 pounds and Joshua at 252, a gap of 18 pounds. When the two came face to face, Fury refused to shake Joshua\u0027s hand.",
+                                        "There is normally no upper limit at heavyweight, so the scales settle nothing. They do offer clues. Fury\u0027s extra weight could help him lean on his opponent and tire him at close range, while a lighter Joshua may hope to be the quicker man and to land his powerful right hand early. How either plan survives the first few rounds is the whole point of watching.",
+                                        "At stake officially is the vacant WBA \u0027super\u0027 title, though for many followers the belt is secondary to the question of who is better.",
+                                        "The undercard has its own interest: the former WBC champion Deontay Wilder, who weighed 221 pounds, meets Martin Bakole, who registered 304.",
+                                        "Joshua, 37, won Olympic gold at London 2012 and went on to unify several world titles before two defeats by Oleksandr Usyk. Fury became champion by beating Wladimir Klitschko in 2015, spent a long period away, returned for a celebrated trilogy with Wilder and was also twice beaten by Usyk.",
+                                        "With both men in the later part of their careers, this is widely seen as the last realistic chance to settle the argument. The result will be too late for Friday\u0027s editions and will lead the sport pages tomorrow."
+                                    ],
+                        "context":  "A fight between the two has been discussed since each first held a world title, and has come close to being agreed more than once.",
+                        "image":  {
+                                      "caption":  "Tyson Fury (file photo).",
+                                      "alt":  "Tyson Fury",
+                                      "url":  "images/2026-12-11-morning/fury.jpg",
+                                      "credit":  "Mac Dreamstate, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Principality Stadium in Cardiff, tonight\u0027s venue (file photo).",
+                                       "alt":  "The Principality Stadium",
+                                       "url":  "images/2026-12-11-morning/fury-2.jpg",
+                                       "credit":  "Dominic Nelson, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.co.uk/boxing/story/_/id/50742439/anthony-johsua-tyson-fury-weigh-in"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/tyson-fury-vs-anthony-joshua-184249232.html"
+                                        },
+                                        {
+                                            "name":  "BoxingNews24",
+                                            "url":  "https://www.boxingnews24.com/2026/12/tyson-fury-weighs-270-pounds-18-more-than-anthony-joshua-for-cardiff-fight/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "passports",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cyber security",
+                                     "data breach",
+                                     "royals"
+                                 ],
+                        "headline":  "Ministers Investigate Leak of Passport Details of Prominent Britons",
+                        "deck":  "Images said to show documents belonging to royals and former prime ministers appear to come from overseas immigration systems",
+                        "body":  [
+                                     "The government says it is urgently investigating a potential breach of British nationals\u0027 data held in databases abroad, after passport images were posted online.",
+                                     "Reports say documents of the Duke and Duchess of Sussex, Prince Edward, Sir Tony Blair and Boris Johnson are among them. The extent of any breach is not yet confirmed."
+                                 ],
+                        "article":  [
+                                        "Images said to show the passports of some of the best-known people in Britain have appeared online, prompting a government inquiry.",
+                                        "The Times reported that the pictures were posted on Thursday. They are described as including documents of Prince Harry, Meghan and Prince Edward, with passport numbers and issue and expiry dates blacked out. Other reports name Sir Tony Blair, Boris Johnson, Bill Gates, Sam Altman and Angelina Jolie among those whose details may have been exposed.",
+                                        "The source is a cybersecurity researcher, Eaton Zveare, who says he gained access to Nigeria\u0027s immigration systems through security flaws. He says he first reported them in December 2025 and that the last were fixed during this year. He has also said he found weaknesses in immigration systems in Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. Mr Zveare describes himself as an ethical hacker. His account has not been independently confirmed.",
+                                        "A government spokesperson said it was urgently investigating a potential breach of British nationals\u0027 data from international databases. Downing Street has gone no further. The Sussexes\u0027 team declined to comment, according to People magazine.",
+                                        "The case matters beyond the famous names. Travellers hand over passport details to border authorities around the world and have little say over how securely they are kept. A scan of a passport page can be useful to fraudsters even when some numbers are hidden.",
+                                        "The news comes shortly after Prince Harry was refused taxpayer-funded police protection, a decision that has kept the question of the family\u0027s safety in the headlines.",
+                                        "Investigators will need to establish what was accessed, whether anyone other than the researcher got in, and whether ordinary travellers were affected."
+                                    ],
+                        "context":  "Governments have increasingly collected travel data electronically, creating large stores of personal information that are attractive targets.",
+                        "image":  {
+                                      "caption":  "A current British passport (file photo).",
+                                      "alt":  "A British passport",
+                                      "url":  "images/2026-12-11-morning/passports.jpg",
+                                      "credit":  "Paulwidnes1, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "ePassport gates at Heathrow (file photo).",
+                                       "alt":  "Automated passport gates at an airport",
+                                       "url":  "images/2026-12-11-morning/passports-2.jpg",
+                                       "credit":  "Home Office, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/meghan-markle-prince-harry-passports-021342960.html"
+                                        },
+                                        {
+                                            "name":  "Nacionale",
+                                            "url":  "https://www.nacionale.com/en/articles/were-harry-and-meghan-passports-hacked-nigeria-immigration-flaw-researcher"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "typhoon",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "defence",
+                                     "jobs",
+                                     "aviation"
+                                 ],
+                        "headline":  "£3.85bn Deal to Keep RAF Typhoons Flying for Ten Years",
+                        "deck":  "The contract with BAE Systems is expected to sustain about 1,200 skilled jobs, from Lincolnshire to Moray and Lancashire",
+                        "body":  [
+                                     "The Ministry of Defence has signed a ten-year, £3.85 billion contract with BAE Systems to maintain and support the RAF\u0027s Typhoon fighter jets.",
+                                     "It is expected to sustain around 1,200 jobs, including about 450 at Warton and Samlesbury in Lancashire and 750 at RAF Coningsby and RAF Lossiemouth."
+                                 ],
+                        "article":  [
+                                        "The aircraft that guard British airspace will be looked after under a new long-term arrangement announced today from RAF Coningsby in Lincolnshire.",
+                                        "The agreement, called TyTAN Next Generation, covers maintenance, engineering and logistics for the Typhoon fleet over the next decade and is worth £3.85 billion.",
+                                        "About 750 of the jobs it supports are at the two Typhoon bases, Coningsby and Lossiemouth in Moray, and around 450 at BAE Systems sites in Lancashire. Some 200 apprenticeships are also expected to be sustained.",
+                                        "The ministry says the work will make more use of new technology, including artificial intelligence, laser systems to detect faults and 3D-printed aircraft parts. The aim is to spot problems earlier and keep more aircraft available.",
+                                        "It says the programme being replaced saved £1.2 billion over the past decade. That earlier contract, agreed in 2016, was expected to be worth about £2.1 billion, so the new one is considerably larger.",
+                                        "The Unite union, which represents many aerospace workers, welcomed the work but said a support contract was no substitute for ordering new aircraft. Campaigners for the industry have long argued that without fresh orders the skills needed to build fighters could drain away.",
+                                        "Britain is also developing a next-generation combat aircraft with Italy and Japan, which is intended eventually to succeed the Typhoon. Until then, keeping the existing fleet in good order is central to the country\u0027s air defence."
+                                    ],
+                        "context":  "The Typhoon, built by a European consortium, entered RAF service in the 2000s and is the backbone of Britain\u0027s quick reaction alert force.",
+                        "image":  {
+                                      "caption":  "An RAF Typhoon in flight (file photo).",
+                                      "alt":  "A Typhoon fighter jet",
+                                      "url":  "images/2026-12-11-morning/typhoon.jpg",
+                                      "credit":  "Sqn Ldr Dylan Eklund, OGL 2, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The BAE Systems site at Warton in Lancashire (file photo).",
+                                       "alt":  "A BAE Systems building at Warton",
+                                       "url":  "images/2026-12-11-morning/typhoon-2.jpg",
+                                       "credit":  "Bill Boaden, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/uk-signs-3-85-billion-000403609.html"
+                                        },
+                                        {
+                                            "name":  "Blackpool Gazette",
+                                            "url":  "https://www.blackpoolgazette.co.uk/news/new-ps385bn-contract-to-maintain-raf-typhoon-fighter-jets-to-support-450-jobs-at-bae-warton-and-samlesbury-hqs-9499005"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "palantir",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "data",
+                                     "palantir"
+                                 ],
+                        "headline":  "NHS Data Contract With Palantir Has More Than Tripled in Cost",
+                        "deck":  "The National Audit Office puts the figure at £570m, against £163m first estimated, with benefits so far only narrowly ahead of spending",
+                        "body":  [
+                                     "The cost of the NHS\u0027s data platform contract with the US firm Palantir is now put at £570 million, up from an estimate of £163 million in 2023, the National Audit Office has found.",
+                                     "The NHS says a faster rollout and many more products explain much of the rise, and expects £1.2 billion in benefits by 2029."
+                                 ],
+                        "article":  [
+                                        "A contract that was already controversial has become far more expensive than first planned, according to the public spending watchdog.",
+                                        "The 2023 estimate was £163 million over five years. The price later rose to £330 million over seven, and the latest figure is £570 million, with the arrangement now running to 2029. The Treasury has approved it. Annual costs are expected to reach about £120 million.",
+                                        "The platform is meant to bring together information held in separate hospital systems so that staff can plan operations, manage beds and track waiting lists. According to reports of the audit, its scope has grown from four products to 17.",
+                                        "On value for money the early picture is close. The auditors record benefits of £245 million against costs of £241 million. The NHS expects the balance to improve sharply, forecasting £1.2 billion of benefits by March 2029.",
+                                        "Geoffrey Clifton-Brown, who chairs the Commons public accounts committee, said the surging cost raised serious questions about whether NHS England could manage fast-moving technology deals.",
+                                        "Palantir\u0027s involvement has been disputed from the start. The company\u0027s work for US defence and immigration agencies has led some doctors, privacy campaigners and MPs to object to its handling of health data. Supporters of the programme point to the need to modernise creaking systems, and the NHS has said it remains in control of the information.",
+                                        "The report is likely to feed debate about what happens when the contract ends, including how easily the NHS could switch supplier."
+                                    ],
+                        "context":  "The Federated Data Platform was introduced in England to connect information across trusts. Palantir won the main contract in 2023.",
+                        "perspectives":  "NHS leaders argue the wider scope brings real gains for patients. Critics say the rising bill and dependence on one supplier are cause for concern.",
+                        "image":  {
+                                      "caption":  "A Palantir stand at a health event (file photo).",
+                                      "alt":  "Palantir exhibition stand",
+                                      "url":  "images/2026-12-11-morning/palantir.jpg",
+                                      "credit":  "Rathfelder, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "St Thomas\u0027 Hospital in London (file photo).",
+                                       "alt":  "A large hospital building beside the Thames",
+                                       "url":  "images/2026-12-11-morning/palantir-2.jpg",
+                                       "credit":  "DiscoA340, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "MLQ News",
+                                            "url":  "https://mlq.ai/news/cost-of-palantirs-uk-nhs-data-contract-triples-to-570m-national-audit-office-finds/"
+                                        },
+                                        {
+                                            "name":  "CTOL Digital",
+                                            "url":  "https://www.ctol.digital/news/palantir-nhs-contract-570m-thinking-machines-ai-ownership/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "isreturn",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "iraq",
+                                     "terrorism"
+                                 ],
+                        "headline":  "Britain in Talks With Iraq Over Britons Accused of Joining IS",
+                        "deck":  "At least ten men due to be tried there could later serve sentences in British prisons, according to reports",
+                        "body":  [
+                                     "The government is discussing with Iraq the possible return of British men held on suspicion of Islamic State membership, according to reporting first carried by The Telegraph.",
+                                     "Any transfer would follow trial and conviction in Iraq. Reform UK has criticised the talks."
+                                 ],
+                        "article":  [
+                                        "A question successive governments have tried to keep at arm\u0027s length is back on the table: what should happen to Britons detained abroad over links to Islamic State.",
+                                        "The talks are said to concern at least ten men due to stand trial in Iraq next year. Jack Letts, who left Britain as a young man and whom newspapers nicknamed \u0027Jihadi Jack\u0027, is reportedly among them. The details have not been officially confirmed by ministers.",
+                                        "The route would be a prisoner transfer agreement signed in 2015, which allows British citizens convicted in Iraq to serve their sentences at home if both governments consent and the prisoner agrees. An Iraqi government spokesperson said that agreement would be used after the trials, subject to legal conditions.",
+                                        "The discussions are reported to have gone on for several months, and Iraq\u0027s justice minister met the British ambassador as recently as November. France and Germany are said to be holding similar conversations.",
+                                        "Nigel Farage, the leader of Reform UK, said the government now wanted to bring Islamic State terrorists into the country.",
+                                        "The arguments run in two directions. Opponents say the men chose to leave and that bringing them back creates a security risk and a burden on prisons. Others, including some former security officials and human rights groups in past debates, have argued that detainees are easier to monitor in British jails than in an unstable region, and that states have responsibility for their own citizens.",
+                                        "Nothing is expected to change until the Iraqi courts have heard the cases."
+                                    ],
+                        "context":  "Hundreds of Britons travelled to Syria and Iraq during the rise of Islamic State from 2014. Some were killed, some returned and others have been held in the region for years.",
+                        "perspectives":  "Reform UK opposes any return. Supporters of transfers argue that supervised imprisonment in Britain is safer than leaving detainees abroad.",
+                        "image":  {
+                                      "caption":  "HMP Belmarsh, a high-security prison in London (file photo).",
+                                      "alt":  "A prison building",
+                                      "url":  "images/2026-12-11-morning/isreturn.jpg",
+                                      "credit":  "Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Baghdad on the River Tigris (file photo).",
+                                       "alt":  "A city on the banks of a river at sunset",
+                                       "url":  "images/2026-12-11-morning/isreturn-2.jpg",
+                                       "credit":  "Synaps commons, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Wisevoter",
+                                            "url":  "https://wisevoter.com/world/uk/2026/12/10/talks-returning-british-is-militants-iraq-uk"
+                                        },
+                                        {
+                                            "name":  "Express Gazette",
+                                            "url":  "https://www.express-gazette.com/us-politics/uk-in-talks-with-iraq-over-return-of-britons-accused-of-isis-membership-270381"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mclean",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "music",
+                                     "obituary"
+                                 ],
+                        "headline":  "Don McLean, Writer of American Pie and Vincent, Dies at 81",
+                        "deck":  "The singer-songwriter\u0027s eight-and-a-half-minute elegy for a lost innocence became one of the best-known songs of its century",
+                        "body":  [
+                                     "Don McLean, the American singer-songwriter behind American Pie, has died at 81 in Palm Springs, California.",
+                                     "A spokesperson said the cause was cardiac arrest brought on by complications of heart disease. He had been due to make a farewell tour of Britain next year."
+                                 ],
+                        "article":  [
+                                        "Don McLean wrote a song so long that radio stations had to find room for it, and so memorable that people still argue about what it means. He died on Thursday in hospital in Palm Springs, according to a statement from his brand manager, Kirt Webster.",
+                                        "American Pie, released in 1971, ran to well over eight minutes. Its starting point was the 1959 plane crash that killed Buddy Holly, Ritchie Valens and the Big Bopper, which McLean learned of as a teenage newspaper delivery boy. From there it ranged across the upheavals of the 1960s in images that listeners have spent half a century decoding.",
+                                        "McLean usually declined to explain every line, which only added to the fascination.",
+                                        "His other great success could hardly have been more different. Vincent, a quiet tribute to the painter Vincent van Gogh, topped the British chart in 1972 and remains a standard. Another of his songs, about hearing him perform, is often said to have helped inspire Roberta Flack\u0027s hit Killing Me Softly with His Song.",
+                                        "Born in New York State in 1945, he came up through the folk clubs and was influenced by Pete Seeger. He was inducted into the Songwriters Hall of Fame in 2004.",
+                                        "American Pie found new audiences through later recordings, including Madonna\u0027s version in 2000, and in 2017 the original was chosen for preservation in the US National Recording Registry.",
+                                        "He is survived by his partner, Paris Dylan, his children Jackie and Wyatt, and grandchildren. He had been expected to play farewell dates in the United Kingdom in 2027."
+                                    ],
+                        "context":  "The phrase \u0027the day the music died\u0027, taken from the song, is now commonly used for the 1959 crash itself.",
+                        "image":  {
+                                      "caption":  "Don McLean (file photo).",
+                                      "alt":  "Portrait of Don McLean",
+                                      "url":  "images/2026-12-11-morning/mclean.jpg",
+                                      "credit":  "RCraig09, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Don McLean performing (file photo).",
+                                       "alt":  "Don McLean on stage with a guitar",
+                                       "url":  "images/2026-12-11-morning/mclean-2.jpg",
+                                       "credit":  "Don McLean, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/local/obituaries/2026/12/10/don-mclean-dead-american-pie/9ea9bd40-f4e0-11f1-86fa-1c77a3d526b5_story.html"
+                                        },
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/Entertainment/american-pie-singer-songwriter-don-mclean-dies-81/story?id=138829273"
+                                        },
+                                        {
+                                            "name":  "Gold Radio",
+                                            "url":  "https://www.goldradio.com/news/music/don-mclean-death-american-pie/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "turnerprize",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "art",
+                                     "awards"
+                                 ],
+                        "headline":  "Simeon Barclay Wins the Turner Prize in Middlesbrough",
+                        "deck":  "The Yorkshire artist\u0027s work The Ruin, built around a spoken monologue, took the £25,000 award",
+                        "body":  [
+                                     "Simeon Barclay has won the 2026 Turner Prize, Britain\u0027s best-known award for contemporary art, for The Ruin.",
+                                     "The singer Skin announced the result at Teesside University on Thursday night. The shortlisted artists\u0027 exhibition runs at Mima in Middlesbrough until 29 March."
+                                 ],
+                        "article":  [
+                                        "A former factory worker\u0027s path to the top of British art ended in applause on Teesside on Thursday, when Simeon Barclay was named winner of the Turner Prize.",
+                                        "His winning work, The Ruin, is a performance-based video piece built around a spoken-word monologue, drawing on ideas of British identity and the landscape left behind by industry.",
+                                        "Barclay, who is from Huddersfield, came to art school relatively late after working in manufacturing. His work often mixes memories of growing up in the north of England with references to popular culture, class and masculinity.",
+                                        "He was chosen over Kira Freije, whose sculptures are built from metal figures, Marguerite Humeau, known for large and otherworldly installations, and Tanoa Sasraku, whose work includes layered works on paper. Each of the three receives £10,000.",
+                                        "The ceremony was presented by Skin, the lead singer of Skunk Anansie, who studied at Teesside University.",
+                                        "The exhibition of all four artists is at Middlesbrough Institute of Modern Art, known as Mima, and is open until 29 March 2027. Next year the prize moves to Tate St Ives in Cornwall, the first time it will have been held in the south-west of England.",
+                                        "First awarded in 1984 and named after the painter J.M.W. Turner, the prize has a record of provoking argument about what counts as art. Past winners include Damien Hirst, Grayson Perry and Jeremy Deller. In recent decades it has travelled regularly outside London, giving towns and regional galleries a national spotlight."
+                                    ],
+                        "context":  "The Turner Prize is organised by Tate and awarded to an artist born or working in Britain for an outstanding exhibition or presentation in the previous year.",
+                        "image":  {
+                                      "caption":  "Middlesbrough Institute of Modern Art, which is hosting the exhibition (file photo).",
+                                      "alt":  "The Mima gallery building",
+                                      "url":  "images/2026-12-11-morning/turnerprize.jpg",
+                                      "credit":  "Francis Hannaway, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Teesside University\u0027s Phoenix Building in Middlesbrough (file photo).",
+                                       "alt":  "A university building in Middlesbrough",
+                                       "url":  "images/2026-12-11-morning/turnerprize-2.jpg",
+                                       "credit":  "LTees, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Teesside Gazette",
+                                            "url":  "https://www.gazettelive.co.uk/whats-on/arts-culture-news/2026-turner-prize-winner-simeon-35040205"
+                                        },
+                                        {
+                                            "name":  "Yorkshire Post",
+                                            "url":  "https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/yorkshire-artist-simeon-barclay-wins-prestigious-turner-prize-2026-9499463"
+                                        },
+                                        {
+                                            "name":  "Artlyst",
+                                            "url":  "https://artlyst.com/turner-prize-2026-awarded-to-simeon-barclay-in-middlesbrough/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bai",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "snooker",
+                                     "women in sport",
+                                     "records"
+                                 ],
+                        "headline":  "Bai Yulu Makes Snooker History by Beating the World Number One",
+                        "deck":  "She came from 47 points down in a one-frame match to knock out the reigning world champion, a first for a woman",
+                        "body":  [
+                                     "Bai Yulu of China has become the first woman to beat a reigning world champion or world number one at a ranking snooker event.",
+                                     "Her victim at the Shoot Out in Blackpool was Wu Yize, who holds both titles. Bai called the win lucky."
+                                 ],
+                        "article":  [
+                                        "One frame was all it took. At the Snooker Shoot Out in Blackpool on Wednesday, Bai Yulu beat Wu Yize, the world champion and world number one, and wrote a new line in the sport\u0027s history.",
+                                        "It did not look likely early on. According to TNT Sports she trailed 47 points to nil before fighting back, finishing the job on the final blue. Accounts of her best break differ, with figures of 63 and 67 reported.",
+                                        "Sky Sports reports that no woman had previously defeated a reigning world champion or a world number one in a ranking tournament. Bai, speaking afterwards, put it down partly to luck.",
+                                        "The Shoot Out is an unusual event. Matches last a single frame against the clock, with a shot timer and rules designed to keep play fast, which makes upsets more common than in the long matches of the World Championship. The result is still a real one, in a ranking competition, against the best-placed player in the game.",
+                                        "Bai is a two-time women\u0027s world champion and one of only four women holding a place on the main professional tour. The tour is open to men and women, but women have historically been scarce on it, and campaigners say access to practice facilities and competition from a young age makes a large difference.",
+                                        "Wu has had a testing few weeks. He lost the final of the UK Championship in York to Judd Trump shortly before travelling to Blackpool.",
+                                        "For women\u0027s snooker, the match offers something that exhibitions and women-only events cannot: proof, on a televised main-tour stage, that the leading players can be beaten."
+                                    ],
+                        "context":  "Snooker is one of the few sports in which men and women can compete directly, since success depends on skill and temperament rather than strength.",
+                        "image":  {
+                                      "caption":  "Bai Yulu (file photo).",
+                                      "alt":  "Portrait of Bai Yulu",
+                                      "url":  "images/2026-12-11-morning/bai.jpg",
+                                      "credit":  "BennyOnTheLoose, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Wu Yize, the world champion beaten by Bai (file photo).",
+                                       "alt":  "Portrait of Wu Yize",
+                                       "url":  "images/2026-12-11-morning/bai-2.jpg",
+                                       "credit":  "Daniel King, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/more-sports/snooker/news/13622089/bai-yulu-makes-snooker-history-as-first-woman-to-beat-world-no-1-or-reigning-world-champion"
+                                        },
+                                        {
+                                            "name":  "TNT Sports",
+                                            "url":  "https://www.tntsports.co.uk/snooker/alfie-burden-wu-yize-zhao-xintong-blackpool_sto23362943/story.shtml"
+                                        },
+                                        {
+                                            "name":  "SnookerHQ",
+                                            "url":  "https://snookerhq.com/2026/12/10/bai-yulu-reaction-beating-world-number-one-wu-yize/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "electron",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "physics",
+                                     "quantum",
+                                     "discoveries"
+                                 ],
+                        "headline":  "Physicists Entangle a Free Electron With a Particle of Light",
+                        "deck":  "A German team has linked the two inside an electron microscope, something not demonstrated before",
+                        "body":  [
+                                     "Researchers in Göttingen have created quantum entanglement between a flying electron and a single particle of light, a photon, reporting the result in Nature Physics.",
+                                     "The work could in time lead to microscopes that see delicate samples more clearly, though that remains a goal rather than an achievement."
+                                 ],
+                        "article":  [
+                                        "Entanglement is the strangest feature of quantum physics: two particles become so closely linked that they can only be described together, however they are measured. It has been shown many times with pairs of photons and with atoms. A free electron and a photon had not been caught in the act.",
+                                        "A team from the Max Planck Institute for Multidisciplinary Sciences and the University of Göttingen, with Jan-Wilke Henke as lead author, has now done so using an electron microscope.",
+                                        "The idea works like this. A single electron is prepared so that it travels, in the quantum sense, along two paths at once. Along the way it gives off a photon whose polarisation, the direction in which its light wave vibrates, depends on which path the electron took. Neither property is settled on its own.",
+                                        "The researchers then measured both particles in many different combinations, a method known as quantum state tomography, to reconstruct their shared state and show that the link was genuinely quantum rather than an ordinary correlation.",
+                                        "Electron microscopes can already picture individual atoms. Their weakness is that the electrons themselves can damage what they are looking at, especially living or biological material. Using entanglement, scientists hope eventually to squeeze more information from each electron and so need fewer of them.",
+                                        "That prospect is some way off. This experiment establishes that the connection can be made and checked, which is the first step towards using it.",
+                                        "The result also matters for fundamental physics. It brings together two fields that have developed largely apart, quantum optics, which studies light, and electron microscopy, and gives researchers a new pair of objects on which to test the rules of quantum mechanics.",
+                                        "An early version of the paper was posted online in 2025, and it has now appeared after peer review."
+                                    ],
+                        "context":  "Entanglement underpins efforts to build quantum computers and secure communications. The 2022 Nobel Prize in Physics rewarded experiments that proved it is real.",
+                        "image":  {
+                                      "caption":  "A transmission electron microscope of the general type used in such work (file photo).",
+                                      "alt":  "A large electron microscope in a laboratory",
+                                      "url":  "images/2026-12-11-morning/electron.jpg",
+                                      "credit":  "Tadeáš Bednarz, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Aula of the University of Göttingen (file photo).",
+                                       "alt":  "A neoclassical university building in Göttingen",
+                                       "url":  "images/2026-12-11-morning/electron-2.jpg",
+                                       "credit":  "Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Nature Physics",
+                                            "url":  "https://www.nature.com/articles/s41567-026-03508-9"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-quantum-entanglement-free-electrons-photons.html"
+                                        },
+                                        {
+                                            "name":  "ScienceAlert",
+                                            "url":  "https://www.sciencealert.com/world-first-quantum-entanglement-achieved-between-a-free-electron-and-a-photon"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "alexander",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient greece",
+                                     "egypt"
+                                 ],
+                        "headline":  "Has Alexander the Great\u0027s Tomb Complex Been Found?",
+                        "deck":  "A Greek archaeologist says massive foundations under Alexandria belong to it, but Egypt calls the link an early hypothesis",
+                        "body":  [
+                                     "Large limestone foundations in the ancient royal quarter of Alexandria may be part of the burial complex of Alexander the Great, according to the archaeologist Calliope Limneos-Papakosta.",
+                                     "No body, coffin or inscription naming him has been reported, and some specialists are unconvinced."
+                                 ],
+                        "article":  [
+                                        "Few missing places have been hunted as long as the tomb of Alexander the Great. Roman emperors visited it; later it vanished from the record. A new claim puts part of it beneath a park in modern Alexandria.",
+                                        "Ms Limneos-Papakosta, who has dug in the city for many years, says massive foundations in the Shallalat Gardens, measuring about 41 metres by 37, belong to the complex built around his burial, known in ancient writing as the Sema.",
+                                        "Egypt\u0027s Ministry of Tourism and Antiquities has confirmed that large stone structures have been found in what was the royal quarter and says they may be part of a royal tomb. It is more cautious than the excavator, describing the connection as an early hypothesis, and has set up a committee to examine the dig.",
+                                        "Opinion among outside experts is divided. The independent scholar Robert Bianchi told Live Science that the combined evidence made a very strong case. Andrew Chugg, who has studied the search for the tomb, is not persuaded, arguing that a royal mausoleum should have a burial chamber beneath its centre.",
+                                        "The decisive evidence is still missing. Nothing found so far names Alexander, and no human remains or sarcophagus have been reported.",
+                                        "There is reason for patience. Claims to have found the tomb come round regularly, including a much publicised one in the 1990s that placed it at the Siwa oasis in the western desert and was strongly criticised by archaeologists.",
+                                        "Alexander died in Babylon in 323 BC, aged 32, having built an empire stretching from Greece to northern India. His body was taken to Egypt by his general Ptolemy and later moved to Alexandria, the city he founded.",
+                                        "Digging there is difficult, because the ancient city lies under a crowded modern one and much of it is below the water table."
+                                    ],
+                        "context":  "Ancient authors record that Augustus, the first Roman emperor, viewed Alexander\u0027s body in Alexandria. The tomb\u0027s location was lost in late antiquity.",
+                        "perspectives":  "The excavator and some scholars think the evidence strongly points to the royal burial complex. Others say the plan of the building does not fit a mausoleum and want proof.",
+                        "image":  {
+                                      "caption":  "A marble head thought to portray Alexander the Great (museum piece).",
+                                      "alt":  "Ancient marble head of Alexander",
+                                      "url":  "images/2026-12-11-morning/alexander.jpg",
+                                      "credit":  "Satdeep Gill, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Shallalat Gardens in Alexandria, where the foundations lie (file photo).",
+                                       "alt":  "A park in Alexandria",
+                                       "url":  "images/2026-12-11-morning/alexander-2.jpg",
+                                       "credit":  "TheEgyptian, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims"
+                                        },
+                                        {
+                                            "name":  "Israel Hayom",
+                                            "url":  "https://www.israelhayom.com/2026/12/02/alexander-the-great-tomb-claim-alexandria/"
+                                        },
+                                        {
+                                            "name":  "ZME Science",
+                                            "url":  "https://www.zmescience.com/science/archaeology/alexander-the-great-tomb-alexandria/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hearing",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "fossils",
+                                     "evolution",
+                                     "discoveries"
+                                 ],
+                        "headline":  "A Crushed Little Skull Holds Early Clues to How Animals Heard",
+                        "deck":  "Scans of a reptile relative more than 270 million years old push back the story of the ear by about 25 million years",
+                        "body":  [
+                                     "Smithsonian scientists say a small skull dug up in Texas shows the oldest fossil evidence yet of a land vertebrate able to hear sounds carried through the air.",
+                                     "The animal\u0027s eardrum has not survived and is inferred from the shape of the bones."
+                                 ],
+                        "article":  [
+                                        "The specimen sat in a museum collection for decades before anyone saw what it had to say. Collected in Texas in 1989 by the palaeontologist Nicholas Hotton III, the small, squashed skull belongs to Araeoscelis, a lizard-like relative of today\u0027s reptiles.",
+                                        "Using micro-CT scanning, which builds a three-dimensional picture of the inside of a fossil, the lead author, Kelsey Jenkins, found that an ear bone was only partly fused to the rest of the skull. A bone with some freedom to move can pass vibrations inwards far better than one locked in place.",
+                                        "That suggests the animal could pick up higher-pitched sounds travelling through air, not just rumbles carried through the ground to its jaw and body.",
+                                        "The researchers say it is the earliest fossil evidence of its kind and pushes back the origin of the modern reptile ear by some 25 million years. The study appeared on Thursday in the journal Palaeontology.",
+                                        "They are careful about the limits. The eardrum itself is soft tissue and is an inference. Smithsonian Magazine notes that having the right parts does not prove the creature actually heard in the way proposed. Dr Jenkins said it still would not have heard really high notes, but it was a big improvement on its ancestors.",
+                                        "Hearing is a surprisingly late and complicated achievement. The first four-limbed animals to leave the water had ears poorly suited to air, and good airborne hearing appears to have evolved separately in the ancestors of frogs, reptiles and mammals. In mammals, bones that once formed part of the jaw joint became the tiny bones of the middle ear.",
+                                        "Visitors to the National Museum of Natural History in Washington can see the skull in its FossiLab until 15 December."
+                                    ],
+                        "context":  "The fossil dates from the early Permian period, long before the first dinosaurs. Sources give its age as roughly 272 to 282 million years.",
+                        "image":  {
+                                      "caption":  "A fossil of Araeoscelis, the reptile relative studied (museum piece).",
+                                      "alt":  "A fossil of a small reptile relative",
+                                      "url":  "images/2026-12-11-morning/hearing.jpg",
+                                      "credit":  "Skye McDavid, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Smithsonian FossiLab at the National Museum of Natural History in Washington (file photo).",
+                                       "alt":  "Fossil preparators at work in a museum laboratory",
+                                       "url":  "images/2026-12-11-morning/hearing-2.jpg",
+                                       "credit":  "Daniel Mietchen, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Smithsonian",
+                                            "url":  "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html"
+                                        },
+                                        {
+                                            "name":  "Smithsonian Magazine",
+                                            "url":  "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bluesucker",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "rivers",
+                                     "records"
+                                 ],
+                        "headline":  "River Fish Found to Live 130 Years, Hatched in Victorian Times",
+                        "deck":  "Montana\u0027s blue suckers are far older than anyone thought, though a shortage of young fish worries researchers",
+                        "body":  [
+                                     "Blue suckers in the upper Missouri River can live for about 130 years, a study has found, more than twice the previous estimate.",
+                                     "The oldest fish examined hatched around 1891. Very few young ones are being recorded, which the authors say may point to a problem."
+                                 ],
+                        "article":  [
+                                        "Some of the fish swimming in a Montana river today hatched when Queen Victoria was on the throne. That is the conclusion of researchers who set out to find how old the blue sucker, an unglamorous bottom feeder, really gets.",
+                                        "Fish carry a diary in their heads. Small stones in the inner ear, called otoliths, lay down growth bands rather like tree rings. The team counted them and then checked the results against a second clock: the spike of radioactive carbon left in the environment by nuclear weapons tests in the mid-twentieth century, which serves as a date stamp.",
+                                        "The oldest fish in the sample hatched around 1891, and more than 60 per cent of those examined were over 90. Earlier studies had put the maximum at about 40 to 60 years.",
+                                        "The work was co-led by Alec Lackmann of the University of Minnesota Duluth, Luke Holmquist of Montana Fish, Wildlife and Parks, and Allen Andrews of the University of Hawaii, and published in Communications Biology.",
+                                        "The good news about longevity comes with a warning. Decades of monitoring have turned up very few small, young fish. A population made up largely of the very old can look healthy for a long time while failing to replace itself.",
+                                        "The authors suggest that large dams, which break up the river and change its flows, may be part of the explanation, though the study does not prove it.",
+                                        "The finding is a reminder of how much can be wrong in basic assumptions about familiar animals. Managers who believed a fish lived 40 years would expect a quick recovery from losses; for one that lives more than a century, recovery could take generations."
+                                    ],
+                        "context":  "Several North American freshwater fish once thought short-lived have recently been shown to survive for a century or more.",
+                        "image":  {
+                                      "caption":  "A blue sucker (file photo).",
+                                      "alt":  "A dark, slender river fish",
+                                      "url":  "images/2026-12-11-morning/bluesucker.jpg",
+                                      "credit":  "USFWS Mountain-Prairie, Spencer Neuharth / USFWS, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The upper Missouri River near Craig, Montana (file photo).",
+                                       "alt":  "A river beneath a road bridge",
+                                       "url":  "images/2026-12-11-morning/bluesucker-2.jpg",
+                                       "credit":  "Fishinphoto, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Communications Biology",
+                                            "url":  "https://www.nature.com/articles/s42003-026-11219-3"
+                                        },
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+                                        },
+                                        {
+                                            "name":  "Earth.com",
+                                            "url":  "https://www.earth.com/animals/some-fish-in-montana-live-past-130-and-their-longevity-may-conceal-a-problem/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "putin",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "russia",
+                                     "ukraine war"
+                                 ],
+                        "headline":  "Putin Gives No End Date for War at Marathon News Conference",
+                        "deck":  "The Russian leader said taking all of Donetsk region was inevitable and pledged to reinforce the exclave of Kaliningrad",
+                        "body":  [
+                                     "Vladimir Putin used his annual televised news conference and phone-in to insist that Russia would take the whole of Ukraine\u0027s Donetsk region, without saying when.",
+                                     "He also said Moscow would strengthen the defences of Kaliningrad, which borders Poland and Lithuania."
+                                 ],
+                        "article":  [
+                                        "Over some four hours on Thursday, Russia\u0027s president set out a position that offered little sign of compromise.",
+                                        "\u0027I believe the full liberation of Donetsk region is inevitable. The question, of course, is one of timing,\u0027 he said, using Moscow\u0027s term for seizing territory that Ukraine and most of the world regard as occupied. Accounts differ on how soon he implied this might happen, and Euronews reported that he gave no indication of when the war would end.",
+                                        "He also turned to Kaliningrad, a piece of Russia on the Baltic Sea separated from the rest of the country. Responding to what he described as threats from Britain and France, he said assets would be deployed there that he hoped would stop anyone contemplating plans to take it.",
+                                        "Reporting also said he renewed warnings to NATO that referred to Russia\u0027s nuclear weapons, drew a comparison with the Roman Empire and described the Russian economy as stable.",
+                                        "The performance came as diplomacy appears stuck. The US Secretary of State, Marco Rubio, said this week that the war was not on the verge of being resolved, even while Ukrainian, American and European officials continue to discuss how talks might proceed. Ukraine has rejected Russia\u0027s territorial demands.",
+                                        "The fighting continued. At least two people were reported killed in a Russian missile attack on the Ukrainian city of Dnipro.",
+                                        "The annual event is carefully managed, with questions drawn from journalists and members of the public, and is used by the Kremlin to show the president in command of detail. It is also one of the few occasions on which he speaks at length about foreign policy."
+                                    ],
+                        "context":  "Russia launched its full-scale invasion in February 2022. It holds most but not all of Donetsk region.",
+                        "perspectives":  "Mr Putin presents Russia as responding to Western threats and advancing steadily. Ukraine and its allies regard the war as an unprovoked invasion and reject claims to its territory.",
+                        "image":  {
+                                      "caption":  "President Putin at an earlier annual news conference (file photo).",
+                                      "alt":  "Vladimir Putin speaking at a desk",
+                                      "url":  "images/2026-12-11-morning/putin.jpg",
+                                      "credit":  "Kremlin.ru, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Kaliningrad, the Russian exclave on the Baltic (file photo).",
+                                       "alt":  "A view in Kaliningrad",
+                                       "url":  "images/2026-12-11-morning/putin-2.jpg",
+                                       "credit":  "A.Savin, FAL, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ebola",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ebola",
+                                     "congo",
+                                     "public health"
+                                 ],
+                        "headline":  "WHO Pleads for Six-Month Truce as Ebola Deaths Pass 6,300",
+                        "deck":  "The agency\u0027s chief told the Security Council that health workers can stop the virus where there is no fighting",
+                        "body":  [
+                                     "The head of the World Health Organization has asked for truces of at least six months in eastern Democratic Republic of Congo to contain an Ebola outbreak.",
+                                     "WHO counts more than 12,700 confirmed cases and 6,300 deaths since May. Government figures are slightly higher."
+                                 ],
+                        "article":  [
+                                        "Tedros Adhanom Ghebreyesus told the UN Security Council on Wednesday that the outbreak could not be brought under control while health teams were unable to reach people safely.",
+                                        "He asked for \u0027a set of truces for at least six months between all parties in all provinces\u0027 to guarantee access for medical and aid workers, repeating an appeal first made in May.",
+                                        "The numbers are grim. WHO reports more than 12,700 confirmed cases and 6,300 deaths. Congo\u0027s government put the figures at 12,956 cases and 6,445 deaths as of 8 December, meaning about half of those infected have died. Infections are rising fast in North Kivu, which now accounts for more than half of new cases, and in Ituri.",
+                                        "Dr Tedros pointed to a clear pattern. Transmission has been stopped in four provinces without violence, but has continued in the four affected by conflict. Six in ten deaths have occurred outside treatment centres, where families can easily be infected while caring for the sick. WHO has verified 119 attacks on health workers and facilities.",
+                                        "Cases carried abroad have been recorded in France, Kenya, Nigeria and Uganda. WHO says each country either prevented onward spread or quickly contained it.",
+                                        "Ebola spreads through contact with the bodily fluids of people who are ill or have died. Control relies on finding cases early, tracing contacts, isolating patients and conducting safe burials, all of which require trust and access.",
+                                        "Whether armed groups will agree to pause is uncertain. Eastern Congo has been fought over by many factions for decades."
+                                    ],
+                        "context":  "The deadliest previous Ebola outbreak, in West Africa from 2014 to 2016, killed more than 11,000 people.",
+                        "image":  {
+                                      "caption":  "Map by Médecins Sans Frontières showing the Ebola response in eastern DR Congo and Uganda (file image).",
+                                      "alt":  "Map of Ebola cases in eastern Congo and Uganda",
+                                      "url":  "images/2026-12-11-morning/ebola.png",
+                                      "credit":  "Sophie Müller, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Tedros Adhanom Ghebreyesus, the head of the World Health Organization (file photo).",
+                                       "alt":  "Portrait of Tedros",
+                                       "url":  "images/2026-12-11-morning/ebola-2.jpg",
+                                       "credit":  "Foreign, Commonwealth \u0026amp; Development Office, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "AP via KSL",
+                                            "url":  "https://www.ksl.com/article/51503093/who-urges-ceasefire-in-congo-to-contain-ebola-as-cases-surge"
+                                        },
+                                        {
+                                            "name":  "Seattle Times",
+                                            "url":  "https://www.seattletimes.com/nation-world/who-seeks-six-month-congo-ceasefire-to-curb-deadly-ebola-crisis/"
+                                        },
+                                        {
+                                            "name":  "Garowe Online",
+                                            "url":  "https://www.garoweonline.com/en/health/infectious-diseases/who-asks-un-for-six-month-truce-as-congos-ebola-cases-pass-13000"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "shutdown",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "congress",
+                                     "shutdown"
+                                 ],
+                        "headline":  "US Senate Faces Midnight Deadline to Avert Shutdown",
+                        "deck":  "A stopgap bill that sailed through the House comes to a vote today, hours before money runs out",
+                        "body":  [
+                                     "The US Senate is due to vote today on a short-term funding bill to keep the federal government open.",
+                                     "The House passed it by 344 to 74. Funding expires at midnight in Washington, 5am Saturday in Britain, and the bill also needs the President\u0027s signature."
+                                 ],
+                        "article":  [
+                                        "Washington is again working up to a deadline. If the Senate approves the House bill and President Trump signs it before midnight, parts of the government that would otherwise close will carry on.",
+                                        "The measure would fund most agencies until 19 March and settle some budgets, including for military construction and veterans, for the full year. It cleared the House by a wide margin, unusual in a closely divided Congress.",
+                                        "The Senate\u0027s own, broader package failed on Wednesday by 45 votes to 50. The Majority Leader, John Thune, then turned to the House version and filed to cut off debate, setting up today\u0027s vote.",
+                                        "The bill does not include the emergency defence money the White House had asked for. Democrats have objected to moving ahead on wider plans without agreed terms, including on spending linked to the war with Iran.",
+                                        "Roll Call reported that the risk of a shutdown had ebbed once the Senate changed course, and Mr Trump welcomed the prospect of avoiding one. Senate rules can still swallow many hours, so a swift finish depends on senators agreeing not to use their full time.",
+                                        "In a shutdown, agencies without money stop non-essential work and many employees are sent home or work unpaid until funding returns. Social Security payments continue.",
+                                        "A stopgap does not resolve the underlying disagreements. It moves them to March, when Congress will have to return to the same arguments."
+                                    ],
+                        "context":  "Congress is meant to pass its annual spending bills before 1 October but often relies on temporary extensions.",
+                        "perspectives":  "Republican leaders say the House bill is the practical way to keep government open. Democrats have pressed for agreed terms on wider spending, including limits connected to the war.",
+                        "image":  {
+                                      "caption":  "John Thune, the Senate Majority Leader (official portrait).",
+                                      "alt":  "Portrait of John Thune",
+                                      "url":  "images/2026-12-11-morning/shutdown.jpg",
+                                      "credit":  "U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The US Senate chamber (file photo).",
+                                       "alt":  "The Senate chamber",
+                                       "url":  "images/2026-12-11-morning/shutdown-2.jpg",
+                                       "credit":  "United States Senate, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Hill",
+                                            "url":  "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+                                        },
+                                        {
+                                            "name":  "Roll Call",
+                                            "url":  "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+                                        },
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "truce",
+                        "topic":  "Business",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "trade",
+                                     "china",
+                                     "us politics"
+                                 ],
+                        "headline":  "Trump Says Trade Truce With China Will Be Extended",
+                        "deck":  "The pause was due to lapse on 10 January, and the two leaders are expected to meet in Miami next week",
+                        "body":  [
+                                     "President Trump has said the United States will extend its trade truce with China, easing the prospect of a fresh round of tariffs in January.",
+                                     "He gave no details of how long the extension would last. Analysts cautioned against expecting breakthroughs from his coming meeting with Xi Jinping."
+                                 ],
+                        "article":  [
+                                        "\u0027We\u0027ll extend it, yeah, we\u0027ll do better,\u0027 Mr Trump told reporters on Thursday. He added that China would buy many more soybeans and other goods.",
+                                        "The truce was reached at a meeting with Mr Xi in Busan, South Korea, last year. In September the two sides stretched it by two months, leaving it to expire on 10 January.",
+                                        "Neither the length of the new extension nor its terms have been set out. One former US trade official said the comments raised more questions than they answered, particularly about what Washington had received in return on supplies of rare earths, the minerals needed for magnets in cars, electronics and weapons.",
+                                        "Some officials in the administration were reported to have opposed an extension, arguing that letting the truce lapse would speed efforts to reduce dependence on China for those materials.",
+                                        "The announcement comes ahead of a meeting between the two leaders in Miami around the G20 gathering, their fourth of the year. Analysts quoted by Al Jazeera said it was unlikely to produce major agreements.",
+                                        "For businesses and shoppers beyond the two countries, calm between the world\u0027s largest economies matters. Tariff wars can raise costs, disrupt supply chains and unsettle financial markets, with effects felt in Britain too.",
+                                        "A truce is not a settlement. The disputes over technology, subsidies and security that led to the tariffs remain."
+                                    ],
+                        "context":  "The two countries imposed very high tariffs on each other\u0027s goods before agreeing to pause the escalation.",
+                        "image":  {
+                                      "caption":  "President Trump greeting President Xi at an earlier meeting in South Korea (file photo).",
+                                      "alt":  "Trump and Xi shaking hands",
+                                      "url":  "images/2026-12-11-morning/truce.jpg",
+                                      "credit":  "The White House, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Soybeans, a key American export to China (file photo).",
+                                       "alt":  "Soybeans being harvested",
+                                       "url":  "images/2026-12-11-morning/truce-2.jpg",
+                                       "credit":  "United Soybean Board, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+                                        },
+                                        {
+                                            "name":  "SCMP",
+                                            "url":  "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+                                        },
+                                        {
+                                            "name":  "Gulf News",
+                                            "url":  "https://gulfnews.com/business/economy/trump-signals-extension-of-us-china-trade-truce-1.500779303"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "korea",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "south korea",
+                                     "courts"
+                                 ],
+                        "headline":  "South Korea Impeaches Its Chief Justice for the First Time",
+                        "deck":  "Governing-party lawmakers passed the motion by 169 to 4 while the opposition boycotted the vote",
+                        "body":  [
+                                     "South Korea\u0027s National Assembly has voted to impeach the Chief Justice of the Supreme Court, Jo Hee-de, suspending him at once.",
+                                     "The opposition called the move political revenge. The Constitutional Court will decide whether he is removed."
+                                 ],
+                        "article":  [
+                                        "No chief justice in South Korea\u0027s modern history had been impeached until Thursday. The motion passed by 169 votes to 4, with opposition members staying away.",
+                                        "The charges include alleged irregularities in politically sensitive trials, a dispute over filling a Supreme Court vacancy, Mr Jo\u0027s refusal to testify before parliament and alleged misuse of official funds. The motion also accuses him of seeking to affect the 2025 presidential election, which Lee Jae Myung won.",
+                                        "Mr Jo has denied wrongdoing and said he was deeply troubled that the motion could disrupt the work of the courts. Justice Chun Dae-yup will act in his place.",
+                                        "The conservative People Power Party said the vote was an act of political revenge that would damage judicial independence. Critics also link it to the governing Democratic Party\u0027s plans to remove investigative powers from prosecutors and enlarge the Supreme Court from 14 to 26 judges. Supporters of the changes present them as necessary reform of institutions they regard as unaccountable.",
+                                        "The Constitutional Court now has to rule. The South China Morning Post notes that Mr Jo reaches the compulsory retirement age of 70 next June, so his term could end before any decision.",
+                                        "The episode is the latest aftershock from the turmoil that followed President Yoon Suk Yeol\u0027s brief declaration of martial law in December 2024, which led to his removal from office and to a series of prosecutions that have divided the country."
+                                    ],
+                        "context":  "South Korea\u0027s Constitutional Court is separate from the Supreme Court and decides impeachment cases.",
+                        "perspectives":  "The governing party says the chief justice must answer for his conduct. The opposition says the legislature is trying to bring the courts under political control.",
+                        "image":  {
+                                      "caption":  "The Supreme Court of Korea in Seoul (file photo).",
+                                      "alt":  "The Supreme Court building",
+                                      "url":  "images/2026-12-11-morning/korea.jpg",
+                                      "credit":  "Seoul Institute, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "South Korea\u0027s National Assembly (file photo).",
+                                       "alt":  "The National Assembly building",
+                                       "url":  "images/2026-12-11-morning/korea-2.jpg",
+                                       "credit":  "Cjb8293, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+                                        },
+                                        {
+                                            "name":  "AP via The Hill",
+                                            "url":  "https://thehill.com/homenews/ap/ap-international/ap-south-korean-parliament-impeaches-supreme-court-chief-justice-intensifying-political-divide/"
+                                        },
+                                        {
+                                            "name":  "SCMP",
+                                            "url":  "https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cyprus",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cyprus",
+                                     "diplomacy"
+                                 ],
+                        "headline":  "Cyprus Leaders Agree to Open Two New Crossing Points",
+                        "deck":  "The step across the island\u0027s dividing line was settled in New York, though formal peace talks have not restarted",
+                        "body":  [
+                                     "The Greek Cypriot and Turkish Cypriot leaders have agreed to open two new crossing points through the buffer zone that divides Cyprus.",
+                                     "The UN Secretary-General, Antonio Guterres, said he was encouraged. No date was set for resuming negotiations on reunification."
+                                 ],
+                        "article":  [
+                                        "Small steps count on an island that has been split for more than half a century. At a meeting hosted by Mr Guterres in New York, Nikos Christodoulides and Tufan Erhurman agreed on two new places where people will be able to cross.",
+                                        "Reports identify them as a crossing at Mia Milia, near Nicosia, and a route linking Athienou, Pyroi and Aglandjia. Mr Guterres said the latter includes a section a little over three kilometres long inside the buffer zone, which UN peacekeepers will patrol and monitor.",
+                                        "The leaders are to report on progress within three months. They also committed to set out the procedural steps for the way forward and to keep discussing confidence-building measures and the substance of the dispute.",
+                                        "The meeting stopped short of what many had hoped for: there was no commitment on when, or on what terms, formal talks might resume.",
+                                        "It was the last gathering on Cyprus that Mr Guterres will host before leaving office at the end of the year.",
+                                        "Crossings matter in daily life. Since the first ones opened in 2003, many Cypriots have been able to visit homes, work, shop and see friends on the other side. New points can shorten journeys and ease queues at existing ones.",
+                                        "Cyprus was divided in 1974, when Turkey invaded after a coup backed by Greece\u0027s military government. The internationally recognised Republic of Cyprus is an EU member, while the northern part is recognised only by Turkey. A UN-backed reunification plan was put to referendums in 2004 and a major round of talks collapsed in 2017."
+                                    ],
+                        "context":  "The UN has had peacekeepers on the island since 1964.",
+                        "image":  {
+                                      "caption":  "A crossing point in divided Nicosia (file photo).",
+                                      "alt":  "A checkpoint in Nicosia",
+                                      "url":  "images/2026-12-11-morning/cyprus.jpg",
+                                      "credit":  "Jules Verne Times Two, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "President Nikos Christodoulides (file photo).",
+                                       "alt":  "Portrait of Nikos Christodoulides",
+                                       "url":  "images/2026-12-11-morning/cyprus-2.jpg",
+                                       "credit":  "European Parliament, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Cyprus Mail",
+                                            "url":  "https://cyprus-mail.com/2026/12/11/leaders-agree-two-new-crossings-at-final-guterres-meeting"
+                                        },
+                                        {
+                                            "name":  "Sigmalive",
+                                            "url":  "https://en.sigmalive.com/new-york-tripartite-meeting-reaches-deal-on-two-new-crossing-points/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "painting",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "art",
+                                     "auctions",
+                                     "turner"
+                                 ],
+                        "headline":  "Turner\u0027s View of Rome Sells for £35m, Below Hopes",
+                        "deck":  "The luminous canvas fetched more than at its last sale but well short of what the auctioneers had suggested",
+                        "body":  [
+                                     "J.M.W. Turner\u0027s painting Rome, from Mount Aventine sold at Sotheby\u0027s in London on Wednesday for £35 million including fees.",
+                                     "That is above the £30.3 million paid in 2014, but short of pre-sale expectations."
+                                 ],
+                        "article":  [
+                                        "One of the grandest Turners still in private hands has changed owner again. The painting, a golden panorama of the city seen from one of its seven hills, was the centrepiece of Sotheby\u0027s sale of Old Masters.",
+                                        "Bidding opened at £25 million, with the sale backed by a guarantee from a third party, and was over quickly. Most outlets report a hammer price of £33 million, or £35 million once fees are added.",
+                                        "Accounts of the estimate differ, ranging from about £45 million to as much as £60 million. Either way the result disappointed those who had expected a new record for the artist. It came in just under his existing high.",
+                                        "The wider picture for older art was brighter. The Art Newspaper and ARTnews reported a marked improvement in London\u0027s Old Master sales at Christie\u0027s and Sotheby\u0027s, with some collectors seen as seeking stability in long-established names.",
+                                        "Turner first visited Rome in 1819 and returned later in the 1820s. The city\u0027s light and ruins gave him material for years, and this view, exhibited in the 1830s, was worked up in London from his sketches. Its admirers point to its unusually good state of preservation, which keeps the delicate effects of haze and sunlight that cleaning has dulled in some of his other pictures.",
+                                        "Turner, born in London in 1775, remains one of Britain\u0027s most popular painters. His image appears on the £20 note, and the contemporary art prize awarded on Thursday carries his name.",
+                                        "The buyer was not named."
+                                    ],
+                        "context":  "Auction prices include a buyer\u0027s premium on top of the hammer price, which is why two figures are often quoted.",
+                        "image":  {
+                                      "caption":  "Rome, from Mount Aventine by J.M.W. Turner.",
+                                      "alt":  "A painting of Rome in golden light",
+                                      "url":  "images/2026-12-11-morning/painting.jpg",
+                                      "credit":  "J. M. W. Turner, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Sotheby\u0027s in New Bond Street, London (file photo).",
+                                       "alt":  "The Sotheby\u0027s entrance",
+                                       "url":  "images/2026-12-11-morning/painting-2.jpg",
+                                       "credit":  "Loco Steve from Bromley , UK, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Art Newspaper",
+                                            "url":  "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys"
+                                        },
+                                        {
+                                            "name":  "ARTnews",
+                                            "url":  "https://artnews.com/art-news/market/christies-sothebys-post-strong-old-masters-results-london-1234810160"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "clipper",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "nasa",
+                                     "jupiter"
+                                 ],
+                        "headline":  "Jupiter Probe Looks Back and Captures a Crescent Earth",
+                        "deck":  "NASA\u0027s Europa Clipper also pictured our planet in heat radiation during a flyby that sped it on its way",
+                        "body":  [
+                                     "NASA has released new views of Earth taken by its Europa Clipper spacecraft as it swung past on 3 December.",
+                                     "One shows a thin crescent, the other our planet glowing in infrared, in a rehearsal for observing Jupiter\u0027s ice-covered moon Europa."
+                                 ],
+                        "article":  [
+                                        "Before heading out to Jupiter, Europa Clipper had one last look at home. The spacecraft used Earth\u0027s gravity to gain speed, and its instruments took the chance to practise.",
+                                        "The crescent view came from an unexpected source: a star tracker, the small camera the craft uses to work out which way it is pointing. After the closest approach, navigators turned the spacecraft so that one of them could look back.",
+                                        "The second picture was made by an instrument called E-THEMIS, which senses heat. It recorded dozens of frames as the craft slowly scanned the globe, producing an image of Earth\u0027s thermal glow at two wavelengths. Continents do not show, because the atmosphere blocks radiation from the ground at those wavelengths.",
+                                        "That exercise has a purpose. At Europa, the same instrument will look for places where the icy surface is unusually warm, which could point to thin ice or recent activity.",
+                                        "Europa is one of the most promising places to search for conditions suited to life. Beneath its frozen shell, scientists believe, lies a salty ocean holding more water than all of Earth\u0027s seas combined.",
+                                        "Clipper launched in October 2024 and is due to reach Jupiter in 2030. It is not designed to find life itself. Over dozens of close passes it will measure the ice, probe the ocean below and study the moon\u0027s chemistry to judge whether it could support living things.",
+                                        "Using planets as slingshots is a standard technique that saves large amounts of fuel, at the cost of a longer and more roundabout journey."
+                                    ],
+                        "context":  "Europa is slightly smaller than our Moon and was discovered by Galileo in 1610.",
+                        "image":  {
+                                      "caption":  "Earth in infrared, as recorded by Europa Clipper.",
+                                      "alt":  "A glowing disc showing Earth in infrared",
+                                      "url":  "images/2026-12-11-morning/clipper.png",
+                                      "credit":  "NASA/JPL-Caltech/ASU, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Europa Clipper spacecraft during preparation or in an artist\u0027s view (file image).",
+                                       "alt":  "The Europa Clipper spacecraft",
+                                       "url":  "images/2026-12-11-morning/clipper-2.png",
+                                       "credit":  "National Aeronautics and Space Administration (NASA) · Jet Propulsion Laboratory, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NASA Science",
+                                            "url":  "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/"
+                                        },
+                                        {
+                                            "name":  "Sky \u0026 Telescope",
+                                            "url":  "https://skyandtelescope.org/astronomy-news/nasas-europa-clipper-flies-past-earth-on-way-to-jupiter/"
+                                        },
+                                        {
+                                            "name":  "AccuWeather",
+                                            "url":  "https://www.accuweather.com/en/space-news/europa-clipper-earth-flyby-photos/1971768"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "microsoft",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "technology regulation",
+                                     "us politics"
+                                 ],
+                        "headline":  "Microsoft Asks Congress for an AI Safety Law Next Year",
+                        "deck":  "The company wants legal limits on the most dangerous capabilities and government power to delay or halt a model",
+                        "body":  [
+                                     "Microsoft has urged the US Congress to pass bipartisan AI safety legislation in the first half of 2027.",
+                                     "No bill has yet been introduced, and some commentators argue the proposals would suit the largest companies."
+                                 ],
+                        "article":  [
+                                        "One of the world\u0027s biggest technology firms is asking to be regulated. In a blog post and policy paper published on 8 December, Microsoft\u0027s president, Brad Smith, called for comprehensive and ambitious federal law on artificial intelligence.",
+                                        "The company wants legal limits on the most dangerous capabilities, government testing of advanced systems and clear authority for officials to halt or delay the release of a model judged too risky. It also seeks better arrangements for responding to incidents. According to one report, cloud providers would have to know who is using their models.",
+                                        "Mr Smith pointed to rising cyberattacks and to AI agents, programs that carry out tasks on their own, behaving in ways their makers did not intend.",
+                                        "Microsoft is not alone. Other leading AI developers, including OpenAI and Anthropic, have also called for new limits on the most advanced systems.",
+                                        "Scepticism has followed. A commentary in Forbes argued that rules of this kind would favour the current leaders, since smaller competitors would find the testing and paperwork harder to afford.",
+                                        "Timing is the other difficulty. With no draft before Congress, passing a major law by the middle of next year would mean moving unusually fast, and members disagree about how far Washington should go. California lawmakers are meanwhile considering their own measure.",
+                                        "What the United States decides will matter in Britain, since most of the widely used systems are built by American companies."
+                                    ],
+                        "context":  "The European Union has already passed an AI law, while the United States has so far relied largely on executive action, state laws and voluntary commitments.",
+                        "perspectives":  "Microsoft says binding rules are needed to protect the public. Critics say the plan could entrench large firms, while others warn that heavy rules could slow innovation.",
+                        "image":  {
+                                      "caption":  "Brad Smith, Microsoft\u0027s president (file photo).",
+                                      "alt":  "Portrait of Brad Smith",
+                                      "url":  "images/2026-12-11-morning/microsoft.jpg",
+                                      "credit":  "Web Summit, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The US Capitol, home of Congress (file photo).",
+                                       "alt":  "The US Capitol",
+                                       "url":  "images/2026-12-11-morning/microsoft-2.jpg",
+                                       "credit":  "Architect of the Capitol, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Microsoft",
+                                            "url":  "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+                                        },
+                                        {
+                                            "name":  "Forbes",
+                                            "url":  "https://www.forbes.com/sites/jonmarkman/2026/12/10/microsoft-asks-congress-for-an-ai-safety-law-that-favors-the-ai-leaders/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "littler"
+                                 ],
+                        "headline":  "Littler Begins Defence of His World Darts Title Tonight",
+                        "deck":  "The champion meets Christian Kist as the tournament opens at Alexandra Palace",
+                        "body":  [
+                                     "The World Darts Championship begins at Alexandra Palace in London tonight, with Luke Littler opening his title defence against Christian Kist of the Netherlands.",
+                                     "The field has 128 players and the tournament runs until 3 January."
+                                 ],
+                        "article":  [
+                                        "Darts takes over north London again from tonight, and the player everyone wants to see is on stage on the first evening.",
+                                        "Littler, the defending champion, plays Kist in the first round. The two met at the same stage last year, when Littler won by three sets to nil.",
+                                        "This is a bigger occasion in more ways than one. The championship has a field of 128, and play has moved into the Great Hall at Alexandra Palace, which holds more spectators than the tournament\u0027s previous home in the building.",
+                                        "Littler became a household name as a 16-year-old when he reached the final at his first attempt. He went on to win the title and then keep it, and now arrives seeking a third in a row.",
+                                        "His profile reaches well beyond the sport. He is on the shortlist for the BBC\u0027s Sports Personality of the Year, to be decided on Sunday, alongside Harry Kane, Rory McIlroy, Josh Kerr, Amy Hunt and Matt Weston.",
+                                        "Kist is a former world champion of the rival BDO version of the game and knows what winning on a big stage feels like. The early rounds are played over a short format, which gives an outsider more hope than the long matches later on.",
+                                        "The final is due on 3 January. For many families the tournament has become a fixture of the Christmas holiday, complete with fancy dress in the crowd."
+                                    ],
+                        "context":  "Prize money and television audiences for darts have grown sharply in recent years, helped by interest in Littler.",
+                        "image":  {
+                                      "caption":  "Luke Littler (file photo).",
+                                      "alt":  "Portrait of Luke Littler",
+                                      "url":  "images/2026-12-11-morning/darts.png",
+                                      "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Alexandra Palace in north London, home of the tournament (file photo).",
+                                       "alt":  "Alexandra Palace",
+                                       "url":  "images/2026-12-11-morning/darts-2.jpg",
+                                       "credit":  "The wub, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Darts News",
+                                            "url":  "https://dartsnews.com/pdc/pdc-world-darts-championship-2027-who-plays-when-daily-previews-of-the-matches-at-alexandra-palace"
+                                        },
+                                        {
+                                            "name":  "Yahoo Sports",
+                                            "url":  "https://sports.yahoo.com/general/articles/littler-draws-kist-world-championships-170906456.html"
+                                        },
+                                        {
+                                            "name":  "Scotsman",
+                                            "url":  "https://www.scotsman.com/sport/other-sport/when-is-bbc-sports-personality-of-the-year-2026-spoty-date-shortlist-presenters-and-how-to-watch-with-scotlands-josh-kerr-shortlisted-9489992"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "church",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "sudan",
+                                     "medieval history"
+                                 ],
+                        "headline":  "A Vast Medieval Cathedral Emerges From the Sudanese Sand",
+                        "deck":  "Polish and Sudanese archaeologists have reached the original floor of the Great Church of Jesus at Old Dongola",
+                        "body":  [
+                                     "Archaeologists have uncovered a staircase with walls 11 metres high leading to the original floor of the Great Church of Jesus, probably the largest church of medieval Nubia.",
+                                     "The dig resumed after being paused by war, and only a small part of the site has been excavated."
+                                 ],
+                        "article":  [
+                                        "Beneath the dunes beside the Nile lies a building that medieval Arab writers described as the largest and richest church in Nubia. A Polish-Sudanese team has now reached its floor.",
+                                        "The Great Church of Jesus stood in Old Dongola, the capital of the Christian kingdom of Makuria, and is generally dated to the ninth century. It was found in 2021 and much of it is still buried. This month\u0027s work uncovered a staircase between walls 11 metres, about 36 feet, high that led down to the original floor.",
+                                        "Reported measurements vary. One source gives about 57 metres long by 47 wide, around 187 by 154 feet, while another puts it at roughly 190 by 150 feet. Either way it is a very large building, which one report compared to the White House.",
+                                        "Researchers think it may have been the seat of the Bishop of Dongola. Makuria was a rich and long-lived state that resisted conquest for centuries and exchanged goods and envoys with Egypt, Byzantium and beyond.",
+                                        "The excavation was paused by war in Sudan and has only recently started again. The team believes only about two per cent of the site has been dug, and the church itself has been explored in only a few places.",
+                                        "The \u0027largest\u0027 claim comes with hedges in the coverage, which use words such as probably and believed. The work continues, and further seasons should settle how big the church was and what it held.",
+                                        "Sudan\u0027s cultural heritage has been threatened by the conflict that began in 2023, which has damaged museums and sites. Archaeologists say that careful work now is also a way of keeping the record of what survives."
+                                    ],
+                        "context":  "Nubia, along the Nile in what is now southern Egypt and northern Sudan, became Christian in the sixth century and stayed so for about a thousand years.",
+                        "image":  {
+                                      "caption":  "A historic plan of a church in Nubia (file image, not the Great Church of Jesus).",
+                                      "alt":  "Old drawn plan of a Nubian church",
+                                      "url":  "images/2026-12-11-morning/church.jpg",
+                                      "credit":  "Giovanni Belzoni, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A medieval wall painting from Nubia (museum piece, not from Old Dongola).",
+                                       "alt":  "A painted figure from a Nubian church wall",
+                                       "url":  "images/2026-12-11-morning/church-2.jpg",
+                                       "credit":  "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/11/monumental-medieval-cathedral-uncovered-at-old-dongola/159953"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeology.org/news/2026/11/09/archaeologists-uncover-original-floor-of-nubias-largest-medieval-cathedral/"
+                                        },
+                                        {
+                                            "name":  "OPB (AP)",
+                                            "url":  "https://www.opb.org/article/2026/11/17/a-hidden-cathedral-floor-emerges-in-sudan-revealing-one-of-the-biggest-medieval-churches/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "anteater",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "conservation",
+                                     "rewilding"
+                                 ],
+                        "headline":  "Giant Anteater Seen in Argentine Reserve After 39 Years",
+                        "deck":  "A camera trap caught one animal where the species had vanished, though researchers stress it proves little yet",
+                        "body":  [
+                                     "A giant anteater has been recorded on camera at the Alma Guaraní reserve in Argentina\u0027s humid Chaco, the first sighting there since 1986.",
+                                     "Scientists say a single animal does not prove a recovery and it is unclear where it came from."
+                                 ],
+                        "article":  [
+                                        "Rewilding projects often have to wait years for proof that they are working. In north-eastern Argentina one has produced a striking sign.",
+                                        "A network of 20 camera traps in the Alma Guaraní reserve in Corrientes province recorded a giant anteater in 2025. The species had not been confirmed in the area for almost four decades. The finding was published in the journal Restoration Ecology in May and has drawn renewed attention this year.",
+                                        "The cameras showed the animal spending most of its time in parts of the reserve that were being restored passively, left alone to regrow rather than replanted. The reserve is part of a wider effort to bring back wildlife to an area once dominated by cattle farming and hunting.",
+                                        "Researchers are cautious. One record cannot show that a breeding population exists, nor that restoration alone brought the animal back. It is not known where it came from, and Mongabay notes that experts say it is too early to talk of a recovery.",
+                                        "The giant anteater, which grows up to two metres including its tail and feeds on ants and termites, is classed as vulnerable. Fires, road deaths and loss of habitat have removed it from large areas of its former range, which once stretched from Central America to northern Argentina.",
+                                        "Other conservation groups have reintroduced captive-raised animals in parts of Argentina and Brazil, with some success.",
+                                        "The team plans to keep monitoring the reserve. The hope is that further sightings, and eventually evidence of young, will show that the land is once again able to support the species."
+                                    ],
+                        "context":  "Giant anteaters have no teeth and eat by flicking a sticky tongue up to 60 centimetres long.",
+                        "image":  {
+                                      "caption":  "A giant anteater (file photo).",
+                                      "alt":  "A giant anteater walking through grass",
+                                      "url":  "images/2026-12-11-morning/anteater.jpg",
+                                      "credit":  "Sergei ~ 5of7, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A giant anteater photographed in the wild (file photo, not from the reserve).",
+                                       "alt":  "A giant anteater in a landscape",
+                                       "url":  "images/2026-12-11-morning/anteater-2.jpg",
+                                       "credit":  "Leonel Roget, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Mongabay",
+                                            "url":  "https://news.mongabay.com/2026/09/a-giant-anteaters-return-in-argentina-offers-a-case-for-letting-nature-restore-itself/"
+                                        },
+                                        {
+                                            "name":  "Restoration Ecology",
+                                            "url":  "https://onlinelibrary.wiley.com/doi/abs/10.1111/rec.70415"
+                                        },
+                                        {
+                                            "name":  "The Good Press",
+                                            "url":  "https://thegoodpress.news/article/giant-anteater-returns-argentina-39-years"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "eagles",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "wildlife",
+                                     "evolution",
+                                     "africa"
+                                 ],
+                        "headline":  "Eagles Seem to Hunt Baboons as Heavy as Our Ancient Relatives",
+                        "deck":  "Marks on bones in Chad suggest raptors take prey up to 26kg, challenging an old assumption about early human ancestors",
+                        "body":  [
+                                     "Researchers from the University of St Andrews report that eagles in Chad appear to prey on adult male baboons, some as heavy as early human ancestors.",
+                                     "No kill was observed, and scavenging cannot be ruled out."
+                                 ],
+                        "article":  [
+                                        "Early human ancestors were small, and scientists have long wondered what hunted them. Big cats, crocodiles and hyenas feature in the standard list. Birds have mostly been left off it, on the assumption that no eagle could carry or kill a creature of that size.",
+                                        "A study in the American Journal of Biological Anthropology, led from St Andrews, questions that. Working in the Ennedi plateau in Chad, the researchers examined skulls and bones of adult male olive baboons that bore talon punctures in the skull and scrapes on the shoulder blades, called rakes, of the kind left by raptors.",
+                                        "One animal was estimated at about 26 kilograms, or 57 pounds. That is in the range of some early hominins, such as certain australopiths, the group that includes the famous skeleton \u0027Lucy\u0027.",
+                                        "Baboons in the area also responded strongly to the birds. They gave alarm calls and ran for cover when Verreaux\u0027s eagles flew overhead, which suggests the threat is real.",
+                                        "The authors are cautious. They did not see any attack, so it is unclear whether eagles killed the baboons or fed on animals that were already dead or dying. The release does not say how many remains were examined.",
+                                        "If the conclusion holds, it would suggest that our ancestors, which are thought to have spent time both on the ground and in trees, may also have been exposed to attack from the air. A long-standing argument about the child of Taung, a young hominin skull from South Africa marked in a similar way, was an earlier version of the same debate.",
+                                        "Further field work in the same area could help establish whether such hunting is regular."
+                                    ],
+                        "context":  "Verreaux\u0027s eagles, also called black eagles, are large African raptors that mainly hunt rock hyraxes.",
+                        "image":  {
+                                      "caption":  "A Verreaux\u0027s eagle (file photo).",
+                                      "alt":  "A large dark eagle perched on a rock",
+                                      "url":  "images/2026-12-11-morning/eagles.jpg",
+                                      "credit":  "Derek Keats from Johannesburg, South Africa, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Rocky country of the kind found on the Ennedi plateau in Chad (file photo).",
+                                       "alt":  "Sandstone cliffs in the Sahara",
+                                       "url":  "images/2026-12-11-morning/eagles-2.jpg",
+                                       "credit":  "David Stanley from Nanaimo, Canada, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+                                        },
+                                        {
+                                            "name":  "Max Planck Society",
+                                            "url":  "https://www.mpg.de/27098445/eagles-hunt-adult-male-baboons"
+                                        },
+                                        {
+                                            "name":  "PopSci",
+                                            "url":  "https://www.popsci.com/environment/eagles-eating-baboons-sahara/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bowel",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "nhs",
+                                     "clinical trials"
+                                 ],
+                        "headline":  "NHS Opens Trial of Two-in-One Drug for Advanced Bowel Cancer",
+                        "deck":  "About 50 patients across England and Wales will be offered a new immunotherapy that blocks two targets at once",
+                        "body":  [
+                                     "NHS England has added a global trial of the drug pumitamig to its Cancer Vaccine Launch Pad, giving patients with advanced bowel cancer a chance to join.",
+                                     "Thirteen trusts will take part and about 50 people are expected to enrol by mid-2027."
+                                 ],
+                        "article":  [
+                                        "Patients whose bowel cancer has spread, and who have not yet been treated, may now be offered an experimental drug through the health service.",
+                                        "The ROSETTA CRC-203 trial compares pumitamig plus chemotherapy with the existing combination of bevacizumab plus chemotherapy. It is a phase two and three study, meaning it tests both safety and effectiveness, and is being run worldwide by Bristol Myers Squibb and BioNTech.",
+                                        "Pumitamig is known as a bispecific antibody. One half of it blocks PD-L1, a protein that cancers use to hide from the immune system. The other blocks VEGF-A, which helps tumours grow blood vessels. In effect it tries to attack the cancer on two fronts.",
+                                        "Thirteen NHS trusts in England and Wales will run the trial, and other hospitals can refer eligible patients. It is the first time that the NHS programme has been extended to Wales.",
+                                        "The Cancer Vaccine Launch Pad is a scheme intended to speed up patients\u0027 access to trials of new treatments, by identifying suitable people and linking them to research sites.",
+                                        "There is no evidence yet that the drug works better than the standard approach, which is exactly what the trial is meant to find out. Reports say no first patients have been confirmed as enrolled, with recruitment expected over the coming months.",
+                                        "Bowel cancer is the fourth most common cancer in Britain. When found early it is often curable, but advanced disease is much harder to treat, which is why new options are sought. Anyone who notices blood in their stools, a lasting change in bowel habits or unexplained weight loss should see a GP."
+                                    ],
+                        "context":  "Clinical trials are the only way to show whether a new treatment is safe and better than existing care.",
+                        "image":  {
+                                      "caption":  "An illustration of colorectal cancer (file image).",
+                                      "alt":  "Medical illustration of bowel tumours",
+                                      "url":  "images/2026-12-11-morning/bowel.png",
+                                      "credit":  "Blausen Medical Communications, Inc., CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Royal Marsden Hospital, one of the UK\u0027s leading cancer centres (file photo).",
+                                       "alt":  "A hospital building",
+                                       "url":  "images/2026-12-11-morning/bowel-2.jpg",
+                                       "credit":  "Elisa.rolle, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Clinical Services Journal",
+                                            "url":  "https://www.clinicalservicesjournal.com/story/53364/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients"
+                                        },
+                                        {
+                                            "name":  "Pathology in Practice",
+                                            "url":  "https://www.pathologyinpractice.com/story/53343/nhs-to-trial-immunotherapy-for-bowel-cancer-patients"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "railxmas",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "transport",
+                                     "rail",
+                                     "christmas"
+                                 ],
+                        "headline":  "Rail Closures and Strikes Cloud Christmas Journeys",
+                        "deck":  "Engineering works shut stations in Birmingham and London, and TransPennine Express conductors plan four walkouts",
+                        "body":  [
+                                     "Rail passengers face a patchwork of disruption over Christmas, from planned engineering work to strikes by TransPennine Express conductors.",
+                                     "Roads are expected to be busiest on Friday 18 December, with around 24.9 million cars forecast."
+                                 ],
+                        "article":  [
+                                        "A rail network that usually shuts down on 25 December has more than the usual interruptions this year.",
+                                        "Birmingham New Street is due to have no trains from Thursday 24 to Monday 28 December. Great Western Railway trains will not be able to use London Paddington for part of the holiday period, with reports giving different end dates and one citing 4 January. Waterloo will run reduced services on 27 and 28 December, and track work at Redhill from 20 December to 3 January affects the Gatwick line. The Heathrow Express will not run from 26 to 30 December.",
+                                        "On Wednesday the RMT union announced four 24-hour strikes by TransPennine Express conductors, on 20, 24, 27 and 31 December.",
+                                        "In London, Tube drivers are due to strike from noon on 17 and 19 December unless talks on Monday settle the dispute.",
+                                        "On the roads, one traffic forecast puts 24.9 million cars out on Friday 18 December, with 21.9 million on Christmas Eve. It is only a forecast, but it suggests that driving early or late may help.",
+                                        "The usual advice applies: check National Rail Journey Planner and train operator announcements before setting out, as plans can change at short notice. Passengers whose trains are cancelled or delayed may be entitled to compensation under Delay Repay, and tickets for strike days can generally be changed or refunded.",
+                                        "The works are timed for the quietest days of the year, when few people travel. Network Rail says that doing them then allows large projects to be completed with the least harm to passengers over the year."
+                                    ],
+                        "context":  "There are no National Rail services on Christmas Day, and most lines are closed or reduced on Boxing Day.",
+                        "image":  {
+                                      "caption":  "London Paddington station (file photo).",
+                                      "alt":  "The concourse at Paddington station",
+                                      "url":  "images/2026-12-11-morning/railxmas.jpg",
+                                      "credit":  "mattbuck (category), CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Birmingham New Street station (file photo).",
+                                       "alt":  "Birmingham New Street station",
+                                       "url":  "images/2026-12-11-morning/railxmas-2.jpg",
+                                       "credit":  "mattbuck (category), CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ThinkMoney",
+                                            "url":  "https://www.thinkmoney.co.uk/blog/christmas-train-travel-2026-new-refund-rules-disruption-and-how-to-claim-delay-re/"
+                                        },
+                                        {
+                                            "name":  "Travelwiseway",
+                                            "url":  "https://www.travelwiseway.com/section-news/news-rail-strikes-in-northern-britain-to-affect-christmas-and-new-year-travel-10-12-2026.html"
+                                        },
+                                        {
+                                            "name":  "Travel And Tour World",
+                                            "url":  "https://www.travelandtourworld.com/news/article/uk-christmas-travel-forecast-reveals-why-december-18-could-test-millions-of-motorists/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pianist",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "records",
+                                     "music",
+                                     "charity"
+                                 ],
+                        "headline":  "Piano Santa\u0027s Record Bid Falls Short After Eight Days",
+                        "deck":  "A Wigan musician aimed to play for 144 hours to raise money, but illness and long breaks complicated his attempt",
+                        "body":  [
+                                     "Alan Gregory, who has played piano in a Santa costume at a shopping centre near Manchester since 30 November, has not clearly broken the world record he was chasing.",
+                                     "He wanted to beat 130 hours, but a mystery illness and longer pauses than Guinness rules allow have put the claim in doubt."
+                                 ],
+                        "article":  [
+                                        "For eight days shoppers at a centre in Atherton have heard Christmas songs from a man in a red suit. It was meant to end in a world record.",
+                                        "Mr Gregory began playing on 30 November. The existing Guinness World Record for the longest marathon on keyboard or piano is 130 hours, and he set himself a target of 144, six full days.",
+                                        "Under the record rules, players are allowed only short breaks. Wigan Today reports that he was struck down by a mysterious illness and took longer gaps than the rules permit. He kept playing in the hope of presenting evidence of his time and still being recognised.",
+                                        "No ruling has been announced by Guinness, and it is unclear whether he reached 144 hours of valid playing.",
+                                        "He has been raising money for his community organisation and two other charities in the Wigan area. Reports say a virtuoso whose record he was trying to beat has offered him a gig.",
+                                        "Marathon music attempts are hard on both mind and body, and organisers usually build in medical checks. Sleep is the main problem: the record rules allow only a few minutes of rest each hour, which can be saved up and used in blocks, but fatigue and lack of food take their toll on even the most determined.",
+                                        "Whatever the verdict, the appeal has put the spotlight on his chosen causes in the run-up to Christmas."
+                                    ],
+                        "context":  "Guinness World Records requires independent witnesses and video evidence for endurance attempts.",
+                        "image":  {
+                                      "caption":  "Market Street in Atherton, Greater Manchester (file photo).",
+                                      "alt":  "A shopping street in Atherton",
+                                      "url":  "images/2026-12-11-morning/pianist.jpg",
+                                      "credit":  "Dave Green, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "An illuminated Santa at a piano (illustrative file photo).",
+                                       "alt":  "A neon light display of Santa at a piano",
+                                       "url":  "images/2026-12-11-morning/pianist-2.jpg",
+                                       "credit":  "Jamie from Toronto, ON, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Wigan Today",
+                                            "url":  "https://www.wigantoday.net/news/piano-fund-raising-world-record-9492450"
+                                        },
+                                        {
+                                            "name":  "ABC News (AP)",
+                                            "url":  "https://abcnews.com/International/wireStory/man-dressed-santa-takes-marathon-piano-playing-challenge-138703291"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "oil",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "oil",
+                                     "energy",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Oil Slips Towards $88 as Gulf Exports Reach Records",
+                        "deck":  "Brent crude has fallen for several days despite continuing worries about attacks near the Strait of Hormuz",
+                        "body":  [
+                                     "Brent crude fell to about $88 a barrel on Friday, down more than $2 since Monday, as reports of record exports from the Gulf outweighed shipping worries.",
+                                     "The price still carries a risk premium because of the war with Iran and attacks on tankers."
+                                 ],
+                        "article":  [
+                                        "For motorists and energy users, the direction of oil matters more than the headline. This week it has been downwards.",
+                                        "One market report put Brent at $88.07 and the US benchmark WTI at $79.73 on Friday. Another had Brent about 1.3 per cent lower in Asian trading at around $89, after rising to $90.38 on Thursday on worries about tanker attacks.",
+                                        "The decline is linked to reports of record Persian Gulf export volumes, which suggest that oil is still getting out despite the dangers. Analysts also cite seasonal rises in stocks and an expected surplus next year.",
+                                        "Even so, the Strait of Hormuz, the narrow waterway through which a large share of the world\u0027s oil passes, remains a source of tension. Attacks on shipping have kept a premium in prices. Morgan Stanley is reported to expect Brent to average $95 in the first quarter of 2027.",
+                                        "On Thursday the US House voted 213 to 208 to demand an end to President Trump\u0027s war with Iran, now in its tenth month. The vote was largely symbolic, and the Senate rejected a similar measure in November.",
+                                        "For British households the link runs through petrol prices, which fell by a record 16p a litre in November, and through energy bills, where the regulator\u0027s price cap rises by 26 per cent in January. Wholesale gas and oil do not move together, so lower oil does not necessarily mean cheaper heating.",
+                                        "Next week\u0027s Bank of England decision on interest rates will also depend on how persistently energy costs feed into inflation."
+                                    ],
+                        "context":  "Brent crude, produced from North Sea fields, is the international benchmark for oil prices.",
+                        "image":  {
+                                      "caption":  "An oil product tanker at sea (file photo).",
+                                      "alt":  "A tanker ship at sea",
+                                      "url":  "images/2026-12-11-morning/oil.jpg",
+                                      "credit":  "Gordon Leggett, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A petrol station forecourt in England (file photo).",
+                                       "alt":  "Fuel pumps at a petrol station",
+                                       "url":  "images/2026-12-11-morning/oil-2.jpg",
+                                       "credit":  "Peter Trimming, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "FinScans",
+                                            "url":  "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply"
+                                        },
+                                        {
+                                            "name":  "InvestingLive",
+                                            "url":  "https://investinglive.com/commodities/oil-dips-as-us-house-votes-again-to-curb-iran-war-but-the-senate-is-the-real-test"
+                                        },
+                                        {
+                                            "name":  "Time News",
+                                            "url":  "https://time.news/brent-crude-rises-68-cents-to-90-38-on-tanker-attack-worries/"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Four More Charges Against Andrew Tate",
+                       "text":  "The CPS has authorised four further charges of sexual activity with a child over alleged offences in 2012. Mr Tate denies the allegations; he and his brother remain in the US pending an extradition hearing on 14 January.",
+                       "source":  {
+                                      "name":  "CPS",
+                                      "url":  "https://www.cps.gov.uk/national-news/news/cps-decides-bring-further-charges-against-andrew-tate"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "US House Votes to Demand End to Iran War",
+                       "text":  "The House voted 213 to 208 for a measure calling for an end to President Trump\u0027s war with Iran, now in its tenth month. The vote is largely symbolic, and the Senate rejected a similar measure in November.",
+                       "source":  {
+                                      "name":  "InvestingLive",
+                                      "url":  "https://investinglive.com/commodities/oil-dips-as-us-house-votes-again-to-curb-iran-war-but-the-senate-is-the-real-test"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "BBC Funding Plan Due Next Week",
+                       "text":  "Andy Burnham said leaks about possible funding methods were unfortunate but could help shape the plans. The government says it will set out its preferred model next week.",
+                       "source":  {
+                                      "name":  "Finwire",
+                                      "url":  "https://finwire.io/news/politics-news/burnham-says-bbc-funding-leaks-were-unfortunate-but-could-help-shape-plans"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Russian Missile Strike Kills Two in Dnipro",
+                       "text":  "At least two people were killed in a Russian missile attack on the central Ukrainian city of Dnipro, according to a round-up of the day\u0027s overseas news.",
+                       "source":  {
+                                      "name":  "GlobeTV",
+                                      "url":  "https://globetv.app/news/world-news-24-hours-december-11-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Gaza Overseers Welcome Israel\u0027s New Prime Minister",
+                       "text":  "The US-led Board of Peace, which oversees postwar arrangements in Gaza, congratulated Gadi Eisenkot and said it looked forward to implementing its plan with him.",
+                       "source":  {
+                                      "name":  "Times of Israel",
+                                      "url":  "https://www.timesofisrael.com/liveblog-december-11-2026/amp/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Melrose Receives £8.8bn Takeover Approach",
+                       "text":  "Shares in the aerospace components firm jumped about 20 per cent after it disclosed a conditional proposal from a consortium led by Advent International and Bain Capital.",
+                       "source":  {
+                                      "name":  "TalkMarkets",
+                                      "url":  "https://talkmarkets.com/article/ftse-closes-above-11k-on-88bn-melrose-takeover-bid-ahead-of-fed-rate-decision"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Is This Ajax\u0027s Tomb?",
+                       "text":  "Archaeologists in Turkey found a partly submerged mound near Troy that ancient people may have revered as the tomb of the Greek hero Ajax. One professor told Live Science that the identification is quite implausible.",
+                       "source":  {
+                                      "name":  "Live Science",
+                                      "url":  "https://www.livescience.com/archaeology/ajax-was-a-legendary-trojan-war-hero-have-archaeologists-found-his-tomb"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Grape-Sized Stone Reveals a Painful Secret",
+                       "text":  "A small stone found in a 5,300-year-old grave has turned out to be a clue to a health problem suffered by its owner, according to a new report.",
+                       "source":  {
+                                      "name":  "Earth.com",
+                                      "url":  "https://earth.com/science/a-grape-sized-stone-found-in-a-5300-year-old-grave-turned-out-to-be-a-painful-clue-about-its-owner"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "England Open Test Series in South Africa on 17 December",
+                       "text":  "Joe Root leads England into the first of three Tests at the Wanderers in Johannesburg, with later matches at Centurion and Cape Town. South Africa are captained by Temba Bavuma as he recovers from a calf strain.",
+                       "source":  {
+                                      "name":  "ICC",
+                                      "url":  "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-name-test-squad-for-england-series"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Sports Personality of the Year on Sunday",
+                       "text":  "The ceremony is live on BBC One from 5.45pm. The shortlist is Amy Hunt, Josh Kerr, Harry Kane, Luke Littler, Rory McIlroy and Matt Weston.",
+                       "source":  {
+                                      "name":  "The Scotsman",
+                                      "url":  "https://www.scotsman.com/sport/other-sport/when-is-bbc-sports-personality-of-the-year-2026-spoty-date-shortlist-presenters-and-how-to-watch-with-scotlands-josh-kerr-shortlisted-9489992"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Hera Closes In on Its Asteroid Pair",
+                       "text":  "ESA\u0027s Hera spacecraft, which has already sent back images of the crater made by NASA\u0027s DART impact, is expected to move closer to the Didymos system this month, with two small satellites to be released later.",
+                       "source":  {
+                                      "name":  "Universe Today",
+                                      "url":  "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Hundreds of Animals Found Living on a Single Deep-Sea Rock",
+                       "text":  "Researchers counted 4,139 individual animals across 244 metal-rich nodules from the Pacific seabed, revealing a rich community on the sea floor.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/11/261114202133.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Paraguay Storm Toll Rises to 12",
+                       "text":  "A storm with gusts of about 100km/h has killed at least 12 people, cut power to roughly 270,000 and left 800,000 customers without drinking water. The president declared a 30-day emergency in six regions.",
+                       "source":  {
+                                      "name":  "Reuters via Daily Maverick",
+                                      "url":  "https://www.dailymaverick.co.za/article/2026-12-10-storm-kills-at-least-12-in-paraguay-knocks-out-power-across-country/"
+                                  }
+                   }
+               ]
+}
