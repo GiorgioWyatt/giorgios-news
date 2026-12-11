@@ -1,0 +1,1749 @@
+{
+    "label":  "Evening Edition",
+    "number":  9,
+    "publishedAt":  "2026-12-11T18:04:21+00:00",
+    "stories":  [
+                    {
+                        "id":  "toi-2535",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "exoplanets",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Astronomers Find the First Known \u0027Disappearing Planet\u0027",
+                        "deck":  "A scorching giant world 1,000 light-years away has dropped out of view, and an unseen neighbour is the suspected cause",
+                        "body":  [
+                                     "Astronomers led by UCLA report the first known case of a planet that has stopped crossing the face of its star as seen from Earth. The giant world, TOI-2535 b, is about 1,000 light-years away.",
+                                     "The planet has not been destroyed. The team says the gravity of a second, unseen planet is tilting its orbit so that it no longer lines up with our view."
+                                 ],
+                        "article":  [
+                                        "A gas giant roughly 1,000 light-years from Earth has slipped out of sight, and astronomers say they now know why. The world, catalogued as TOI-2535 b, is a \u0027hot Jupiter\u0027, a giant planet that circles very close to its star. Researchers led by UCLA describe it as the first known disappearing planet, in a paper published in the Astrophysical Journal Letters.",
+                                        "Planets like this one are found by watching for tiny dips in starlight as they pass in front of their star, an event called a transit. NASA\u0027s TESS space telescope observed the system from April 2019 to March 2026. Over those seven years the dips grew shallower and shallower, and by 2026 they had stopped. Follow-up measurements came from the WIYN telescope at Kitt Peak in Arizona.",
+                                        "The team reports that the planet itself has not gone anywhere. Its transits stopped because its orbit is being tilted, wobbling like a spinning top, so that the planet now passes above or below the star from our point of view. The changes in the transits were consistent with the gravitational pull of a second, unseen planet on a differently tilted orbit.",
+                                        "That second planet has not been seen directly. Its existence is inferred from the way the first one has behaved, and the researchers say further observations are needed to pin down its mass and orbit. A related preprint on the arXiv server, which has not yet been peer-reviewed, describes the same system\u0027s vanishing transits.",
+                                        "How a hot Jupiter ends up in such a tilted, tightly bound orbit is still debated. One suggested route is a violent event, such as a near-collision with another body, that threw the planet onto an elongated orbit, followed by interactions with its star that pulled it inward.",
+                                        "Estimates put the next transit 30 to 50 years away, when the tilting orbit should bring the planet back across the star\u0027s face. The team says that makes the system a rare natural laboratory for studying how planets influence one another. A separate planet, TOI-1355 b, is also expected to lose its transits, around 2033, according to coverage of the research."
+                                    ],
+                        "context":  "Most of the roughly 6,500 confirmed exoplanets were found by the transit method, so a planet that stops transiting could easily be missed or wrongly assumed to have been a false alarm. Watching one disappear gives astronomers direct evidence of hidden companions.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/toi-2535.jpg",
+                                      "caption":  "NASA\u0027s TESS space telescope, which watched the system from 2019 to 2026 (artist\u0027s impression)",
+                                      "credit":  "Orbital ATK / NASA, Public domain, via Wikimedia Commons",
+                                      "alt":  "NASA\u0027s TESS spacecraft"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/toi-2535-2.jpg",
+                                       "caption":  "The WIYN 3.5-metre telescope at Kitt Peak, Arizona, used for follow-up measurements (file photo)",
+                                       "credit":  "KPNO/NOIRLab/NSF/AURA/P. Marenfeld, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "The WIYN telescope at Kitt Peak National Observatory"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+                                        },
+                                        {
+                                            "name":  "UCLA Newsroom",
+                                            "url":  "https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top"
+                                        },
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/astronomy/exoplanets/a-distant-exoplanet-mysteriously-vanished-from-sight-astronomers-just-discovered-why"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "kyiv",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "kyiv"
+                                 ],
+                        "headline":  "Russian Strikes Kill Six in Ukraine and Hit a Kyiv Bridge",
+                        "deck":  "Moscow says it struck the Southern Bridge over the Dnipro, as Ukraine\u0027s president says Russia wants to split the country in two",
+                        "body":  [
+                                     "Russian drone and missile strikes killed six people across Ukraine on Friday and hit a bridge in Kyiv. Two people died near the capital and two in Dnipro.",
+                                     "Russia\u0027s defence ministry said it struck the Southern Bridge over the Dnipro and energy sites."
+                                 ],
+                        "article":  [
+                                        "Russian strikes killed at least six people across Ukraine on Friday and damaged a major bridge in Kyiv, according to Reuters. The regional governor said two people were killed near Kyiv and seven injured, and the governor of Dnipro, Oleksandr Hanzha, reported two deaths there. The Sumy region was also hit.",
+                                        "Russia\u0027s defence ministry said it struck the Southern, or Pivdennyi, Bridge over the Dnipro river in Kyiv. City officials said traffic over it was partially restricted after the damage. The ministry also said it hit power substations in the Kyiv and Volyn regions and a plant in the Dnipropetrovsk region, where the strikes caused emergency power cuts.",
+                                        "President Volodymyr Zelensky has said Russia is trying to split Ukraine in two by repeatedly striking the bridges across the Dnipro. The Russian account of the strikes and of the targets has not been independently verified.",
+                                        "The attacks followed a visit to Downing Street by Mr Zelensky on Monday. Prime Minister Andy Burnham said the latest batch of UK-made Storm Shadow missiles would be delivered from January and that Britain would continue to back Ukraine. Mr Zelensky urged the release of frozen Russian assets to fund the war effort.",
+                                        "Separately, Moscow summoned the British and French ambassadors over what it said was a leaked transcript of a conversation between Mr Burnham and French President Emmanuel Macron. London and Paris say the document is fabricated.",
+                                        "Reports of the day\u0027s deaths came from Ukrainian regional officials and Russian ministry statements, and casualty numbers can change as rescue work continues. A separate set of strikes on three Kyiv bridges around three weeks ago, reported by NBC News, is a different incident."
+                                    ],
+                        "context":  "Russia has repeatedly targeted Ukrainian energy infrastructure and, more recently, bridges across the Dnipro, which divides the country and carries road and rail traffic through Kyiv.",
+                        "perspectives":  "Ukraine says Russia is deliberately targeting civilian infrastructure and cities. Russia says it strikes military and energy-related targets, and says it has been responding to Ukrainian attacks.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/kyiv.jpg",
+                                      "caption":  "The Southern Bridge in Kyiv (file photo from before the attack)",
+                                      "credit":  "Kostyaza, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Southern Bridge over the Dnipro in Kyiv"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/kyiv-2.jpg",
+                                       "caption":  "The Dnipro river in Kyiv, with the Podil Bridge (file photo)",
+                                       "credit":  "Maksym Kozlenko, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Dnipro river and a bridge in Kyiv"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters via Cyprus Mail",
+                                            "url":  "https://cyprus-mail.com/2026/12/11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
+                                        },
+                                        {
+                                            "name":  "The Moscow Times",
+                                            "url":  "https://www.themoscowtimes.com/2026/12/11/russian-attacks-kill-at-least-6-across-ukraine-a812502"
+                                        },
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/news/2026/1207/1601922-ukraine-zelensky/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "burnham",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "ai",
+                                     "g20"
+                                 ],
+                        "headline":  "Burnham Takes AI Guardrails Plan to G20 as Xi Confirms Attendance",
+                        "deck":  "The prime minister wants a \u0027Manchester Compact\u0027, though substantive agreement is not expected in Miami",
+                        "body":  [
+                                     "Prime Minister Andy Burnham will use the G20 summit in Miami on 14 and 15 December to build support for international guardrails on AI safety. Britain takes over the G20 presidency afterwards.",
+                                     "China says President Xi Jinping will attend, from 13 to 16 December, at Donald Trump\u0027s invitation."
+                                 ],
+                        "article":  [
+                                        "Andy Burnham heads to the G20 summit in Miami next week with a plan to build support for international rules on artificial intelligence. Downing Street says he will use the summit to promote guardrails on AI safety, and the government is aiming for what it calls a \u0027Manchester Compact\u0027. Britain takes over the G20 presidency from the United States after the summit and will host the next one, on 27 and 28 November 2027, in Manchester.",
+                                        "The government has set out four guardrails: that humans must remain in control of AI, transparency, independent verification, and maximising the benefits. Critics, according to reporting, consider the four principles vague. Reports suggest the first step in Miami will be building support for technical standards on the development of frontier AI, with talks beginning in private. One source says no standalone session is planned, though Mr Burnham is expected to make a public statement on AI. The AI Security Institute is expected to publish details on proposed international standards before the summit.",
+                                        "Mr Burnham has reportedly said that waiting until November 2027 would be too late, while other reporting suggests a larger agreement is being targeted for about a year after Miami.",
+                                        "China\u0027s foreign ministry confirmed on Friday that Xi Jinping will attend the summit, which is being held at Trump National Doral Miami, at Mr Trump\u0027s invitation. His stay runs from 13 to 16 December and he is due to address the summit. The ministry did not say whether he would hold a separate bilateral meeting with Mr Trump, though some outlets report that a fourth meeting between the two this year is expected on the sidelines. Reports say any extension of the US-China trade truce would avoid a return to tariffs that reached as high as 145 per cent earlier in Mr Trump\u0027s presidency.",
+                                        "Downing Street also says the prime minister is expected to publish a 10-year plan for Britain on 17 December, before Parliament rises for Christmas, though aides were reported to be still debating its content. The government is also expected to publish a final list of Mr Burnham\u0027s meetings with Manchester City representatives, dating from his time as Greater Manchester mayor."
+                                    ],
+                        "context":  "Attempts at global AI rules so far have been patchy, with the United States, European Union and China taking different approaches. The UK has positioned itself as a convener on AI safety since hosting the first summit on the subject in 2023.",
+                        "perspectives":  "Supporters say early agreement on basic principles could shape how the technology is developed. Critics say the principles are too vague to be enforced and that major powers may not accept binding rules.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/burnham.jpg",
+                                      "caption":  "Andy Burnham (file photo from 2024, before he became prime minister)",
+                                      "credit":  "Scottish Government, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Andy Burnham speaking"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/burnham-2.jpg",
+                                       "caption":  "The Trump National Doral resort in Miami, the G20 venue (file photo)",
+                                       "credit":  "Albert Boneta, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Sunset over the Doral resort grounds"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+                                        },
+                                        {
+                                            "name":  "Barlekha Today",
+                                            "url":  "https://barlekhatoday.com/en/news/bn-20261204-17775"
+                                        },
+                                        {
+                                            "name":  "China Foreign Ministry",
+                                            "url":  "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261211_12077755.html"
+                                        },
+                                        {
+                                            "name":  "The Hill",
+                                            "url":  "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/amp/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bepicolombo",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "mercury",
+                                     "esa"
+                                 ],
+                        "headline":  "Two Spacecraft Now Circle Mercury Together for the First Time",
+                        "deck":  "Europe\u0027s and Japan\u0027s BepiColombo orbiters have separated after eight years in space, despite a glitch on arrival",
+                        "body":  [
+                                     "The joint European and Japanese BepiColombo mission split into two separate spacecraft in orbit around Mercury on the night of 9 December. It is the first time two craft have orbited the planet at once.",
+                                     "ESA\u0027s Mercury Planetary Orbiter and JAXA\u0027s Mio will now head for their own science orbits. Routine science work is expected from April 2027."
+                                 ],
+                        "article":  [
+                                        "After eight years in space, BepiColombo has reached its final stage at Mercury. On the night of 9 December the combined European-Japanese spacecraft separated into its two orbiters, ESA\u0027s Mercury Planetary Orbiter and JAXA\u0027s Mio, which will now fly independently. It is the first time that two spacecraft have been in orbit around Mercury at the same time.",
+                                        "Until now only one probe, NASA\u0027s MESSENGER, had ever orbited the innermost planet, and NASA\u0027s Mariner 10 made flybys in the 1970s. BepiColombo was designed so that the two orbiters could study the planet from different vantage points, one close in and one in a wider orbit, and compare what they find.",
+                                        "The composite spacecraft entered Mercury orbit on 21 November using a technique called weak stability capture, which ESA describes as a first for entering orbit around another planet. A software glitch cut the main thruster burn short, leaving the craft in a wider orbit than planned. One report puts the new orbit at 75 hours instead of the planned 58, though that figure comes from a single outlet. The insertion sequence had been built to cope with surprises, and a new route to Mio\u0027s science orbit was worked out within days without extra burns.",
+                                        "The mission\u0027s targets include Mercury\u0027s magnetic field, the make-up of its surface, its thin atmosphere, and why such a small planet has a large metallic core. According to one report, the European orbiter should reach its own science orbit on 10 March 2027, with science operations beginning in April.",
+                                        "The mission is named after the Italian scientist Giuseppe \u0027Bepi\u0027 Colombo. Its long journey from launch involved repeated flybys of Earth, Venus and Mercury to slow the craft down enough to be captured by the planet\u0027s weak gravity, the main challenge of reaching Mercury."
+                                    ],
+                        "context":  "Mercury is the closest planet to the Sun and one of the hardest to reach, because a spacecraft falling towards the Sun gathers speed that must be shed to enter orbit. Only two earlier missions have visited it.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/bepicolombo.jpg",
+                                      "caption":  "The BepiColombo spacecraft stack before separation (file image)",
+                                      "credit":  "European Space Agency, CC BY-SA 3.0 igo, via Wikimedia Commons",
+                                      "alt":  "BepiColombo spacecraft stack"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/bepicolombo-2.jpg",
+                                       "caption":  "Mercury, imaged by NASA\u0027s MESSENGER probe, the only earlier orbiter",
+                                       "credit":  "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State Universit, Public domain, via Wikimedia Commons",
+                                       "alt":  "The planet Mercury in true colour"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ESA",
+                                            "url":  "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+                                        },
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+                                        },
+                                        {
+                                            "name":  "IFLScience",
+                                            "url":  "https://www.iflscience.com/bepicolombo-mission-to-mercury-successfully-splits-into-two-spacecraft-now-going-their-separate-ways-around-the-planet-85414"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "gdp",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "uk economy",
+                                     "interest rates",
+                                     "markets"
+                                 ],
+                        "headline":  "UK Economy Stalls in October and FTSE 100 Drops Sharply",
+                        "deck":  "Zero growth missed forecasts, with a Wall Street tech sell-off adding to the losses ahead of the Bank of England\u0027s decision",
+                        "body":  [
+                                     "The UK economy recorded no growth in October, against forecasts of 0.1 per cent. The FTSE 100 fell by roughly 1.3 to 1.6 per cent, according to different reports, its lowest in nearly two weeks.",
+                                     "The Bank of England decides on interest rates on 17 December, after raising them to 4 per cent in November."
+                                 ],
+                        "article":  [
+                                        "The UK economy recorded no growth in October, official figures showed on Friday, missing economists\u0027 forecasts of 0.1 per cent growth. Over the three months to October, GDP rose by 0.6 per cent, down from 0.7 per cent in the three months to September, the Office for National Statistics said. ONS official Liz McKeown said wholesalers and warehousing both performed well.",
+                                        "Share prices fell. Reports put the FTSE 100\u0027s fall at between about 1.3 and 1.6 per cent, taking it to its lowest level in almost two weeks; one outlet gives a close of 10,736.15, down 1.30 per cent. The index had spent much of the morning down by around 2 per cent, and had closed at a record 10,978.17 on Wednesday. The losses were attributed to a technology sell-off on Wall Street and the weak GDP data, with banks and energy shares also under pressure.",
+                                        "The figures matter for the Bank of England, which raised Bank Rate by 25 basis points to 4 per cent in November and is due to announce its next decision on 17 December. UK inflation currently stands at 3.6 per cent. Reports differ on how markets are pricing another rise: one says the odds fell from 89 per cent to 80 per cent after the GDP release, while others still put them near 90 per cent.",
+                                        "A higher Bank Rate raises costs for people on variable-rate and newly fixed mortgages, while benefiting savers. Economists often say flat growth makes the central bank\u0027s choice harder, because weak output argues for holding rates while persistent inflation argues for raising them.",
+                                        "Also in the figures, UK fintech investment reached about $3bn across 213 deals in the first 11 months of the year, according to HSBC Innovation Banking figures, with AI firms taking about two-thirds of UK venture capital investment."
+                                    ],
+                        "context":  "Monthly GDP figures are volatile, and the ONS puts more weight on three-month comparisons. The Bank of England has raised rates this year as inflation has stayed above its 2 per cent target.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/gdp.jpg",
+                                      "caption":  "The Office for National Statistics in Newport, which published the figures (file photo)",
+                                      "credit":  "M J Roscoe, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Office for National Statistics building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/gdp-2.jpg",
+                                       "caption":  "The London Stock Exchange building (file photo)",
+                                       "credit":  "Kaihsu Tai, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "London Stock Exchange building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Newshub UK",
+                                            "url":  "https://www.newshub.co.uk/economy/2026/12/11/uk-economy-flatlines-in-october-with-no-growth-recorded/"
+                                        },
+                                        {
+                                            "name":  "Investing.com",
+                                            "url":  "https://uk.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5031735"
+                                        },
+                                        {
+                                            "name":  "AdvFN",
+                                            "url":  "https://uk.advfn.com/market-news/article/27757/ftse-100-falls-1-6-as-uk-economic-growth-stalls-and-technology-and-energy-shares-weigh-on-markets"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "elephant",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "human evolution",
+                                     "ethiopia"
+                                 ],
+                        "headline":  "Oldest Known Elephant Butchery Found, 2.6 Million Years On",
+                        "deck":  "Early human relatives in Ethiopia made stone tools beside a giant carcass, a Nature study reports",
+                        "body":  [
+                                     "Archaeologists in Ethiopia\u0027s Afar region have found what they say is the oldest known case of early humans butchering an elephant, around 2.6 million years ago.",
+                                     "Hundreds of stone tools lay with the skeleton. The study, in Nature, says the tools were made on the spot."
+                                 ],
+                        "article":  [
+                                        "At a site called Ali Toyta 2 in Ethiopia\u0027s Afar region, researchers say they have found the earliest known evidence of early human relatives butchering an elephant. The Nature paper, led by Braun and colleagues and published on 9 December, dates the find to about 2.6 million years ago.",
+                                        "A single elephant carcass lay with hundreds of stone tools. One report counts 513 flaked tools and two hammerstones, with most of the animal\u0027s chest skeleton covered by them. The animal is thought to have weighed around 10 tonnes. The tools were made mostly from fine-grained rhyolite.",
+                                        "According to the study\u0027s abstract, hominins carried stones to the carcass, made sharp flakes on the spot and used them to butcher the animal, while keeping other meat-eaters away. The main evidence is cut marks on a rib, including V-shaped cuts with fine grooves. Another report suggests there may also be tooth damage and that the skull may have been cracked open for brain tissue; that detail comes from a single outlet.",
+                                        "The find is about 800,000 years older than the elephant butchery evidence from Olduvai Gorge in Tanzania, though sources give slightly different figures for the gap. It adds to the picture of what the makers of the earliest stone tools, known as Oldowan tools, were able to do.",
+                                        "There are caveats. It is not known which species made the tools, and the claim rests on one site and one cut-marked rib. It is also unclear how common the hunting or scavenging of elephants was afterwards. Eating a 10-tonne animal would have given a large group a great deal of fat and meat in one place, which raises questions about how those early humans organised themselves."
+                                    ],
+                        "context":  "The earliest known stone tools are around 3.3 million years old, and for decades researchers have debated when human ancestors began eating large animals regularly. Meat and marrow are thought to have helped fuel the growth of the human brain.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/elephant.jpg",
+                                      "caption":  "A stone tool from Bokol Dora, Ethiopia, an Oldowan-style site (file photo, not from this find)",
+                                      "credit":  "David R. Braun, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "An early stone tool from Ethiopia"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/elephant-2.jpg",
+                                       "caption":  "The Afar region of Ethiopia, where the find was made (file photo of the landscape)",
+                                       "credit":  "A.Savin, FAL, via Wikimedia Commons",
+                                       "alt":  "Landscape in the Afar region near Lake Karum"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Nature",
+                                            "url":  "https://www.nature.com/articles/s41586-026-11386-7"
+                                        },
+                                        {
+                                            "name":  "Max Planck Society",
+                                            "url":  "https://www.mpg.de/27108397/the-oldest-known-elephant-butchery-event"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeologymag.com/2026/12/earliest-known-elephant-butchery-found-in-ethiopia/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "flu",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "flu",
+                                     "hospitals"
+                                 ],
+                        "headline":  "Flu Patients in English Hospitals Hit a Record for the Time of Year",
+                        "deck":  "A daily average of 5,793 beds were occupied by flu patients last week, up 51 per cent in a week",
+                        "body":  [
+                                     "An average of 5,793 hospital beds a day in England were occupied by flu patients in the latest week, up 51 per cent from 3,834 the week before. Reports describe it as the highest level since modern records began in 2021.",
+                                     "The UK Health Security Agency says flu is circulating at high levels but there are early signs the rise may be slowing."
+                                 ],
+                        "article":  [
+                                        "Flu is putting hospitals in England under record pressure for early December, NHS figures reported this week show. A daily average of 5,793 flu patients occupied hospital beds in the most recent week, up 51 per cent on the previous week\u0027s 3,834, according to reports of the data. One outlet says this is the highest since modern records began in 2021, and that the weekly figure exceeds the peaks of the 2022-23 and 2024-25 seasons, which both topped out just above 5,000.",
+                                        "The pressure is uneven. London reported a daily average of 821 flu patients, which one outlet describes as the highest for any week on NHS records. Birmingham\u0027s University Hospitals has the largest caseload of any trust, with a daily average of 297 occupied beds.",
+                                        "The UK Health Security Agency said flu is now circulating at high levels, although there are early signs that the rate of increase may be slowing. Some hospitals have brought back face masks in clinical areas, and one report says nearly 4,000 patients a day received care in corridors or makeshift areas in November.",
+                                        "Sources differ on whether the figure was published on 10 or 11 December. Some search results describing \u0027tripled\u0027 flu levels and critical incidents refer to the January 2025 winter and have not been used here.",
+                                        "Health officials generally encourage people eligible for the flu vaccine to have it, and urge people with symptoms to avoid visiting vulnerable patients in hospital. Hospital leaders warn that flu on top of the usual winter demand makes it harder to keep waiting times down."
+                                    ],
+                        "context":  "Flu admissions normally peak between late December and February, so a record this early raises concern about the weeks ahead. Hospitals in England were already stretched before the flu season began.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/flu.jpg",
+                                      "caption":  "An electron micrograph of influenza viruses (file image)",
+                                      "credit":  "Photo Credit: Cynthia Goldsmith Content Providers(s): CDC/ Dr. Terrence Tumpey, Public domain, via Wikimedia Commons",
+                                      "alt":  "Electron microscope image of influenza virus"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/flu-2.jpg",
+                                       "caption":  "A hospital in England (file photo)",
+                                       "credit":  "David Hallam-Jones, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Hospital building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Open Access Government",
+                                            "url":  "https://www.openaccessgovernment.org/rise-in-flu-cases-creates-record-high-hospital-cases/217102/"
+                                        },
+                                        {
+                                            "name":  "Pharmacy Business",
+                                            "url":  "https://www.pharmacy.biz/flu-surge-increases-pressure-on-nhs-services/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tiger",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "india",
+                                     "wildlife",
+                                     "tiger"
+                                 ],
+                        "headline":  "India Uses Drones, Elephants and Special Forces to Hunt Escaped Tiger",
+                        "deck":  "A court has halted an order allowing the zoo director to shoot the animal, so officials are trying to take it alive",
+                        "body":  [
+                                     "Authorities near Chennai are using drones, elephants and special forces to track a tiger that escaped from a rescue centre. Officials have cordoned off parts of an urban area and nearby villages.",
+                                     "A local court halted a state order that would have allowed the zoo\u0027s director to kill it, ruling that this could only happen in unavoidable circumstances."
+                                 ],
+                        "article":  [
+                                        "India has deployed drones, elephants and special forces to hunt a tiger that escaped from a rescue centre near Chennai in Tamil Nadu, according to Reuters. Officials have cordoned off parts of the urban area and surrounding villages while teams search for the animal.",
+                                        "The escape happened at Vandalur. Reports say the tiger was seen near the zoo\u0027s main gate on Tuesday, where it jumped a wall and crossed a busy national highway. Some reports say it had killed at least one person; the sequence of events is not clearly set out in the coverage seen, and the figure has not been confirmed across outlets.",
+                                        "Chief Wildlife Warden Rajkumar told reporters on Thursday that officials are trying to capture the animal alive. A veterinary team with tranquilliser equipment is on hand, cages have been set, and drones and surveillance cameras are being used. Local media reported that live goats, meat and the urine of female tigers are being used as lures.",
+                                        "On Tuesday a local court halted a Tamil Nadu government order that permitted the zoo\u0027s director to kill the tiger. The court ruled that killing could take place only in unavoidable circumstances and not without attempts to tranquillise the animal first.",
+                                        "The case sets public safety against wildlife protection. Residents near the search area face restrictions while the hunt continues, and wildlife groups have generally argued that captive tigers that escape should be recaptured rather than shot. Officials say the animal\u0027s welfare and the safety of people nearby are both priorities."
+                                    ],
+                        "context":  "India is home to most of the world\u0027s wild tigers, and conflicts between people and big cats are frequent. An escape from a zoo or rescue centre in a built-up area is rare and raises different safety questions from encounters in forest reserves.",
+                        "perspectives":  "Officials say public safety comes first but that they want to capture the animal alive. The court has said lethal action must be a last resort. Residents in the cordoned areas are worried about their safety.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/tiger.jpg",
+                                      "caption":  "Arignar Anna Zoological Park at Vandalur, near Chennai (file photo)",
+                                      "credit":  "Yakshitha, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Enclosure at Arignar Anna Zoological Park"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/tiger-2.jpg",
+                                       "caption":  "A Bengal tiger (file photo; not the escaped animal)",
+                                       "credit":  "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A female Bengal tiger"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters via U.S. News",
+                                            "url":  "https://www.usnews.com/news/world/articles/2026-12-11/india-deploys-drones-elephants-and-special-forces-in-the-hunt-for-an-escaped-tiger"
+                                        },
+                                        {
+                                            "name":  "The Star (Malaysia)",
+                                            "url":  "https://www.thestar.com.my/news/world/2026/12/11/india-deploys-drones-elephants-and-special-forces-in-the-hunt-for-an-escaped-tiger"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "casey",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "social care",
+                                     "uk politics",
+                                     "nhs"
+                                 ],
+                        "headline":  "First Part of Casey Review of Adult Social Care Due Next Week",
+                        "deck":  "Reports say it will argue the government\u0027s free personal care plan will not fix the system on its own",
+                        "body":  [
+                                     "Baroness Casey is due to publish the first part of her review of adult social care in England next week, reports say. It is expected to say the government\u0027s plan for free personal care at home will not fix the system.",
+                                     "The prime minister is also reported to be holding cross-party talks on social care."
+                                 ],
+                        "article":  [
+                                        "The first part of Baroness Louise Casey\u0027s independent review of adult social care in England is expected to be published next week, according to reports. The Guardian reported that it will say the government\u0027s plan for an overhaul of care, including free personal care at home, will not fix the system by itself, and is expected to say that many people currently have to use their savings to pay for care.",
+                                        "The commission is meant to design a National Care Service. The first phase covers medium-term recommendations and an implementation plan. Reports say the first part is not expected to make specific recommendations on how to fix or fund the system yet. One outlet says the final part is expected in summer 2027, while an older guide gave a later end date, so the timeline differs between sources.",
+                                        "Prime Minister Andy Burnham is reported to be holding cross-party talks on social care, and Downing Street has said Baroness Casey will publish the first part while he is in Florida for the G20 summit.",
+                                        "Social care covers help with washing, dressing, eating and other daily tasks for older and disabled people. In England it is largely run by councils and means-tested, and many people with significant savings or assets pay for their own care. Successive governments have promised reform and delayed it.",
+                                        "The details of the report have not been published, and the contents above come from briefings reported in the press. They may change before publication, and the government has yet to respond."
+                                    ],
+                        "context":  "Reform of social care has been debated for more than a decade. Reviews have repeatedly recommended a cap on personal costs, but governments have repeatedly postponed or scaled back plans because of the expense.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/casey.jpg",
+                                      "caption":  "Baroness Louise Casey (file photo)",
+                                      "credit":  "UK Government, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Portrait of Louise Casey"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/casey-2.jpg",
+                                       "caption":  "A care home for older people (file photo)",
+                                       "credit":  "N Chadwick, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Care home building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Healthcare Management UK",
+                                            "url":  "https://healthcare-management.uk/dhsc/pm-to-hold-cross-party-social-care-talks-as-first-casey-report-expected-next-week/"
+                                        },
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://ukpulse.co.uk/news/official-review-says-care-overhaul-plan-will-not-fix-system"
+                                        },
+                                        {
+                                            "name":  "Nursing Times",
+                                            "url":  "https://www.nursingtimes.net/social-care/casey-commission-adult-social-care-review-gets-started-02-05-2025/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "howler",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "primates",
+                                     "amazon"
+                                 ],
+                        "headline":  "Two New Howler Monkey Species Found in the Amazon",
+                        "deck":  "The first new howler monkeys described in more than 80 years, though both may already be under threat",
+                        "body":  [
+                                     "Researchers led from the University of Salford have formally described two new howler monkey species in the Amazon. They are the first new species of the group named in about 85 years.",
+                                     "One lives in a part of the southern Brazilian Amazon that is being deforested rapidly. The team says the other may qualify as critically endangered."
+                                 ],
+                        "article":  [
+                                        "Scientists have identified two previously unknown species of howler monkey, the loud, tree-dwelling primates of Central and South America. A team led from the University of Salford named them the Pantepui red howler monkey, Alouatta iroi, and the Mato Grosso red howler monkey, Alouatta matogrossensis. The work was published in the journal Communications Biology.",
+                                        "The researchers analysed the genomes of 11 howler monkey species across South and Central America, alongside museum specimens. According to coverage of the study, it builds on more than a decade of fieldwork and sample collection. Romina Batista, an honorary postdoctoral research associate at Salford, is the lead author, and Prof Jean Boubli of Salford is a co-author.",
+                                        "The Pantepui red howler lives in north-western Amazonia, while the Mato Grosso red howler inhabits the southern Brazilian Amazon. The second of these ranges across a region that is losing forest quickly. The authors say the Pantepui species may qualify as critically endangered, although a formal conservation assessment has yet to be carried out.",
+                                        "The study also recommends that the howler monkey population of Trinidad and Tobago be recognised as a separate species, a proposal that would need to be considered by other taxonomists.",
+                                        "Naming a species matters beyond tidying the family tree. Conservation protection, funding and legal status are generally tied to recognised species, so animals that are lumped in with a more common relative can be overlooked. The researchers say that the discovery shows how much of the Amazon\u0027s wildlife remains undescribed even among large, well-known groups of mammals.",
+                                        "Sources differ slightly on dates, with the paper reported as published at the end of October and announced by the university in early November."
+                                    ],
+                        "context":  "Howler monkeys are among the largest monkeys in the Americas and their roars can carry for kilometres through the forest. Large mammals are rarely described as new, which is why a find of two at once drew attention.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/howler.jpg",
+                                      "caption":  "A howler monkey of a related species, Alouatta caraya (file photo; the new species are not pictured)",
+                                      "credit":  "Miguelrangeljr, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "A male black-and-gold howler monkey"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/howler-2.jpg",
+                                       "caption":  "Satellite view of forest clearance and burn scars at Colniza, Mato Grosso, Brazil, the state where one of the new species lives (file image)",
+                                       "credit":  "Coordenação-Geral de Observação da Terra/INPE, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Satellite image of deforestation in Mato Grosso"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-11-howler-monkey-species-amazon-years.html"
+                                        },
+                                        {
+                                            "name":  "Mongabay",
+                                            "url":  "https://news.mongabay.com/short-article/2026/11/genetic-study-describes-two-new-species-of-amazonian-howler-monkeys/"
+                                        },
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/animals/primates/scientists-discover-two-adorable-species-of-howler-monkey-in-the-amazon-and-theyre-already-endangered"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "shutdown",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "congress",
+                                     "budget"
+                                 ],
+                        "headline":  "US Senate Votes on Stopgap Funding as Shutdown Deadline Arrives",
+                        "deck":  "Funding runs out at 11.59pm on Friday unless 60 senators back the House-passed three-month bill",
+                        "body":  [
+                                     "The US Senate was due to vote on Friday on a House-passed stopgap that would keep most of the government funded at current levels for three months. Funding runs out at 11.59pm Eastern time.",
+                                     "The bill needs 60 votes. At the time of the reports, the result had not been announced."
+                                 ],
+                        "article":  [
+                                        "The United States was hours from a partial government shutdown on Friday as the Senate prepared to vote on a short-term funding bill. Federal funding runs out at 11.59pm Eastern time, and if the deadline is missed a partial shutdown could begin on Saturday 12 December.",
+                                        "The House passed the stopgap on Wednesday by 344 votes to 74. It would extend most government funding at current levels for three months, with full-year funding for Veterans Affairs, military construction projects and the legislative branch. In the Senate it needs at least 60 votes to proceed, and the first procedural vote was due at about 11.45am.",
+                                        "The narrow bill came about because a broader package led by Senate Majority Leader John Thune faltered earlier in the week and senators ran out of time to negotiate. Reporting by NPR and others was cautiously optimistic, with lawmakers increasingly confident that they could avoid another shutdown. The bill would still need to clear the Senate before it could reach President Donald Trump\u0027s desk.",
+                                        "I could not confirm the outcome of the vote from the sources available at the time of writing, so readers should check later reports for the result.",
+                                        "Shutdowns stop non-essential federal work and can leave hundreds of thousands of federal employees working without pay or furloughed. Stopgap bills are used to buy time for lawmakers to agree full-year spending, and disputes over what they should include often decide whether they pass."
+                                    ],
+                        "context":  "US government funding is decided each year through spending bills that frequently run late. Short-term continuing resolutions have become a regular way of avoiding a shutdown while negotiations continue.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/shutdown.jpg",
+                                      "caption":  "The US Capitol, where the Senate is voting (file photo)",
+                                      "credit":  "Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "West front of the US Capitol"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/shutdown-2.jpg",
+                                       "caption":  "Senate Majority Leader John Thune (official portrait)",
+                                       "credit":  "U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons",
+                                       "alt":  "Portrait of John Thune"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+                                        },
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-senate-government-shutdown-congress-nvidia-live-updates-rcna614013"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bai",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "snooker",
+                                     "bai yulu",
+                                     "shoot out"
+                                 ],
+                        "headline":  "Bai Yulu Makes Snooker History by Beating the World Number One",
+                        "deck":  "The 23-year-old came back from 47 points behind to beat Wu Yize at the Blackpool Shoot Out",
+                        "body":  [
+                                     "China\u0027s Bai Yulu became the first woman to beat the men\u0027s world number one in a ranking event, defeating Wu Yize 78-47 in the Shoot Out in Blackpool. She trailed by 47 points before winning.",
+                                     "She then beat Mahmoud El Hareedy 42-24 to reach the last 32 of a ranking event for the first time."
+                                 ],
+                        "article":  [
+                                        "Bai Yulu, 23, made snooker history on Wednesday when she beat the world number one, Wu Yize, 78-47 in the first round of the Snooker Shoot Out in Blackpool. Outlets describe it as the first time a woman has beaten the men\u0027s world number one, or a reigning world champion, in a ranking event.",
+                                        "The Shoot Out is a one-frame event with 128 players, played at the Tower Circus in Blackpool between 9 and 12 December. Bai, a fellow Chinese player, was 47 points behind before a 67-point clearance turned the frame. Reports say she missed the final blue on the clearance attempt but still won the frame.",
+                                        "She followed up by overturning an early deficit to beat Mahmoud El Hareedy 42-24, taking her into the last 32 of a ranking event for the first time.",
+                                        "Bai is a leading figure in women\u0027s snooker. In 2025 she made a 145 break, the highest recorded by a woman. I did not find comments from her or from Wu about the result in the coverage available.",
+                                        "Elsewhere in the event, Mark Williams won his first-round match against Pang Junxu, while Jack Lisowski was knocked out by Michael Holt and Zhao Xintong went out on the second day.",
+                                        "Because of the format, with a single frame deciding each match and a shot clock, the Shoot Out is known for upsets, which is why results there can be less predictable than in longer matches."
+                                    ],
+                        "context":  "Women have played professional snooker alongside men on the main tour for only a few years, and wins over top-ranked men in ranking events have been rare.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/bai.jpg",
+                                      "caption":  "Bai Yulu (file photo, 2026)",
+                                      "credit":  "BennyOnTheLoose, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Bai Yulu at a snooker event"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/bai-2.jpg",
+                                       "caption":  "The Tower Circus in Blackpool, venue for the Shoot Out (file photo)",
+                                       "credit":  "FromTheElectricComic, CC0, via Wikimedia Commons",
+                                       "alt":  "Tower Circus arena in Blackpool Tower"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Blackpool Gazette",
+                                            "url":  "https://www.blackpoolgazette.co.uk/sport/other-sport/bai-yulu-wu-yize-shoot-out-win-9498621"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/more-sports/snooker/news/13622089/bai-yulu-makes-snooker-history-as-first-woman-to-beat-world-no-1-or-reigning-world-champion"
+                                        },
+                                        {
+                                            "name":  "TNT Sports",
+                                            "url":  "https://www.tntsports.co.uk/snooker/9club-shoot-out/2026/mark-williams-jack-lisowski-ali-carter-gary-wilson-fan-zhengyi-zhao-xintong-blackpool-tower-circus_sto23363283/story.shtml"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "stroke",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "stroke",
+                                     "medicine",
+                                     "clinical trials"
+                                 ],
+                        "headline":  "Pill Taken After a Stroke Helped More Patients Recover Well",
+                        "deck":  "In a large Chinese trial, oral edaravone left about two-thirds of patients with little or no disability at 90 days",
+                        "body":  [
+                                     "A phase 3 trial in China found that a twice-daily oral edaravone tablet improved recovery after an ischaemic stroke. About 65 per cent of those on the drug had minimal or no disability at 90 days, against 47 per cent on placebo.",
+                                     "The trial covered patients who could not receive clot-clearing treatment, so it does not show benefit alongside it."
+                                 ],
+                        "article":  [
+                                        "A pill taken for four weeks after a stroke has improved recovery in a large trial, according to results reported this week. The ERASE-STROKE phase 3 study tested an oral form of edaravone, a drug long used by injection in some countries and already approved in the United States as a different oral formulation for motor neurone disease.",
+                                        "The randomised, double-blind, placebo-controlled trial ran at 40 medical sites in China. It enrolled 614 people with disabling ischaemic strokes affecting the front part of the brain\u0027s blood supply, not caused by a clot from the heart, who had not received treatments that reopen blocked vessels. Within 24 hours of symptoms, they were given 60 mg of oral edaravone or placebo twice a day for 28 days.",
+                                        "At 90 days, 65.4 per cent of those taking the drug had minimal or no disability, compared with 47.1 per cent on placebo. One report says this equates to more than double the odds of an excellent recovery. There were no significant differences between the groups in brain bleeding, repeat strokes or serious adverse events.",
+                                        "Edaravone is a free-radical scavenger, a type of drug thought to limit damage to brain tissue after blood flow is cut off. The authors say the results need to be confirmed in broader groups of patients and in combination with clot-removal treatment, because everyone in this trial was outside that treatment pathway.",
+                                        "I could find press coverage and the trial summary but not the full journal paper, so the details above rest on the researchers\u0027 announcements. No regulator has yet approved the pill for stroke on the basis of this trial."
+                                    ],
+                        "context":  "Stroke is a leading cause of disability worldwide. Treatments that clear clots work only within hours and only for some patients, so a simple tablet that aids recovery would reach many more people if confirmed.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/stroke.jpg",
+                                      "caption":  "A CT brain scan used to diagnose stroke (file photo)",
+                                      "credit":  "Goleisureintl, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "CT scan of a brain"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/stroke-2.jpg",
+                                       "caption":  "Brain imaging used in stroke research (file image)",
+                                       "credit":  "Dr. C Grefkes, Uniklinik Köln, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Brain scan images comparing stroke and healthy brains"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+                                        },
+                                        {
+                                            "name":  "EurekAlert",
+                                            "url":  "https://www.eurekalert.org/news-releases/1143129"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "chinauk",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "china",
+                                     "defence"
+                                 ],
+                        "headline":  "Britain and China Agree to Expand Military Cooperation",
+                        "deck":  "Defence talks in China follow the Chinese defence minister\u0027s visit to London last month",
+                        "body":  [
+                                     "China\u0027s defence ministry says it and Britain have agreed to strengthen military ties after defence talks in China. It said the two sides exchanged views on bilateral relations and regional security.",
+                                     "Wang Yi also met Britain\u0027s national security adviser, Jonathan Powell, in Beijing on the same day."
+                                 ],
+                        "article":  [
+                                        "China and Britain have agreed to expand military cooperation after defence talks in China, according to a statement from the Chinese defence ministry reported by Reuters. The ministry said the two sides exchanged views on bilateral military relations and on regional and international security, and agreed to enhance mutual understanding and trust and expand exchanges and cooperation.",
+                                        "The talks followed a visit to the UK on 19 November by Chinese Defence Minister Dong Jun. The Chinese ministry also said it held a working consultation with the US Department of Defense on 10 and 11 December, and discussed China-US military relations.",
+                                        "On the diplomatic side, Chinese Foreign Minister Wang Yi met the UK\u0027s national security adviser, Jonathan Powell, in Beijing on the same day. Mr Wang stressed the need for both countries to commit to the peaceful resolution of disputes and the advancement of what he called a multipolar world. Premier Li Qiang is expected to visit Britain in January, about a year after a British prime minister made the first trip to China by a UK leader in almost a decade.",
+                                        "The account of the talks comes from the Chinese side. A British government account of the agreement was not available in the coverage seen, so the extent of any new cooperation is not yet clear.",
+                                        "Closer defence contact with Beijing has divided opinion in the UK. Supporters argue that regular channels reduce the risk of miscalculation, while critics have argued in the past that security concerns over China\u0027s military and its ties with Russia should limit the relationship."
+                                    ],
+                        "context":  "UK-China relations have been reset gradually since a visit by the then prime minister to Beijing a year ago, though disagreements remain over trade, security and human rights.",
+                        "perspectives":  "Supporters of engagement say dialogue between militaries lowers the risk of accidents and misunderstanding. Critics of closer ties point to security concerns over China\u0027s military and its relationship with Russia.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/chinauk.jpg",
+                                      "caption":  "A meeting involving Jonathan Powell, the UK national security adviser, in Japan (file photo)",
+                                      "credit":  "Cabinet Public Affairs Office, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Officials seated in a meeting room with a Japanese flag"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/chinauk-2.png",
+                                       "caption":  "China\u0027s defence minister, Adm Dong Jun (file photo, 2024)",
+                                       "credit":  "U.S. Secretary of Defense, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Admiral Dong Jun"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters via Yahoo News",
+                                            "url":  "https://www.yahoo.com/news/articles/china-britain-agree-expand-military-071130452.html"
+                                        },
+                                        {
+                                            "name":  "Business Recorder",
+                                            "url":  "https://brecorder.com/news/40453191/china-britain-agree-to-expand-military-cooperation"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mira",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "stars",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Giant Magnetic Eruption on Star Mira Challenges Wind Theories",
+                        "deck":  "A decade of images shows storms and a gas loop as big as Saturn\u0027s orbit, pointing to magnetism rather than starlight as the driver",
+                        "body":  [
+                                     "Ten years of detailed images of the red giant Mira, about 330 light-years away, show repeated magnetic storms and a gas loop extending as far out as Saturn is from the Sun.",
+                                     "The team says magnetism, not starlight, may be powering the star\u0027s wind, a finding that could change ideas of how elements spread through galaxies."
+                                 ],
+                        "article":  [
+                                        "Astronomers studying the ageing red giant Mira have found evidence of giant magnetic storms, which they say challenge a long-held view of how such stars lose material. The work, led by Wouter Vlemmings and colleagues, appears in two papers in the journal Astronomy \u0026 Astrophysics, and has been described by Chalmers University of Technology.",
+                                        "Mira, about 330 light-years away, was observed in detail over roughly ten years. The images show recurring magnetic storms and a gigantic loop of gas extending as far from the star as the distance of Saturn from the Sun. The team also estimates that the brightest of Mira\u0027s flares are brighter than any flare yet observed from any comparable star.",
+                                        "The findings challenge the established view that starlight pushes material away from such stars. The loop was the key to the discovery that magnetism, not starlight, may be powering Mira\u0027s wind, according to the researchers.",
+                                        "The Earth link in headlines comes from a remark by Dr Vlemmings that Earth would not be here without magnetic storms on a red giant billions of years ago, before the Sun was born. That is a speculative comment, not a finding of the study. The underlying idea is that the storms may help spread elements such as carbon, oxygen and nitrogen through space, from where they can form new stars and planets.",
+                                        "The results could change understanding of how those elements spread through the galaxy, though further work on other stars would be needed to test how widely the mechanism applies."
+                                    ],
+                        "context":  "Stars like Mira are in a late stage of life, swelling and shedding material. Much of the carbon, nitrogen and oxygen in planets and living things was made in such stars.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/mira.jpg",
+                                      "caption":  "The red giant Mira, imaged by NASA\u0027s GALEX telescope (file image)",
+                                      "credit":  "NASA/JPL-Caltech/C. Martin (Caltech)/M. Seibert(OCIW), Public domain, via Wikimedia Commons",
+                                      "alt":  "Ultraviolet image of Mira trailing a tail of gas"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/mira-2.jpg",
+                                       "caption":  "The ALMA telescope array in Chile (file photo)",
+                                       "credit":  "ESO/B. Tafreshi (twanight.org), CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "ALMA antennas under a starry sky"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+                                        },
+                                        {
+                                            "name":  "Chalmers University",
+                                            "url":  "https://www.chalmers.se/en/current/news/fa-star-s-record-eruption-shows-how-key-elements-can-spread-through-space/"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-11-star-eruption-key-elements-space.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hormuz",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "middle east",
+                                     "oil"
+                                 ],
+                        "headline":  "Iran Threatens Two-Year Hormuz Ban for Ships Calling at Israel",
+                        "deck":  "Tehran\u0027s new shipping rule from 1 January comes as Brent crude drops sharply on one tracker",
+                        "body":  [
+                                     "Iran says any vessel calling at an Israeli port from 1 January will be barred from transiting the Strait of Hormuz for two years. It is a new front in Iran\u0027s campaign to control shipping through the waterway.",
+                                     "Oil prices fell on Friday, with one live tracker showing Brent at about $85 a barrel, down more than 5 per cent."
+                                 ],
+                        "article":  [
+                                        "Iran has announced that from 1 January any vessel that has called at an Israeli port will be barred from passing through the Strait of Hormuz for two years. Coverage describes this as a new front in its campaign to control shipping through the strategic waterway.",
+                                        "The state of traffic through the strait is disputed in the sources. One tracker describes it as effectively closed to commercial shipping, reporting two ships transiting on 6 December against about 85 a day normally. Another says Iran has widened a blacklist to 56 vessels, a figure not independently verified by other outlets.",
+                                        "On oil prices, one live tracker showed Brent at $85.09 on Friday, down 5.31 per cent over 24 hours. Earlier in the week prices were higher: Brent futures stood at $90.84 on Wednesday and about $91.10 on a Reuters-reported measure on 9 December. The reason for Friday\u0027s fall is not clearly explained in the results, and the $85 figure comes from a single tracker, so a confirmed close should be checked with a financial outlet.",
+                                        "Elsewhere, the United States has imposed fresh sanctions on a shipping network carrying Iranian oil, and Gulf oil exports remained above 80 per cent of pre-war levels in November, slightly below October.",
+                                        "For UK households the oil price matters through petrol and heating costs, which depend on crude prices with a delay."
+                                    ],
+                        "context":  "About a fifth of the world\u0027s oil normally passes through the Strait of Hormuz, so disruption there quickly affects fuel prices globally.",
+                        "perspectives":  "Iran presents its shipping rules as measures against Israel. Israel and the United States regard Iran\u0027s actions as threats to freedom of navigation and have imposed sanctions.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/hormuz.png",
+                                      "caption":  "The Strait of Hormuz seen from space (file image)",
+                                      "credit":  "European Space Agency (ESA), Attribution, via Wikimedia Commons",
+                                      "alt":  "Satellite view of the Strait of Hormuz"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/hormuz-2.jpg",
+                                       "caption":  "An oil tanker at a terminal (file photo)",
+                                       "credit":  "Rangan Datta Wiki, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Oil tanker moored at a terminal"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html"
+                                        },
+                                        {
+                                            "name":  "OilPrice.com",
+                                            "url":  "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-as-Recovering-Gulf-Exports-Ease-Supply-Fears.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bread",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "amazon",
+                                     "food history"
+                                 ],
+                        "headline":  "Lumps Once Taken for Fungus Turn Out to Be Amazon Bread",
+                        "deck":  "A Science study says buried loaves are evidence of an Indigenous breadmaking tradition at least 750 years old",
+                        "body":  [
+                                     "Brown lumps found buried in the Amazon, once classified as a fungus, are actually Indigenous bread, a new study in Science reports. The oldest dated loaves are at least 750 years old.",
+                                     "The loaves were made from manioc, sweet potato, yam and other plants and buried for storage and fermentation."
+                                 ],
+                        "article":  [
+                                        "Buried lumps in the Amazon that were long thought to be a type of fungus have been identified as bread, according to a study in the journal Science published on 10 December. The team, led by Laura Pereira Furquim of the University of São Paulo, analysed residues and microscopic structure and found manioc, sweet potato, yam and other plants.",
+                                        "A 1981 study had suggested the samples were fungal colonies because they sprouted mould in damp soil. The new team examined starch grains inside the loaves and found patterns inconsistent with fungal tissue. They conclude the loaves were buried for storage and fermentation, which documents an independent tradition of breadmaking in the Amazon.",
+                                        "The dates are not uniform. Only six of the 44 loaves have radiocarbon dates. The oldest go back about 750 years, and others run into the colonial era, possibly as late as the 20th century, so the 750-year figure applies only to the oldest dated loaves, not the whole collection.",
+                                        "Written accounts support the idea. In 1542 the Spanish chronicler Gaspar de Carvajal described breads made from maize and manioc by Indigenous peoples of the Amazon, and a century later the Jesuit missionary Cristóbal de Acuña recorded manioc dough buried in underground silos.",
+                                        "The study suggests the practice is longer-lived and more sophisticated than many outsiders have assumed, and may change how scientists look at other unusual finds in tropical soils, where food seldom survives."
+                                    ],
+                        "context":  "Manioc, also called cassava, is a staple crop first domesticated in South America. Preserving food by burying and fermenting it is an old technique in many parts of the world.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/bread.jpg",
+                                      "caption":  "Manioc roots, a staple of Amazonian cooking (file photo)",
+                                      "credit":  "David Monniaux, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Manioc plant roots"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/bread-2.jpg",
+                                       "caption":  "The Amazon rainforest in Brazil (file photo)",
+                                       "credit":  "flowcomm, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Amazon rainforest canopy"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html"
+                                        },
+                                        {
+                                            "name":  "ScienceAlert",
+                                            "url":  "https://www.sciencealert.com/mysterious-ancient-bread-survived-for-centuries-buried-in-the-amazon-rainforest"
+                                        },
+                                        {
+                                            "name":  "Archaeology Mag",
+                                            "url":  "https://archaeologymag.com/2026/12/amazon-breads-750-year-old-food-tradition"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cyprus",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cyprus",
+                                     "united nations",
+                                     "diplomacy"
+                                 ],
+                        "headline":  "Cyprus Leaders Agree Two More Crossings in Guterres\u0027s Final Talks",
+                        "deck":  "The agreement would bring the number of crossings across the divided island to 13",
+                        "body":  [
+                                     "The leaders of Cyprus\u0027s Greek and Turkish Cypriot communities have agreed to open two more crossing points across the island\u0027s dividing line. UN Secretary-General Antonio Guterres said he was encouraged.",
+                                     "No opening dates were announced. The leaders will report back in three months."
+                                 ],
+                        "article":  [
+                                        "Greek Cypriot leader Nikos Christodoulides and Turkish Cypriot leader Tufan Erhurman agreed in New York on Thursday to open further crossing points on the divided island, after talks with UN Secretary-General Antonio Guterres. It was Mr Guterres\u0027s last meeting on Cyprus before he steps down on 31 December.",
+                                        "Reports name the crossings as Mia Milia/Haspolat, Athienou/Kiraciköy, Pyroi/Gaziler and Aglantzia/Eylence, a route linking Athienou and Aglantzia via Pyroi that UN peacekeepers would patrol in the buffer zone. With two crossings agreed last month, the total would reach 13 once all are open, though no dates were given.",
+                                        "Mr Guterres said he was encouraged by the progress and the leaders would continue discussing confidence-building measures, reporting back in three months. Asked what advice he had for his successor, he said the Cyprus issue must remain a priority for the United Nations.",
+                                        "Mr Erhurman said he expected to meet the new secretary-general within three months and would put forward a proposal that a regulation be brought back into force, in return for which Turkey would open one of its ports to Greek Cypriot vessels. Turkish-language coverage described the proposal as a \u0027game changer\u0027; the Greek Cypriot side\u0027s response was not set out in the reports seen.",
+                                        "Cyprus has been split since 1974, when a Turkish military intervention followed a coup backed by the then military rulers of Greece. The UN buffer zone runs through the capital, Nicosia. Previous efforts at a full settlement have failed, and small practical steps such as new crossings are seen as ways to build trust between the communities."
+                                    ],
+                        "context":  "The island has been divided for more than 50 years. Only the Greek Cypriot government is internationally recognised, and the Turkish Cypriot north is recognised only by Turkey. Talks on reunification collapsed in 2017.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/cyprus.jpg",
+                                      "caption":  "The Ledra Street crossing point in Nicosia (file photo)",
+                                      "credit":  "dronepicr, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Ledra Street crossing point in the buffer zone"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/cyprus-2.jpg",
+                                       "caption":  "UN Secretary-General Antonio Guterres (file photo)",
+                                       "credit":  "U.S. Department of State from United States, Public domain, via Wikimedia Commons",
+                                       "alt":  "Antonio Guterres"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al-Monitor (Reuters)",
+                                            "url":  "https://www.al-monitor.com/originals/2026/12/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings"
+                                        },
+                                        {
+                                            "name":  "The Star (Malaysia)",
+                                            "url":  "https://www.thestar.com.my/news/world/2026/12/11/un-chief-encouraged-after-cyprus-leaders-agree-to-open-more-border-crossings"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "reef",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "coral reefs",
+                                     "australia"
+                                 ],
+                        "headline":  "Great Barrier Reef Faces Severe Heatwave and More Bleaching",
+                        "deck":  "Scientists warn that El Nino and long-term warming make a seventh mass bleaching event a serious risk this summer",
+                        "body":  [
+                                     "Forecasters say the Great Barrier Reef is likely to face severe marine heat this summer, with widespread bleaching a high risk. Reef temperatures rose from below average in early October to near record highs by mid-November.",
+                                     "The outlooks are provisional, and storms could moderate the warming in places."
+                                 ],
+                        "article":  [
+                                        "Scientists are warning that the Great Barrier Reef is heading into another dangerous summer. A Conversation article republished by Phys.org says El Nino, combined with long-term ocean warming, makes severe marine heatwaves and widespread bleaching likely across the reef, and that the heat is forecast to be both more extreme and to cover the reef\u0027s full extent.",
+                                        "According to reporting on an outlook from CSIRO and the Bureau of Meteorology, government scientists have forecast water around 2C above normal off Queensland. The Great Barrier Reef Marine Park Authority\u0027s chief scientist, Roger Beeden, said reef temperatures went from below average in early October to near record highs by mid-November.",
+                                        "The reef has already suffered six mass bleaching events in the past decade, and a seventh is the concern. Bleaching happens when heat stress causes corals to expel the algae that give them colour and most of their food. Corals can recover if temperatures fall in time, but prolonged heat can kill them.",
+                                        "The forecasts come with limits. Local storms or other regional weather patterns could moderate the heat in some areas, and the strength of the current El Nino may mean fewer tropical cyclones and a weaker monsoon, which would reduce the cooling effect of cloud and rain. The marine park authority\u0027s October health update, written before the latest outlooks, had said only that a moderate marine heatwave was possible from December.",
+                                        "The authority has stepped up monitoring, and conservation groups have asked the federal environment minister for an emergency response plan. Scientists generally say that cutting greenhouse gas emissions is the only measure that can reduce the long-term risk, while local actions such as water quality improvement can help reefs recover between heat events."
+                                    ],
+                        "context":  "The Great Barrier Reef is the world\u0027s largest coral reef system and a UNESCO World Heritage Site. Its repeated mass bleaching in recent years has become a central example in debates about climate change and its effects on ecosystems.",
+                        "perspectives":  "Scientists say the main driver is global warming and that only emission cuts address it. Some Australian industry and political voices stress that local management and reef recovery matter, and the authority notes that regional weather could soften the outcome.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/reef.jpg",
+                                      "caption":  "Bleached coral on a reef (file photo)",
+                                      "credit":  "Jay Galvin, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Bleached coral"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/reef-2.jpg",
+                                       "caption":  "An aerial view of the Great Barrier Reef (file photo)",
+                                       "credit":  "Ank Kumar, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Aerial view of reefs and turquoise water"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org (The Conversation)",
+                                            "url":  "https://phys.org/news/2026-12-severe-great-barrier-reef.html"
+                                        },
+                                        {
+                                            "name":  "ABC News Australia",
+                                            "url":  "https://www.abc.net.au/news/2026-11-25/scientists-issue-great-barrier-reef-coral-bleaching-warning/107412866"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fury",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "boxing",
+                                     "tyson fury",
+                                     "anthony joshua"
+                                 ],
+                        "headline":  "Fury and Joshua Ready for Cardiff After Weigh-In",
+                        "deck":  "Fury weighed in 18lb heavier at 270lb, and refused to shake hands, as the all-British fight goes out live on Netflix",
+                        "body":  [
+                                     "Tyson Fury and Anthony Joshua meet tonight at Cardiff\u0027s Principality Stadium for the WBA \u0027super\u0027 heavyweight title over 12 rounds. Fury weighed 270lb at Thursday\u0027s weigh-in and Joshua 252lb.",
+                                     "The fight is live on Netflix and, at the time of writing, had not yet taken place."
+                                 ],
+                        "article":  [
+                                        "Tyson Fury and Anthony Joshua are due to settle a decade-long rivalry at the Principality Stadium in Cardiff, in a 12-round fight for the WBA \u0027super\u0027 world heavyweight title, streamed live on Netflix.",
+                                        "At Thursday\u0027s official weigh-in Fury, 36-2-1, weighed 270lb and Joshua, 30-4, weighed 252lb, an 18-pound difference. Particle\u0027s report says Fury refused to shake Joshua\u0027s hand. Betting odds had Fury as the favourite at -200, with Joshua at +150.",
+                                        "Start times vary by source. Sporting Life gives 11pm GMT for the main card, while another report says the headline ring walks are expected between about 1am and 1.30am on Saturday. The card has 12 bouts in all.",
+                                        "The undercard changed in the build-up. Deontay Wilder now faces Martin Bakole after Jai Opetaia withdrew with a hand injury, and Joe Cordina meets Mauricio Lara among the earlier fights.",
+                                        "The result was not available at the time of writing. Readers can find it in the next edition or on Netflix\u0027s fight-card page."
+                                    ],
+                        "context":  "A fight between the two British heavyweights was talked about for years but repeatedly collapsed, which is why it has been billed as the biggest all-British heavyweight fight in a generation.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/fury.jpg",
+                                      "caption":  "Tyson Fury (file photo, 2017)",
+                                      "credit":  "Mike DiDomizio, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Tyson Fury"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/fury-2.jpg",
+                                       "caption":  "Anthony Joshua with his 2012 Olympic gold medal (file photo)",
+                                       "credit":  "Bill, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Anthony Joshua smiling with a gold medal"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Netflix Tudum",
+                                            "url":  "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/boxing/news/13622568/anthony-joshua-and-tyson-fury-fight-to-settle-a-decade-long-grudge-and-win-three-time-heavyweight-championship-glory"
+                                        },
+                                        {
+                                            "name":  "Max Boxing",
+                                            "url":  "https://www.maxboxing.com/news/fury-vs-joshua-undercard-guide-every-bout"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "kapersburg",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "roman britain",
+                                     "germany"
+                                 ],
+                        "headline":  "Temple to Mars Found Beneath a German Forest Floor",
+                        "deck":  "Archaeologists at the Roman Kapersburg fort have also found hints that the site was used after the army left",
+                        "body":  [
+                                     "Archaeologists working beside the Roman fort at Kapersburg in Hesse say they have found a temple dedicated to Mars, the god of war, just below the forest floor.",
+                                     "Late Roman finds near it suggest the site may have been used after the army left, though that is tentative."
+                                 ],
+                        "article":  [
+                                        "Excavations beside the Roman fort at Kapersburg, in the German state of Hesse, have uncovered what archaeologists identify as a temple to the god Mars. The structure was found in the civilian settlement, or vicus, next to the fort, on the edge of the current excavation area, just beneath the topsoil. One report describes it as rectangular and about 16 feet long.",
+                                        "The identification rests mainly on fragments of a dedicatory inscription found within the building. The team also found two votive stones, a small statue of Victoria, and fragments of another statue that is thought, or probably thought, to represent Mars; reports differ on that point.",
+                                        "Near the temple the team found a late antique brooch and pieces of handmade pottery. Researchers suggest that the site may have been used after the Roman army withdrew, but they describe this as tentative.",
+                                        "The fort stood on the Upper Germanic-Raetian Limes, the frontier of the Roman empire, and accounts differ on its timeline. One says it was built in the early second century AD and held until about AD 275. Another says a unit known as the Numerus Nidensium garrisoned it for roughly 150 years.",
+                                        "The work is led by Hesse\u0027s monument authorities, with excavation director Manuel Pieper and Kai Mückenberger, and includes researchers from the University of Frankfurt. The latest write-up, in HeritageDaily, draws on a campaign first reported in September and October."
+                                    ],
+                        "context":  "The Limes is a UNESCO World Heritage Site stretching hundreds of miles across Germany. Forts and civilian settlements along it give a detailed picture of daily life and religion at the empire\u0027s edge.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/kapersburg.jpg",
+                                      "caption":  "The headquarters building of the Kapersburg fort (file photo)",
+                                      "credit":  "Volker Thies (Asdrubal), CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Remains of the Kapersburg principia"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/kapersburg-2.jpg",
+                                       "caption":  "The west gate of the Kapersburg fort (file photo)",
+                                       "credit":  "Ptolusque, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "West gate of Kapersburg fort from inside"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/roman-temple-and-possible-post-limes-occupation-found-at-kapersburg-fort/160328"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeology.org/news/2026/10/07/roman-settlement-found-near-ancient-fort-in-germany/"
+                                        },
+                                        {
+                                            "name":  "Archaeology Mag",
+                                            "url":  "https://archaeologymag.com/2026/10/roman-settlement-beneath-the-forest-floor-germany/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "indonesia",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "indonesia",
+                                     "asia",
+                                     "politics"
+                                 ],
+                        "headline":  "Indonesia\u0027s Parliament Picks Agriculture Minister as Vice President",
+                        "deck":  "Amran Sulaiman fills the vacancy left when Gibran Rakabuming Raka resigned, as President Prabowo\u0027s popularity slides",
+                        "body":  [
+                                     "Indonesia\u0027s parliament has chosen Agriculture Minister Andi Amran Sulaiman as vice president by acclamation. He fills the seat vacated by Gibran Rakabuming Raka, who resigned over questions about his education credentials.",
+                                     "Assembly speaker Ahmad Muzani said the decision was reached by consensus, without a vote."
+                                 ],
+                        "article":  [
+                                        "Indonesia\u0027s parliament on Friday selected Agriculture Minister Andi Amran Sulaiman as the country\u0027s new vice president, according to Reuters. The choice was made by acclamation, with assembly speaker Ahmad Muzani saying it was reached by consensus rather than a formal vote.",
+                                        "The post fell vacant after Gibran Rakabuming Raka, President Prabowo Subianto\u0027s running mate at the last election, resigned over questions about his education credentials. Amran, 58, is a former agribusiness entrepreneur who served as agriculture minister under Joko Widodo from 2014 to 2019 and has held the post again under Prabowo. He was picked over another Prabowo ally, Human Development Minister Sugiono.",
+                                        "He is due to serve until 2029, when the next presidential election is scheduled.",
+                                        "Al Jazeera links the appointment to Prabowo\u0027s falling public support and to an investigation into an alleged plot against his administration. It is not clear from the reports what effect the change will have on government policy, and the details of the allegations were not set out in the coverage seen.",
+                                        "Amran\u0027s profile is closely tied to the government\u0027s food self-sufficiency drive, which has been a central theme of Prabowo\u0027s presidency. Supporters of the pick are likely to point to that experience, while critics may question whether the vacancy was filled by consensus among Prabowo\u0027s allies alone."
+                                    ],
+                        "context":  "Indonesia\u0027s vice president is elected by the assembly when the post becomes vacant. The country is the world\u0027s third-largest democracy and the largest economy in South-East Asia.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/indonesia.png",
+                                      "caption":  "Andi Amran Sulaiman as agriculture minister (file photo)",
+                                      "credit":  "Kementerian Pertanian Republik Indonesia (Direktorat Jenderal Bidang Prasarana d, Public domain, via Wikimedia Commons",
+                                      "alt":  "Portrait of Amran Sulaiman"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/indonesia-2.jpg",
+                                       "caption":  "President Prabowo Subianto (official portrait, 2024)",
+                                       "credit":  "Darwis Triadi \u0026amp; Ministry of State Secretariat, Public domain, via Wikimedia Commons",
+                                       "alt":  "Official portrait of Prabowo Subianto"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president"
+                                        },
+                                        {
+                                            "name":  "Reuters via WTVB",
+                                            "url":  "https://wtvbam.com/2026/12/11/indonesia-parliament-picks-agriculture-minister-as-new-vice-president"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "jaguar",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "jaguars",
+                                     "conservation"
+                                 ],
+                        "headline":  "Brazil Creates Jaguar Reserve to Link Pantanal Wildlife Corridor",
+                        "deck":  "The 45,000-hectare reserve joins protected areas in Brazil and Bolivia into a corridor larger than Belgium",
+                        "body":  [
+                                     "Brazil has created a 45,000-hectare Jaguar Wildlife Reserve in the Pantanal, in Mato Grosso state. It joins Brazilian and Bolivian protected areas into one 3.5-million-hectare corridor.",
+                                     "The conservation group Panthera supported the project with $15 million from donors, trusts and foundations."
+                                 ],
+                        "article":  [
+                                        "Brazil has unveiled a new reserve intended to protect jaguars in the Pantanal, the world\u0027s largest tropical wetland. The Jaguar Wildlife Reserve, in Mato Grosso state, covers about 45,000 hectares, and Reuters reported its unveiling on Thursday 10 December.",
+                                        "The reserve links Pantanal Matogrossense National Park with Encontro das Aguas State Park. Combined with the San Matias park in Bolivia, it helps connect protected areas in a wildlife corridor of 3.5 million hectares, or 8.6 million acres, an area greater than Belgium. Scientists say such links stop animal populations becoming cut off and genetically isolated.",
+                                        "The wild cat conservation group Panthera supported the project with $15 million from donors, trusts and foundations.",
+                                        "The Pantanal has suffered badly from fire. A 2022 study in Scientific Reports found that fires in 2020 burned 31 per cent of the Pantanal and affected 45 per cent of the estimated jaguar population.",
+                                        "Reports say farmers living near the new reserve support protecting the cats, although coverage did not give details of any compensation or arrangements for livestock."
+                                    ],
+                        "context":  "Jaguars are the largest cats in the Americas and are classed as near threatened. They need large ranges, so protecting corridors between reserves matters as much as the size of any single park.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/jaguar.jpg",
+                                      "caption":  "A jaguar in the Pantanal (file photo)",
+                                      "credit":  "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Female jaguar"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/jaguar-2.jpg",
+                                       "caption":  "The Pantanal wetland (file photo)",
+                                       "credit":  "Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Pantanal wetland landscape"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org (AFP)",
+                                            "url":  "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html"
+                                        },
+                                        {
+                                            "name":  "Bangkok Post",
+                                            "url":  "https://www.bangkokpost.com/world/3370499/new-brazil-jaguar-reserve-secures-key-wildlife-corridor-with-bolivia"
+                                        },
+                                        {
+                                            "name":  "The News (Pakistan)",
+                                            "url":  "https://www.thenews.com.pk/latest/1427187-brazil-opens-jaguar-reserve-creating-corridor-larger-than-belgium"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "geminids",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "meteors",
+                                     "stargazing"
+                                 ],
+                        "headline":  "Year\u0027s Best Meteor Shower Peaks Over the Weekend",
+                        "deck":  "The Geminids could deliver dozens of shooting stars an hour under dark skies, with little moonlight",
+                        "body":  [
+                                     "The Geminid meteor shower peaks overnight on Sunday 13 to Monday 14 December, with up to 50 meteors an hour possible from a dark site.",
+                                     "A thin crescent Moon will set early, leaving darker skies later in the night. Cloud is the main risk."
+                                 ],
+                        "article":  [
+                                        "The Geminids, usually the strongest meteor shower of the year, reach their peak this weekend. UK guides suggest the best viewing is between about 10pm on Sunday and 4am on Monday, with the highest rates expected around 2am. ScienceDaily says up to 50 meteors an hour are possible.",
+                                        "The shower is active from 4 to 20 December, according to the International Meteor Organization, so there is a chance to see some meteors on other nights too, including overnight on 14 to 15 December.",
+                                        "A waxing crescent Moon will be in the sky, but it sets early in the evening, so skies should be properly dark for the busiest hours. Cloud is the main risk, and forecasts for the peak were still too far off to be reliable when the guides were written.",
+                                        "No equipment is needed. Observers are advised to get as far from street lighting as possible and to give their eyes about 30 minutes to adjust to the dark. The meteors appear to radiate from the constellation Gemini, which will be in the south-east around midnight, but they can be seen anywhere in the sky, so it is best to take in as much of the sky as possible rather than staring at one spot.",
+                                        "A deck chair, blankets and a hot drink are recommended for a long watch. One UK article gives the wrong date for the peak, calling it a Saturday, but 14 December 2026 is a Monday and the other sources agree on the night of 13 to 14 December.",
+                                        "Meteor showers happen at the same time every year because Earth passes through the same stream of debris on its orbit around the Sun, a point explained in a recent Phys.org article."
+                                    ],
+                        "context":  "Unlike most showers, which come from comets, the Geminids are linked to an asteroid-like body called Phaethon. Their meteors are often bright and slow-moving, which makes them popular with beginners.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/geminids.jpg",
+                                      "caption":  "A Geminid meteor over Kitt Peak National Observatory (file photo)",
+                                      "credit":  "KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF’s NOIRLab), CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Meteor streaks over an observatory"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/geminids-2.jpg",
+                                       "caption":  "Geminid meteors seen in 2015 (file photo)",
+                                       "credit":  "Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Geminid meteor shower night sky"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+                                        },
+                                        {
+                                            "name":  "Watch The Stars",
+                                            "url":  "https://watchthestars.co.uk/geminids-meteor-shower/"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-meteor-showers-year.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "axe",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "bronze age",
+                                     "metal detecting"
+                                 ],
+                        "headline":  "Metal Detectorist Finds Bronze Age Axe With No Known British Match",
+                        "deck":  "A 3,000-year-old socketed axe head found in a Shropshire field is intact, which experts say is unusual",
+                        "body":  [
+                                     "A metal detectorist, Paul Pritchard, has found a complete 3,000-year-old socketed copper-alloy axe head in a field at Hinstock, north Shropshire. Most reports date it to between 1140 and 950 BC.",
+                                     "Reports differ on how rare it is, but the most consistent claim is that it has no known British parallel."
+                                 ],
+                        "article":  [
+                                        "A Late Bronze Age axe head found in a Shropshire field has been described as unlike any other discovered in Britain. Paul Pritchard, 49, found the socketed copper-alloy axe during an event organised by the Shrewsbury and Shropshire Metal Detecting Club at Hinstock, in north Shropshire, in October 2026, according to one report. He had followed a weak signal.",
+                                        "Most reports date the axe to between 1140 and 950 BC. A preliminary assessment places it in the Wilburton metalworking phase of the Late Bronze Age. Mr Pritchard had worried the object might be damaged, but it was complete.",
+                                        "Reports disagree on how rare it is. Some say experts know of a small number of Bronze Age socketed axes sharing some of its characteristics, found in Ireland and continental Europe. Others describe it as believed to be the first of its kind found in the UK. The most consistent claim is that it has no known British parallel, which is the basis for calling it unique.",
+                                        "Several of the reports are syndicated copies of the same news agency story, so they are not independent confirmations, and no peer-reviewed or museum assessment was found. Finds of this kind are normally reported to a local finds liaison officer under the Portable Antiquities Scheme, which records archaeological objects found by the public in England and Wales."
+                                    ],
+                        "context":  "The Portable Antiquities Scheme has recorded well over a million finds by members of the public. Metal detectorists have contributed many important discoveries, provided finds are reported and recorded.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/axe.jpg",
+                                      "caption":  "Pieces of a Late Bronze Age socketed axe from another find recorded by the Portable Antiquities Scheme (file image, not the new discovery)",
+                                      "credit":  "The Portable Antiquities Scheme, sim johnson, 2011-06-28 12:45:34, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Bronze Age socketed axe head"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/axe-2.jpg",
+                                       "caption":  "Shropshire countryside (file photo)",
+                                       "credit":  "Mat Fascione, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Fields in Shropshire"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/unique-3000-year-old-bronze-age-axe-head-found-in-shropshire/160301"
+                                        },
+                                        {
+                                            "name":  "Shropshire Star",
+                                            "url":  "https://www.shropshirestar.com/news/incredible-rare-3000-year-old-axe-head-uncovered-by-metal-detectorist-in-shropshire-field-9369477"
+                                        },
+                                        {
+                                            "name":  "Discover SWNS",
+                                            "url":  "https://discover.swns.com/2026/11/metal-detectorist-follows-weak-signal-and-makes-first-of-its-kind-discovery-in-britain/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "snake",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "reptiles",
+                                     "museums"
+                                 ],
+                        "headline":  "Snake Collected in 1965 Turns Out to Be a New Species",
+                        "deck":  "An undergraduate cataloguing museum jars spotted a specimen that looked out of place, leading to a new garter snake from Mexico\u0027s cloud forests",
+                        "body":  [
+                                     "A student cataloguing snakes at the Illinois Natural History Survey noticed that one specimen, collected in Mexico in 1965, looked different from its neighbours. It is now part of the description of a new species, the Orizaba garter snake.",
+                                     "The snake lives in cloud forests in Hidalgo and Veracruz, Mexico."
+                                 ],
+                        "article":  [
+                                        "A snake that sat in a museum jar for more than half a century has helped identify a new species. In early 2022, Nathan Kutok, then a University of Illinois Urbana-Champaign student, was cataloguing the Illinois Natural History Survey\u0027s herpetology collection when he noticed one garter snake that did not look like the others from its region. The specimen had been collected in Veracruz, Mexico, on 4 July 1965.",
+                                        "In 1972 the garter snake specialist Douglas Rossman had examined it and found it puzzling, classifying it as an intergrade, or mix, between two subspecies of the checkered garter snake. The new work, published in the journal ZooKeys, instead describes it as a paratype of a new species, Thamnophis citlaltepetl, the Orizaba garter snake.",
+                                        "The identification used both appearance and DNA. The species differs by about 5 per cent in mitochondrial DNA from its closest relatives. The holotype, the specimen that formally defines the species, is a male found near the Río Metlac in Veracruz in 2019. The snake lives in montane cloud forests in Hidalgo and Veracruz, and its name comes from Citlaltepetl, the Indigenous name for Pico de Orizaba.",
+                                        "Sources differ slightly on how the 1965 specimen reached the collection, with one saying it was transferred from Southern Illinois University and another calling it a recent acquisition from that university; I did not check this against the original paper.",
+                                        "The case shows the value of natural history collections, where specimens collected decades ago can later be re-examined with DNA techniques that did not exist at the time."
+                                    ],
+                        "context":  "New species are often found in museum drawers rather than in the field. Mexican cloud forests are rich in wildlife but are under pressure from farming and development.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/snake.jpg",
+                                      "caption":  "A garter snake of a related genus (file photo; the new species is not pictured)",
+                                      "credit":  "Steve Jurvetson from Menlo Park, USA, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "A garter snake in grass"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/snake-2.jpg",
+                                       "caption":  "Pico de Orizaba, whose Indigenous name gave the new snake its name (file photo)",
+                                       "credit":  "by David Tuggy www.sil.org/~tuggyd/Pix/pix.htm, CC BY-SA 2.5, via Wikimedia Commons",
+                                       "alt":  "Pines on the slopes of Pico de Orizaba"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261207182458.htm"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-undergraduate-student-snake-species-year.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dino",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "dinosaurs",
+                                     "palaeontology",
+                                     "fossils"
+                                 ],
+                        "headline":  "Meat-Eating Dinosaurs\u0027 Serrated Teeth Worked Like Steak Knives",
+                        "deck":  "Lab tests with replica teeth suggest a backward, sawing pull cut flesh with about a third less force",
+                        "body":  [
+                                     "A University of Reading-led study says the serrated teeth of meat-eating dinosaurs cut best with a sawing, backward pull rather than a straight bite. Replica teeth needed roughly a third less force when dragged diagonally.",
+                                     "The lab model does not directly show how Tyrannosaurus rex, with its thicker teeth, fed."
+                                 ],
+                        "article":  [
+                                        "Meat-eating dinosaurs may have eaten very differently from how many people imagine, according to a study published on 26 November in the journal Palaeontology. The research was led by Manabu Sakamoto at the University of Reading, with a co-author at the University of Illinois Urbana-Champaign.",
+                                        "The team built a machine they called the DinoSAW to test replica theropod teeth on meat. They found that the teeth needed roughly a third less force to cut when dragged diagonally backward than when driven straight down. That is how a serrated steak knife works, and it suggests the animals cut by sawing as they pulled.",
+                                        "Coverage links the finding to the idea that these dinosaurs used their necks to pull flesh apart, much as eagles and other birds of prey do. The researchers point to Komodo dragons as the only living reptiles with similarly shaped teeth.",
+                                        "There are limits. The study is a laboratory model using replica teeth, so it does not directly show how Tyrannosaurus rex, whose teeth were thicker and more robust, fed. Older research already pointed in a similar direction: a 2016 University of Alberta study of tooth scratches on small raptors concluded they tore flesh off carcasses after biting down, and a University of Toronto study found that tyrannosaur teeth had deep serrations that made them resistant to breaking.",
+                                        "I could check only news coverage and press releases, not the paper itself, so the figures above should be treated as the researchers\u0027 reported findings."
+                                    ],
+                        "context":  "Theropods were the group of mainly meat-eating dinosaurs that includes Tyrannosaurus, Velociraptor and the ancestors of birds. How they killed and ate has to be inferred from fossils, bite marks and models.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/dino.jpg",
+                                      "caption":  "Fossil theropod teeth (file image)",
+                                      "credit":  "Archana Sharma, Christophe Hendrickx and Sanjay Singh, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Diagram of fossil theropod teeth"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/dino-2.jpg",
+                                       "caption":  "A cast of a Tyrannosaurus rex skull (file photo)",
+                                       "credit":  "Gary Todd, CC0, via Wikimedia Commons",
+                                       "alt":  "Tyrannosaurus rex skull cast"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261207182501.htm"
+                                        },
+                                        {
+                                            "name":  "University of Reading",
+                                            "url":  "https://www.reading.ac.uk/news/2026/Research-News/Dinosaurs-likely-tore-meat-like-birds-of-prey"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "irish",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "history",
+                                     "manuscripts",
+                                     "ireland"
+                                 ],
+                        "headline":  "Ireland\u0027s Oldest Books May Have Been Written on Deer Skin",
+                        "deck":  "A preprint challenges the view that early Irish manuscripts were made from calfskin, but the claim rests on visual checks",
+                        "body":  [
+                                     "A new study suggests that two of Ireland\u0027s oldest surviving manuscripts may have been written on deer skin rather than the calfskin parchment usually assumed.",
+                                     "The identification is not confirmed. It rests largely on visual assessment rather than biological analysis."
+                                 ],
+                        "article":  [
+                                        "Two of Ireland\u0027s earliest manuscripts may have been written on deer skin, according to a new study by Élodie Lévêque, John Gillis and Aurélie Artizzu. The article, available as a preprint from Paris 1 Panthéon-Sorbonne University, is titled \u0027Between Historiographical Norms and Material Practices: Irish Manuscripts and the Use of Deer Skins in the Early Middle Ages\u0027.",
+                                        "For several decades, Irish manuscripts produced between the late sixth and early ninth centuries have generally been identified as calfskin parchment. The new study questions that. It points out that in Carolingian monasteries on the Continent, deer hides were mainly used for book bindings.",
+                                        "The preprint\u0027s identification is largely based on visual assessment rather than biological analysis such as protein testing, so it is not yet confirmed. If it holds, the authors say it could lead to a reassessment of the materials used in other early medieval Irish manuscripts.",
+                                        "Image captions in coverage name the Codex Usserianus Primus, a gospel book written around 600 to 610 and believed to be the oldest Irish manuscript, and the Cathach of St Columba, the oldest surviving manuscript in Ireland and the second-oldest Latin psalter in the world. I could not confirm from the coverage that these are the two manuscripts studied.",
+                                        "The question matters for the history of books: what an animal skin was, and how it was prepared, can say something about monastic farming, hunting and the resources available to early Irish scribes."
+                                    ],
+                        "context":  "Parchment is made from animal skin, usually calf, sheep or goat. Identifying the animal from a manuscript can be done by analysing proteins from the surface, a technique already used on other medieval books.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/irish.jpg",
+                                      "caption":  "The Cathach of St Columba, thought to be Ireland\u0027s oldest manuscript (file image)",
+                                      "credit":  "Unknown author, Public domain, via Wikimedia Commons",
+                                      "alt":  "Page from the Cathach of St Columba"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/irish-2.jpg",
+                                       "caption":  "A page of the Codex Usserianus Primus, an early Irish gospel book (file image)",
+                                       "credit":  "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+                                       "alt":  "Folio of the Codex Usserianus Primus"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/study-suggests-oldest-irish-manuscripts-were-written-on-deer-skin/160325"
+                                        },
+                                        {
+                                            "name":  "Medievalists.net",
+                                            "url":  "https://www.medievalists.net/2026/12/irelands-oldest-medieval-manuscripts-may-have-been-made-from-deerskin/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "blood",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "medical research",
+                                     "screening"
+                                 ],
+                        "headline":  "New Blood Test Spots Most Bowel Cancers in a Danish Study",
+                        "deck":  "The test found 89 per cent of cases and cleared 98 per cent of healthy volunteers, but larger trials are needed",
+                        "body":  [
+                                     "A University of Copenhagen study reports a blood test that identified 89 per cent of patients with colorectal cancer while correctly ruling it out in 98 per cent of healthy controls.",
+                                     "Researchers say larger screening studies are needed to show whether it could cut unnecessary colonoscopies."
+                                 ],
+                        "article":  [
+                                        "A blood test for bowel cancer has shown promise in a study from the University of Copenhagen, published in Clinical and Translational Medicine. According to the report, it identified 89 per cent of patients with colorectal cancer and correctly ruled out cancer in 98 per cent of healthy control participants. The researchers also saw signs of advanced precancerous lesions.",
+                                        "The authors say larger screening studies are needed to determine whether the test could reduce unnecessary colonoscopies. I could not verify the publication date, and the results have not been independently replicated in the coverage I found.",
+                                        "Other blood tests are further along. In 2024 the NEJM-published ECLIPSE trial of the Guardant Shield test found that 83.1 per cent of participants with colorectal cancer confirmed by colonoscopy had a positive test, among 7,861 people. A Kaiser Permanente-led study of the Freenome test identified 79.2 per cent of those whose colonoscopy found a tumour. Both were funded by the test makers, and both were less effective at finding precancerous polyps.",
+                                        "Medical commentators broadly agree that colonoscopy remains the standard. A positive blood test would still need a colonoscopy to confirm it, and blood tests typically cannot detect the precancerous polyps that colonoscopy can remove. The main hoped-for benefit is an alternative for people who avoid colonoscopy or stool tests."
+                                    ],
+                        "context":  "Bowel cancer is among the most common cancers in the UK and is much more treatable when caught early. Uptake of existing home stool tests is far from complete, which is why simpler tests are of interest.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/blood.jpg",
+                                      "caption":  "A tube of blood (file photo)",
+                                      "credit":  "Dotodot, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Blood sample tube"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/blood-2.jpg",
+                                       "caption":  "A blood sample being checked in a laboratory (file photo)",
+                                       "credit":  "National Eye Institute, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Technician checking a blood sample"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Medical Xpress",
+                                            "url":  "https://medicalxpress.com/news/2026-12-blood-colorectal-cancer-colonoscopies.html"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/news/blood-test-shows-83-accuracy-for-detecting-colorectal-cancer-study-finds/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rugby",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "rugby union",
+                                     "champions cup",
+                                     "cardiff"
+                                 ],
+                        "headline":  "Cardiff Welcome Bath in Champions Cup Test of Their 150th Year",
+                        "deck":  "Fly-half Ioan Lloyd calls the Arms Park clash \u0027massive\u0027 as the second round of European rugby gets under way",
+                        "body":  [
+                                     "Round 2 of the Investec Champions Cup runs from 11 to 13 December, with 12 matches. On Saturday, Cardiff host Bath at Cardiff Arms Park at 8pm.",
+                                     "Bath are favoured by the Racing Post, while Cardiff have won three of their six United Rugby Championship games this season."
+                                 ],
+                        "article":  [
+                                        "The second round of the Investec Champions Cup begins this weekend, with 12 matches across three days and pressure building in the pools after the opening round.",
+                                        "One of the headline ties is on Saturday at 8pm, when Cardiff host Bath at the Arms Park. Cardiff fly-half Ioan Lloyd has described it as a \u0027massive\u0027 game in the club\u0027s 150th year against an English powerhouse. Bath scrum-half Ben Spencer has warned his team-mates to expect a challenge.",
+                                        "The Racing Post\u0027s tipsters favour Bath. It notes that Cardiff have won three of their six United Rugby Championship matches, all against the bottom three sides, and lost a derby to Bristol last week. Team news was not settled in the reports seen, and the availability of Scotland\u0027s Finn Russell for Bath should be checked against the official team sheet.",
+                                        "The match is a repeat of a high-scoring meeting in December 2023, which Bath won 39-32, according to a match report.",
+                                        "The tournament is broadcast in the UK, and the final is to be shown free-to-air on S4C and BBC iPlayer."
+                                    ],
+                        "context":  "The Champions Cup is the top club competition in northern-hemisphere rugby. Cardiff, a founding club of the Welsh game, are marking 150 years since they were formed in 1876.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/rugby.jpg",
+                                      "caption":  "The north stand at Cardiff Arms Park (file photo)",
+                                      "credit":  "Seth Whales, Public domain, via Wikimedia Commons",
+                                      "alt":  "Cardiff Arms Park north stand"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/rugby-2.jpg",
+                                       "caption":  "Bath\u0027s Recreation Ground (file photo)",
+                                       "credit":  "Rwendland, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Bath rugby ground"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "EPCR",
+                                            "url":  "https://www.epcrugby.com/champions-cup/content/cardiff-rugby-bath-rugby-investec-champions-cup-round-2-preview"
+                                        },
+                                        {
+                                            "name":  "Bath Rugby",
+                                            "url":  "https://www.bathrugby.com/content/match-preview-cardiff-rugby-v-bath-rugby-icc-r2"
+                                        },
+                                        {
+                                            "name":  "Racing Post",
+                                            "url":  "https://www.racingpost.com/sport/rugby-union-tips/european-champions-cup-rugby-union-predictions-and-betting-tips-afoT65K2yh10/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "danube",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "iron age",
+                                     "austria"
+                                 ],
+                        "headline":  "A Tonne of Iron Age Iron Found in the Danube",
+                        "deck":  "Gravel workers in Austria pulled out 500 rusty bars, probably the cargo of a boat that sank about 2,200 years ago",
+                        "body":  [
+                                     "Workers at a gravel plant on the Danube in Upper Austria found 540 fragments of iron bars, at least 500 bars, originally weighing about a tonne. Researchers say it is the largest assemblage of its type in Europe.",
+                                     "Radiocarbon dating points to the fourth to first centuries BC."
+                                 ],
+                        "article":  [
+                                        "A study in the journal Antiquity describes more than 500 iron bars recovered from the Danube in Upper Austria, possibly the cargo of a ship that sank about 2,200 years ago. Gravel workers at Deinham found them in spring 2019.",
+                                        "The 540 fragments represent at least 500 bars, of which 193 are complete. The estimated original weight of iron is about 1,035 kilograms, and researchers say it is the largest assemblage of its type known in Europe. Radiocarbon dating of three bars points to the fourth to first centuries BC, with the second century BC considered a possible date for the deposit. Because similar bars were usually linked to the Early Iron Age, the later date is notable.",
+                                        "The bars were semi-processed rather than finished goods. Similar bars have been found at Manching in Germany, and the team suggests they were forged in Bavaria, though this is not confirmed. The nearest known iron-making site is Kelheim, in Bavaria, about 220 kilometres up the Danube.",
+                                        "Lead researcher Peter Trebsche said it is remarkable that so much iron could be moved at once in a single exchange in the Late Iron Age. The researchers call a shipwreck \u0027highly likely\u0027, but the vessel itself has not been identified.",
+                                        "Coverage gives different publication dates, with some saying September, so the exact date should be checked against the Antiquity article."
+                                    ],
+                        "context":  "Late Iron Age Europe had long-distance trade networks, and rivers were its main highways. The find suggests iron production and trade were organised on a larger scale than the surviving evidence has generally shown.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/danube.jpg",
+                                      "caption":  "The Danube in Austria (file photo; not the find site)",
+                                      "credit":  "Tournasol7, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "River Danube in Austria"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/danube-2.jpg",
+                                       "caption":  "Iron bars used as currency (file photo, not the Danube find)",
+                                       "credit":  "Geni, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Iron bar currency"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/submerged-cargo-of-500-iron-age-bars-discovered-in-the-danube/160310"
+                                        },
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/archaeology/nothing-short-of-a-minor-miracle-rusty-treasure-found-in-the-danube-is-full-of-2-000-year-old-iron-bars-that-could-equip-an-entire-army-with-weapons"
+                                        },
+                                        {
+                                            "name":  "Earth.com",
+                                            "url":  "https://www.earth.com/science/iron-age-iron-bars-danube-sunken-boat-cargo/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "incense",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "saudi arabia",
+                                     "neolithic"
+                                 ],
+                        "headline":  "World\u0027s Oldest Known Incense Burned Nearly 7,000 Years Ago",
+                        "deck":  "Residues in a Saudi Arabian ritual monument push the earliest evidence back by about a thousand years",
+                        "body":  [
+                                     "Archaeologists report the earliest known incense burning, at Jebel Dhaya in northern Saudi Arabia, between 4938 and 4728 BC. The earlier record was from Maadi, Egypt, around 3900 BC.",
+                                     "The aromatic material appears to be pistachio tree resin and conifer, not frankincense or myrrh."
+                                 ],
+                        "article":  [
+                                        "A study in PNAS reports the oldest known evidence of incense burning, found at Jebel Dhaya in northern Saudi Arabia. Radiocarbon dating of the oldest ash deposit places the burning between 4938 and 4728 BC, nearly 7,000 years ago.",
+                                        "The residues came from a small niche built into the chamber of a mustatil, a type of monumental ritual structure found across north-western Arabia. The niche held five small ash deposits, which suggest repeated burning over a short period.",
+                                        "Chemical analysis points to pistachio tree resin and conifer material. The team tested for biomarkers of frankincense, myrrh and related resins, but none were detected. The study suggests that Neolithic herders in northern Arabia were burning aromatic resins as incense in ritual settings.",
+                                        "Before this discovery, the oldest known evidence for incense came from Maadi, Egypt, dating to around 3900 BC, which makes the Arabian find about a thousand years older.",
+                                        "Researchers say the result adds to evidence that the mustatils were centres of ritual, though what the rituals were is still unknown."
+                                    ],
+                        "context":  "Incense later became central to trade routes through Arabia, and frankincense and myrrh were among the most valuable goods of the ancient world. This find shows burning aromatic resin was part of ritual life long before those routes.",
+                        "image":  {
+                                      "url":  "images/2026-12-11-evening/incense.jpg",
+                                      "caption":  "The ancient site of Dadan at al-Ula in north-west Saudi Arabia (file photo; not the find site)",
+                                      "credit":  "Richard Mortel, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Ancient ruins at al-Ula, Saudi Arabia"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-11-evening/incense-2.jpg",
+                                       "caption":  "Burning incense (file photo)",
+                                       "credit":  "Cary Bass, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Smoke rising from burning incense"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/worlds-oldest-known-incense-traces-identified-in-neolithic-arabia/160307"
+                                        },
+                                        {
+                                            "name":  "Max Planck Society",
+                                            "url":  "https://www.mpg.de/27126955/world-s-oldest-known-incense-burned-nearly-7-000-years-ago"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-world-oldest-incense-years.html"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Lionesses Await Women\u0027s World Cup Draw",
+                       "text":  "England were in pot one for the draw for the 2027 Women\u0027s World Cup in Brazil, held in Rio on Friday afternoon. The group opponents had not been confirmed in the coverage seen at the time of writing; the tournament\u0027s group stage runs from 24 June to 8 July 2027.",
+                       "source":  {
+                                      "name":  "England Football",
+                                      "url":  "https://www.englandfootball.com/articles/2026/Dec/07/fifa-womens-world-cup-2027-draw-preview-20260712"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Europa Clipper Sends Back a New View of Earth",
+                       "text":  "NASA\u0027s Europa Clipper has returned infrared and crescent views of Earth taken during its flyby, ScienceDaily reports. The spacecraft is on its way to study Jupiter\u0027s icy moon Europa.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Webb Finds Giant Planets May Have Swallowed Asteroids",
+                       "text":  "The James Webb Space Telescope has found that seven giant gas planets outside our Solar System probably swallowed asteroid-like bodies during their formation. The result gives a more detailed picture of how such planets were built.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Hidden Sound Waves May Explain a 50-Year Sun Mystery",
+                       "text":  "Astronomers suggest that hidden sound waves could explain why the Sun\u0027s outer atmosphere is hotter than its surface, a puzzle about half a century old. The idea has yet to be confirmed.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Ancient Burials on Alor Island Show Tooth-Removal Custom",
+                       "text":  "Four people buried on Alor Island, Indonesia, had the same upper teeth removed, according to a new study. It suggests a tooth-removal tradition reached farther into eastern Indonesia than previously known.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Roman Amphitheatre Traced at Fioccaglia",
+                       "text":  "Archaeologists have identified traces of a Roman amphitheatre at Fioccaglia in Italy, part of an ancient city of about 20 hectares.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/traces-of-roman-amphitheatre-identified-in-fioccaglia/160322"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Sophisticated Roman Water Supply Found in Serbia",
+                       "text":  "Excavations at Justiniana Prima in Serbia have revealed sophisticated Roman engineering in the city\u0027s water supply, HeritageDaily reports.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/excavations-reveal-sophisticated-roman-engineering-at-justiniana-prima/160316"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Iron Age \u0027Flower\u0027 of Enclosures Studied in France",
+                       "text":  "Researchers are investigating a cluster of 44 monumental Iron Age enclosures in France, arranged in a flower-like pattern.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/iron-age-flower-of-monumental-enclosures-investigated-in-france/160313"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Neanderthal Tools and a 12,000-Year-Old Settlement in Normandy",
+                       "text":  "Excavations in Normandy have found Neanderthal tools and a settlement about 12,000 years old at the same site.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/neanderthal-tools-and-12000-year-old-settlement-found-in-normandy/160304"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Weekly Home Cooking Linked to Lower Dementia Risk",
+                       "text":  "A study links a simple weekly habit, cooking at home, to up to 67 per cent lower dementia risk. Such studies show an association, not proof that cooking itself protects the brain.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261209060303.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Light-Treated Spirulina Could Help Tackle B12 Deficiency",
+                       "text":  "Researchers report that spirulina treated with light can rival beef as a source of vitamin B12, which could help people on plant-based diets.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "neutral",
+                       "headline":  "Intermittent Fasting Reverses Diabetes in Mice",
+                       "text":  "A study reports that intermittent fasting completely reversed diabetes in mice, even on a high-fat diet. Results in mice do not necessarily carry over to people.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261209060235.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Three-Minute Test Shows Battery Health",
+                       "text":  "Chalmers University researchers have developed a three-minute test that reveals the health of a battery cell, which could make checking and reusing batteries quicker.",
+                       "source":  {
+                                      "name":  "Tech Xplore",
+                                      "url":  "https://techxplore.com/news/2026-12-minute-reveals-battery-cell-health.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "UK Fintech Investment Reaches $3bn in 11 Months",
+                       "text":  "HSBC Innovation Banking figures put UK fintech investment at $3bn across 213 deals in the first 11 months of 2026, with AI firms taking about two-thirds of UK venture capital.",
+                       "source":  {
+                                      "name":  "CPA",
+                                      "url":  "https://cpa.co.uk/uk-business-news-today-11-december-2026-economy-markets-insolvencies/"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Bank of England Seeks to Turn Old Records Office Into Flats",
+                       "text":  "The Bank of England has applied to convert its former record office in Roehampton, south-west London, into 48 flats.",
+                       "source":  {
+                                      "name":  "IanVisits",
+                                      "url":  "https://www.ianvisits.co.uk/articles/the-london-buzz-11th-dec-2026-94817/"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "South Korean Opposition Condemns Chief Justice Impeachment",
+                       "text":  "South Korea\u0027s opposition has called the impeachment of the chief justice political retaliation, Reuters reports.",
+                       "source":  {
+                                      "name":  "U.S. News (Reuters)",
+                                      "url":  "https://www.usnews.com/news/world"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "neutral",
+                       "headline":  "Lizards Prefer to Leave Seeds in Sunny Spots",
+                       "text":  "A study finds that lizards tend to deposit seeds in sunny places, which may affect where plants establish themselves.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html"
+                                  }
+                   }
+               ]
+}
