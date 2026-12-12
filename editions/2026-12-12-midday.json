@@ -1,0 +1,1748 @@
+{
+    "label":  "Midday Edition",
+    "number":  11,
+    "publishedAt":  "2026-12-12T12:34:06+00:00",
+    "stories":  [
+                    {
+                        "id":  "mars-rocks",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "mars",
+                                     "nasa"
+                                 ],
+                        "headline":  "A Mars Rock Unlike Any Seen Before Hints at Wetter Past",
+                        "deck":  "Curiosity\u0027s strange flaky stone suggests liquid water lingered on the Red Planet longer than expected, as both NASA rovers pile up records.",
+                        "body":  [
+                                     "NASA\u0027s Curiosity rover has found a rock covered in flakes about the size of rice grains, unlike anything scientists say they have seen in more than 14 years on Mars.",
+                                     "The team thinks the shapes grew as crystals, a sign that the planet\u0027s drier era began surprisingly wet. Its sister rover, Perseverance, has meanwhile driven farther than any vehicle on another world."
+                                 ],
+                        "article":  [
+                                        "From a distance it looked like an ordinary piece of Martian rock. Up close, Curiosity\u0027s cameras showed a surface crowded with small flakes, each about the size of a grain of rice. NASA scientists described the find this week at the American Geophysical Union meeting in San Francisco.",
+                                        "Ashwin Vasavada, Curiosity\u0027s project scientist, said the rock was unlike anything the mission had come across in more than 14 years of exploring. The team believes the shapes are linked to crystals that grew around sediment, although that origin is an interpretation rather than a confirmed result.",
+                                        "If they are right, the implications are considerable. The rock sits in layers laid down as Mars was drying out. Vasavada said it suggests that the start of that drier period was surprisingly wet, which would probably mean Gale Crater stayed capable of supporting life for longer than previously thought. That is not the same as evidence that life existed there.",
+                                        "The find caps a remarkable year for the two rovers. Perseverance, which landed in Jezero Crater in 2021, reached 28.10 miles on its odometer on 11 October, passing the 28.06 miles driven by the Opportunity rover over nearly 15 years. Perseverance needed about five and a half. Its self-driving software assessed the ground for more than 90 per cent of the distance.",
+                                        "Curiosity, which arrived in 2012, had climbed a full kilometre up Mount Sharp by late August. On 23 December it is due to reach its 5,112th Martian day, passing Opportunity\u0027s total of 5,111.",
+                                        "Curiosity\u0027s home for the past 14 years is Gale Crater, a basin with a tall central mountain made of stacked layers of rock. Each layer is a chapter of the planet\u0027s history, with the oldest at the bottom, which is why the rover has been slowly driving uphill ever since it landed. Water-formed minerals found along the way have already shown that the crater once held lakes.",
+                                        "Katie Stack Morgan, Perseverance\u0027s project scientist, said the team would keep collecting samples as long as the rover keeps finding interesting rocks. Tiffany Morgan, who directs NASA\u0027s Mars exploration programme, praised the engineers and scientists and said every mile driven and every day worked added to what is known. Not bad for machines working hundreds of millions of kilometres from the nearest mechanic.",
+                                        "There is more to come. Perseverance is now working in ground more than 3.7 billion years old, where it has seen signs of ancient melting not found before. It still has five empty sample tubes. Curiosity, for its part, is expected to reach a field of wind-carved ridges within the next year and a half, where researchers hope to test whether volcanic ash helped to build them."
+                                    ],
+                        "context":  "Mars was once warm and wet enough to hold lakes and rivers. A central question for both rovers is how long those conditions lasted, and so how long life might have had to take hold.",
+                        "sources":  [
+                                        {
+                                            "name":  "Around Prague, rewritten from NASA",
+                                            "url":  "https://aroundprague.cz/en/news/science/rice-sized-flakes-on-mars-nasa-s-rovers-end-2026-with-records-and-surprises"
+                                        },
+                                        {
+                                            "name":  "NASA Science",
+                                            "url":  "https://science.nasa.gov/blogs/perseverance-mars-rover/2026/10/12/nasas-perseverance-sets-off-world-record-for-total-distance-driven/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/mars-rocks.jpg",
+                                      "caption":  "Curiosity takes a self-portrait in Gale Crater (file photo, 2019).",
+                                      "credit":  "NASA/JPL-Caltech/MSSS, Public domain, via Wikimedia Commons",
+                                      "alt":  "The Curiosity rover on reddish Martian ground"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/mars-rocks-2.jpg",
+                                       "caption":  "Perseverance in Jezero Crater, in a self-portrait taken in 2025.",
+                                       "credit":  "NASA/JPL-Caltech/MSSS, Public domain, via Wikimedia Commons",
+                                       "alt":  "The Perseverance rover on a Martian slope"
+                                   }
+                    },
+                    {
+                        "id":  "fury-joshua",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "boxing",
+                                     "anthony joshua",
+                                     "tyson fury"
+                                 ],
+                        "headline":  "Joshua Beats Fury on Points to Win a Third World Title",
+                        "deck":  "The long-awaited Battle of Britain in Cardiff ended in a majority decision, after a cautious contest that drew boos from the crowd.",
+                        "body":  [
+                                     "Anthony Joshua beat Tyson Fury on points in Cardiff on Friday night to win the WBA \u0027super\u0027 heavyweight title, becoming a world champion for the third time.",
+                                     "Two judges scored it 116-112 to Joshua and the third had it level. The fight, a decade in the making, was widely described as a disappointment as a spectacle."
+                                 ],
+                        "article":  [
+                                        "Anthony Joshua is a world heavyweight champion again. The 37-year-old outpointed Tyson Fury at the Principality Stadium in Cardiff, taking the vacant WBA \u0027super\u0027 title by majority decision. Two judges scored the fight 116-112 in his favour and the third made it a 114-114 draw.",
+                                        "Punch statistics reported by Max Boxing showed Joshua landing 158 of 573 punches, against 90 of 353 for Fury, and leading in 10 rounds with two level. Joshua now has 31 wins and four defeats. Fury\u0027s record is 36 wins, three defeats and one draw.",
+                                        "It was not a classic. Much of the contest was spent in the clinch, the crowd booed, and referee Howard Foster warned both men that it was boring. The drawn scorecard caused a row of its own: former champion David Haye called it disgusting, while several media scorers had Joshua winning far more widely. Others saw it as closer than the official cards.",
+                                        "Joshua said afterwards that he had plenty left and would carry on, despite Haye urging him to retire on a high. He also said he did not think Fury should quit, and apologised to his family for missing the birth of his daughter. His promoter, Eddie Hearn, called it an easy fight.",
+                                        "What happens next is unsettled. There was no rematch clause. The Independent\u0027s live coverage reported that Joshua is likely to be told to face mandatory challenger Murat Gassiev within 45 days and could give up the belt instead. Fury is understood to be contracted for one more bout under his deal with Saudi backer Turki Alalshikh.",
+                                        "The judge who scored it level, Michael Alexander, became a talking point of his own. Forbes writer Brian Mazique wrote that a majority decision should have been unanimous and had Joshua ahead 118-110, the same margin as CBS Sports, while the veteran American reporter Dan Rafael scored it 120-108.",
+                                        "For Joshua the win completes a long road back. He first won a world title in 2016, lost his belts to Andy Ruiz Jr in 2019 and regained them the same year, then lost them again to Oleksandr Usyk in 2021. Fury, who beat Wladimir Klitschko in 2015 and later Deontay Wilder, was also beaten by Usyk in 2024. Friday\u0027s bout came late in both careers: Joshua is 37 and Fury 38. It was streamed on Netflix and filled the Welsh capital with supporters from across Britain, even if many left wanting more.",
+                                        "On the undercard, Martin Bakole stopped former world champion Deontay Wilder in the third round."
+                                    ],
+                        "context":  "Fury and Joshua were the leading British heavyweights of their generation, but a meeting between them collapsed repeatedly over the past decade.",
+                        "sources":  [
+                                        {
+                                            "name":  "Max Boxing",
+                                            "url":  "https://www.maxboxing.com/news/fury-v-joshua-result-joshua-wins-majority-decision"
+                                        },
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/anthony-joshua-addresses-fans-boos-102929602.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/fury-joshua.jpg",
+                                      "caption":  "Anthony Joshua with his Olympic gold medal (file photo, 2012).",
+                                      "credit":  "Bill, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Anthony Joshua wearing a Team GB jacket and gold medal"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/fury-joshua-2.jpg",
+                                       "caption":  "Tyson Fury (file photo, 2016).",
+                                       "credit":  "Mac Dreamstate, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Tyson Fury smiling in a boxing ring"
+                                   }
+                    },
+                    {
+                        "id":  "serbia-blast",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "serbia",
+                                     "explosion"
+                                 ],
+                        "headline":  "Huge Blast at Serbian Explosives Plant Injures Hundreds",
+                        "deck":  "A chain of explosions near Belgrade in the early hours shattered homes and sent hundreds to hospital. The cause is not yet known.",
+                        "body":  [
+                                     "A series of explosions tore through an explosives factory at Baric, near Belgrade, early on Saturday, killing at least one firefighter and injuring hundreds of people.",
+                                     "Casualty figures differ and are still changing. More than 600 people were treated in hospitals in the capital, including 60 children, and officials have not ruled out sabotage."
+                                 ],
+                        "article":  [
+                                        "The first explosion struck the Prva Iskra plant in Baric at about 3.30am local time, followed by a string of smaller ones. It was powerful enough to register as a tremor of magnitude 2.8. Windows were blown from their frames, houses were damaged and residents of the village, home to about 6,000 people, were evacuated.",
+                                        "Officials confirmed fatalities, including a firefighter, but had not given a full death toll by late morning. More than 600 people were treated in Belgrade hospitals, according to France 24. Of the 60 children seen, 24 were admitted and one was seriously hurt. An Associated Press report put the total number of injured at more than 1,000, with 122 still in hospital.",
+                                        "The plant\u0027s general manager, Stanoje Biocanin, said the first detonation appeared to have happened where a large quantity of explosives was stored, setting off a chain reaction.",
+                                        "The cause has not been established. Bratislav Gasic, the caretaker defence minister, did not rule out sabotage. The organised crime prosecutor is investigating alongside police and the army.",
+                                        "French President Emmanuel Macron and European Commission President Ursula von der Leyen offered help. Emergency crews were continuing to search for survivors, and authorities were monitoring the air.",
+                                        "Baric lies on the river Sava, south-west of the capital, in the municipality of Obrenovac. The explosives works is close to homes, which helps to explain the number of people hurt by flying glass and debris while asleep.",
+                                        "Residents described windows bursting from their frames, and one report from the scene said much of the village had been badly damaged, although there was no official assessment of the destruction. Hospitals in Belgrade took in the wounded through the early hours. Authorities asked residents near the site to stay away while crews dealt with fires and the risk of further detonations. With casualty figures changing by the hour and different agencies reporting different totals, the full toll may not be clear for some time.",
+                                        "The site has a history of accidents. In 2006 an explosion levelled a production unit at the Baric explosives works, killing three employees and injuring three others."
+                                    ],
+                        "context":  "Prva Iskra Namenska makes chemicals and products for the defence industry. Serbia has a sizeable arms and ammunition sector that has seen several deadly factory accidents.",
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations"
+                                        },
+                                        {
+                                            "name":  "RFE/RL",
+                                            "url":  "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+                                        },
+                                        {
+                                            "name":  "ABC News Australia",
+                                            "url":  "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/serbia-blast.jpg",
+                                      "caption":  "Baric and the river Sava from the air (file photo).",
+                                      "credit":  "Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Aerial view of a village beside a wide river"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/serbia-blast-2.jpg",
+                                       "caption":  "A street in Baric, whose residents were evacuated (file photo).",
+                                       "credit":  "Dungodung, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A village street with a bus and shops"
+                                   }
+                    },
+                    {
+                        "id":  "holiday-truce",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "ceasefire"
+                                 ],
+                        "headline":  "Putin and Zelensky Back Short Holiday Truces in Ukraine",
+                        "deck":  "A call between Putin and Trump produced two proposed pauses and a large prisoner swap, on a day when a strike on a bus killed 20.",
+                        "body":  [
+                                     "Russia and Ukraine have both backed a proposal for two short holiday ceasefires, running from 31 December to 2 January and from 6 to 8 January.",
+                                     "US President Donald Trump announced the plan after speaking to Vladimir Putin, along with a swap of 3,404 prisoners. Heavy attacks continued on Friday, including on buses in Zaporizhzhia."
+                                 ],
+                        "article":  [
+                                        "Donald Trump said Vladimir Putin had agreed to two brief pauses in the fighting after a 45-minute telephone call on Friday, which the Kremlin said was their seventh of the year. The Kremlin said the idea was Mr Putin\u0027s.",
+                                        "Volodymyr Zelensky said he supported it. He wants a third window covering 24 to 26 December, which both sides are still considering, and said he hoped the fighting would not resume afterwards. According to Axios, Mr Putin said he would need to consult his military commanders about extending the truce.",
+                                        "The two leaders also agreed to exchange 3,404 prisoners, 1,702 from each side. Kremlin aide Yuri Ushakov said the swap was tentatively expected on 15 and 16 December.",
+                                        "The announcement came on a violent day. A Russian strike hit a city bus in Zaporizhzhia, killing 20 people and wounding 11, according to officials. Five more died when a van was struck. Mr Zelensky called the bus attack absolutely insane. In central Kyiv, a car bomb killed a senior Ukrainian commander and three others, which Ukraine blames on Russia.",
+                                        "Russia, for its part, said it had shot down 482 Ukrainian drones overnight. A United Nations count cited by the Associated Press found at least 2,087 civilians killed and 12,390 wounded between June and November, a rise of 76 per cent on the same period a year earlier.",
+                                        "The prisoner exchange completes an arrangement discussed at talks in Abu Dhabi in November. Mr Putin also said Mr Trump had agreed to free Mikhail Akinchenko, a journalist with Russia\u0027s state Channel One who had been arrested in the United States.",
+                                        "Mr Trump\u0027s envoys have been shuttling between the two sides for months in search of a wider settlement, with control of territory and security guarantees for Ukraine the hardest questions. Secretary of State Marco Rubio played down hopes of a quick peace earlier this week. Ukraine marks Christmas on 25 December and Russia\u0027s Orthodox Church on 7 January, which is why the dates of any pause matter to both populations.",
+                                        "The truces would be temporary. Mr Putin has repeatedly rejected calls for a long-term ceasefire before wider terms are agreed, and earlier this week gave no end date for the war."
+                                    ],
+                        "context":  "Russia launched its full-scale invasion in February 2022. Previous short holiday truces have been marked by accusations of violations from both sides.",
+                        "perspectives":  "Mr Trump and the Kremlin presented the pauses as progress towards peace. Ukraine backs them but wants them to start earlier and to lead to something lasting, while Russia has so far resisted an open-ended ceasefire.",
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+                                        },
+                                        {
+                                            "name":  "PBS / AP",
+                                            "url":  "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+                                        },
+                                        {
+                                            "name":  "Axios",
+                                            "url":  "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/holiday-truce.jpg",
+                                      "caption":  "Russian President Vladimir Putin (file photo, 2025).",
+                                      "credit":  "Press Service of the President of Russia, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Vladimir Putin"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/holiday-truce-2.jpg",
+                                       "caption":  "Ukraine\u0027s President Volodymyr Zelensky, right, with Ursula von der Leyen and Mark Carney earlier this year.",
+                                       "credit":  "European Union, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Zelensky talking with European and Canadian leaders"
+                                   }
+                    },
+                    {
+                        "id":  "milwaukee-mosque",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "us",
+                                     "hate crime",
+                                     "shooting"
+                                 ],
+                        "headline":  "Armed Bystander Stops Gunman at Milwaukee Mosque",
+                        "deck":  "Police say a 19-year-old targeted Muslim worshippers on Friday, killing a young volunteer guard before being shot dead.",
+                        "body":  [
+                                     "A gunman killed a 21-year-old volunteer security guard and wounded another person outside an Islamic centre in Milwaukee during Friday prayers.",
+                                     "An armed bystander shot the attacker, who later died. The city\u0027s police chief called it a targeted attack on the Muslim community and described the bystander\u0027s actions as heroic."
+                                 ],
+                        "article":  [
+                                        "The shooting happened in the car park of the Milwaukee Islamic Dawah Centre on Friday afternoon. Police say a 19-year-old man armed with several weapons, and wearing body armour bearing a swastika, opened fire as worshippers attended prayers.",
+                                        "David Alston, 21, was killed. Jaylani Hussein of the Council on American-Islamic Relations in Minnesota said it was Mr Alston\u0027s first day volunteering as a security guard. Another person was wounded.",
+                                        "A bystander who was carrying a gun saw the attack and shot the suspect, who died after being taken to hospital. Police Chief Jeffrey Norman said the person was not a police officer and called the intervention heroic.",
+                                        "Two law enforcement officials named the suspect to the Associated Press as Kaiden Fitterer. AP said it had obtained a document attributed to him that set out race-based grievances and indicated months of planning and an intention to livestream. It also analysed a video posted online whose time and location matched the attack.",
+                                        "Governor-elect David Crowley called it an attack on the state\u0027s shared values, and President Trump was briefed. Police in several cities, including Philadelphia, San Diego and Dearborn, said they would increase patrols around mosques.",
+                                        "The centre\u0027s worshippers had gathered for the most important prayer of the Muslim week, when mosques are usually at their fullest. Officials said the bystander\u0027s quick action stopped the attack before the gunman could reach more people.",
+                                        "Police are still examining the suspect\u0027s online activity, the weapons he carried and whether anyone else knew of his plans. The document attributed to him has not been released by police, and news organisations have generally avoided reproducing its contents. Muslim groups called for better protection for places of worship and thanked those who intervened. The investigation is likely to involve federal agencies as well as local detectives, given the apparent motive.",
+                                        "Investigators have not said whether there is any link to bomb threats made earlier in the week against mosques and Islamic schools in several states. Greater Milwaukee has more than 25,000 Muslims, and more than 200 people usually attend Friday prayers at the centre."
+                                    ],
+                        "context":  "Places of worship in the United States have been targeted in a number of deadly attacks in recent years, leading many to recruit volunteer security.",
+                        "sources":  [
+                                        {
+                                            "name":  "France 24 / AP",
+                                            "url":  "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+                                        },
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/milwaukee-mosque.jpg",
+                                      "caption":  "David Crowley, Wisconsin\u0027s governor-elect, pictured in 2025.",
+                                      "credit":  "HarvestLife, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "David Crowley speaking at a lectern"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/milwaukee-mosque-2.jpg",
+                                       "caption":  "The Milwaukee Police Department\u0027s administration building (file photo).",
+                                       "credit":  "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A large police headquarters building"
+                                   }
+                    },
+                    {
+                        "id":  "burnham-city",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "manchester city"
+                                 ],
+                        "headline":  "No 10 Lists 54 Burnham Events Involving Man City Figures",
+                        "deck":  "The Prime Minister says the list from his time as Greater Manchester mayor is not a tally of meetings with the club\u0027s owners. Opponents want an inquiry.",
+                        "body":  [
+                                     "Downing Street has published details of 54 events between 2017 and 2025 at which Andy Burnham had contact with Manchester City figures while he was mayor of Greater Manchester.",
+                                     "Mr Burnham rejects the idea that these were 54 meetings with the owners. The Conservatives are pressing for a full investigation."
+                                 ],
+                        "article":  [
+                                        "The list, released late on Friday, covers matches, meals and business meetings during Andy Burnham\u0027s eight years as mayor. Downing Street said it was compiled after a search of documents held by the Greater Manchester Combined Authority, requested in October.",
+                                        "It includes four meetings with the club\u0027s owners, all of which No 10 says were already public, and which include the one significant meeting Mr Burnham had previously mentioned. The Times reported that the dealings also included a dinner and a one-to-one meeting with the chairman.",
+                                        "In November 2023 Mr Burnham met two senior figures from City Football Group, its general counsel and its head of regulatory affairs. Downing Street says the Premier League charges against the club were not discussed.",
+                                        "Mr Burnham said the search swept up his wider work as mayor and that he had nothing to hide. Conservative leader Kemi Badenoch questioned why the material had appeared on a Friday evening and called for a full investigation. Saturday\u0027s papers gave it prominent coverage.",
+                                        "The timing matters because of the football case. In September an independent commission found Manchester City guilty of more than 100 breaches of financial rules, covering the years 2009 to 2018. The club denies wrongdoing and has appealed. Possible penalties range from fines and points deductions to expulsion from the league.",
+                                        "Mr Burnham served as mayor of Greater Manchester from 2017 before returning to the Commons and becoming Prime Minister this year. A supporter of Everton, he has often spoken about football, and as a candidate for the mayoralty and afterwards he championed the region\u0027s clubs and the investment they bring.",
+                                        "The government has no formal role in the Premier League\u0027s disciplinary process, which is run by independent commissions under the league\u0027s own rules. Because City are owned by a company controlled by a senior member of Abu Dhabi\u0027s ruling family, the case also has a diplomatic dimension, and ministers have faced questions about whether they have discussed it with Gulf counterparts. City\u0027s appeal is expected to take months, meaning the political questions could run alongside it well into next year.",
+                                        "Questions about the Prime Minister\u0027s own position grew after he said he would be really concerned if the club\u0027s Abu Dhabi owners were forced to sell, a remark Downing Street later sought to clarify."
+                                    ],
+                        "context":  "As mayor, Mr Burnham worked with major local employers and investors, including City\u0027s owners, who have funded regeneration in east Manchester.",
+                        "perspectives":  "Mr Burnham says contact with a major local institution was a normal part of a mayor\u0027s job and that the charges were not discussed. Critics say the number of events is at odds with his earlier account and needs independent scrutiny.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/football/news/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester"
+                                        },
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/sports/soccer/2026/12/11/manchester-city-charges-burnham/02f8e910-f59a-11f1-86fa-1c77a3d526b5_story.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/burnham-city.jpg",
+                                      "caption":  "Manchester City\u0027s Etihad Stadium (file photo).",
+                                      "credit":  "User:Hassocks5489, CC0, via Wikimedia Commons",
+                                      "alt":  "Exterior of the Etihad Stadium"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/burnham-city-2.jpg",
+                                       "caption":  "Conservative leader Kemi Badenoch, who wants an investigation (file photo).",
+                                       "credit":  "©House of Commons / Roger Harris, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Official portrait of Kemi Badenoch"
+                                   }
+                    },
+                    {
+                        "id":  "burnham-stockpile",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "resilience",
+                                     "cyber security"
+                                 ],
+                        "headline":  "Burnham Says He Is Stockpiling Water and Dog Food",
+                        "deck":  "The Prime Minister urges households to prepare for cyber attacks and severe weather, saying he wants to be direct without causing alarm.",
+                        "body":  [
+                                     "Andy Burnham has said he keeps a supply of bottled water and pet food at home, and wants a frank national conversation about being ready for emergencies.",
+                                     "He told the Daily Telegraph that the dangers over the next decade are more likely to be cyber attacks, hybrid attacks and extreme weather than conventional war."
+                                 ],
+                        "article":  [
+                                        "Britain needs to take resilience incredibly seriously over the next ten years, the Prime Minister has said, and he has begun with his own cupboards.",
+                                        "In an interview with the Daily Telegraph, Andy Burnham said he had a good supply of bottled water and plenty of food for his dog. The threat, he argued, may come less from a traditional military conflict than from hybrid attacks, cyber attacks and a range of other dangers, including severe weather.",
+                                        "He said he wanted to be careful with his language so as not to alarm people, but also to be direct. The world had changed since he was young, he suggested, and simple preparations were now sensible.",
+                                        "The advice echoes the government\u0027s Be Ready campaign, which asks households to keep about three days of essentials. Its suggestions include nine litres of drinking water per person, food that will keep and does not need much cooking, some cash and a battery or wind-up radio. Retailers have reported rising sales of emergency items since the checklist appeared.",
+                                        "The remarks come after a run of cyber incidents affecting large organisations, and days after ministers moved to ban public bodies from paying ransoms to hackers. Australia warned this week of a new era of attacks after several major firms were hit.",
+                                        "Government advice also suggests thinking about medicines, baby supplies and pet food, and about neighbours who might need help. Households are encouraged to know how they would get news if the internet and mobile networks failed.",
+                                        "The idea is not new. The 1970s brought power cuts and the pandemic showed how quickly shop shelves can empty. More recently, widespread electricity failures in Spain and Portugal in 2025 left people without trains, card payments or phone signal for hours, prompting fresh interest across Europe in keeping cash and basic supplies at home. Charities note that not everyone can afford to put extra food aside, and say any national plan needs to take account of people already struggling to fill their cupboards.",
+                                        "Mr Burnham also mentioned that his dog had not been allowed to move into Downing Street, where Larry the cat holds sway."
+                                    ],
+                        "context":  "Several European governments, including those in Sweden and Finland, have for some years advised households to prepare for a period without power, water or payments.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/burnham-stockpiling-dog-food-bottled-225659002.html"
+                                        },
+                                        {
+                                            "name":  "AOL UK",
+                                            "url":  "https://www.aol.co.uk/articles/andy-burnham-reveals-hes-stockpiling-103700000.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/burnham-stockpile.jpg",
+                                      "caption":  "Prime Minister Andy Burnham (file photo).",
+                                      "credit":  "House of Commons, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Andy Burnham"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/burnham-stockpile-2.jpg",
+                                       "caption":  "Larry, the Downing Street cat, on the doorstep (file photo).",
+                                       "credit":  "Parrot of Doom, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A tabby and white cat sitting on a step"
+                                   }
+                    },
+                    {
+                        "id":  "ten-year-plan",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Burnham Promises Cost-of-Living Help in Ten-Year Plan",
+                        "deck":  "The Prime Minister says families should feel some relief quickly, but that the public finances rule out fixing everything this Parliament.",
+                        "body":  [
+                                     "The government will set out a ten-year Plan for Britain next week, with more help on the cost of living promised for 2027 and each year after.",
+                                     "Andy Burnham says he will not duck hard choices. Downing Street also plans a series of smaller \u0027everyday fixes\u0027 announced week by week."
+                                 ],
+                        "article":  [
+                                        "Andy Burnham\u0027s long-trailed plan for the country is expected on Thursday, and he has begun to set expectations.",
+                                        "He told The Guardian that people would feel benefits quickly, but that the state of the public finances meant not everything could be put right before the next election. The government is looking at what more it can do in 2027 to provide what he called real cost-of-living relief, and then year on year. The plan, he has said, has to be affordable.",
+                                        "The backdrop is difficult. Energy bills and mortgage rates are rising, and the conflict involving Iran has added to inflation and pushed up the cost of government borrowing. Official figures on Friday showed the economy did not grow in October, and markets expect the Bank of England to raise interest rates next week.",
+                                        "Speaking to BBC Radio 4\u0027s Political Thinking, Mr Burnham rejected the charge that he avoids tough decisions, pointing to his work on ending rough sleeping in England, the pensions triple lock and social care.",
+                                        "The plan is also expected to cover closer ties with the European Union, artificial intelligence and protecting children online, where he said too little had been done about social media. On the environment he described himself as more pragmatic than ideological and said the country should use its resources, comments that may concern some Labour MPs awaiting a decision on the Rosebank oilfield.",
+                                        "Downing Street\u0027s promised \u0027everyday fixes\u0027 are intended to show progress on small irritations while longer-term changes take effect, with announcements expected weekly in the run-up to the next election.",
+                                        "Ministers have already set out several measures in recent weeks, including a ban on social media for under-16s from May, a target to end corridor care in hospitals by the end of 2028 and a promise of a named midwife for every pregnant woman in England. The first part of Louise Casey\u0027s review of adult social care is also due, and Mr Burnham has said he wants cross-party talks on how to pay for it. Opponents are likely to test whether the plan adds up and how much of it depends on money not yet found.",
+                                        "The Financial Times reports that some investors are wary of what the plan might mean for borrowing. The details, including any costings, will be tested when it is published."
+                                    ],
+                        "context":  "Mr Burnham became Prime Minister this year and has faced pressure to show how his government will differ from its predecessor on living standards.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/andy-burnham-vows-10-plan-111457384.html"
+                                        },
+                                        {
+                                            "name":  "Yorkshire Live",
+                                            "url":  "https://www.examinerlive.co.uk/news/uk-world-news/andy-burnhams-new-cost-living-35047170"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/ten-year-plan.jpg",
+                                      "caption":  "Andy Burnham, who is due to publish the plan next week.",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Andy Burnham standing in a garden"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/ten-year-plan-2.jpg",
+                                       "caption":  "The door of 10 Downing Street (file photo).",
+                                       "credit":  "Sergeant Tom Robinson RLC, OGL v1.0, via Wikimedia Commons",
+                                       "alt":  "The black front door of Number 10"
+                                   }
+                    },
+                    {
+                        "id":  "life-expectancy",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "health",
+                                     "life expectancy",
+                                     "ons"
+                                 ],
+                        "headline":  "UK Life Expectancy Reaches a Record High",
+                        "deck":  "Official figures show the setback of the pandemic years has been reversed across most of the country, though local gaps remain wide.",
+                        "body":  [
+                                     "A girl born in the UK between 2023 and 2025 can expect to live 83.3 years, and a boy 79.4, the highest figures on record, the Office for National Statistics says.",
+                                     "Both are above pre-pandemic levels, though men in Wales have not yet caught up. The gap between areas is still more than eight years."
+                                 ],
+                        "article":  [
+                                        "Life expectancy in the UK has climbed to a new high, recovering the ground lost during the Covid pandemic.",
+                                        "The Office for National Statistics estimates that, based on death rates in 2023 to 2025, girls can expect to live 83.3 years and boys 79.4. Compared with 2017 to 2019, the last period before the pandemic, that is 13 weeks longer for females and three weeks longer for males.",
+                                        "The picture varies by nation. England leads, at 83.5 years for females and 79.6 for males. Northern Ireland follows at 82.7 and 78.8, then Wales at 82.3 and 78.3, and Scotland at 81.4 and 77.3. Men in Wales are still three weeks short of their pre-pandemic figure.",
+                                        "Local differences are starker. A boy born in Hart, in Hampshire, can expect 83.6 years, against 74.2 in Blackpool, a gap of more than nine years. For girls, Richmond upon Thames tops the table at 87.2 years, while Glasgow is lowest at 79.1.",
+                                        "Greg Ceely of the ONS attributed the improvement mainly to fewer deaths among people over 60, possibly in part because many vulnerable people died during the pandemic. He noted that regional gaps remain wider than before it.",
+                                        "The figures are what statisticians call period life expectancy: they show how long a newborn would live if death rates stayed as they were in those three years. In practice, if medicine and living standards keep improving, many of today\u0027s babies are likely to live longer than the headline numbers suggest, and a good number will see a hundred.",
+                                        "The regional divide closely follows patterns of income, smoking, obesity and the quality of housing and work. Public health experts often point out that the gap in years spent in good health is wider still than the gap in length of life. The ONS figures are used by government departments and pension providers, so changes, even of a few weeks, matter for long-term planning.",
+                                        "Anna Gazzillo of the Health Foundation pointed out that progress slowed sharply after 2012. Had the earlier rate continued, she said, men would now live 3.7 years longer and women 2.5. She wants the government\u0027s forthcoming ten-year plan to make better health and narrower inequalities a priority."
+                                    ],
+                        "context":  "Life expectancy at birth is a snapshot of current death rates, not a forecast for any individual. It rose steadily for decades before stalling in the 2010s.",
+                        "sources":  [
+                                        {
+                                            "name":  "PA via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/life-expectancy-uk-hits-record-162833271.html"
+                                        },
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/uk-life-expectancy-record-high-5HjdpH2_2/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/life-expectancy.jpg",
+                                      "caption":  "Blackpool, which has the lowest male life expectancy in the UK (file photo of the promenade).",
+                                      "credit":  "Robert Linsdell from St. Andrews, Canada, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Blackpool promenade lit by illuminations at night"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/life-expectancy-2.jpg",
+                                       "caption":  "The Office for National Statistics in Newport (file photo).",
+                                       "credit":  "M J Roscoe, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "The ONS office buildings behind rough ground"
+                                   }
+                    },
+                    {
+                        "id":  "blood-stocks",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "blood donation",
+                                     "flu"
+                                 ],
+                        "headline":  "NHS Warns Blood Stocks Are Critically Low Before Christmas",
+                        "deck":  "Donors are asked to fill more than 50,000 appointments as winter illness keeps people away and demand on hospitals rises.",
+                        "body":  [
+                                     "Stocks of O negative, B negative and Ro blood are critically low, NHS Blood and Transplant says, warning that hospitals could face serious shortages.",
+                                     "More than 50,000 donation appointments are still free between now and the first week of January, and flu is filling a record number of hospital beds for the time of year."
+                                 ],
+                        "article":  [
+                                        "The NHS has issued an urgent appeal for blood donors, saying supplies of some types have fallen to critical levels just as the Christmas period approaches.",
+                                        "The groups of most concern are O negative, which can be given to almost any patient in an emergency, B negative and Ro, a subtype often needed to treat people with sickle cell disease.",
+                                        "Gerry Gogarty, director of blood and plasma supply at NHS Blood and Transplant, said more than 6,000 appointments were cancelled in the first week of December because donors were unwell. He urged people who are well to book now. The service says early winter illness and higher demand for blood products have put significant pressure on supplies, and that more than 50,000 slots remain open through early January.",
+                                        "The appeal comes as hospitals struggle with an early and severe flu season. Figures published on Thursday showed an average of 5,793 patients a day in hospital beds in England with flu last week, up 51 per cent on the week before and higher than at the same point in any previous year.",
+                                        "Blood cannot be stored indefinitely. Red cells last only a few weeks and platelets about a week, so a gap in donations is felt quickly, particularly over a holiday period when fewer people tend to give.",
+                                        "Ro blood is much more common among people of black heritage, and the service has long sought more black donors so that patients with sickle cell disease can receive closely matched blood. Many of them need regular transfusions throughout their lives.",
+                                        "A single donation takes around an hour including registration and rest, although the donation itself lasts only five to ten minutes. Most healthy adults aged 17 to 65 can give blood, men as often as every 12 weeks and women every 16. O negative donors make up a small share of the population but their blood is in disproportionate demand, especially for ambulance crews and emergency departments that cannot wait for a patient\u0027s type to be tested. The service also asks anyone who cannot keep a booking to cancel, so that the slot can be used.",
+                                        "Appointments can be booked online at blood.co.uk. New donors need to pass an eligibility check, and anyone with flu-like symptoms is asked to wait until they have recovered."
+                                    ],
+                        "context":  "The NHS has previously raised formal shortage alerts when stocks of O-type blood fell to only a few days\u0027 supply.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/nhs-urges-people-blood-stocks-113525360.html"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/health/public/nhs-blood-stocks-critically-low-ahead-of-christmas.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/blood-stocks.jpg",
+                                      "caption":  "NHS blood donation vehicles outside a session in Rayleigh, Essex (file photo).",
+                                      "credit":  "John Myers, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Blood donation vans parked beside a church"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/blood-stocks-2.jpg",
+                                       "caption":  "A bag of donated blood (file photo).",
+                                       "credit":  "Bibeyjj, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A hand holding a filled blood bag"
+                                   }
+                    },
+                    {
+                        "id":  "princesses-carols",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "royal family",
+                                     "christmas"
+                                 ],
+                        "headline":  "Beatrice and Eugenie Return for Royal Carol Service",
+                        "deck":  "The sisters joined the Princess of Wales at Westminster Abbey after missing last year\u0027s service.",
+                        "body":  [
+                                     "Princesses Beatrice and Eugenie made a public appearance on Friday at the Princess of Wales\u0027s Christmas carol service in Westminster Abbey.",
+                                     "It was their most prominent royal outing since a difficult year for their family, following the arrest of their father, Andrew Mountbatten-Windsor, in February."
+                                 ],
+                        "article":  [
+                                        "The two sisters arrived at Westminster Abbey with Zara and Mike Tindall for the sixth annual Together at Christmas carol service, hosted by the Princess of Wales.",
+                                        "Beatrice, 38, and Eugenie, 36, did not attend last year, when other commitments were given as the reason. Their return was on several front pages on Saturday, with some commentators reading it as a sign that they remain part of the family circle.",
+                                        "It follows a turbulent period. King Charles began removing their father\u0027s titles in October 2025. In February Andrew was arrested on suspicion of misconduct in public office, over allegations that he shared sensitive information with the convicted sex offender Jeffrey Epstein while serving as a trade envoy. He denies wrongdoing and the police investigation is continuing.",
+                                        "Neither princess is accused of anything. A source told People magazine after the arrest that they had been trying to keep away from the controversy to protect their children.",
+                                        "Whether they will spend Christmas at Sandringham is unclear. Reports have differed, with some saying they have been invited by the King and others that arrangements are still being weighed.",
+                                        "The service, first held in 2021, is broadcast on television on Christmas Eve, with readings and music from well-known performers. Guests are often chosen because of work in their communities, from volunteers to health staff and teachers.",
+                                        "The sisters are the daughters of Andrew and Sarah Ferguson and are still high in the line of succession. Both are married with young children: Beatrice to Edoardo Mapelli Mozzi and Eugenie to Jack Brooksbank. Each has built a life largely outside official royal work, with jobs and charity roles of their own. Their parents were not invited to the family\u0027s Christmas at Sandringham last year, although the daughters were welcome, and this year\u0027s arrangements will be watched closely.",
+                                        "The carol service has become a fixture of the royal December, with the Princess of Wales using it to recognise people who have supported others in their communities."
+                                    ],
+                        "context":  "The princesses are not working members of the Royal Family and receive no public funding for royal duties.",
+                        "sources":  [
+                                        {
+                                            "name":  "People via Yahoo",
+                                            "url":  "https://www.yahoo.com/entertainment/articles/princess-beatrice-princess-eugenie-attend-175315027.html"
+                                        },
+                                        {
+                                            "name":  "Evoke",
+                                            "url":  "https://evoke.ie/2026/12/11/royal/eugenie-beatrice-return-concert"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/princesses-carols.jpg",
+                                      "caption":  "Princesses Eugenie, left, and Beatrice (file photo).",
+                                      "credit":  "Carfax2, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The two princesses seated in an open carriage"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/princesses-carols-2.jpg",
+                                       "caption":  "A Christmas tree beside Westminster Abbey in 2025 (file photo).",
+                                       "credit":  "JuliaC2006, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Lit Christmas tree next to the Abbey at night"
+                                   }
+                    },
+                    {
+                        "id":  "strictly-semi",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "television",
+                                     "strictly"
+                                 ],
+                        "headline":  "Five Couples Dance for a Place in the Strictly Final",
+                        "deck":  "Tonight\u0027s semi-final decides who reaches next Saturday\u0027s showdown, in the first series under a new presenting team.",
+                        "body":  [
+                                     "Strictly Come Dancing reaches its semi-final tonight, with five couples competing for four places in the final.",
+                                     "Each pair will dance twice on BBC One from 6.30pm. The results follow on Sunday evening, and the final is on 19 December."
+                                 ],
+                        "article":  [
+                                        "The glitterball is within reach. Five couples take to the floor tonight knowing that only one of them will leave before the final.",
+                                        "They are Dani Dyer with Nikita Kuzmin, Delta Goodrem with Kai Widdrington, John Nellis with Katya Jones, Lacey Turner with Vito Coppola, and Tabby Stoecker with Mark Karmalita.",
+                                        "Each couple will perform two routines. Dyer and Kuzmin are due to open with an Argentine tango and return with a jive to Coldplay\u0027s Higher Power. Goodrem and Widdrington have a Charleston and a tango, and Nellis and Jones a samba and a waltz.",
+                                        "Lacey Turner, best known for EastEnders, has been the bookmakers\u0027 favourite for several weeks, according to Gazet Magazine, although the public vote has often upset the odds.",
+                                        "The semi-final starts at 6.30pm on BBC One. The results programme is at 7.15pm on Sunday, when the two couples at the bottom after the judges\u0027 scores and public votes will face a dance-off. The final follows on Saturday 19 December, and a Christmas special airs on Christmas Day.",
+                                        "The format is a familiar one. Professional dancers train celebrity partners week by week, four judges score each routine, and viewers\u0027 votes are combined with the judges\u0027 rankings to decide who goes into the dance-off. Cach Mercer was the most recent contestant to leave.",
+                                        "The semi-final is often the toughest night of the series, as couples have to learn two routines in contrasting styles in the space of a few days. It is usually also the point at which the judges expect polish rather than promise. For the finalists, next week brings the show dance, a chance to revisit favourites and, for one couple, the glitterball trophy. With new hosts in charge this year, the series has also been watched as a test of how the programme fares after a change at the top.",
+                                        "This is the first series without Tess Daly and Claudia Winkleman, whose places have been taken by Emma Willis and Josh Widdicombe, with professional dancer Johannes Radebe alongside."
+                                    ],
+                        "context":  "Strictly Come Dancing began in 2004 and remains one of the BBC\u0027s most watched entertainment programmes.",
+                        "sources":  [
+                                        {
+                                            "name":  "Gazet Magazine",
+                                            "url":  "https://gazetmagazine.com/stories/strictly-come-dancing-2026-final-date-time-semi-final-couples"
+                                        },
+                                        {
+                                            "name":  "TV Guide",
+                                            "url":  "https://www.tvguide.co.uk/articles/strictly-come-dancing-songs-dances-this-week/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/strictly-semi.jpg",
+                                      "caption":  "Semi-finalist Dani Dyer at the Bafta Television Awards earlier this year.",
+                                      "credit":  "JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Dani Dyer smiling on a red carpet"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/strictly-semi-2.jpg",
+                                       "caption":  "Semi-finalist Delta Goodrem performing earlier this year.",
+                                       "credit":  "Granada, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Delta Goodrem singing on stage"
+                                   }
+                    },
+                    {
+                        "id":  "movila-tomb",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient greece",
+                                     "romania"
+                                 ],
+                        "headline":  "Gilded Wreaths Found in a Giant 2,200-Year-Old Greek Tomb",
+                        "deck":  "Archaeologists on Romania\u0027s Black Sea coast have opened a chamber beneath a mound, with traces of rituals held there long ago.",
+                        "body":  [
+                                     "A huge burial mound near Mangalia in Romania has given up six gilded bronze wreaths, two stone coffins and signs of ceremonies linked to the god Dionysus.",
+                                     "Excavators say the moment they opened the inner chamber in October, the first daylight in about 2,200 years, left the team silent."
+                                 ],
+                        "article":  [
+                                        "Beneath a mound about 12 metres high and some 70 metres across, archaeologists have been uncovering one of the most elaborate Greek tombs yet found on the western Black Sea coast.",
+                                        "The mound, known as Movila Dulcesti, lies near Mangalia, which began life in the sixth century BC as the Greek port of Callatis. The tomb was first picked out using a technique that measures how electricity passes through the ground, revealing hidden structures without digging.",
+                                        "This year the team found the original entrance and a corridor of about 10 metres leading to a vaulted chamber. On 13 October the stone doors were opened. Maria-Magdalena Stefan, who led the work, described the team falling silent with emotion.",
+                                        "Inside were limestone and marble sarcophagi holding the remains of a child aged between eight and 11 and a young person of 16 to 18. Six gilded bronze wreaths have now been recovered, three of them from the earth heaped over the entrance.",
+                                        "Outside were four hearths containing burnt scallop shells, small clay figures and what may be charred grapevine. The researchers think mourners held rites there connected with Dionysus, god of wine and rebirth, and that later visitors returned to eat and drink.",
+                                        "Callatis was settled by Greeks from Heraclea Pontica, on what is now the Turkish coast, and grew into one of the more prosperous cities of the region. Dozens of burial mounds were raised around it, many of them since damaged by farming, building and treasure hunters, which makes an intact structure of this scale especially valuable.",
+                                        "Wreaths imitating laurel, oak or vine leaves were placed with the dead in the Hellenistic world as marks of honour, sometimes linked to hopes of a blessed afterlife. The vaulted chamber shows considerable engineering skill, borrowed from designs known in Macedonia and the wider Greek world. Study of the bones may show whether the two young people were related and how they died, and analysis of the hearths could reveal what mourners burned and ate.",
+                                        "The tomb was robbed in antiquity, then repaired and given fresh offerings, perhaps by relatives. The museum says it is the first ancient burial mound in Romania to be excavated systematically with modern methods. The family\u0027s identity is not known, though its wealth seems clear."
+                                    ],
+                        "context":  "Greek cities ringed the Black Sea for centuries, trading grain, wine and fish with the peoples inland.",
+                        "sources":  [
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/"
+                                        },
+                                        {
+                                            "name":  "Live Science via Yahoo",
+                                            "url":  "https://www.yahoo.com/news/world/articles/2-200-old-burial-romania-212934051.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/movila-tomb.jpg",
+                                      "caption":  "The Callatis archaeology museum in Mangalia, near the burial mound (file photo).",
+                                      "credit":  "Biruitorul, CC0, via Wikimedia Commons",
+                                      "alt":  "A small museum with a columned entrance"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/movila-tomb-2.jpg",
+                                       "caption":  "A Greek terracotta Eros from Romania\u0027s Black Sea coast (Callatis or Tomis), 3rd to 2nd century BC.",
+                                       "credit":  "Laci3, CC0, via Wikimedia Commons",
+                                       "alt":  "Terracotta figurine of a winged youth"
+                                   }
+                    },
+                    {
+                        "id":  "murgi-mosaic",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "roman",
+                                     "spain"
+                                 ],
+                        "headline":  "Roman Grape Harvest Mosaic Emerges in a Spanish Town",
+                        "deck":  "A few loose tiles led diggers to a colourful floor in an ancient bathhouse, near where a famous Bacchus mosaic was found decades ago.",
+                        "body":  [
+                                     "Archaeologists in El Ejido, southern Spain, have uncovered a Roman floor mosaic showing scenes of the grape harvest.",
+                                     "It lay about a metre and a half below ground in a bathhouse of the ancient city of Murgi. Only part has been exposed, and digging resumes in January."
+                                 ],
+                        "article":  [
+                                        "The first clue was just three or four small stone cubes in the soil. Beneath them archaeologists found the edge of a Roman floor, still where it was laid nearly 2,000 years ago.",
+                                        "The mosaic was announced this week by the city council of El Ejido, in the province of Almeria. It decorates a room of a bath complex at the Ciavieja site, the remains of the Roman city of Murgi.",
+                                        "About 2.7 square metres have been uncovered so far. Set against a black and white ground, with touches of red, blue and green, are human figures, bunches of grapes, vine leaves, a basket and a large mixing bowl for wine. Carmen Ana Pardo of the University of Almeria, who leads the excavation, says the pictures appear to show stages of the harvest.",
+                                        "The room was richly finished, with white and green marble as well as mosaic. The baths are thought to have been built around the middle of the first century AD and used for about two centuries.",
+                                        "The site is known for the Bacchus Mosaic, found in the 1980s after an engineer using a metal detector alerted the authorities. Bacchus himself has not so far appeared in the new floor, and the central figure has yet to be identified.",
+                                        "Murgi was a town on the coast of the Roman province of Baetica, and its public baths would have been a social hub where people washed, exercised, talked and did business. Floors in such buildings had to be hard wearing and resistant to water, which made mosaic a practical as well as a decorative choice.",
+                                        "Scenes of the vintage were popular in Roman art, often associated with plenty, the changing seasons and the god of wine. Craftsmen built them up from thousands of small cubes of stone and glass set into wet mortar. Because this floor is still in place rather than lifted or broken up, specialists can study how the room was laid out and used. The council has not yet said whether it will eventually be put on display to the public.",
+                                        "Much of the room remains buried. Excavation is due to continue in January 2027, and tests may show whether the marble came from the quarries at Macael, further inland."
+                                    ],
+                        "context":  "Southern Spain was one of the richest parts of the Roman world, exporting olive oil, wine and fish sauce around the Mediterranean.",
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/new-roman-mosaic-emerges-at-the-site-of-spains-famous-bacchus-mosaic-after-42-years/"
+                                        },
+                                        {
+                                            "name":  "News Minimalist",
+                                            "url":  "https://www.newsminimalist.com/articles/new-roman-mosaic-discovered-at-ciavieja-site-in-el-ejido-after-40-years-1e380e72"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/murgi-mosaic.jpg",
+                                      "caption":  "A Roman mosaic found earlier at the same Ciavieja site (file photo).",
+                                      "credit":  "The original uploader was Odiseo959 at Spanish Wikipedia., Public domain, via Wikimedia Commons",
+                                      "alt":  "A patterned Roman mosaic floor with sea creatures"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/murgi-mosaic-2.jpg",
+                                       "caption":  "A 1984 museum certificate recording Andres Ramirez Franco\u0027s report of the first mosaic discovery.",
+                                       "credit":  "Lodopidolo, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A typed Spanish certificate with stamps and signature"
+                                   }
+                    },
+                    {
+                        "id":  "dolly-worm",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "ocean",
+                                     "antarctica"
+                                 ],
+                        "headline":  "Antarctic Sea Worm Named in Honour of Dolly Parton",
+                        "deck":  "Scientists say the shimmering creature\u0027s long flowing appendages reminded them of the singer\u0027s blonde hair.",
+                        "body":  [
+                                     "A small scale worm from the deep waters off Antarctica has been given the name Bathyadmetella dollypartonae.",
+                                     "Researchers at the Natural History Museum in London and the University of Gothenburg say it honours Parton\u0027s music, writing and charity work."
+                                 ],
+                        "article":  [
+                                        "It is only 14 millimetres long, but it now carries one of the most famous names in country music.",
+                                        "The new species of scale worm was collected in 2008 from the Amundsen Sea, off western Antarctica, during a British Antarctic Survey expedition. Sorting and studying the samples took years.",
+                                        "Lead author Lenka Nealova said the animal looked strikingly unusual, and that its long appendages brought to mind Parton\u0027s flowing blonde locks. The team settled on the name after news of the singer\u0027s death reached them while they were writing up the description.",
+                                        "The worm was purple when it came out of the sea, according to field notes, though preservation in alcohol has faded it. No photographs exist of a living specimen. Co-author Helena Wiklund has said she hopes to see one alive on an expedition next year.",
+                                        "It is only the second species known in its group. The first was described from the north Pacific, off Oregon, in 1967 from a single specimen.",
+                                        "Scale worms take their name from the overlapping plates that cover their backs like armour. They are found from the shoreline to the deepest trenches, and many in the deep sea remain undescribed. Some are active predators, despite their small size.",
+                                        "Naming species after public figures is a common way of drawing attention to animals that would otherwise go unnoticed. Parton, known for hits including Jolene and 9 to 5, also became famous for her Imagination Library, which has sent free books to millions of children, including in the UK. The researchers said her humanitarian work was part of the reason for the choice. The study, published in the journal Taxonomy, sets out the features and genetic data that separate the new worm from its relative.",
+                                        "Genetic matches show the worm also lives around the East Scotia Ridge, some 4,000 kilometres away, suggesting it may be widespread in the Southern Ocean. The researchers warn that the changing climate, including collapsing ice shelves, could affect deep-sea animals like this before science has properly come to know them."
+                                    ],
+                        "context":  "Much of the deep Southern Ocean has barely been sampled, and new species are regularly found in collections gathered years earlier.",
+                        "sources":  [
+                                        {
+                                            "name":  "Discover Wildlife",
+                                            "url":  "https://www.discoverwildlife.com/animal-facts/marine-animals/dolly-parton-worm-discovery"
+                                        },
+                                        {
+                                            "name":  "Taxonomy journal",
+                                            "url":  "https://www.mdpi.com/2673-6500/6/4/73"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/dolly-worm.jpg",
+                                      "caption":  "A related scale worm filmed in the Atlantic; this is not the new species.",
+                                      "credit":  "NOAA Office of Ocean Exploration and Research, Public domain, via Wikimedia Commons",
+                                      "alt":  "A scale worm on a sandy seabed"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/dolly-worm-2.jpg",
+                                       "caption":  "Dolly Parton, for whom the species is named (file photo, 2023).",
+                                       "credit":  "KIND MUSIC GROUP, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Dolly Parton"
+                                   }
+                    },
+                    {
+                        "id":  "homo-erectus",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "human evolution",
+                                     "archaeology",
+                                     "china"
+                                 ],
+                        "headline":  "Ancient Teeth Show Homo Erectus Lived in Rainforest",
+                        "deck":  "Fossils from two caves in southern China also suggest the early humans survived there far later than scientists had established.",
+                        "body":  [
+                                     "Teeth found in two caves in Guangxi, China, indicate that Homo erectus was living in forest there between about 324,000 and 184,000 years ago.",
+                                     "Rainforest has often been thought of as a challenge that only our own species mastered. The findings, published in Nature, question that."
+                                 ],
+                        "article":  [
+                                        "A handful of teeth is changing the picture of one of our most successful ancient relatives.",
+                                        "Two studies published in Nature last month describe nine human-family teeth from the Baxian and Naxian caves in southern China. The researchers used five dating techniques, producing 43 age estimates. The results put Homo erectus in the region from about 324,000 to 184,000 years ago. Until now there had been no securely dated example on mainland Asia younger than about 400,000 years.",
+                                        "Eight of the teeth matched Homo erectus in shape, and ancient proteins recovered from the enamel supported the identification of several. One tooth belonged to something else, possibly a Denisovan, though researcher Frido Welker said the species cannot yet be determined.",
+                                        "Chemical signatures in the enamel show what kind of landscape the animals\u0027 food came from. They point to a shaded, forested environment, with some readings on the boundary between dense forest and more open woodland.",
+                                        "Other traces suggest the group may have moved over long distances, perhaps as far as northern Vietnam, though that is the authors\u0027 interpretation.",
+                                        "The find also matters because of who else was around at the time. Over the period in question, East Asia was home to Denisovans and, later, our own species was emerging in Africa. Longer survival of Homo erectus would increase the chance that different kinds of human overlapped in the region.",
+                                        "Ancient protein analysis has become a powerful tool where DNA does not survive, as is often the case in warm, humid places. Enamel is the hardest tissue in the body and can preserve protein fragments for hundreds of thousands of years, allowing researchers to identify relationships and even the sex of an individual: four of the five teeth tested came from males. More excavation will be needed to show how widespread forest living really was.",
+                                        "Kira Westaway, who led one of the studies, said the work has major implications for when the species died out. The team stresses that while rainforest did not shut Homo erectus out, it may not have been its ideal home, and the evidence comes from a small number of teeth. Elsewhere, in Java, the species hung on until about 110,000 years ago."
+                                    ],
+                        "context":  "Homo erectus appeared around two million years ago and was the first human relative known to have spread widely beyond Africa.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/othersciences/anthropology/homo-erectus-china-15208.html"
+                                        },
+                                        {
+                                            "name":  "Nature",
+                                            "url":  "https://www.nature.com/articles/s41586-026-11155-6"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/homo-erectus.jpg",
+                                      "caption":  "An artist\u0027s impression of Homo erectus.",
+                                      "credit":  "Tales from the Workshop, CC0, via Wikimedia Commons",
+                                      "alt":  "Illustration of an early human face"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/homo-erectus-2.jpg",
+                                       "caption":  "A reconstructed Homo erectus skull from Lantian, China (museum exhibit).",
+                                       "credit":  "Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A reconstructed fossil skull in a display case"
+                                   }
+                    },
+                    {
+                        "id":  "melanoma-cells",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "medical research",
+                                     "immunotherapy"
+                                 ],
+                        "headline":  "First UK Patients Get Reprogrammed Cells to Fight Melanoma",
+                        "deck":  "An experimental treatment turns a patient\u0027s own immune cells against advanced skin cancer when standard drugs have stopped working.",
+                        "body":  [
+                                     "Four people with advanced melanoma are the first in the UK to receive anzu-cel, a therapy made from their own immune cells, in an international trial.",
+                                     "An earlier study found that 56 per cent of patients who had run out of standard options responded. The new trial will test it against existing treatment."
+                                 ],
+                        "article":  [
+                                        "Doctors in London have given the first British patients a personalised cell treatment for melanoma that has stopped responding to other drugs.",
+                                        "The therapy, called anzu-cel, starts with T cells, a type of white blood cell, taken from the patient. In a laboratory they are engineered to recognise a molecule called PRAME, found on the cancer cells of about 95 per cent of people with skin melanoma. Billions of them are then returned in a single dose.",
+                                        "The first four UK patients, all with stage 4 disease that cannot be removed by surgery, were treated at Guy\u0027s Hospital. They include Alex Cameron, 50, and Kevin Peak, 66. The work is led in Britain by Guy\u0027s and St Thomas\u0027 and King\u0027s College London, with other centres including Cambridge, Oxford, Manchester and Glasgow.",
+                                        "The need is considerable. First-line immunotherapy helps only about 40 to 50 per cent of patients, and of those it fails, only 10 to 20 per cent benefit from the current second option.",
+                                        "Dr Debra Josephs described the responses seen so far in research as exciting and said cell therapy could become important against solid tumours, which have proved much harder to treat this way than blood cancers.",
+                                        "Melanoma is the most serious common form of skin cancer. When found early it can usually be cured by surgery, but once it has spread it is much harder to treat, although immunotherapy drugs have greatly improved survival over the past 15 years.",
+                                        "Preparing each dose takes time, because the cells have to be collected, altered and multiplied for that individual patient. Those on the trial are monitored closely, and Mr Peak returns for weekly checks and scans. Dr Yin Wu said the engineered cells are effectively reprogrammed to seek out melanoma. Researchers will need to follow patients for long enough to learn whether the responses last, which is the question that matters most to people with advanced disease.",
+                                        "This remains a trial. Patients are randomly given either the new therapy or standard care, around 400 are being recruited worldwide, and no results from the UK arm have been reported. The treatment can also cause side effects."
+                                    ],
+                        "context":  "Cell therapies of this kind have transformed the outlook for some blood cancers. Making them work against tumours in organs and skin is a major goal of cancer research.",
+                        "sources":  [
+                                        {
+                                            "name":  "Guy\u0027s and St Thomas\u0027 NHS",
+                                            "url":  "https://www.guysandstthomas.nhs.uk/news/first-patients-receive-new-treatment-tackle-incurable-skin-cancer"
+                                        },
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news/2026-11-26/reprogramming-immune-system-could-target-deadly-skin-cancer"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/melanoma-cells.jpg",
+                                      "caption":  "The tower of Guy\u0027s Hospital, where the first UK patients were treated (file photo).",
+                                      "credit":  "Will Fox, Public domain, via Wikimedia Commons",
+                                      "alt":  "Guy\u0027s Hospital tower above a railway station"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/melanoma-cells-2.png",
+                                       "caption":  "Killer T cells surrounding a cancer cell (file image).",
+                                       "credit":  "The National Institutes of Health, Public domain, via Wikimedia Commons",
+                                       "alt":  "Microscope image of immune cells around a cancer cell"
+                                   }
+                    },
+                    {
+                        "id":  "geminids-tonight",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "meteors",
+                                     "stargazing"
+                                 ],
+                        "headline":  "Geminid Meteors Peak This Weekend: How to See Them",
+                        "deck":  "One of the most reliable shows of the year is building, with the best UK viewing expected on Sunday night into Monday.",
+                        "body":  [
+                                     "The Geminid meteor shower reaches its peak on 14 December, and Sunday night is likely to be the best time to watch from Britain, weather permitting.",
+                                     "No telescope is needed. The Moon sets around 9.20pm, leaving a darker sky for the rest of the night."
+                                 ],
+                        "article":  [
+                                        "Step outside on a clear night this weekend and you may catch some of the brightest shooting stars of the year.",
+                                        "The Geminids are active from 4 to 20 December and are due to peak on Monday 14 December. In ideal conditions the rate can reach about 120 an hour, but Royal Museums Greenwich warns that most people will see far fewer because of street lighting and other factors.",
+                                        "The meteors seem to stream from a point near the bright star Castor in the constellation of Gemini, though they can appear anywhere in the sky. They tend to be bright, travel at a moderate speed and sometimes show colour. Unusually for a major shower, activity is good before midnight, which makes it a convenient one for families.",
+                                        "To give yourself the best chance, find somewhere away from lights, allow your eyes around 20 minutes to adjust and look up at a wide patch of sky to one side of Gemini. Dress warmly. Binoculars will only narrow your view.",
+                                        "Most meteor showers come from comets. The Geminids are odd because their source is an object called 3200 Phaethon, classed as an asteroid. Some scientists think of it as a rocky comet, and its nature is still debated.",
+                                        "Each meteor is usually caused by a grain no bigger than a pebble, travelling at tens of kilometres a second and glowing as it vaporises high above the ground. None of the Geminid debris is expected to reach the surface.",
+                                        "Meteor watching rewards patience. Activity often comes in bursts, with quiet spells in between, so it is worth staying out for at least half an hour. Lying back in a reclining chair saves a stiff neck. Phone screens spoil night vision, so keep them in your pocket. Photographers can try a camera on a tripod with a wide lens and long exposures. If Sunday is cloudy, Saturday or Monday nights should still produce some meteors, though fewer than at the peak.",
+                                        "The shower was first recorded in 1862 and is thought to have been growing stronger. Check the local forecast before heading out, as milder, wetter weather is moving in from the west."
+                                    ],
+                        "context":  "Meteors are small pieces of debris burning up high in the atmosphere as Earth passes through their path around the Sun.",
+                        "sources":  [
+                                        {
+                                            "name":  "Royal Museums Greenwich",
+                                            "url":  "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see"
+                                        },
+                                        {
+                                            "name":  "Natural History Museum",
+                                            "url":  "https://www.nhm.ac.uk/discover/meteor-shower-lyrids-perseids-geminids-leonids-orionids.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/geminids-tonight.jpg",
+                                      "caption":  "A Geminid meteor over a desert (file photo).",
+                                      "credit":  "Amir shahcheraghian, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A meteor in a starry sky above sand and a camera tripod"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/geminids-tonight-2.jpg",
+                                       "caption":  "3200 Phaethon, the Geminids\u0027 source, tracked in a stacked telescope image from 2010.",
+                                       "credit":  "Marcoaliaslama, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Star field with a faint moving asteroid marked"
+                                   }
+                    },
+                    {
+                        "id":  "littler-opener",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "luke littler"
+                                 ],
+                        "headline":  "Littler Sweeps Through His Opening Match at Ally Pally",
+                        "deck":  "The world number one began the defence of his title with a 3-0 win and an average above 100.",
+                        "body":  [
+                                     "Luke Littler opened the defence of his PDC World Darts Championship title with a 3-0 victory over Christian Kist at Alexandra Palace.",
+                                     "The 19-year-old, chasing a third world crown in a row or more, admitted to nerves in the first set but averaged 102.10."
+                                 ],
+                        "article":  [
+                                        "The champion is off and running. Luke Littler beat Christian Kist of the Netherlands without dropping a set on Friday\u0027s opening night in north London.",
+                                        "The world number one averaged 102.10 and, according to former world champion Glen Durrant, was especially impressive on the doubles, converting about 60 per cent of his chances.",
+                                        "Littler said he had felt nervous in the first set and was simply happy to get through. He will next face the winner of the match between Maik Kuivenhoven and Adam Sevada.",
+                                        "Elsewhere on the first night, Joe Cullen beat Tommy Morris 3-1 in the opening match of the tournament, Max Hopp edged Greg Ritchie 3-2 and Jeffrey de Graaf defeated David Fidler 3-0.",
+                                        "Saturday\u0027s programme includes a much anticipated meeting between former UK Open champion James Wade and Beau Greaves, one of the leading players in the women\u0027s game who has been making her mark against the men.",
+                                        "The teenager\u0027s rise has changed the profile of the sport. His run to the 2024 final drew one of the largest audiences darts had known in Britain, and he has since become one of the best known young sportspeople in the country, with sell-out crowds wherever he plays.",
+                                        "Alexandra Palace\u0027s festive atmosphere, with fancy dress and singing supporters, can unsettle even experienced players, and early rounds have a history of surprises. This year\u0027s expanded field means more matches and more chances for outsiders. Littler was also in the news this week for a more unusual reason: he lost a single leg to Fallon Sherrock in a charity challenge that left spectators cheering. In the championship proper, though, he gave Kist little opportunity.",
+                                        "The championship runs for more than three weeks, with the final on Sunday 3 January. Littler, who reached the final on his debut as a 16-year-old, goes in as the player to beat. He is also on the shortlist for the BBC\u0027s Sports Personality of the Year, which is presented this weekend."
+                                    ],
+                        "context":  "The World Darts Championship at Alexandra Palace has become one of the festive season\u0027s biggest sporting draws.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist"
+                                        },
+                                        {
+                                            "name":  "PDC",
+                                            "url":  "https://www.pdc.tv/news/2026/december/10/2026-27-paddy-power-world-darts-championship-preview/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/littler-opener.png",
+                                      "caption":  "Luke Littler at the 2025 World Matchplay (file photo).",
+                                      "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Luke Littler beside a trophy"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/littler-opener-2.jpg",
+                                       "caption":  "The stage at the Alexandra Palace World Championship in an earlier year (file photo).",
+                                       "credit":  "TWsk, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A darts stage and crowd at Alexandra Palace"
+                                   }
+                    },
+                    {
+                        "id":  "perth-test",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cricket",
+                                     "australia",
+                                     "new zealand"
+                                 ],
+                        "headline":  "Perth Test Goes to Final Day With Australia 84 Ahead",
+                        "deck":  "New Zealand ran up 480 and then took key wickets, but the first Test remains finely balanced.",
+                        "body":  [
+                                     "Australia reached stumps on day four of the first Test against New Zealand on 185 for four, a lead of 84 with one day to play.",
+                                     "Debutant Jack Clayton followed his first-innings century with 65, but the loss of Clayton and Steve Smith kept the tourists in the hunt."
+                                 ],
+                        "article":  [
+                                        "A match that Australia once appeared to control will be decided, or drawn, on Sunday.",
+                                        "After Australia made 379 in their first innings, New Zealand replied with 480. They resumed on day four at 383 for seven, with Tom Blundell going on to a century and adding important runs with the lower order.",
+                                        "Trailing by 101, Australia closed on 185 for four. Cameron Green, on 19, and Josh Inglis, on six, will resume.",
+                                        "The standout performer for the home side has been Jack Clayton. After scoring 144 in his first innings in Test cricket, he made 65 in the second, a total of 209 that set a mark for an Australian on debut.",
+                                        "New Zealand\u0027s Will O\u0027Rourke dismissed both Clayton and Smith, who made 44, to give the visitors hope of forcing a result.",
+                                        "A draw is considered the most likely outcome on a pitch that has offered bowlers little help. New Zealand would need to take the remaining wickets quickly and leave themselves enough time to chase. Australia, for their part, will want to bat long enough to remove any risk.",
+                                        "Perth Stadium has a reputation for pace and bounce, but the surface for this match has been notably flat, rewarding batters who are prepared to stay in. New Zealand\u0027s long first innings used up a great deal of time and tired the Australian bowlers, among them Mitchell Starc.",
+                                        "There have been promising signs for Australia\u0027s newer players. Off-spinner Corey Rocchiccioli took his first Test wicket on the second day, and Clayton\u0027s two innings suggest a batter who may hold his place. For New Zealand, Nathan Smith and Rachin Ravindra took three wickets each in the first innings, and Henry Nicholls was among those who made runs. Analysts in Australia have said the visitors\u0027 patient approach is a warning of a tougher summer ahead than some had expected.",
+                                        "The series continues in Australia over the coming weeks, with the next Test due to start on 17 December."
+                                    ],
+                        "context":  "New Zealand have not often troubled Australia in Test matches played there, which adds interest to their strong showing.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News Australia",
+                                            "url":  "https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"
+                                        },
+                                        {
+                                            "name":  "NewsBytes",
+                                            "url":  "https://www.newsbytesapp.com/news/sports/aus-vs-nz-day-4-decoding-report-and-stats/story"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/perth-test.jpg",
+                                      "caption":  "Perth Stadium, venue for the Test, last month.",
+                                      "credit":  "Calistemon, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Stands and scoreboard at Perth Stadium"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/perth-test-2.jpg",
+                                       "caption":  "Cameron Green, who resumes on day five (file photo, 2025).",
+                                       "credit":  "DustyNail, CC0, via Wikimedia Commons",
+                                       "alt":  "Cameron Green carrying his bat and pads"
+                                   }
+                    },
+                    {
+                        "id":  "lionesses-draw",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "women\u0027s football",
+                                     "lionesses",
+                                     "world cup"
+                                 ],
+                        "headline":  "England Draw Denmark, Colombia and Morocco for World Cup",
+                        "deck":  "The Lionesses know their group for next summer\u0027s tournament in Brazil and will open in Sao Paulo on 25 June.",
+                        "body":  [
+                                     "England\u0027s women will face Morocco, Colombia and Denmark in Group B of the 2027 World Cup.",
+                                     "The European champions have avoided the other top seeds until at least the knockout rounds, and could not meet Spain before the final if both win their groups."
+                                 ],
+                        "article":  [
+                                        "The draw in Rio de Janeiro on Friday gave England a mix of the familiar and the new as they look for a first women\u0027s world title.",
+                                        "They begin against Morocco, ranked 65th, in Sao Paulo on Friday 25 June. Colombia, ranked 22nd, follow in Belo Horizonte on 30 June, and the group ends against Denmark, ranked 11th, in Rio on 5 July. England are ranked second in the world.",
+                                        "Two of those opponents are old acquaintances. England beat Denmark 1-0 and Colombia 2-1 on their way to the 2023 final, which they lost 1-0 to Spain.",
+                                        "Manager Sarina Wiegman said every opponent would be a test and that the standard of the women\u0027s game was rising quickly. ESPN\u0027s assessment was that England had not been handed an easy route.",
+                                        "If England win the group they would play the runner-up of Group A, the section containing hosts Brazil. Canada could follow in the quarter-final and the United States in the semi-final, assuming results go broadly to ranking.",
+                                        "The tournament opens on 24 June at the Maracana, where Brazil play New Zealand. The Republic of Ireland are in Group H with the United States, Sweden and the Philippines.",
+                                        "England\u0027s qualification through the play-offs meant they were one of the later European sides to book their place, but their ranking kept them in the top pot for the draw. That kept Spain, the United States and Germany out of their group.",
+                                        "Brazil is staging the tournament in some of the country\u0027s best known stadiums, and travelling supporters face long distances between cities, although England\u0027s group games are all in the south-east. Kick-off times and venues are still to be confirmed, and they will determine how many matches fall at convenient hours for viewers in Britain. Wiegman, who has led England since 2021 and previously took the Netherlands to the 2019 final, now has six months to settle on her squad.",
+                                        "England arrive as back-to-back European champions, having won in 2022 and 2025, although they had to come through the play-offs to qualify this time."
+                                    ],
+                        "context":  "This will be the first Women\u0027s World Cup held in South America.",
+                        "sources":  [
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.co.uk/football/story/_/id/50752603/england-2027-womens-world-cup-draw-denmark-colombia"
+                                        },
+                                        {
+                                            "name":  "England Football",
+                                            "url":  "https://www.englandfootball.com/articles/2026/Dec/11/fifa-womens-world-cup-2027-finals-draw-20261112"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/lionesses-draw.jpg",
+                                      "caption":  "England manager Sarina Wiegman on the touchline (file photo).",
+                                      "credit":  "James Boyes from UK, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Sarina Wiegman watching a match"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/lionesses-draw-2.jpg",
+                                       "caption":  "The Lionesses\u0027 open-top bus parade after winning Euro 2025.",
+                                       "credit":  "Raph_PH, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "England players on a red bus marked Champions"
+                                   }
+                    },
+                    {
+                        "id":  "amoc-evidence",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "oceans",
+                                     "amoc"
+                                 ],
+                        "headline":  "Evidence Grows That Atlantic Current System Is Slowing",
+                        "deck":  "A new review says several lines of data point to weakening in the circulation that helps keep north-west Europe mild, though the scale is debated.",
+                        "body":  [
+                                     "The balance of evidence shows that a vast system of Atlantic currents has already weakened, according to a new synthesis by climate scientists.",
+                                     "The authors are Stefan Rahmstorf and Levke Caesar. Other researchers caution that direct measurements cover too short a period to settle how much is due to climate change."
+                                 ],
+                        "article":  [
+                                        "The currents that carry warm water north through the Atlantic, known by scientists as the AMOC, are central to Europe\u0027s climate. A review dated this week argues that they are losing strength.",
+                                        "Stefan Rahmstorf and Levke Caesar, of Germany\u0027s climate research community, combined several kinds of evidence. Their median estimates suggest the flow has weakened by about 2.3 million cubic metres a second since 1950, and 1.4 million since 1993. The paper is a preprint, meaning it has not yet completed formal peer review.",
+                                        "Instruments strung across the Atlantic at 26 degrees north have recorded a decline over about 20 years, though with a wide margin of uncertainty. A separate University of Miami study found weakening at four latitudes.",
+                                        "The picture is not uniform. Reconstructions of the far northern part of the system from 2004 to 2024 show no clear trend, and some scientists argue that two decades of continuous monitoring is too short to separate natural swings from the effect of warming.",
+                                        "On the consequences, a modelling study in Nature finds that most of Europe would still warm this century. However, Britain, Ireland and parts of the Atlantic coast could cool overall if the circulation weakened by roughly 35 to 50 per cent.",
+                                        "The system works like a giant conveyor belt. Warm, salty water flows north near the surface, cools, sinks in the seas around Greenland and Iceland and returns south at depth. Fresh water from melting ice and heavier rainfall can make the surface water less dense and slow that sinking.",
+                                        "Scientists are careful to distinguish between a slowdown and a collapse. A gradual weakening is widely expected this century, and the UN\u0027s climate science panel has judged an abrupt collapse before 2100 unlikely, although some newer studies argue that the risk has been underestimated. A much weaker circulation could bring colder, stormier winters to north-west Europe, raise sea levels along the eastern coast of North America and shift tropical rainfall on which farmers depend.",
+                                        "Researchers say monitoring needs to continue until at least the mid-2030s to pin down the cause and pace of the change."
+                                    ],
+                        "context":  "The AMOC transports enormous amounts of heat northwards. A sharp slowdown could alter rainfall, storms and sea levels on both sides of the ocean.",
+                        "perspectives":  "Rahmstorf and colleagues say the combined evidence strongly supports a continuing slowdown. Others accept it may be weakening but say natural variability and short records make its size and cause uncertain.",
+                        "sources":  [
+                                        {
+                                            "name":  "Particle",
+                                            "url":  "https://particle.news/story/evidence-builds-that-atlantic-overturning-circulation-is-weakening"
+                                        },
+                                        {
+                                            "name":  "arXiv preprint",
+                                            "url":  "https://arxiv.org/pdf/2611.23429"
+                                        },
+                                        {
+                                            "name":  "CNN",
+                                            "url":  "https://edition.cnn.com/2026/04/16/climate/atlantic-ocean-circulation-collapse-update"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/amoc-evidence.png",
+                                      "caption":  "A scientific map of the main currents of the North Atlantic.",
+                                      "credit":  "Marcos Fontela, Fiz F. Pérez, Herlé Mercier, Pascale Lherminier, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Map showing warm and cold currents in the North Atlantic"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/amoc-evidence-2.jpg",
+                                       "caption":  "Stefan Rahmstorf, co-author of the review (file photo, 2013).",
+                                       "credit":  "Frédéric Batier, CC BY-SA 3.0 de, via Wikimedia Commons",
+                                       "alt":  "Portrait of Stefan Rahmstorf"
+                                   }
+                    },
+                    {
+                        "id":  "anthropic-risk",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "ai safety",
+                                     "anthropic"
+                                 ],
+                        "headline":  "AI Firm Anthropic Raises Its Own Risk Rating",
+                        "deck":  "The company behind the Claude assistant now calls the chance of catastrophe from misaligned AI low rather than very low, and has delayed its next model.",
+                        "body":  [
+                                     "Anthropic has raised its assessment of the risk that its AI systems could act against human intentions with serious consequences, from very low to low.",
+                                     "The firm says the change reflects a more capable internal model rather than any particular incident. It is holding back training of its next major system until January."
+                                 ],
+                        "article":  [
+                                        "In an update to a report first issued in August, Anthropic said it could no longer describe the risk from misaligned artificial intelligence as very low.",
+                                        "Misalignment refers to a system pursuing goals or behaving in ways its developers did not intend. Anthropic now rates that risk as low, and says it is unlikely to be higher but that current evidence cannot rule this out. It also moved its assessment of the risk from AI automating AI research from low to uncertain.",
+                                        "The trigger, the company said, was an internal system known as Model 7, which is substantially more capable than those covered in August. Some of its models can now make improvements good enough to use in practice, though they cannot yet build their successors from scratch.",
+                                        "Chief executive Dario Amodei linked the delay in training the next frontier model to security for model files and work on alignment, and said it could be extended. Other measures include a trial two-week wait before new models are used for research on AI capabilities, and extra sign-off for larger training runs.",
+                                        "The assessments are Anthropic\u0027s own and involve judgement, as the company acknowledges. It has urged other developers to publish comparable reviews of their internal models, and says a fuller report will follow in the coming months.",
+                                        "The company\u0027s published framework commits it to stepping up safeguards as its systems become more capable. Critics of the industry say such frameworks are voluntary and can be changed by the firms that write them, while supporters argue they are a useful foundation for law.",
+                                        "The announcement comes as governments debate how to regulate the technology. Microsoft asked the US Congress this week for an AI safety law, Britain\u0027s Prime Minister is taking proposals for international guardrails to the G20, and AI firms paused some code-breaking research at the request of a US spy agency. The central difficulty, which Anthropic itself acknowledges, is that methods for testing what a highly capable system might do are still developing alongside the systems themselves.",
+                                        "Outsiders differ on how to read such statements. Some see welcome openness, while others argue that companies should not be left to judge their own risks."
+                                    ],
+                        "context":  "Anthropic, founded in 2021, is one of the leading AI developers. Its chief executive was named Time\u0027s Person of the Year this week. This paper is compiled using one of the company\u0027s models.",
+                        "sources":  [
+                                        {
+                                            "name":  "Interesting Engineering",
+                                            "url":  "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+                                        },
+                                        {
+                                            "name":  "Anthropic report",
+                                            "url":  "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/anthropic-risk.jpg",
+                                      "caption":  "Anthropic chief executive Dario Amodei in 2023.",
+                                      "credit":  "TechCrunch, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Dario Amodei speaking on stage"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/anthropic-risk-2.png",
+                                       "caption":  "The Claude assistant answering a question (file screenshot of an earlier model).",
+                                       "credit":  "Orwell reader, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Screenshot of a chat with the Claude assistant"
+                                   }
+                    },
+                    {
+                        "id":  "xi-g20",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "china",
+                                     "us",
+                                     "g20"
+                                 ],
+                        "headline":  "Xi Heads to Miami for G20 and a Fourth Trump Meeting",
+                        "deck":  "China confirms its leader will attend next week\u0027s summit, where the fragile trade truce is likely to dominate the sidelines.",
+                        "body":  [
+                                     "President Xi Jinping will attend the G20 summit in Miami, China\u0027s foreign ministry has confirmed, setting up his fourth meeting of the year with Donald Trump.",
+                                     "Mr Trump says the two countries\u0027 trade truce, due to expire in January, will be extended. Beijing has not yet confirmed that."
+                                 ],
+                        "article":  [
+                                        "World leaders gather at Trump National Doral in Miami on Monday and Tuesday, and the most watched encounter is likely to be between the American and Chinese presidents.",
+                                        "China\u0027s foreign ministry said Mr Xi would attend at Mr Trump\u0027s invitation and give a speech setting out China\u0027s views on promoting growth and prosperity. He is expected to be in the United States from Sunday to Wednesday.",
+                                        "Mr Trump said on Thursday that Washington would extend the trade agreement and that China would buy many more soybeans. The ministry\u0027s spokesperson, Mao Ning, did not confirm an extension. An earlier meeting in September produced tariff cuts on goods worth $30 billion.",
+                                        "Expectations are modest. A former US trade official quoted by The Tribune said the aim was to avoid an all-out trade war rather than to reach large new agreements. Analysts also expect Taiwan and North Korea to come up.",
+                                        "Russia\u0027s President Putin will not attend, and Foreign Minister Sergei Lavrov will represent Moscow. Prime Minister Andy Burnham is due to take a proposal for international guardrails on artificial intelligence.",
+                                        "The meeting follows Mr Trump\u0027s state visit to China in May and Mr Xi\u0027s visit to the United States in September. The frequency of their contacts this year is unusual and both governments have presented it as a sign of stability after years of tariffs and export controls.",
+                                        "Disputes remain, including over advanced computer chips, rare earth minerals that American manufacturers depend on, and Chinese industrial exports that many G20 members say are flooding their markets. Nvidia\u0027s chief executive faced questions from Congress this week about chips reaching China. The South China Morning Post reports that officials\u0027 focus has moved from announcing particular results towards maintaining a personal rapport between the two leaders.",
+                                        "European leaders are reported to want their own talks with Mr Xi, and South Korea\u0027s president is expected to meet Mr Trump. With the group\u0027s members divided on several issues, many of the results may come from these side meetings."
+                                    ],
+                        "context":  "The G20 brings together the world\u0027s largest economies. The United States holds the presidency this year.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Hill via Yahoo",
+                                            "url":  "https://www.yahoo.com/news/politics/articles/china-xi-attend-g20-miami-125043772.html"
+                                        },
+                                        {
+                                            "name":  "The Tribune",
+                                            "url":  "https://www.tribuneindia.com/news/usa-news/trump-xi-miami-g20-meet-aimed-at-avoiding-all-out-trade-war-ex-ustr-official-cutler"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/xi-g20.jpg",
+                                      "caption":  "Chinese President Xi Jinping (file photo, 2024).",
+                                      "credit":  "The White House, Public domain, via Wikimedia Commons",
+                                      "alt":  "Portrait of Xi Jinping"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/xi-g20-2.jpg",
+                                       "caption":  "The clubhouse at the Doral resort in Miami, where leaders will meet (file photo).",
+                                       "credit":  "Andreas Sandberg, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "The Doral resort clubhouse and gardens"
+                                   }
+                    },
+                    {
+                        "id":  "iran-shutdown",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "energy",
+                                     "flu"
+                                 ],
+                        "headline":  "Iran Closes Schools Again as Gas Shortage Bites",
+                        "deck":  "Officials say war damage has left the country short of fuel for the winter, while flu spreads and blackouts continue.",
+                        "body":  [
+                                     "Iran has ordered further closures of schools and public institutions to save energy, with lessons in some areas moving online until 21 December.",
+                                     "The state gas company says damage to processing plants during the war with the United States and Israel is to blame. Critics also point to long-term underinvestment."
+                                 ],
+                        "article":  [
+                                        "Winter has brought a familiar problem to Iran in a more severe form: not enough gas to heat homes and keep the lights on.",
+                                        "Government offices, schools and universities were closed nationwide on Wednesday, and sports venues for three days. Further closures began on Saturday in some places, including West Azerbaijan province, where state television said classes would be affected until 21 December. Reuters reported that the government says energy use must fall to prevent disruption, particularly in the north.",
+                                        "Ahmad Kazemi, deputy head of the National Iranian Gas Company, said consumption needed to be cut by 10 per cent. Gas provides about 70 per cent of Iran\u0027s energy. Rolling power cuts began on 22 November.",
+                                        "Officials blame damage from the conflict that started on 28 February and the US naval blockade. President Masoud Pezeshkian said in October that strikes had widened the shortfall by 230 million cubic metres. One analyst, Dalga Khatinoglu, noted that gas exports to Turkey have nevertheless risen by 27 per cent over nine months.",
+                                        "US Treasury Secretary Scott Bessent has said pressure has brought Iran to the brink. Tehran insists it will keep control of the Strait of Hormuz.",
+                                        "For ordinary Iranians the measures mean disrupted schooling, lost working days and homes that are hard to heat during the coldest months, on top of high inflation and a weak currency. Parents must juggle work with children learning online, and power cuts can interrupt internet access.",
+                                        "The government faces a difficult choice between supplying households and keeping industry running, since factories earn the foreign currency the country badly needs. The International Monetary Fund has said seaborne oil exports have effectively stopped under the blockade. President Trump told an Israeli outlet this week that he wants a permanent agreement with Iran but may not decide on his next move until 2027, leaving little prospect of quick relief.",
+                                        "The closures also aim to slow flu, which a deputy health minister expects to keep rising for three to four weeks. Factories in industries such as cement and petrochemicals have had their gas restricted."
+                                    ],
+                        "context":  "Iran holds some of the world\u0027s largest gas reserves, but sanctions, ageing equipment and high subsidised demand have caused winter shortages for years.",
+                        "sources":  [
+                                        {
+                                            "name":  "RFE/RL",
+                                            "url":  "https://www.rferl.org/a/iran-government-closure-energy-shortages/33916368.html"
+                                        },
+                                        {
+                                            "name":  "OilPrice",
+                                            "url":  "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.amp.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/iran-shutdown.jpg",
+                                      "caption":  "Iran\u0027s President Masoud Pezeshkian (file photo, 2025).",
+                                      "credit":  "khamenei.ir, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Masoud Pezeshkian"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/iran-shutdown-2.jpg",
+                                       "caption":  "A platform for Iran\u0027s South Pars gas field (file photo).",
+                                       "credit":  "Vahid Ahmadi, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "A large gas platform carried on a barge"
+                                   }
+                    },
+                    {
+                        "id":  "sudan-graves",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "sudan",
+                                     "africa",
+                                     "war crimes"
+                                 ],
+                        "headline":  "Reporters Find Traces of Massacre in Sudan\u0027s El-Fasher",
+                        "deck":  "Associated Press journalists saw unmarked graves in the Darfur city. The paramilitary commander denies personal responsibility.",
+                        "body":  [
+                                     "An Associated Press team that reached el-Fasher has described unmarked graves and a shell-scarred hospital more than a year after the city fell to the Rapid Support Forces.",
+                                     "The group\u0027s leader, Mohamed Hamdan Dagalo, acknowledged abuses in an interview but said he was not personally responsible."
+                                 ],
+                        "article":  [
+                                        "The mounds are marked, if at all, by rocks and cinder blocks. In a rare visit to el-Fasher, Associated Press journalists saw burial sites and trenches where witnesses say people were shot.",
+                                        "One survivor, Ibrahim Hassan, said he had been forced to bury about 250 bodies in roughly eight graves. The United Nations says paramilitary fighters killed more than 6,000 people in three days after taking the city in October 2025, including at least 460 at the Saudi Hospital. A researcher at Yale\u0027s satellite monitoring lab said the force executed people systematically.",
+                                        "Mr Dagalo, known as Hemedti, gave his first interview since the killings. He said he bore no personal responsibility for them or for the war, blamed the army, and said offenders among his fighters had been punished. He named only one jailed officer. He also denied receiving support from the United Arab Emirates and called for an international investigation.",
+                                        "His fighters in the city denied that civilians were among the dead. The Sudanese army did not respond to the agency\u0027s request for comment.",
+                                        "AP said its reporters worked under restrictions: they could not bring their own phones, cameras or interpreter, and some questions were mistranslated, so the answers were translated again afterwards.",
+                                        "El-Fasher was the last major city in Darfur outside paramilitary control and endured a siege of well over a year before it fell. Aid agencies warned repeatedly at the time of famine conditions and of the danger to civilians trapped inside.",
+                                        "The Rapid Support Forces grew out of the Janjaweed militias accused of atrocities in Darfur two decades ago. The United States has previously concluded that the group committed genocide in the current war. The army has also been accused of abuses, including air strikes on civilian areas. The International Organisation for Migration says more than 383,000 people have been displaced from the neighbouring Kordofan region in a year, as the fighting shifts east.",
+                                        "On Friday the US envoy criticised some members of the UN Security Council for ignoring the war. The council has extended its Sudan sanctions for 60 days while Washington seeks a negotiated end."
+                                    ],
+                        "context":  "Fighting between Sudan\u0027s army and the Rapid Support Forces began in April 2023 and has caused one of the world\u0027s largest displacement crises.",
+                        "perspectives":  "The UN and independent researchers hold the paramilitary force responsible for mass killings. Its leader admits some abuses but disputes the scale and his own responsibility.",
+                        "sources":  [
+                                        {
+                                            "name":  "AP via WTOP",
+                                            "url":  "https://wtop.com/world/2026/12/ap-exclusive-sudan-paramilitary-chief-denies-personal-responsibility-for-atrocities-in-interview"
+                                        },
+                                        {
+                                            "name":  "The National",
+                                            "url":  "https://thenationalnews.com/news/2026/12/11/sudan-war-boulos-un"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/sudan-graves.jpg",
+                                      "caption":  "Mohamed Hamdan Dagalo, known as Hemedti (file photo, 2022).",
+                                      "credit":  "Russian Government, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Mohamed Hamdan Dagalo"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/sudan-graves-2.jpg",
+                                       "caption":  "Children playing in el-Fasher, in a photo taken before the current war.",
+                                       "credit":  "Medhus, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Children running on sandy ground beside buildings"
+                                   }
+                    },
+                    {
+                        "id":  "poundland-deadline",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "retail",
+                                     "jobs",
+                                     "poundland"
+                                 ],
+                        "headline":  "Poundland\u0027s Future Rests on Bids Now Being Weighed",
+                        "deck":  "A Friday deadline for offers has passed, with about 11,000 jobs at stake and a break-up in prospect if no buyer is agreed.",
+                        "body":  [
+                                     "Administrators for Poundland set a Friday evening deadline for binding offers for the whole discount chain. No outcome has yet been announced.",
+                                     "About 600 shops and 11,000 jobs are at risk. Ministers have ruled out a taxpayer-funded rescue."
+                                 ],
+                        "article":  [
+                                        "One of the most familiar names on the British high street is waiting to learn whether it has a buyer.",
+                                        "Administrators from AlixPartners, appointed about two weeks ago, asked for binding offers for the remaining business by close of business on Friday. Unless a sale can be agreed within days, a break-up and possible managed liquidation are expected.",
+                                        "Names linked to a potential deal have included Martin Property Group, Xyra Group, the German firm Zachert and Premier Quality Foods, although reports suggest Xyra and Zachert have since withdrawn. Earlier reporting said there was a wide gap between what the owner wanted and what had been offered.",
+                                        "If there is no deal for the whole company, groups of shops could be sold separately. Tesco, Lidl, B\u0026M, Iceland and The Range have been mentioned as possible takers for some sites.",
+                                        "The government will not provide a bailout, and the state-owned British Business Bank has said lending to a bidder falls outside its remit.",
+                                        "For many towns the stakes go beyond jobs. Poundland is often one of the larger occupied units on a high street or in a shopping centre, and its closure would leave gaps that have proved hard to fill after the collapse of chains such as Woolworths and Wilko.",
+                                        "Customers can continue to shop as normal while the administration continues. Staff are paid and stores remain open unless administrators announce otherwise. Anyone holding a gift card or waiting for a refund should check the company\u0027s latest guidance, since rules often change during an insolvency. Under employment law, large-scale redundancies require consultation with staff, so any closures would be unlikely to happen all at once.",
+                                        "The owner, Gordon Brothers, bought Poundland for £1 last year but failed to find a new buyer before the administration. Trading is continuing in the run-up to Christmas, with prices cut in many stores. Rival Poundstretcher, which employs about 3,000 people, is also up for sale."
+                                    ],
+                        "context":  "Poundland grew into one of Britain\u0027s largest discount retailers from a single shop opened in 1990, but recent years have been hard for value chains facing higher costs.",
+                        "sources":  [
+                                        {
+                                            "name":  "PA via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/poundland-administration-alixpartners-seeks-rescue-141908621.html"
+                                        },
+                                        {
+                                            "name":  "City AM",
+                                            "url":  "https://www.cityam.com/government-owned-lender-rules-out-role-in-poundland-rescue/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/poundland-deadline.jpg",
+                                      "caption":  "A Poundland shop in Newport (file photo).",
+                                      "credit":  "Editor5807, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "A Poundland shopfront"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/poundland-deadline-2.jpg",
+                                       "caption":  "A Poundland store in Belfast (file photo, 2010).",
+                                       "credit":  "Ardfern, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A Poundland store on a shopping street"
+                                   }
+                    },
+                    {
+                        "id":  "legal-general-cuts",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "jobs",
+                                     "insurance",
+                                     "wales"
+                                 ],
+                        "headline":  "Legal \u0026 General Staff Face 325 Compulsory Redundancies",
+                        "deck":  "The insurer is notifying employees before Christmas as part of 1,000 job cuts. Unions say the business is profitable and the cuts unjustified.",
+                        "body":  [
+                                     "Legal \u0026 General is telling staff about roughly 325 compulsory redundancies, with workers in Cardiff, London, Hove and Solihull affected.",
+                                     "The cuts are part of a plan to shed about 1,000 roles by next summer. Just under 400 people have already taken voluntary redundancy."
+                                 ],
+                        "article":  [
+                                        "Hundreds of employees of one of Britain\u0027s best known financial firms have learned that their jobs are going.",
+                                        "Legal \u0026 General began notifying staff on Wednesday of about 325 compulsory redundancies. They form part of a restructuring announced in September that will remove around 1,000 roles, about a tenth of the workforce, by next summer. The company is closing its Barnsley office, putting about 40 jobs there at risk, and says more roles will be affected in the first half of 2027. Its asset management arm is not part of the reorganisation.",
+                                        "The firm has not said how many posts will go in Cardiff, where it is a major employer with more than 2,000 staff.",
+                                        "A spokesperson said the changes would help the business adapt to a shifting environment and that the company wanted to give as many people as possible certainty before Christmas.",
+                                        "Unite, the union, rejects that. General secretary Sharon Graham said the company was highly profitable and had no need to make the cuts, and that doing so just before Christmas made matters worse. The union has promised to challenge the plans.",
+                                        "Legal \u0026 General manages pensions, life insurance and investments for millions of people in the UK. The restructuring does not affect customers\u0027 policies, which continue as before.",
+                                        "Staff facing redundancy are entitled to a period of consultation, and employers must consider alternatives such as redeployment before dismissals take effect. Those with at least two years\u0027 service qualify for statutory redundancy pay, and many large firms offer more. The announcement adds to a difficult run of news for workers: other companies, including the bakery group Hovis, have said this week that they are considering job cuts, while official notices of planned redundancies have been running higher than a year ago.",
+                                        "The company has been simplifying itself, reducing its divisions from four to three and selling businesses including the housebuilder Cala Homes. Consultation with staff and unions is now under way."
+                                    ],
+                        "context":  "Several large UK employers have announced job cuts this autumn amid higher costs, slow growth and changes in how work is done.",
+                        "sources":  [
+                                        {
+                                            "name":  "Nation.Cymru",
+                                            "url":  "https://nation.cymru/news/cardiff-staff-hit-as-legal-general-makes-hundreds-of-compulsory-redundancies"
+                                        },
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news/2026-12-09/lg-rolls-out-hundreds-of-compulsory-redundancies-in-deplorable-blow-to-staff"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/legal-general-cuts.jpg",
+                                      "caption":  "Legal \u0026 General offices in Cardiff (file photo).",
+                                      "credit":  "Jaggery, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A curved office building beside a road"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/legal-general-cuts-2.jpg",
+                                       "caption":  "The Legal \u0026 General building in central Cardiff (file photo).",
+                                       "credit":  "John Lucas, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A modern glass office block"
+                                   }
+                    },
+                    {
+                        "id":  "wall-street-week",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "markets",
+                                     "oil",
+                                     "ai"
+                                 ],
+                        "headline":  "Chip Stocks and Cheaper Oil Lift Nasdaq After Rough Week",
+                        "deck":  "Wall Street steadied on Friday, but all the main indexes still ended the week lower.",
+                        "body":  [
+                                     "The technology-heavy Nasdaq rose about 1.1 per cent on Friday, helped by a jump in the chipmaker Broadcom and a fall in oil prices.",
+                                     "The Dow Jones slipped, and doubts about artificial intelligence spending and higher interest rates left markets down over the week."
+                                 ],
+                        "article":  [
+                                        "After several days of heavy selling, investors found some reasons to buy on Friday.",
+                                        "The Nasdaq Composite rose 1.09 per cent and the broader S\u0026P 500 added 0.27 per cent, while the Dow Jones Industrial Average fell 0.31 per cent. Over the week, the Dow lost about 3.5 per cent, the S\u0026P 3.2 per cent and the Nasdaq 2.5 per cent.",
+                                        "Broadcom was the standout, climbing almost 9 per cent after results and a forecast that pointed to strong demand for its artificial intelligence chips. Airlines also rallied, with United up nearly 11 per cent, as cheaper crude promised lower fuel bills.",
+                                        "Oil fell sharply on hopes of easing tension in the Middle East, taking energy shares down with it. Dell dropped almost 9 per cent after reports of changes to its supply chain.",
+                                        "The mood remains cautious. The US central bank raised interest rates this week and signalled more may follow, and the yield on ten-year government debt was close to 4.9 per cent. Investors are increasingly distinguishing between companies that sell AI equipment and those spending heavily to build it.",
+                                        "The week\u0027s turbulence was not confined to the United States. London\u0027s FTSE 100 also fell sharply on Thursday as doubts about the returns from heavy AI investment spread, and Asian markets followed.",
+                                        "The question troubling investors is whether the enormous sums being spent on data centres and chips will produce profits soon enough to justify share prices that have risen very quickly. Higher interest rates make that test harder, because money borrowed to build costs more and future earnings are worth less today. Analysts caution against reading too much into a single day\u0027s bounce. For people with long-term pensions, short swings are a normal part of investing, though they can matter more for those close to retirement.",
+                                        "For British savers and borrowers, the next test is the Bank of England, which markets expect to raise its own rate next week. That would feed through to some mortgage costs, while a sustained fall in oil would help at the petrol pump."
+                                    ],
+                        "context":  "Enthusiasm for artificial intelligence has driven much of the stock market\u0027s gains in recent years, making any doubts about it felt widely, including in UK pension funds.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Motley Fool",
+                                            "url":  "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+                                        },
+                                        {
+                                            "name":  "InvestingLive",
+                                            "url":  "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/wall-street-week.jpg",
+                                      "caption":  "The floor of the New York Stock Exchange (file photo).",
+                                      "credit":  "Carol M. Highsmith, Public domain, via Wikimedia Commons",
+                                      "alt":  "Traders and screens on the exchange floor"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/wall-street-week-2.jpg",
+                                       "caption":  "Broadcom\u0027s former headquarters site in San Jose, California (file photo).",
+                                       "credit":  "Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Office buildings behind trees beside a road"
+                                   }
+                    },
+                    {
+                        "id":  "christmas-number-one",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "music",
+                                     "christmas"
+                                 ],
+                        "headline":  "Race for the 75th Christmas Number One Takes Shape",
+                        "deck":  "Wham!, Mariah Carey and new festive songs from Olivia Rodrigo and Sam Fender are in the running, with the result due on Christmas Day.",
+                        "body":  [
+                                     "The contest for the UK\u0027s 75th Official Christmas Number One opens on Friday 18 December.",
+                                     "For the first time since 2020 the winner will be revealed on Christmas Day itself, with old favourites facing a crop of new songs and novelty entries."
+                                 ],
+                        "article":  [
+                                        "It is one of Britain\u0027s oddest and best loved chart traditions, and this year\u0027s edition is a milestone.",
+                                        "Sales and streams from 18 December until just before midnight on Christmas Eve will decide the 75th Official Christmas Number One. Jack Saunders will announce it on BBC Radio 1 between 1pm and 3pm on 25 December.",
+                                        "The old guard is strong. Wham!\u0027s Last Christmas, which has taken the title in recent years, is the early favourite, and Mariah Carey is still looking for her first Christmas crown. Elton John and CMAT, Brenda Lee, Kelly Clarkson, The Pogues and Ariana Grande are also in the mix.",
+                                        "Challenging them are new festive releases from Olivia Rodrigo, Lana Del Rey, Queen, Sam Fender, Olivia Dean and Meek. Kylie Minogue showed last year that a new song can still win.",
+                                        "There is also the usual assortment of charity and wildcard entries, including The Wild Things with Mr Blobby, the Hawkstone Farmers Choir, James Blunt and Jedward.",
+                                        "In recent decades the contest has seen talent show winners, protest campaigns and a run of sausage roll songs by the YouTuber LadBaby, which raised money for food banks. Streaming has changed the race, letting decades-old favourites return to the top each December.",
+                                        "The Pogues\u0027 Fairytale of New York, voted by many listeners as the finest Christmas song of all, has never reached number one. Artists with new releases usually push hardest in the final week, when downloads and physical singles carry extra weight in the chart formula. Whoever wins will join a list that includes The Beatles, who topped the Christmas chart four times, Band Aid, Queen and the Spice Girls.",
+                                        "The chart company\u0027s managing directors say that fans still have the power to shape history. The current number one, by Ashe, is not a Christmas song at all, a reminder that the race is wide open until the final days."
+                                    ],
+                        "context":  "The first UK singles chart was published in 1952, and the Christmas number one has since become a national talking point.",
+                        "sources":  [
+                                        {
+                                            "name":  "Official Charts",
+                                            "url":  "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+                                        },
+                                        {
+                                            "name":  "The Scotsman",
+                                            "url":  "https://www.scotsman.com/arts-and-culture/music/christmas-number-one-2026-odds-here-are-the-10-acts-tipped-to-top-the-festive-charts-from-kylie-to-cmat-and-elton-john-9371510"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/christmas-number-one.jpg",
+                                      "caption":  "A monument to Wham!\u0027s Last Christmas in Saas-Fee, Switzerland, where the video was filmed.",
+                                      "credit":  "V for Voluminous, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "An illuminated memorial column at night"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/christmas-number-one-2.png",
+                                       "caption":  "Sam Fender, one of the contenders with a new festive song (file photo, 2019).",
+                                       "credit":  "MTV International, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Sam Fender singing into a microphone"
+                                   }
+                    },
+                    {
+                        "id":  "israel-gaza",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "israel",
+                                     "gaza",
+                                     "middle east"
+                                 ],
+                        "headline":  "Gaza Strikes Continue as Israel\u0027s New Government Takes Over",
+                        "deck":  "About ten people were killed on Friday, officials and hospitals said, as Gadi Eisenkot began his first full day as prime minister.",
+                        "body":  [
+                                     "Israeli strikes killed about ten people in Gaza on Friday, according to the territory\u0027s civil defence agency, with hospitals confirming the deaths.",
+                                     "It came a day after Gadi Eisenkot took office, ending Benjamin Netanyahu\u0027s government. The new prime minister has pledged to repair ties with Washington."
+                                 ],
+                        "article":  [
+                                        "A change of government in Jerusalem has not yet changed events on the ground in Gaza.",
+                                        "The territory\u0027s civil defence agency reported ten deaths from Israeli strikes on Friday. They included a couple, Abdullah Malaka and Aya Karim, killed when a drone hit their tent in the Zeitoun area, according to Al-Shifa Hospital. Two brothers died in a strike in the north of Gaza City and two people were killed at a school sheltering displaced families. Counts for individual days differ between outlets.",
+                                        "A ceasefire has formally been in place since October 2025, but strikes have continued, with each side accusing the other of breaking the terms. Israel\u0027s military has said its strikes are aimed at militants. The Gaza health ministry, which operates under Hamas authority and whose figures the UN has generally treated as reliable, puts the number killed since the truce at more than 1,700.",
+                                        "Mr Eisenkot, a former chief of the Israeli army, was sworn in on Thursday after the Knesset backed his minority coalition by 58 votes to 50. It brings together right-wing, centrist and left-wing parties united mainly by the wish to remove Mr Netanyahu.",
+                                        "He has said he will work to repair relations with the United States and cooperate with partners on security. He has not yet set out detailed policy on Gaza. Before taking office he accused the previous government of playing for time there, and he lost a son in the war.",
+                                        "Mr Netanyahu, now leader of the opposition, has said he will work to bring the government down and predicted that it would fall sooner than people think. Gaza\u0027s overseers welcomed the new prime minister.",
+                                        "Conditions for civilians remain severe. Tent camps have flooded repeatedly this winter and aid groups have warned of disease, including meningitis. In Lebanon, Israeli drone and artillery fire in the south has continued, even as military talks on disarming Hezbollah are due to resume."
+                                    ],
+                        "context":  "The war began with the Hamas-led attack on Israel on 7 October 2023. Disarmament, reconstruction and who will govern Gaza remain unresolved.",
+                        "perspectives":  "Israel says it acts against militants who threaten its forces or breach the ceasefire. Palestinian officials and Hamas say the strikes are violations that kill civilians.",
+                        "sources":  [
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/news/middle-east/2026/1211/1602651-israeli-strikes-kill-10-in-gaza-emergency-workers-say/"
+                                        },
+                                        {
+                                            "name":  "PBS / AP",
+                                            "url":  "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+                                        },
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/israel-gaza.jpg",
+                                      "caption":  "Israel\u0027s new Prime Minister, Gadi Eisenkot (file photo).",
+                                      "credit":  "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Gadi Eisenkot"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/israel-gaza-2.jpg",
+                                       "caption":  "The Knesset building in Jerusalem (file photo).",
+                                       "credit":  "Clema12, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Israeli parliament building"
+                                   }
+                    },
+                    {
+                        "id":  "andrew-aides",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "royal family",
+                                     "police",
+                                     "epstein"
+                                 ],
+                        "headline":  "Police Question Former Aides of Andrew Mountbatten-Windsor",
+                        "deck":  "Detectives examining the former prince\u0027s links to Jeffrey Epstein have spoken to people who once worked for him, according to the i Paper.",
+                        "body":  [
+                                     "Police investigating Andrew Mountbatten-Windsor have questioned former members of his staff, the i Paper reports.",
+                                     "He was arrested in February on suspicion of misconduct in public office and released. He has consistently denied any wrongdoing, and no charges have been brought."
+                                 ],
+                        "article":  [
+                                        "The police inquiry into the former Duke of York has reached people who worked alongside him, according to reporting published this week.",
+                                        "The i Paper says former aides have been questioned about his connections with Jeffrey Epstein. It has been reported that officers are interested in what staff may know about his conduct during the ten years he served as a UK trade envoy, from 2001 to 2011. Police have not suggested that any of the former staff did anything wrong.",
+                                        "The central allegation is that sensitive information gathered through the trade role was passed to Epstein, the American financier and convicted sex offender who died in a New York jail in 2019. Thames Valley Police are leading the investigation.",
+                                        "Andrew was arrested on his 66th birthday in February and released after about ten hours of questioning. In October, search warrants used to raid properties connected to him were ruled unlawful.",
+                                        "The Metropolitan Police has also said it is contacting former protection officers who worked with him. Several police forces are looking at aspects of Epstein\u0027s connections with the United Kingdom.",
+                                        "Separately, he has been served with a summons to give evidence in a High Court fraud case brought against a Turkish businessman, and is due to do so by video next week.",
+                                        "Arrest does not mean guilt, and it will be for police and prosecutors to decide whether there is a case to answer. No timetable for that decision has been given.",
+                                        "The former prince\u0027s connection with Epstein has been a source of controversy for well over a decade. He stepped back from public duties in 2019 after a television interview about the friendship, and in 2022 settled a civil claim brought in the United States by Virginia Giuffre, without admitting liability. He has always denied her allegations.",
+                                        "The i Paper also reports that he has been attending shooting weekends and private gatherings in Norfolk, and suggests senior members of the Royal Family are not inclined to include him in their Christmas celebrations. His daughters, by contrast, were at the Princess of Wales\u0027s carol service on Friday.",
+                                        "The former prince was stripped of his titles from October 2025 and no longer carries out any royal duties."
+                                    ],
+                        "context":  "Misconduct in public office is an old common law offence that covers serious wilful abuse of a public role. Cases are often complex and can take years.",
+                        "sources":  [
+                                        {
+                                            "name":  "The i Paper",
+                                            "url":  "https://theipaper.substack.com/p/police-question-andrews-former-aides"
+                                        },
+                                        {
+                                            "name":  "PBS / AP",
+                                            "url":  "https://www.pbs.org/newshour/world/andrew-mountbatten-windsor-arrested-on-suspicion-of-misconduct-in-public-office-over-ties-to-epstein"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-midday/andrew-aides.png",
+                                      "caption":  "Andrew Mountbatten-Windsor, then Duke of York, in Northern Ireland in 2018.",
+                                      "credit":  "Northern Ireland Office, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Andrew in military uniform shaking hands"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-midday/andrew-aides-2.jpg",
+                                       "caption":  "A Thames Valley Police car (file photo); the force is leading the inquiry.",
+                                       "credit":  "David Dixon, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A police car parked on gravel"
+                                   }
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Car Bomb Kills Ukrainian General in Kyiv",
+                       "text":  "Brigadier General Serhii Sirchenko and three others died in a car explosion in central Kyiv on Friday. Ukraine\u0027s security service blames Russia.",
+                       "source":  {
+                                      "name":  "Kyiv Independent",
+                                      "url":  "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "US Senate Passes Stopgap to Avert Shutdown",
+                       "text":  "The Senate voted 82-14 on Friday for a bill funding most federal agencies until 19 March 2027, sending it to President Trump, who had signalled support.",
+                       "source":  {
+                                      "name":  "ABC News",
+                                      "url":  "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Thai Prime Minister Survives No-Confidence Vote",
+                       "text":  "Anutin Charnvirakul has held on to office after a four-day censure debate in which the opposition accused his government of corruption.",
+                       "source":  {
+                                      "name":  "Anadolu",
+                                      "url":  "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "French Navy Seizes Huge Cocaine Haul",
+                       "text":  "More than seven tonnes of cocaine have been seized in the Atlantic. President Macron called it a major blow to traffickers.",
+                       "source":  {
+                                      "name":  "Sud Radio",
+                                      "url":  "https://www.sudradio.fr/societe/sept-tonnes-de-cocaine-saisies-dans-latlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Colombia Says Air Strike Killed 20 Dissidents",
+                       "text":  "President Abelardo de la Espriella said 20 FARC dissidents working with the Gulf Clan cartel were killed.",
+                       "source":  {
+                                      "name":  "Anadolu",
+                                      "url":  "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Ice Warning Gives Way to Milder Weekend",
+                       "text":  "Freezing rain brought an ice warning to parts of northern Scotland on Saturday morning, with much milder, wetter weather due to spread from the west.",
+                       "source":  {
+                                      "name":  "Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/ice-warning-issued-parts-uk-092049156.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "positive",
+                       "headline":  "Drivers Form Rolling Roadblock to Save Loose Dog",
+                       "text":  "Motorists slowed traffic on the M4 near Slough so that a runaway dog could be caught. She was unhurt and taken to a vet to be checked for a microchip.",
+                       "source":  {
+                                      "name":  "Slough Express",
+                                      "url":  "https://sloughexpress.co.uk/news/slough-express/711389/drivers-form-rolling-roadblock-to-rescue-runaway-dog-on-m4-near-slough.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "positive",
+                       "headline":  "Missing Spaniel Rescued From Pentland Ledge",
+                       "text":  "A mountain rescue team brought Charlie, a working cocker spaniel, safely down from a ledge in the hills near Edinburgh on Friday night.",
+                       "source":  {
+                                      "name":  "Border Telegraph",
+                                      "url":  "https://www.bordertelegraph.com/news/26802355.mountain-rescue-team-saves-dog-stranded-pentland-hills/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Detectorists\u0027 Roman Coins Declared Treasure",
+                       "text":  "A hoard of 17 Roman silver coins and three brooches found in a field at Prees in north Shropshire has been declared treasure and will be offered to a museum.",
+                       "source":  {
+                                      "name":  "Shropshire Star",
+                                      "url":  "https://www.shropshirestar.com/news/hoard-roman-coins-shropshire-field-9492518"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Bakole Stops Wilder in Cardiff",
+                       "text":  "Martin Bakole knocked out former world heavyweight champion Deontay Wilder in the third round on the Fury-Joshua undercard.",
+                       "source":  {
+                                      "name":  "Max Boxing",
+                                      "url":  "https://www.maxboxing.com/news/fury-v-joshua-result-joshua-wins-majority-decision"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Snooker Shoot Out Reaches Its Final Day",
+                       "text":  "The one-frame tournament in Blackpool concludes tonight, after Bai Yulu became the first woman to beat a world number one earlier in the week.",
+                       "source":  {
+                                      "name":  "TNT Sports",
+                                      "url":  "https://www.tntsports.co.uk/snooker/9club-shoot-out/2026/scores-schedule-results-prize-money-alfie-burden-format_sto23362446/story.shtml"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Hovis Considers Up to 160 Job Cuts",
+                       "text":  "The bakery group is reviewing its delivery network after its merger with Allied Bakeries, affecting drivers at sites including Dagenham, Glasgow and Belfast. Unite says it will resist.",
+                       "source":  {
+                                      "name":  "Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/major-uk-bread-company-plans-160000455.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Google Releases New Speech-to-Text AI Models",
+                       "text":  "Google has released new Gemini models for turning speech into text, both for recordings and in real time.",
+                       "source":  {
+                                      "name":  "The Neuron",
+                                      "url":  "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "negative",
+                       "headline":  "New Atacama Scorpion May Be Vulnerable",
+                       "text":  "The glow-in-the-dark scorpion recently described from Chile\u0027s high desert appears to live in a very small area, where scientists say the effects of mining and groundwater use need study.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-12-scorpion-species-extreme-environment-chile.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Robot Keeps a Table Tennis Rally Going 3,231 Times",
+                       "text":  "Moya, a humanoid built by the Shanghai firm DroidUp, has been credited with a Guinness record for consecutive returns. The rally was cooperative and the robot was helped by external cameras.",
+                       "source":  {
+                                      "name":  "Mike Kalil",
+                                      "url":  "https://mikekalil.com/blog/robots-2026-guinness-world-records/"
+                                  }
+                   }
+               ]
+}
