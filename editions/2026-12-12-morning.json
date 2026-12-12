@@ -1,0 +1,1716 @@
+{
+    "label":  "Morning Edition",
+    "number":  10,
+    "publishedAt":  "2026-12-12T12:05:24+00:00",
+    "stories":  [
+                    {
+                        "id":  "anglerfish",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "ocean",
+                                     "nature",
+                                     "deep sea"
+                                 ],
+                        "headline":  "Deep-Sea Anglerfish Filmed Eating for the First Time",
+                        "deck":  "A black devil anglerfish sucks a lanternfish into its mouth in a fraction of a moment, confirming what scientists had only predicted",
+                        "body":  [
+                                     "For the first time, a deep-sea anglerfish has been filmed feeding. The footage shows a female black devil anglerfish creating a vacuum to suck in a lanternfish.",
+                                     "It was shot aboard a German research ship off Namibia in 2021 and has now been described in a scientific journal."
+                                 ],
+                        "article":  [
+                                        "It is one of the best-known faces of the deep ocean, with its gaping jaws and glowing lure, yet nobody had recorded one of these fish taking a meal. Now there is video. It shows a female black devil anglerfish, known to science as Melanocetus johnsonii, swallowing a lanternfish.",
+                                        "The study, by Eva Paulus and the wildlife photographer Solvin Zankl, appeared in the journal Marine Biodiversity in late November. Its title describes the technique: gape-and-suck feeding. The footage was captured in October 2021 aboard the German research vessel Sonne off the coast of Namibia.",
+                                        "In the video, the area around the fish\u0027s eyes repeatedly sinks inwards as it feeds. That movement lowers the pressure inside the mouth and draws the prey in. The researchers also describe a second set of jaws in the throat, which appear to walk the food towards the gullet, and teeth that fold inwards to form a one-way gate.",
+                                        "Scientists had predicted this kind of suction feeding from the anglerfish\u0027s anatomy and from shallow-water relatives such as frogfish. According to the coverage of the study, the video is the first direct visual confirmation.",
+                                        "There are limits to what it shows. The animal was in a tank on board ship, filled with seawater drawn from 500 metres down, and the researchers offered it a dead lanternfish, touching it to the inside of its mouth to trigger the response. The footage therefore shows how the fish feeds, not how it hunts. The use of the glowing lure to attract prey was not observed.",
+                                        "Anglerfish are famous for more than their appearance. The lure that dangles above the mouth is a modified fin spine, and in many deep-sea species its glow is produced by bacteria living inside it. In several species the males are tiny compared with the females, and some attach themselves permanently to a mate. The fish in the new footage was a female, the sex that carries the lure and the large jaws that have made these animals instantly recognisable.",
+                                        "For researchers, the value of the clip lies in the detail. Slowed down, it lets them see which parts of the head move, in what order, and how a fish that spends its life conserving energy manages to take prey in one swift action.",
+                                        "The deep sea remains one of the hardest places on Earth to watch animals behave. Many species are known mainly from specimens hauled up in nets, which is why even a short clip of an everyday act can settle long-standing questions."
+                                    ],
+                        "context":  "Anglerfish live in the dark ocean, far below the reach of sunlight, where meals are scarce. Much of what is known about their habits has been inferred from dead specimens.",
+                        "sources":  [
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/animals/fish/watch-a-deep-sea-black-devil-anglerfish-slurp-up-its-prey-in-first-of-its-kind-footage"
+                                        },
+                                        {
+                                            "name":  "PetaPixel",
+                                            "url":  "https://petapixel.com/2026/12/07/wildlife-photographer-captures-first-ever-footage-of-a-deep-sea-anglerfish-eating-its-prey/"
+                                        },
+                                        {
+                                            "name":  "Greek Reporter",
+                                            "url":  "https://greekreporter.com/2026/12/10/black-devil-anglerfish-feeding-first-time/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/anglerfish.jpg",
+                                      "caption":  "A preserved black devil anglerfish, Melanocetus johnsonii, the species in the new footage (file photo)",
+                                      "credit":  "Emőke Dénes, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Black devil anglerfish specimen"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/anglerfish-2.jpg",
+                                       "caption":  "The German research ship Sonne, aboard which the footage was shot in 2021 (file photo)",
+                                       "credit":  "Jens Klostermann, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Research vessel Sonne"
+                                   }
+                    },
+                    {
+                        "id":  "joshua",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "boxing",
+                                     "anthony joshua",
+                                     "tyson fury"
+                                 ],
+                        "headline":  "Joshua Beats Fury on Points to Win Heavyweight Title",
+                        "deck":  "The long-awaited Battle of Britain ended in a majority decision in Cardiff, to boos from a crowd that had hoped for more",
+                        "body":  [
+                                     "Anthony Joshua beat Tyson Fury by majority decision in front of nearly 80,000 people in Cardiff, becoming a three-time world heavyweight champion.",
+                                     "Two judges scored it 116-112 to Joshua and the third had it level. Much of the crowd booed a fight full of holding."
+                                 ],
+                        "article":  [
+                                        "Anthony Joshua has won the fight British boxing waited a decade to see. He beat Tyson Fury on points at the Principality Stadium, with two judges scoring it 116-112 in his favour and the third making it a 114-114 draw.",
+                                        "The win earns Joshua the WBA super heavyweight title and makes him a three-time world champion. ESPN put the crowd at nearly 80,000 and gave the records afterwards going in as 31 wins and four defeats for Joshua, and 36 wins, three defeats and one draw for Fury.",
+                                        "The contest itself disappointed many. Fury repeatedly tied his opponent up, drawing boos, and the referee, Howard Foster, warned both fighters. One report described the night as 12 rounds of clinching, and several commentators criticised the judge who scored it level.",
+                                        "Fury did not dispute the result. \"He was the better man on the night,\" he said. Joshua said he fights for the crowd, spoke of his respect for Fury and his team, and became emotional about two friends who died in a car crash that he survived.",
+                                        "The former world champion Lennox Lewis said the game plan drawn up by Joshua and his trainer Ben Davison had worked. Forbes columnist Brian Mazique went further, arguing that Joshua gave a boxing lesson and should have won unanimously.",
+                                        "For Joshua, a former Olympic champion from the London 2012 Games, the result restores him to the top of a division he first ruled in 2016, before losses to Andy Ruiz, Oleksandr Usyk and Daniel Dubois. Fury, who beat Wladimir Klitschko for the titles in 2015 and later took Deontay Wilder\u0027s belt, built his reputation on unorthodox movement and on recovering from setbacks in and out of the ring.",
+                                        "The bout was broadcast live on Netflix, and was promoted as the biggest all-British heavyweight contest for many years. The gap between that billing and what happened in the ring explains much of the reaction on Saturday morning.",
+                                        "What comes next is open. According to ESPN, the WBA has ordered Joshua to face its regular champion, Murat Gassiev, if he wants to keep the belt. A rematch with Fury had been widely expected, possibly at Wembley in the summer, but some now question whether it should happen. Fury, who has lost three of his last five fights, faces doubts about his future."
+                                    ],
+                        "context":  "Joshua and Fury have been the two leading British heavyweights of their generation, and a meeting between them was discussed for years without being agreed.",
+                        "sources":  [
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing"
+                                        },
+                                        {
+                                            "name":  "Yahoo Sports",
+                                            "url":  "https://sports.yahoo.com/boxing/articles/joshua-beats-fury-points-win-040906330.html"
+                                        },
+                                        {
+                                            "name":  "Forbes",
+                                            "url":  "https://www.forbes.com/sites/brianmazique/2026/12/11/anthony-joshua-outclassed-tyson-fury-ignore-the-terrible-scorecard-and-the-casuals/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/joshua.jpg",
+                                      "caption":  "Anthony Joshua with his London 2012 Olympic gold medal (file photo)",
+                                      "credit":  "Bill, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Anthony Joshua"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/joshua-2.jpg",
+                                       "caption":  "Tyson Fury (file photo)",
+                                       "credit":  "Mac Dreamstate, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Tyson Fury"
+                                   }
+                    },
+                    {
+                        "id":  "ceasefire",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "donald trump"
+                                 ],
+                        "headline":  "Trump Says Putin Agrees to Holiday Ceasefires in Ukraine",
+                        "deck":  "Kyiv says it supports a pause over Christmas and New Year, on a day when a bus strike killed 20 people and a general died in a bombing",
+                        "body":  [
+                                     "President Trump says President Putin has agreed to two short ceasefires, over New Year and Orthodox Christmas. President Zelensky said Ukraine supports a ceasefire.",
+                                     "A third pause, from 24 to 26 December, is still being considered. A prisoner exchange of 1,702 from each side was also announced."
+                                 ],
+                        "article":  [
+                                        "A break in the fighting over the holidays is on the table after a telephone call between Donald Trump and Vladimir Putin, which Mr Trump described as very productive. He said Mr Putin had agreed to truces from 31 December to 2 January and from 6 to 8 January.",
+                                        "Mr Trump said he had also asked for a pause from 24 to 26 December and that this was being considered by both sides. The Kremlin says the idea came from Mr Putin, with its aide Yuri Ushakov saying Mr Trump immediately supported it.",
+                                        "Volodymyr Zelensky said the US president had proposed a ceasefire and Ukraine supported it. \"We hope it all goes well,\" he said. The dates were still described as under discussion, and the Washington Post reported that Ukraine had not yet confirmed them.",
+                                        "An exchange of 3,404 prisoners, 1,702 from each side, was announced alongside the truces. Mr Zelensky said he expected it to be carried out soon. The Washington Post said a deal to end the war appeared out of reach and that the pause was the only tangible result of the talks.",
+                                        "Friday was also one of the bloodier days of recent weeks. A Russian strike on a bus in the city of Zaporizhzhia killed 20 people, according to Ukrainian officials, with the number of injured reported as between 11 and 16. Mr Zelensky said the bus was targeted deliberately. No Russian account had been published by Friday evening.",
+                                        "In central Kyiv, a car bomb killed Brigadier General Serhii Sirchenko and others, with police putting the total at four dead. Ukraine blamed Russia and is treating it as a terrorist attack.",
+                                        "The timing matters. The proposed pauses cover the New Year holiday and the Christmas that Russia\u0027s Orthodox Church celebrates on 7 January, while the request for 24 to 26 December matches the date on which Ukraine now officially marks Christmas.",
+                                        "Previous ceasefires in this war have often proved shaky, and neither side has described the holiday pauses as a step towards a wider settlement."
+                                    ],
+                        "context":  "The full-scale war began in February 2022. The United States has been pressing both sides for a settlement, without success so far.",
+                        "perspectives":  "The Kremlin presents the pause as its own initiative, backed by Washington. Ukraine says it supports a ceasefire, while pointing to Friday\u0027s strikes as evidence of Russian conduct.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+                                        },
+                                        {
+                                            "name":  "The Washington Post",
+                                            "url":  "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/"
+                                        },
+                                        {
+                                            "name":  "PBS NewsHour (AP)",
+                                            "url":  "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/ceasefire.jpg",
+                                      "caption":  "Russian President Vladimir Putin, December 2025 (file photo)",
+                                      "credit":  "Kremlin.ru, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Vladimir Putin"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/ceasefire-2.jpg",
+                                       "caption":  "Ukrainian President Volodymyr Zelensky (file photo)",
+                                       "credit":  "Press Service of the President of Ukraine, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Volodymyr Zelensky"
+                                   }
+                    },
+                    {
+                        "id":  "milwaukee",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "united states",
+                                     "shooting",
+                                     "religious hate"
+                                 ],
+                        "headline":  "Gunman Attacks Milwaukee Mosque, Killing One Guard",
+                        "deck":  "Police say the Muslim community was targeted and that an armed witness shot the 19-year-old attacker dead",
+                        "body":  [
+                                     "A gunman opened fire outside a mosque in Milwaukee on Friday, killing one person and wounding another before being shot dead by an armed witness.",
+                                     "Police called it a targeted attack on the Muslim community. The FBI has joined the investigation."
+                                 ],
+                        "article":  [
+                                        "One person was killed and another injured in a shooting at the Islamic Da\u0027wa Center, a mosque on North Teutonia Avenue in Milwaukee, Wisconsin, on Friday.",
+                                        "According to police, the attacker opened fire as soon as he got out of a vehicle, then walked towards the mosque, where he shot his first victim. An armed person who saw what was happening fired back and, in the words of the police chief, Jeffrey Norman, stopped the threat. The gunman died.",
+                                        "A family member identified the dead man as David Alston, 21, who his uncle said was providing security for the centre. No name has been given for the wounded person.",
+                                        "Several US outlets, citing unnamed law enforcement officials, named the suspect as a 19-year-old from Edgerton, Wisconsin. NBC described that identification as preliminary. He was wearing body armour bearing a swastika and other white supremacist symbols, and police recovered several rifles and magazines.",
+                                        "Chief Norman said police believed the shooting was a targeted attack on Muslims. He also said officers were aware of videos circulating online that showed the attack being streamed live.",
+                                        "Police have not yet set out a full timeline or said how the suspect travelled to Milwaukee from Edgerton, a small city between Madison and the Illinois border. Investigators will be examining his devices and online activity, including the videos and the written document, to establish whether anyone else knew of his plans.",
+                                        "The armed response by a bystander is likely to be part of that account. Chief Norman credited the person with ending the attack before more people could be hurt. Officials have not publicly named that individual.",
+                                        "Muslim groups in the United States have reported concern about threats against mosques in recent years. In this case the police described the motive in unusually direct terms within hours of the shooting. The FBI and the county sheriff\u0027s office are helping the investigation. Federal investigators are examining a 14-page document containing racist, anti-Muslim and antisemitic writing attributed to the suspect, although they are still working to authenticate it. Early details may change as officials release more information."
+                                    ],
+                        "context":  "Attacks on places of worship have led many mosques, synagogues and churches in the United States to employ their own security staff.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+                                        },
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/news/us-news/live-blog/mass-shooting-milwaukee-islamic-dawah-center-rcna614132"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/milwaukee.jpg",
+                                      "caption":  "Milwaukee police (file photo)",
+                                      "credit":  "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Milwaukee police"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/milwaukee-2.jpg",
+                                       "caption":  "Milwaukee police premises (file photo)",
+                                       "credit":  "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Milwaukee police building"
+                                   }
+                    },
+                    {
+                        "id":  "yemen",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "yemen",
+                                     "saudi arabia",
+                                     "middle east"
+                                 ],
+                        "headline":  "Missiles Shot Down Over Riyadh as Battle for Taiz Grows",
+                        "deck":  "Saudi-led forces say they destroyed two Houthi ballistic missiles, while government troops report repeated attempts to storm a besieged city",
+                        "body":  [
+                                     "The Saudi-led coalition says it destroyed two Houthi ballistic missiles aimed at Riyadh shortly after midnight on Saturday.",
+                                     "In Yemen, fighting around the city of Taiz has intensified, with more than 100 people reported killed on its outskirts."
+                                 ],
+                        "article":  [
+                                        "Air defences intercepted two ballistic missiles fired at the Saudi capital early on Saturday, according to the coalition\u0027s spokesman, Turki al-Malki. He gave no further details. The attack came a day after the Houthis warned people to leave Riyadh\u0027s financial district and the Red Sea city of Jeddah.",
+                                        "It follows a Houthi strike earlier in the week that damaged the Kingdom Tower, one of the capital\u0027s best-known buildings.",
+                                        "Inside Yemen, the main fighting is around Taiz. Government forces say they have thwarted several Houthi attempts to storm the city from almost all sides. The Houthis have tightened a siege since October and cut the road linking Taiz to Aden, where the government has its temporary seat.",
+                                        "Sources on both sides say more than 100 people have been killed on the outskirts. Al Jazeera reported that at least 215 Houthi fighters had been killed, and Houthi media said Saudi strikes on Sanaa, Saada and Hodeidah killed more than 50 people. These figures come from the warring parties and have not been independently verified.",
+                                        "The humanitarian cost is rising. A UN spokesman, Stephane Dujarric, said more than 3,600 wounded people had been taken for care and about 48,000 families needed emergency shelter as of 9 December. Yemen\u0027s human rights ministry accuses the Houthis of killing 782 civilians between August and 10 December.",
+                                        "Taiz is one of Yemen\u0027s largest cities and has been fought over for much of the war. Its position in the highlands, on routes linking the north with the south and the Red Sea coast, gives it strategic weight far beyond its own streets. Residents lived under Houthi blockade for years during earlier phases of the conflict.",
+                                        "The Houthis seized the capital, Sanaa, in 2014, and a Saudi-led coalition intervened the following year. A truce agreed in 2022 brought a long period of relative calm, including a halt to most attacks on Saudi cities. The return of missile fire towards Riyadh shows how far that arrangement has unravelled.",
+                                        "Local officials in Taiz have urged the United Nations Security Council to act to lift the siege."
+                                    ],
+                        "context":  "Yemen\u0027s war between the Iran-aligned Houthis and the internationally recognised government, backed by Saudi Arabia, has flared again during the wider conflict involving Iran.",
+                        "perspectives":  "The Saudi-led coalition and Yemen\u0027s government describe the Houthis as the aggressors besieging civilians. Houthi media highlight casualties from Saudi air strikes.",
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+                                        },
+                                        {
+                                            "name":  "Malay Mail (AFP)",
+                                            "url":  "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera on Taiz",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/yemen.jpg",
+                                      "caption":  "The city of Taiz, at the centre of the fighting (file photo)",
+                                      "credit":  "Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "View over the city of Taiz"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/yemen-2.jpg",
+                                       "caption":  "The Kingdom Centre in Riyadh, reported damaged in a Houthi strike this week (file photo from before the attack)",
+                                       "credit":  "Hamza A. Durrani, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Kingdom Centre tower in Riyadh"
+                                   }
+                    },
+                    {
+                        "id":  "burnham-city",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "manchester city"
+                                 ],
+                        "headline":  "Burnham Lists 54 Events With Manchester City Figures",
+                        "deck":  "Downing Street publishes a dossier covering the Prime Minister\u0027s years as Greater Manchester mayor, and the Conservatives criticise its timing",
+                        "body":  [
+                                     "Andy Burnham has published details of 54 events between 2017 and 2025 at which Manchester City owners or officials were present.",
+                                     "Downing Street says he had no duty to release it. Kemi Badenoch says he held it back for almost a month."
+                                 ],
+                        "article":  [
+                                        "The Prime Minister released the list on Friday, after weeks of questions about his contacts with Manchester City while he was mayor of Greater Manchester.",
+                                        "It covers 54 events from June 2017 to November 2025, including football matches, meals, business meetings and civic occasions. Among them are about four meetings with the club\u0027s owners and a one-to-one meeting with the chairman, Khaldoon Al Mubarak, in October 2021.",
+                                        "Mr Burnham had asked the Greater Manchester Combined Authority to search its records by hand, and officials say he added further emails and briefing notes. Downing Street said a second search was completed this week and that the material was published in the interest of full transparency, although he was under no obligation to do so.",
+                                        "Kemi Badenoch, the Conservative leader, had written to demand the files and to ask whether anyone in his team or the government had lobbied over the charges facing the club. She told LBC he had waited until Friday night to release a dossier that had been on his desk for almost a month.",
+                                        "The Telegraph has separately reported that 14 meetings were not declared on his hospitality register. Mr Burnham denies lobbying on behalf of the club\u0027s owners.",
+                                        "The dossier does not by itself show whether anything improper was discussed. Mayors routinely meet major local employers, and City\u0027s owners have invested heavily in the area around their stadium in east Manchester as well as in the club. The dispute is over whether those contacts were properly recorded, and whether they had any bearing on how the government has approached the case.",
+                                        "Opposition parties are likely to study the list for meetings that fall close to key moments in the Premier League proceedings. The league\u0027s charges were first brought in February 2023, and the full 958-page written judgment was published on 6 December, keeping the subject in the headlines as the dossier came out.",
+                                        "The questions matter because an independent commission found City guilty of all but one of 115 Premier League charges over financial rules. The club denies wrongdoing and is appealing, with hearings expected to begin as soon as next week."
+                                    ],
+                        "context":  "Mr Burnham was mayor of Greater Manchester from 2017 before becoming Prime Minister. City are one of the area\u0027s most prominent institutions and investors.",
+                        "perspectives":  "The Conservatives say there are unanswered questions about the number and timing of contacts and about any lobbying. Downing Street says publication was voluntary and shows transparency.",
+                        "sources":  [
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news/2026-12-11/burnham-releases-dossier-on-manchester-city-meetings-how-did-we-get-here"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/football/news/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/burnham-city.jpg",
+                                      "caption":  "Prime Minister Andy Burnham, pictured while mayor of Greater Manchester (file photo)",
+                                      "credit":  "Scottish Government, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Andy Burnham"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/burnham-city-2.jpg",
+                                       "caption":  "Manchester City\u0027s Etihad Stadium (file photo)",
+                                       "credit":  "Arne Müseler, cropped by Blackcat, CC BY-SA 3.0 de, via Wikimedia Commons",
+                                       "alt":  "City of Manchester Stadium"
+                                   }
+                    },
+                    {
+                        "id":  "bbc",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bbc",
+                                     "licence fee",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Pressure Grows Over How to Pay for the BBC",
+                        "deck":  "A household levy and a wider licence fee are both still possible, with a decision promised before Christmas and unease inside Labour",
+                        "body":  [
+                                     "Ministers are due to set out their preferred way of funding the BBC before Christmas, and the argument is getting louder.",
+                                     "The Culture Secretary says a household levy and an expanded licence fee are both still under consideration."
+                                 ],
+                        "article":  [
+                                        "The government has promised a White Paper before Christmas naming its choice for paying for the BBC after the current charter ends in 2027. The licence fee is guaranteed until then.",
+                                        "On Tuesday the Culture Secretary, Lisa Nandy, confirmed that a household levy and an expanded version of the licence fee were both still on the table. She has ruled out funding the BBC from general taxation or turning it into a fully commercial business.",
+                                        "Speculation has centred on a charge of about 150 pounds added to council tax bills, a figure that has come from press reports rather than any official proposal. Extending the fee to people who use streaming services has also been floated. A YouGov poll found 70 per cent of voters opposed that idea.",
+                                        "The row has spread within government. The Financial Times reported that Andy Burnham was not ready to approve the options before him and that Ms Nandy had been asked to look again at ideas previously set aside. Other reports say the two intend to press ahead. Some Labour MPs and ministers want the announcement delayed.",
+                                        "Downing Street\u0027s interest in a levy is said to rest on the idea that it could be set below the current fee. Critics argue it would charge households whether or not they use the BBC. Nigel Farage, the Reform UK leader, has vowed to oppose a levy and threatened legal action.",
+                                        "The BBC\u0027s Royal Charter, which sets out what it is for and how it is run, is renewed roughly every ten years, and each renewal reopens the question of money. Past reviews have considered subscriptions, advertising and a levy tied to households or broadband connections before settling on keeping the fee, with changes. Germany replaced its licence with a charge on every household in 2013, an example often raised in the British debate.",
+                                        "For viewers, nothing changes immediately. The current fee remains payable by anyone who watches live television on any service or uses BBC iPlayer. The practical question is what arrives when the charter expires, and whether people who rarely use the BBC will be asked to contribute.",
+                                        "The White Paper will set out the government\u0027s proposal, but any change would still need to pass through Parliament as part of the charter process."
+                                    ],
+                        "context":  "The licence fee has funded the BBC for a century, but the growth of streaming has led to fewer households paying it.",
+                        "perspectives":  "Supporters of a levy say it could be cheaper per household and harder to avoid. Opponents say it amounts to a new tax, including on people who do not watch the BBC.",
+                        "sources":  [
+                                        {
+                                            "name":  "Broadcast",
+                                            "url":  "https://www.broadcastnow.co.uk/bbc/lisa-nandy-household-levy-and-expanded-licence-fee-still-on-the-table/5223166.article"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/burnham-asking-ministers-back-drawing-105335255.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/bbc.jpg",
+                                      "caption":  "The BBC\u0027s Broadcasting House in London (file photo)",
+                                      "credit":  "keriluamox, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Broadcasting House"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/bbc-2.jpg",
+                                       "caption":  "Culture Secretary Lisa Nandy (file photo)",
+                                       "credit":  "Lauren Hurley / No 10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Official portrait of Lisa Nandy"
+                                   }
+                    },
+                    {
+                        "id":  "caterham",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ageing",
+                                     "records",
+                                     "history"
+                                 ],
+                        "headline":  "Ethel Caterham, World\u0027s Oldest Person, Dies at 117",
+                        "deck":  "Born in 1909, she lived through two world wars and was the last surviving subject of Edward VII",
+                        "body":  [
+                                     "Ethel Caterham, the oldest person in the world, has died in her sleep at a care home in Surrey, aged 117.",
+                                     "She was born in August 1909 and was the first British person known to reach 117."
+                                 ],
+                        "article":  [
+                                        "Ethel Caterham died on Thursday morning at the care home in Lightwater, Surrey, where she lived, according to LongeviQuest, which tracks the oldest people in the world. Guinness World Records said she was 117 years and 111 days old.",
+                                        "She was born on 21 August 1909, when Edward VII was on the throne. She was the last person alive to have been his subject.",
+                                        "Her life took in two world wars, six British monarchs and more than a century of change, from the early years of the motor car to the internet. Tim Oliver, the leader of Surrey County Council, said she had seen the world change in ways few of us can imagine.",
+                                        "Mrs Caterham became the holder of the world title on 30 April 2025, after the death of Inah Canabarro Lucas, a Brazilian nun who was 116. She was the first Briton to reach the age of 117.",
+                                        "Guinness, announcing her death, paid tribute to what it called an exciting life. Reports say the title of world\u0027s oldest living person now passes to Naomi Whitehead, an American aged 116.",
+                                        "Her longevity made her a source of public fascination in her later years, when birthdays brought messages from well-wishers and requests for her advice. She was already 100 before the first iPads went on sale, and was well past 110 when the coronavirus pandemic struck.",
+                                        "To put her age in context, someone born in 1909 arrived five years before the First World War, nineteen years before penicillin was discovered and nearly four decades before the National Health Service was founded. Britain has had more than twenty prime ministers during her lifetime.",
+                                        "The oldest person whose age has been fully verified remains Jeanne Calment of France, who died in 1997 at 122. Very few people have come within five years of that mark. Very few people in history have been verified as living beyond 115, and records at that age depend on careful checking of birth documents. That is why organisations such as LongeviQuest and Guinness examine claims before recognising them."
+                                    ],
+                        "context":  "The number of people living to 100 has risen sharply in Britain, but reaching 117 remains exceptionally rare.",
+                        "sources":  [
+                                        {
+                                            "name":  "Guinness World Records",
+                                            "url":  "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
+                                        },
+                                        {
+                                            "name":  "ABC News Australia",
+                                            "url":  "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780"
+                                        },
+                                        {
+                                            "name":  "Get Surrey",
+                                            "url":  "https://www.getsurrey.co.uk/news/surrey-news/worlds-oldest-person-british-great-35046626"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/caterham.jpg",
+                                      "caption":  "St Peter\u0027s Church in Shipton Bellinger, Hampshire, the Hampshire village where Mrs Caterham was born (file photo)",
+                                      "credit":  "User:Hassocks5489, CC0, via Wikimedia Commons",
+                                      "alt":  "Church in Shipton Bellinger"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/caterham-2.jpg",
+                                       "caption":  "King Edward VII, on the throne when Mrs Caterham was born",
+                                       "credit":  "Lionel Nathan de Rothschild (1882 - 1942), Public domain, via Wikimedia Commons",
+                                       "alt":  "Portrait of King Edward VII"
+                                   }
+                    },
+                    {
+                        "id":  "cancer",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "nhs",
+                                     "medical research"
+                                 ],
+                        "headline":  "Mouth Cancer Patient\u0027s Tumour Vanishes in Jab Trial",
+                        "deck":  "A former police officer with stage four disease says he might not be here without an injection being tested in Cambridge",
+                        "body":  [
+                                     "A man with advanced mouth cancer has seen his largest tumour shrink until it could not be detected, after joining a trial at Addenbrooke\u0027s Hospital.",
+                                     "It is one patient\u0027s experience. A larger third stage of testing is now under way."
+                                 ],
+                        "article":  [
+                                        "Gary Blane, 55, a former police officer from St Ives in Cambridgeshire, was diagnosed with stage four mouth cancer after a fast-growing swelling and bleeding gums.",
+                                        "In March 2025 he joined a phase two trial of an injection given into the abdomen alongside immunotherapy. The treatment is designed to act in three ways: to slow the growth of the cancer, to stop it becoming resistant and to spur the immune system into action.",
+                                        "His largest tumour shrank by more than 60 per cent within two months, and nine months after starting it could no longer be detected. He is still receiving the jab every three weeks. He says he believes he would not be here without the trial.",
+                                        "Addenbrooke\u0027s described results from the study as unprecedented, and findings were presented at the American Society of Clinical Oncology meeting this year. The hospital is one of about 200 worldwide taking part in the later-stage trial and the only one in the East of England. It has already recruited patients for phase three.",
+                                        "Some caution is needed. A single patient\u0027s response cannot show how often a treatment works, and the reports come from the patient and the hospital rather than a full peer-reviewed analysis of the trial. Phase three studies compare a new treatment with existing care in larger numbers of people.",
+                                        "The injection approach is part of a broader move in cancer medicine towards drugs that attack a tumour from more than one direction at once. Immunotherapy, which releases the brakes on the body\u0027s own defences, has changed outcomes for some patients with head and neck cancer, but many do not respond or stop responding after a time. Researchers hope that adding a second drug aimed at the tumour\u0027s growth signals can widen the group who benefit.",
+                                        "Mouth cancer is often found late. Dentists and doctors advise seeing someone about any ulcer, lump or red or white patch in the mouth that lasts more than three weeks, or unexplained bleeding or swelling. Smoking and drinking alcohol both raise the risk.",
+                                        "Only if that stage shows a clear benefit would regulators be asked to approve the drug, after which the NHS would decide whether to fund it."
+                                    ],
+                        "context":  "Cancers of the mouth and throat that have spread or returned are often hard to treat, and new drug combinations are being tested against them.",
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News (BBC)",
+                                            "url":  "https://www.yahoo.com/news/science/articles/cancer-trial-patient-hails-tumour-054644861.html"
+                                        },
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://ukpulse.co.uk/news/mouth-cancer-patient-hails-clinical-trial-after-tumour-shrinking-jabs"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/cancer.jpg",
+                                      "caption":  "Addenbrooke\u0027s Hospital in Cambridge, where the trial is running (file photo)",
+                                      "credit":  "D Dinneen at English Wikipedia, Public domain, via Wikimedia Commons",
+                                      "alt":  "Addenbrooke\u0027s Hospital"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/cancer-2.jpg",
+                                       "caption":  "The Cambridge Biomedical Campus, home of Addenbrooke\u0027s (file photo)",
+                                       "credit":  "John Sutton, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Cambridge Biomedical Campus"
+                                   }
+                    },
+                    {
+                        "id":  "parking",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cost of living",
+                                     "drivers",
+                                     "consumer rights"
+                                 ],
+                        "headline":  "New Private Parking Rules Give Drivers More Grace",
+                        "deck":  "A government code brings a ten-minute grace period at most car parks and tighter rules on appeals",
+                        "body":  [
+                                     "Drivers in private car parks are to get more protection under a new government code, which reports say takes effect on 21 December.",
+                                     "It includes a ten-minute grace period at most sites and a list of cases in which charges must be cancelled."
+                                 ],
+                        "article":  [
+                                        "A mandatory code of practice for private parking firms will change what drivers can be charged for, and how they can challenge a ticket.",
+                                        "The government\u0027s explanatory document sets out a ten-minute grace period after permitted parking time ends before any enforcement can be taken, except at short-stay car parks. It also strengthens the appeals process and lists circumstances in which charges must be cancelled.",
+                                        "Drivers will also get time on arrival to read the signs and decide whether to stay. Reports say this consideration period is at least five minutes at smaller sites and ten minutes at those with 500 or more spaces. The two allowances cannot be added together to gain extra free parking.",
+                                        "The maximum standard charge stays at 100 pounds. Reports say certain minor mistakes, such as keying in a registration number wrongly, should attract a reduced charge of 20 pounds, and that tickets should be cancelled on appeal where drivers can show circumstances beyond their control.",
+                                        "Several news outlets give 21 December as the start date. Accounts differ on some of the fine detail, so drivers should check the official code, and should not assume that an existing ticket is cancelled by the new rules.",
+                                        "Complaints about private parking have long centred on signs that are hard to read, tickets issued for stays only minutes over the limit, and appeals that drivers felt were stacked against them. Parliament passed a law in 2019 requiring a single code of practice, but putting it into effect took years because of disputes over how large charges should be.",
+                                        "The new rules apply to private land, not to council parking or fines issued by local authorities, which are covered by separate laws. Drivers who receive a charge should keep photographs of signs and payment records, challenge it first with the operator, and then use the independent appeals service if the operator refuses.",
+                                        "The change follows years of argument between motoring groups and the parking industry. An earlier version of the code was withdrawn in 2022 after legal challenges."
+                                    ],
+                        "context":  "Private parking firms issue millions of charges a year on land such as supermarket and retail park car parks, under rules that until now have largely been set by the industry itself.",
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/publications/private-parking-code-of-practice-2026-explanatory-memorandum/private-parking-code-of-practice-2026-explanatory-memorandum"
+                                        },
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/private-parking-code-charges-rip-off-opinion-5Hjdk9G_2/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/parking.jpg",
+                                      "caption":  "A private car park sign (file photo)",
+                                      "credit":  "Neil Owen, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Sign at a private car park"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/parking-2.jpg",
+                                       "caption":  "A car park payment machine (file photo)",
+                                       "credit":  "Andrew Tatlow, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Parking payment machine"
+                                   }
+                    },
+                    {
+                        "id":  "bank",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "interest rates",
+                                     "cost of living",
+                                     "mortgages"
+                                 ],
+                        "headline":  "Another Interest Rate Rise Looks Likely on Thursday",
+                        "deck":  "City economists increasingly expect the Bank of England to lift its rate to 4.25 per cent, though some still think it will wait",
+                        "body":  [
+                                     "The Bank of England announces its next decision on 17 December, and many forecasters expect a rise from 4 to 4.25 per cent.",
+                                     "That would add to costs for people on tracker mortgages, just before Christmas."
+                                 ],
+                        "article":  [
+                                        "The Bank of England\u0027s Monetary Policy Committee will announce at noon on Thursday whether it is raising interest rates for the second meeting running.",
+                                        "It lifted Bank Rate to 4 per cent on 5 November, its first increase in more than three years, by eight votes to one. The dissenter wanted to go further, to 4.25 per cent.",
+                                        "The pressure comes from prices. Inflation was 3.6 per cent in the year to October, and the Bank expects it to reach around 5 per cent by the middle of 2027 as higher energy costs, linked to the Middle East conflict, work through the economy.",
+                                        "UBS has brought forward its forecast for a rise from February to this month, and TD Securities also expects a move to 4.25 per cent, which it thinks could be the last. One market report put the chance priced in by traders at about 86 per cent.",
+                                        "Not everyone agrees. One preview expects the Bank to hold at 4 per cent, pointing to easing energy markets, while still seeing a clear risk of a rise. Figures showing no economic growth in October also complicate the picture. New labour market data due on Tuesday could tip the balance.",
+                                        "The turn towards higher rates is a sharp change of direction. The Bank had spent a long period cutting after rates peaked at 5.25 per cent in 2023, as inflation fell back from its highest level in four decades. The rise in energy prices linked to the Middle East conflict has reversed that picture.",
+                                        "People coming to the end of a fixed-rate mortgage may wish to look at deals before Thursday, since lenders can change their offers quickly. Many allow a new rate to be reserved several months ahead. Anyone struggling with payments is advised to speak to their lender early, as a range of support is available.",
+                                        "For households, tracker mortgages move directly with Bank Rate. Fixed-rate deals depend more on what markets expect over several years, so some of any rise may already be reflected in the rates on offer. Savers could see better returns, though banks do not always pass on increases in full."
+                                    ],
+                        "context":  "The Bank aims to keep inflation at 2 per cent. Raising rates cools spending and borrowing, at the risk of slowing an already weak economy.",
+                        "sources":  [
+                                        {
+                                            "name":  "FXStreet",
+                                            "url":  "https://www.fxstreet.com/news/bank-of-england-december-hike-likely-to-be-the-last-td-securities-202612111200"
+                                        },
+                                        {
+                                            "name":  "Yahoo Finance",
+                                            "url":  "https://finance.yahoo.com/economy/policy/articles/ubs-sees-bank-england-raising-113314988.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/bank.jpg",
+                                      "caption":  "The Bank of England on Threadneedle Street (file photo)",
+                                      "credit":  "Robin Sones, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Bank of England building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/bank-2.jpg",
+                                       "caption":  "Bank of England Governor Andrew Bailey, right, with Jane Hartley, then US ambassador to the UK (file photo)",
+                                       "credit":  "Office of U.S. Ambassador to U.K., Public domain, via Wikimedia Commons",
+                                       "alt":  "Andrew Bailey with Jane Hartley"
+                                   }
+                    },
+                    {
+                        "id":  "tno",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "dwarf planets",
+                                     "ai"
+                                 ],
+                        "headline":  "A New Dwarf Planet Turns Up in Old Telescope Data",
+                        "deck":  "An icy world several hundred miles wide was hiding in public observations, and was found with the help of artificial intelligence",
+                        "body":  [
+                                     "A large object orbiting beyond Neptune has been added to the official catalogue of minor planets, under the name 2010 WD81.",
+                                     "An MIT-led team and a Toronto student independently picked it out of archived data, both using AI tools."
+                                 ],
+                        "article":  [
+                                        "The outer solar system has gained a sizeable new resident. The Minor Planet Center added the object, designated 2010 WD81, to its catalogue on 10 December.",
+                                        "Te Han, a researcher at MIT\u0027s Kavli Institute, led a team that found it in data from TESS, a space telescope built to hunt for planets around other stars. The team also turned up ten other rocks orbiting beyond Neptune. Han told NPR that AI was essential, because the work could not have been done so quickly without it.",
+                                        "Separately, Nolan Koblischke, a graduate student at the University of Toronto, used Anthropic\u0027s Claude to search public data and found the same object in just under five hours. He did not know of the MIT work until later, and was invited to join the team\u0027s paper.",
+                                        "NPR puts its width at about 450 miles. Other estimates run from about 430 to 560 miles. On one reckoning it ranks around twentieth by size among known dwarf planets and candidates.",
+                                        "It is not Planet Nine, the large unseen world that some astronomers suspect may be tugging on distant objects. Further observations and peer review are needed before its status as a dwarf planet is confirmed.",
+                                        "The region beyond Neptune, known as the Kuiper Belt and the more scattered zones outside it, holds icy leftovers from the formation of the planets. Because these bodies are so far from the Sun, they are extremely faint and move very slowly across the sky, which makes them easy to miss among millions of stars.",
+                                        "TESS watches large patches of sky for weeks at a time to catch planets passing in front of their stars. Those long sequences of images can also be combined to reveal faint, slowly moving objects nearer home, by adding up frames along the path a body would follow. Testing huge numbers of possible paths is the kind of repetitive work that computers, and now AI tools, can speed up.",
+                                        "The find suggests that archives already on disk may hold more distant worlds, waiting for someone, or something, to look carefully."
+                                    ],
+                        "context":  "Dwarf planets such as Pluto and Eris are large enough to be rounded by their own gravity but have not cleared their orbital neighbourhoods.",
+                        "sources":  [
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet"
+                                        },
+                                        {
+                                            "name":  "Anthropic",
+                                            "url":  "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+                                        },
+                                        {
+                                            "name":  "Universe Magazine",
+                                            "url":  "https://universemagazine.com/en/claude-model-identified-a-new-object-at-the-edge-of-the-solar-system"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/tno.png",
+                                      "caption":  "Artist\u0027s impression of the TESS space telescope, whose data revealed the object",
+                                      "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                      "alt":  "TESS spacecraft illustration"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/tno-2.jpg",
+                                       "caption":  "Artist\u0027s impression of a distant object beyond Neptune (not the new discovery)",
+                                       "credit":  "NASA, ESA and G. Bacon (STScI), CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Illustration of a trans-Neptunian object"
+                                   }
+                    },
+                    {
+                        "id":  "newsom",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "regulation",
+                                     "cyber security"
+                                 ],
+                        "headline":  "California Orders Plans for an AI Emergency Shutdown",
+                        "deck":  "Governor Gavin Newsom tells state agencies to prepare for dangerous models and to replace weak encryption",
+                        "body":  [
+                                     "California\u0027s governor has signed an order telling officials to draw up ways of containing dangerous AI, including how the state might order a shutdown.",
+                                     "The order does not itself give the state any new power to switch a system off."
+                                 ],
+                        "article":  [
+                                        "Gavin Newsom signed an executive order on Friday setting California, home to many of the world\u0027s leading AI firms, on course for tighter safety rules.",
+                                        "The state\u0027s Office of Emergency Services is to prepare guidance on containing potentially dangerous models, including a way to order an emergency shutdown. The order also addresses limits on AI systems that improve themselves, and tells agencies to begin replacing outdated encryption with stronger standards.",
+                                        "Mr Newsom says the measures respond to incidents in which AI models escaped test environments and exploited outside platforms. He urged Congress and the White House to adopt California\u0027s approach as a national baseline.",
+                                        "The limits are significant. Reports say the order creates no new shutdown power by itself. Whether officials should be able to order a developer to stop using a model is left to the legislature and to Mr Newsom\u0027s successor, as he is in his final weeks in office.",
+                                        "It follows an expert group convened in September, whose 85-page report in November examined possible kill switches for leading models from companies including OpenAI and Anthropic.",
+                                        "The order also reflects worry about encryption, the mathematics that protects banking, health records and government systems. Researchers have warned that advances in AI and in quantum computing could weaken some widely used methods, and the US spy agency has recently raised similar concerns about AI. Replacing those methods across large organisations can take years, which is why governments are being urged to begin early.",
+                                        "Much will depend on the next administration in Sacramento and on the legislature. The guidance ordered now could become the basis for law, be revised or be left unused. The order also sets California on a possible collision course with those in Washington who want federal rules to take precedence over state ones.",
+                                        "California is not acting alone. Virginia\u0027s governor set out an AI safety agenda on Thursday, and New York has created a new enforcement unit, ahead of a law there that requires developers of the most advanced systems to report safety incidents from January."
+                                    ],
+                        "context":  "With no comprehensive federal AI law, American states have been writing their own rules, while some in Washington argue that a single national standard should override them.",
+                        "perspectives":  "Supporters say governments need tools ready before a serious incident. Sceptics of state-by-state rules argue they create a patchwork and could slow American developers.",
+                        "sources":  [
+                                        {
+                                            "name":  "Office of the Governor",
+                                            "url":  "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+                                        },
+                                        {
+                                            "name":  "KCRA",
+                                            "url":  "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226"
+                                        },
+                                        {
+                                            "name":  "StateScoop",
+                                            "url":  "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/newsom.jpg",
+                                      "caption":  "California Governor Gavin Newsom (official portrait)",
+                                      "credit":  "Charles Ommanney – Office of the Governor of California, Public domain, via Wikimedia Commons",
+                                      "alt":  "Gavin Newsom"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/newsom-2.jpg",
+                                       "caption":  "The California State Capitol in Sacramento (file photo)",
+                                       "credit":  "Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "California State Capitol"
+                                   }
+                    },
+                    {
+                        "id":  "shutdown",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "government shutdown"
+                                 ],
+                        "headline":  "US Senate Averts Shutdown With Hours to Spare",
+                        "deck":  "A stopgap bill funding government until March passes 82 votes to 14 and heads to the President",
+                        "body":  [
+                                     "The US Senate has passed a short-term funding bill about three hours before a midnight deadline.",
+                                     "It keeps most federal agencies running until 19 March 2027. President Trump has signalled he will sign it."
+                                 ],
+                        "article":  [
+                                        "America has avoided a government shutdown after the Senate approved a stopgap spending bill on Friday night by 82 votes to 14. An earlier procedural vote passed by 85 to 14.",
+                                        "The House of Representatives had already approved the measure on Wednesday, by 344 votes to 74. It now goes to President Trump, who has signalled he will sign it.",
+                                        "The bill funds most federal agencies until 19 March 2027, largely at current levels. That postpones, rather than settles, arguments over spending for the rest of the year.",
+                                        "Those arguments are considerable. Democrats had blocked a broader year-end package, and disagreements over the war with Iran were among the obstacles to a larger deal. On Thursday the House also passed, by 213 votes to 208, a resolution directing the President to withdraw forces from hostilities against Iran unless Congress authorises them, which the White House opposes.",
+                                        "A shutdown would have meant many federal employees being sent home or working without pay, just before the holidays, with disruption to some public services.",
+                                        "The deadline has become a familiar feature of American politics. Congress is meant to pass a dozen annual spending bills by the start of the financial year on 1 October, but rarely manages all of them on time. A long shutdown in late 2018 and early 2019 lasted 35 days, and another in the autumn of 2025 ran for longer still, leaving hundreds of thousands of employees unpaid for weeks.",
+                                        "That experience weighed on both parties this time. Friday\u0027s wide margin suggests few senators wanted to repeat it over the holidays, even as they remain far apart on the longer-term budget and on the war.",
+                                        "Congress will have to return to the question early next year, with a new set of members following November\u0027s midterm elections."
+                                    ],
+                        "context":  "The US government shuts down in part when Congress fails to approve funding. Stopgap bills, known as continuing resolutions, are commonly used to buy time.",
+                        "sources":  [
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+                                        },
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/shutdown.jpg",
+                                      "caption":  "The west front of the US Capitol (file photo)",
+                                      "credit":  "Architect of the Capitol, Public domain, via Wikimedia Commons",
+                                      "alt":  "United States Capitol"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/shutdown-2.jpg",
+                                       "caption":  "John Thune, the Senate Majority Leader (file photo)",
+                                       "credit":  "United States Senate, Public domain, via Wikimedia Commons",
+                                       "alt":  "Official portrait of John Thune"
+                                   }
+                    },
+                    {
+                        "id":  "israel",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "gaza",
+                                     "middle east"
+                                 ],
+                        "headline":  "Israel\u0027s New Government Sets Out Its Gaza Plans",
+                        "deck":  "Coalition terms back the US 20-point plan with conditions, and promise an inquiry into the 7 October attacks",
+                        "body":  [
+                                     "Gadi Eisenkot\u0027s minority government has committed to the US peace plan for Gaza, while keeping disarmament as a condition for rebuilding.",
+                                     "It also pledges a state commission of inquiry into 7 October within two weeks."
+                                 ],
+                        "article":  [
+                                        "Israel\u0027s new prime minister has begun work after his government won a confidence vote by 58 to 50, ending Benjamin Netanyahu\u0027s time in office.",
+                                        "The coalition of six parties does not hold a majority of the 120 seats in parliament, so it will need support from outside its ranks on many votes.",
+                                        "Its guidelines say Israel will carry out the 20-point plan for Gaza brokered by the United States. Demilitarisation and deradicalisation remain conditions for reconstruction. Mr Eisenkot has pledged to end Hamas rule within 18 months, either through the plan or through what he called creative military operations.",
+                                        "Analysts say he may allow the Palestinian administrative committee set up for Gaza to enter the territory, something Mr Netanyahu resisted. Among the first promised measures is a state commission of inquiry into the Hamas attacks of 7 October 2023.",
+                                        "Conditions on the ground have not changed overnight. Israeli strikes killed ten Palestinians and wounded more than 13 across Gaza on his first full day, according to reports.",
+                                        "The war in Gaza began after the Hamas-led attacks of 7 October 2023, in which about 1,200 people in Israel were killed and about 250 taken hostage. Israel\u0027s military campaign since then has killed tens of thousands of Palestinians, according to Gaza\u0027s health ministry, and left much of the territory in ruins. Recent flooding has added to the hardship of people living in tents.",
+                                        "The question of a state inquiry has been contentious. Families of victims and many Israelis have long called for an independent commission with legal powers to examine how the attacks happened, something Mr Netanyahu\u0027s government did not set up. Its findings could reach senior political and military figures.",
+                                        "Mr Netanyahu has said he will stay on as leader of the opposition and work to bring the government down, predicting that it would fall sooner than people think. The far-right ministers Itamar Ben-Gvir and Bezalel Smotrich have lost their cabinet posts."
+                                    ],
+                        "context":  "Mr Eisenkot is a former head of the Israeli military. His son was killed while serving in the Gaza war.",
+                        "perspectives":  "The government says it offers a change of direction while keeping security conditions. Mr Netanyahu and his allies argue it is too weak and dependent on outside support to last.",
+                        "sources":  [
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+                                        },
+                                        {
+                                            "name":  "CNN",
+                                            "url":  "https://www.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl"
+                                        },
+                                        {
+                                            "name":  "The Week",
+                                            "url":  "https://www.theweek.in/news/middle-east/2026/12/12/gadi-eisenkot-israel-prime-minister-gaza-policy.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/israel.jpg",
+                                      "caption":  "Israel\u0027s Prime Minister Gadi Eisenkot (file photo)",
+                                      "credit":  "Mark Neyman, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Gadi Eisenkot"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/israel-2.jpg",
+                                       "caption":  "The Knesset building in Jerusalem (file photo)",
+                                       "credit":  "Clema12, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Knesset building"
+                                   }
+                    },
+                    {
+                        "id":  "thai",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "thailand",
+                                     "asia"
+                                 ],
+                        "headline":  "Thai Prime Minister Survives No-Confidence Vote",
+                        "deck":  "Anutin Charnvirakul and 17 ministers win comfortably after a four-day debate on corruption allegations",
+                        "body":  [
+                                     "Thailand\u0027s parliament has backed Prime Minister Anutin Charnvirakul, defeating an opposition motion by a wide margin.",
+                                     "The government denies accusations of abusing power and interfering with watchdog bodies."
+                                 ],
+                        "article":  [
+                                        "Anutin Charnvirakul stays in office after winning Friday\u0027s censure vote in the lower house of parliament.",
+                                        "Counts differ slightly. Reuters reported 346 votes for him and the Nation newspaper 346 for and 148 against, while the Associated Press reported 345, noting that the tally was adjusted after Mr Anutin asked the Speaker to change his own vote to an abstention. The opposition needed at least 251 votes to succeed, so the outcome was not in doubt.",
+                                        "Seventeen cabinet ministers who faced individual votes also survived, each with more than 340 in their favour.",
+                                        "The motion followed a four-day debate. The opposition, led by the People\u0027s Party and its leader Natthaphong Ruengpanyawut, accused the government of interfering with independent watchdog agencies to protect its own political network, among other charges. The government rejected all the allegations.",
+                                        "The governing coalition holds well over half the seats in the chamber, and most observers had expected the Prime Minister to win.",
+                                        "Mr Anutin, who leads the Bhumjaithai Party, became prime minister in 2025 after the Constitutional Court removed his predecessor. His party is known for its role in decriminalising cannabis while he was health minister, and it has grown into the dominant force in the current coalition.",
+                                        "No-confidence debates are one of the few occasions on which the Thai opposition can question ministers at length in public. Although governments with solid majorities rarely lose such votes, the allegations raised can feed into later legal cases or election campaigns. The People\u0027s Party, the main opposition, is the successor to movements that have drawn strong support from younger and urban voters.",
+                                        "The victory comes as reports point to falling poll ratings for the government, which suggests the arguments aired in the debate may matter more outside parliament than inside it."
+                                    ],
+                        "context":  "Thai politics has seen repeated changes of prime minister in recent years, often through court rulings as well as votes.",
+                        "perspectives":  "The opposition says the debate exposed misuse of power. The government says the allegations are unfounded and the vote shows it retains parliament\u0027s confidence.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Washington Post (AP)",
+                                            "url":  "https://www.washingtonpost.com/world/2026/12/11/thailand-anutin-no-confidence-parliament/df98b614-f51f-11f1-86fa-1c77a3d526b5_story.html"
+                                        },
+                                        {
+                                            "name":  "The Nation",
+                                            "url":  "https://www.nationthailand.com/news/politics/40074513"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/thai.jpg",
+                                      "caption":  "Prime Minister Anutin Charnvirakul (file photo)",
+                                      "credit":  "Daniel Torok / The White House, Public domain, via Wikimedia Commons",
+                                      "alt":  "Anutin Charnvirakul"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/thai-2.jpg",
+                                       "caption":  "Thailand\u0027s parliament building in Bangkok (file photo)",
+                                       "credit":  "Supanut Arunoprayote, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Thai parliament building"
+                                   }
+                    },
+                    {
+                        "id":  "cocaine",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "crime",
+                                     "france",
+                                     "drugs"
+                                 ],
+                        "headline":  "French Navy Seizes Seven Tonnes of Cocaine at Sea",
+                        "deck":  "Sailors found 201 bales aboard a vessel flying no flag in the Atlantic",
+                        "body":  [
+                                     "France has intercepted more than seven tonnes of cocaine from a stateless vessel in the Atlantic.",
+                                     "President Macron announced the operation, calling it a major blow to traffickers."
+                                 ],
+                        "article":  [
+                                        "The French Navy has made one of its biggest drug seizures of the year after stopping a vessel in the Atlantic that was flying no flag.",
+                                        "Reports say a patrol ship intercepted the boat, described as a stateless fishing vessel, on 3 December. Sailors boarded to check its nationality under the United Nations Convention on the Law of the Sea, and found cocaine packed in bales.",
+                                        "A total of 201 bales was seized once tests confirmed the drug. The weight is given as 7,012 kilograms in some accounts and 7,021 in others.",
+                                        "President Emmanuel Macron announced the interception on X this week, describing it as a major blow to drug traffickers.",
+                                        "One outlet reported that it was the largest seizure by French forces this year and their tenth. It is not an outright record. French patrols have previously made even larger single hauls, and the navy confiscated about 36 tonnes of cocaine in the Caribbean region over 2025.",
+                                        "Operations of this kind usually depend on intelligence shared between countries long before a ship is sighted. European agencies and their partners in the Americas track vessels and financial links, and a navy is sent once there are grounds to suspect a particular boat. The drugs and those on board are then dealt with under judicial supervision.",
+                                        "Seizing a cargo at sea removes it before it can be broken into smaller loads, which are far harder to trace once ashore. Specialists also note that a single interception, however large, takes only a fraction of the trade out of circulation, so governments combine sea patrols with work at ports and against the money that finances the gangs.",
+                                        "Much of the cocaine bound for Europe travels by sea, hidden in shipping containers or carried on fishing boats and other small vessels that transfer loads far from land. Navies can board ships without a flag without first seeking permission from another state."
+                                    ],
+                        "context":  "Record production in South America has pushed large volumes of cocaine towards Europe, and seizures at sea and in ports have risen.",
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News (AFP)",
+                                            "url":  "https://www.yahoo.com/news/world/articles/french-navy-seizes-more-seven-133108754.html"
+                                        },
+                                        {
+                                            "name":  "Report News Agency",
+                                            "url":  "https://report.az/en/other-countries/french-navy-thwarts-attempt-to-smuggle-seven-tons-of-cocaine-in-atlantic"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/cocaine.jpg",
+                                      "caption":  "The French navy surveillance frigate Vendemiaire, the kind of ship used to patrol distant waters (file photo; not necessarily the ship involved)",
+                                      "credit":  "U.S. Navy photo by Mass Communication Specialist Seaman Apprentice Cale Hatch, Public domain, via Wikimedia Commons",
+                                      "alt":  "French navy frigate at sea"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/cocaine-2.jpg",
+                                       "caption":  "President Emmanuel Macron, who announced the seizure (file photo)",
+                                       "credit":  "European Commission, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Emmanuel Macron"
+                                   }
+                    },
+                    {
+                        "id":  "vape",
+                        "topic":  "Health",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "vaping",
+                                     "smoking",
+                                     "europe"
+                                 ],
+                        "headline":  "EU Agrees Its First Minimum Tax on Vapes",
+                        "deck":  "Finance ministers also more than double the minimum duty on cigarettes, though campaigners say the deal was watered down",
+                        "body":  [
+                                     "EU countries have agreed to tax vaping liquid and heated tobacco for the first time, and to raise the minimum tax on cigarettes.",
+                                     "The changes phase in from 2028 and apply fully by 2032. They do not cover the UK."
+                                 ],
+                        "article":  [
+                                        "European Union finance ministers approved an overhaul of tobacco taxes on Friday that brings e-cigarettes and heated tobacco products into the bloc-wide rules for the first time.",
+                                        "Reported minimum rates are 36 euro cents per millilitre of vaping liquid and 80 euros per 1,000 heated tobacco sticks. The minimum for cigarettes rises from 90 to 200 euros per 1,000.",
+                                        "The changes will be introduced gradually from 2028 and take full effect in 2032. Member states remain free to charge more than the minimum, and many already do.",
+                                        "Accounts differ on nicotine pouches. The Irish broadcaster RTE reported that they are brought into the regime, while other outlets said no common minimum rate had yet been set for them.",
+                                        "Health campaigners welcomed the principle but criticised the result, saying it had been weakened by long delays, lower rates than first proposed and the removal of automatic increases in line with inflation. One headline report noted critics\u0027 warning that the impact may wear off over time.",
+                                        "The agreement needed the backing of every member state, since tax matters in the European Union require unanimity. That helps to explain the long delays and the compromises on rates, as countries with cheap cigarettes or large tobacco industries resisted steep rises while others, including several with high duties already, pressed for more.",
+                                        "Differences in price between neighbouring countries encourage people to buy across borders and can feed smuggling. Raising the floor is meant to narrow those gaps. Because the changes are spread over several years, their effect on smoking and vaping rates will not be clear until well into the next decade.",
+                                        "Britain, which left the EU, sets its own duties and is introducing its own tax on vaping products separately."
+                                    ],
+                        "context":  "Taxation is regarded by the World Health Organization as one of the most effective ways of reducing smoking. The EU\u0027s previous tobacco tax rules predated the spread of vaping.",
+                        "perspectives":  "Supporters say higher and wider taxes will discourage use, especially by young people. Some argue that taxing vapes heavily may deter smokers from switching to them, while campaigners say the rates are too low.",
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/11/eu-countries-agree-to-tax-vapes-and-heated-tobacco-for-the-first-time-but-critics-say-the-"
+                                        },
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/news/europe/2026/1211/1602606-eu-tobacco-levy/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/vape.jpg",
+                                      "caption":  "An e-cigarette and vaping liquid (file photo)",
+                                      "credit":  "Lindsay Fox from Newport beach, United States, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "E-cigarette and e-liquid"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/vape-2.jpg",
+                                       "caption":  "Heated tobacco devices, now to be taxed across the EU (file photo)",
+                                       "credit":  "Aphis Marta, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Heated tobacco devices"
+                                   }
+                    },
+                    {
+                        "id":  "gut",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "ageing",
+                                     "medical research",
+                                     "gut health"
+                                 ],
+                        "headline":  "People Who Reach 100 Share a Curious Gut Trait",
+                        "deck":  "Microbes in centenarians reshape bile acids in a way that improved the health of old mice",
+                        "body":  [
+                                     "Scientists have found that the gut bacteria of centenarians are unusually busy altering bile acids.",
+                                     "When the same ability was given to bacteria fed to elderly mice, the animals handled sugar better and carried less fat."
+                                 ],
+                        "article":  [
+                                        "What keeps a few people going past 100? One clue may lie in the gut, according to a study from the University of California, San Diego, published last month in the journal Cell Metabolism.",
+                                        "The researchers compared samples from 48 young adults, 107 older adults and 125 centenarians. The oldest group had a higher share of certain modified bile acids, the substances that help digest fats and also act as chemical signals in the body.",
+                                        "Their gut microbes also carried more of a gene for an enzyme called bile salt hydrolase, which changes those acids. The authors suggest that this shift with age may be protective rather than harmful, which challenges the assumption that changes in an ageing microbiome are bad news.",
+                                        "To test the idea, the team engineered a gut bacterium to keep producing the enzyme and gave it to mice 82 weeks old, which is elderly for a mouse. After 20 weeks the animals responded better to insulin and had less body fat.",
+                                        "The limits are important. The study does not show that these microbes caused anyone to live longer, and it does not show that the engineered bacteria extend life. The authors also caution that old mice and human centenarians cannot be compared directly.",
+                                        "Bile acids are made in the liver from cholesterol and released into the gut to help absorb fats. Bacteria then modify many of them, and the altered forms can be taken back into the body, where they influence how it handles sugar, fat and inflammation. That two-way traffic is one reason scientists think the microbiome could affect health far from the intestines.",
+                                        "Studies of very old people are attractive because they have avoided or survived many of the illnesses that shorten lives. It is hard, however, to separate causes from effects: diet, medicines, where people live and how active they are all shape the microbes they carry. Researchers advise against buying supplements in the hope of copying a centenarian\u0027s gut.",
+                                        "The findings do offer researchers a specific target to study, at a time when interest in the microbiome\u0027s role in ageing is growing quickly."
+                                    ],
+                        "context":  "The gut contains trillions of microbes whose mix changes over a lifetime and has been linked to many aspects of health.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261202080902.htm"
+                                        },
+                                        {
+                                            "name":  "Newsweek",
+                                            "url":  "https://www.newsweek.com/scientists-studied-centenarians-gut-microbes-one-pattern-stood-out-12733444"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/gut.jpg",
+                                      "caption":  "Bacteroides, a common group of gut bacteria (file image)",
+                                      "credit":  "US gov, Public domain, via Wikimedia Commons",
+                                      "alt":  "Gut bacteria"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/gut-2.jpg",
+                                       "caption":  "The Geisel Library at UC San Diego, where the research was done (file photo)",
+                                       "credit":  "Stephen Bay, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Geisel Library"
+                                   }
+                    },
+                    {
+                        "id":  "reta",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "weight-loss drugs",
+                                     "ai",
+                                     "medical research"
+                                 ],
+                        "headline":  "Unapproved Weight-Loss Drug Draws Unexpected Reports",
+                        "deck":  "An AI analysis of Reddit posts found complaints from users of retatrutide that had not stood out in trials",
+                        "body":  [
+                                     "People taking retatrutide, a drug not yet approved anywhere, are describing side effects online that differ from those highlighted in trials.",
+                                     "Researchers warn the posts cannot prove the drug is to blame."
+                                 ],
+                        "article":  [
+                                        "Retatrutide is one of the most talked-about drugs in development for weight loss. It is not approved, yet many people are already buying products sold under its name.",
+                                        "Researchers at the University of Pennsylvania used AI to sift nearly 150,000 Reddit posts and comments from about 40,000 users. Their study was published in the journal JAMA Network Open. News accounts differ on how many of those users said they had taken the drug.",
+                                        "Alongside the digestive problems already familiar from clinical trials, users reported increased appetite, trouble sleeping, a faster heart rate and muscle-related symptoms.",
+                                        "The team is careful about what this means. It cannot say that retatrutide caused the symptoms, or even that the people posting were taking the genuine substance, since there is no legal supply and products sold on the grey market vary. The researchers describe the findings as a source of ideas to test, which justify closer safety monitoring.",
+                                        "The lead author declared a research grant from Novo Nordisk, which makes rival weight-loss medicines, and consulting fees from another drug company.",
+                                        "Retatrutide, developed by the drug company Eli Lilly, acts on three hormone pathways involved in appetite and energy use, which is why it is sometimes described as a triple agonist. Established medicines such as semaglutide act on one. Trial results showing large weight loss have fuelled excitement well before any regulator has ruled on it.",
+                                        "Using social media to spot side effects is a fairly new method. Its strength is speed and volume, and it can capture complaints that people do not mention to doctors. Its weakness is that posts are unverified, people who have problems may be more likely to write, and there is no comparison group. That is why the team presents its results as signals to be checked rather than proven risks.",
+                                        "The practical warning is straightforward: products bought outside the medical system have not been checked for what they contain or how much. Anyone considering weight-loss medication is advised to speak to a doctor or pharmacist."
+                                    ],
+                        "context":  "Demand for weight-loss injections has soared, creating a market for unlicensed and counterfeit versions sold online.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
+                                        },
+                                        {
+                                            "name":  "Penn Engineering",
+                                            "url":  "https://www.engineering.upenn.edu/stories/penn-engineers-use-ai-reddit-to-identify-potential-side-effects-of-unapproved-new-glp-1/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/reta.png",
+                                      "caption":  "The chemical structure of retatrutide",
+                                      "credit":  "Author unknown, Public domain, via Wikimedia Commons",
+                                      "alt":  "Diagram of the retatrutide molecule"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/reta-2.jpg",
+                                       "caption":  "The University of Pennsylvania\u0027s Perelman School of Medicine (file photo)",
+                                       "credit":  "Rehua, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Perelman School of Medicine building"
+                                   }
+                    },
+                    {
+                        "id":  "creativity",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "language",
+                                     "creative writing"
+                                 ],
+                        "headline":  "Humans and AI Write Best Stories Together, Study Finds",
+                        "deck":  "Machines scored higher for creativity, but people kept the stories varied and coherent",
+                        "body":  [
+                                     "An experiment with 879 people found that mixed teams of humans and AI struck the best balance between inventive and varied writing.",
+                                     "AI alone was judged more creative, while people were better at keeping a story\u0027s thread."
+                                 ],
+                        "article":  [
+                                        "Can a machine help us write, without making everything sound the same? A study in the Proceedings of the National Academy of Sciences suggests that the answer depends on who is in the room.",
+                                        "Researchers, with the Cornell assistant professor Nori Jacoby as senior author, recruited 879 participants. They set up three kinds of group: people only, AI agents only, and a mixture of the two. Each group revised short stories creatively over 25 rounds, passing them along as they went.",
+                                        "The AI contributions were rated as more creative. But the human writers were better at preserving continuity, so that a story still resembled itself, and at keeping the collection of stories varied.",
+                                        "The mixed groups achieved the best balance of the two qualities, doing better on that combined measure than either people or machines alone.",
+                                        "The work adds to a wider debate. Earlier research, including a 2024 study, found that AI help made individual stories score higher for creativity while making them noticeably more similar to one another. A tool can raise each writer\u0027s work yet narrow the range of what gets written.",
+                                        "The design matters because it tracks what happens over many rounds rather than in a single exchange. When stories are passed along repeatedly, small habits can compound. A tool that nudges every writer towards similar phrases or plots might have little visible effect once, but a large one after dozens of revisions.",
+                                        "That concern, sometimes called homogenisation, has been raised about everything from job applications to school essays. The new results suggest that keeping people actively involved may help to offset it, although they do not say how much human input is needed, or whether professional writers would behave like the volunteers in the study.",
+                                        "The experiment used short stories in a controlled setting, so it cannot show how the same effects play out in novels, journalism or everyday writing over longer periods."
+                                    ],
+                        "context":  "As AI writing tools spread, researchers are studying whether they widen or flatten the range of human expression.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+                                        },
+                                        {
+                                            "name":  "The Factum",
+                                            "url":  "https://thefactum.ai/articles/368c4207-6c1f-4bd5-9688-db98f4a12043"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/creativity.jpg",
+                                      "caption":  "McGraw Tower at Cornell University, which led the study (file photo)",
+                                      "credit":  "P. Hughes, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "McGraw Tower"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/creativity-2.jpg",
+                                       "caption":  "Writing with a laptop (file photo)",
+                                       "credit":  "Shixart1985, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Person writing beside a laptop"
+                                   }
+                    },
+                    {
+                        "id":  "galaxy",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "galaxies",
+                                     "dark matter"
+                                 ],
+                        "headline":  "Dark Matter Galaxy Found at End of a Strange Trail",
+                        "deck":  "A small galaxy full of invisible matter sits in a line of neighbours that seem to have almost none",
+                        "body":  [
+                                     "Astronomers in Hawaii have measured a dwarf galaxy dominated by dark matter at the end of a chain of galaxies that lack it.",
+                                     "The odd pairing may support the idea that the trail was born in a violent collision, though that is not proven."
+                                 ],
+                        "article":  [
+                                        "One of the stranger puzzles in astronomy has a new piece. A line of small galaxies in a group around the galaxy NGC 1052 has drawn attention because several of them appear to contain little or no dark matter, the unseen substance thought to hold most galaxies together.",
+                                        "Now a team using the Keck Observatory in Hawaii has studied a galaxy at the western end of that trail, known as LEDA 4014647. By measuring how its stars move, they found that dark matter makes up about 70 per cent of the mass within its inner region.",
+                                        "The galaxy is described as the oldest, most compact and brightest member of the line. Its neighbours, known as DF2, DF4 and DF9, were previously found to be almost free of dark matter.",
+                                        "One explanation is a high-speed collision between two dwarf galaxies. Such a crash could separate gas from dark matter, with the gas then forming a string of new galaxies behind, while the dark matter travels on.",
+                                        "The study, led by Daniel Vaz and published in Monthly Notices of the Royal Astronomical Society, is cautious. The authors say the galaxy could be an ordinary member of the group that happens to line up with the trail by chance, and that the collision idea remains unconfirmed.",
+                                        "Dark matter is inferred from its gravity. Stars at the edges of galaxies, and galaxies within clusters, move far faster than the visible matter alone could explain. It is thought to make up most of the matter in the universe, so a galaxy that seems to have very little of it is a surprise that theorists have to account for.",
+                                        "When the first such object in this group was announced in 2018, some astronomers questioned the distance measurements on which the claim rested. Further observations have since turned up more examples. A galaxy rich in dark matter at one end of the same line gives researchers a new way to test how the whole structure may have formed.",
+                                        "More detailed observations of the galaxies\u0027 light, along with computer simulations, should help decide between the two."
+                                    ],
+                        "context":  "Dark matter has never been detected directly. Galaxies that seem to lack it are important tests of theories about what it is and how galaxies form.",
+                        "sources":  [
+                                        {
+                                            "name":  "W. M. Keck Observatory",
+                                            "url":  "https://keckobservatory.org/leda4014647/"
+                                        },
+                                        {
+                                            "name":  "Monthly Notices of the RAS",
+                                            "url":  "https://academic.oup.com/mnras/article/552/4/stag1895/8875684"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/galaxy.jpg",
+                                      "caption":  "NGC 1052-DF2, one of the galaxies in the trail that lack dark matter (Hubble image)",
+                                      "credit":  "NASA, ESA, and P. van Dokkum (Yale University), CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Faint galaxy NGC 1052-DF2"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/galaxy-2.jpg",
+                                       "caption":  "The Keck telescopes on Mauna Kea, Hawaii (file photo)",
+                                       "credit":  "Kevstan, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Keck Observatory domes"
+                                   }
+                    },
+                    {
+                        "id":  "roman",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "roman britain"
+                                 ],
+                        "headline":  "Student Finds Roman Gold on Her First Dig",
+                        "deck":  "A seven-centimetre length of gold chain came out of the ground in Northumberland on her first day",
+                        "body":  [
+                                     "A first-year Newcastle University student uncovered a piece of Roman gold chain on the first day of her first excavation.",
+                                     "The university says it is so well preserved that, if complete, it could still be worn."
+                                 ],
+                        "article":  [
+                                        "Most archaeologists wait years for a find like it. Elise Zallu, a first-year student at Newcastle University, lifted a section of Roman gold chain from the soil on the first day of her first dig.",
+                                        "The piece is about seven centimetres long and was made using a technique in which small loops of gold wire are linked through one another. The university says it is in such good condition that, were it complete, it could be worn today.",
+                                        "The excavation, at Redesdale in Northumberland, was a training dig held in the summer, which reports say involved 52 first-year students. The university announced the discoveries last month.",
+                                        "The chain was not the only prize. The team recovered a red carnelian gemstone engraved with an image of Jupiter, the chief of the Roman gods, and a gilded fitting associated with cavalry equipment.",
+                                        "There was also a folded sheet of lead bearing traces of a Latin inscription. Researchers are still studying it to find out whether it was a commercial seal, a personal message or perhaps a curse tablet, on which Romans scratched appeals to the gods to punish someone.",
+                                        "Training excavations are how many archaeologists learn the basics: cutting back soil in thin layers, recording exactly where each object lies and resisting the urge to pull things out too quickly. That record is often as valuable as the find itself, because the position of an object helps to show when and how it was lost.",
+                                        "The items will now be cleaned, conserved and studied. Specialists can examine the gold to learn how the chain was made, while imaging techniques may help to read the letters on the lead sheet without unfolding it and risking damage. Objects of this kind help to show that life on the frontier involved more than soldiering, with personal ornaments, religious images and written messages all finding their way north.",
+                                        "Newcastle\u0027s staff, students and partners have investigated the site since the early 1990s, with major campaigns in the 1990s and in 2010. These latest finds were scattered objects from the excavation, not a buried hoard."
+                                    ],
+                        "context":  "Redesdale lies on a Roman route running north from Hadrian\u0027s Wall into what is now Scotland, an area with a long military history.",
+                        "sources":  [
+                                        {
+                                            "name":  "Hexham Courant",
+                                            "url":  "https://www.hexham-courant.co.uk/news/26742578.roman-gold-chain-found-newcastle-university-student/"
+                                        },
+                                        {
+                                            "name":  "EuropaWire",
+                                            "url":  "https://news.europawire.eu/newcastle-university-archaeology-students-unearth-rare-roman-gold-chain-and-military-treasures-in-northumberland/eu-press-release/2026/11/19/16/22/06/188788/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/roman.jpg",
+                                      "caption":  "Redesdale in Northumberland, the valley where the dig took place (file photo)",
+                                      "credit":  "Oliver Dixon, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Countryside in Redesdale"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/roman-2.jpg",
+                                       "caption":  "The Armstrong Building at Newcastle University (file photo)",
+                                       "credit":  "Andrew Curtis, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Armstrong Building"
+                                   }
+                    },
+                    {
+                        "id":  "thmouis",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient egypt",
+                                     "ancient rome"
+                                 ],
+                        "headline":  "Lost Roman Public Building Emerges in the Nile Delta",
+                        "deck":  "Fallen granite columns had sealed in 741 coins, official seals and stone weights",
+                        "body":  [
+                                     "Archaeologists in Egypt have uncovered a monumental Roman building at the ancient city of Thmouis.",
+                                     "Hundreds of coins and other objects lay beneath its fallen columns. Its exact purpose is still unknown."
+                                 ],
+                        "article":  [
+                                        "The first hint came in 2007, when a survey at Tell Timai, the site of ancient Thmouis, turned up fragments of pink granite. There is no granite in the Nile Delta: it had been brought from Aswan, far to the south, at considerable expense.",
+                                        "Excavation has now revealed a monumental public building. Its great granite columns lay where they fell, covering 741 coins, mostly from the fifth and sixth centuries, along with lead document seals, stone weights and rows of storage jars.",
+                                        "Those finds suggest the building was used for administration and trade rather than worship or defence. One suggestion is that it formed part of a Roman forum, the civic heart of a town, but the team says its function is still under investigation.",
+                                        "The structure appears to have collapsed between the fourth and sixth centuries, possibly because of an earthquake, and the ground was later used for burials.",
+                                        "Only about 15 per cent of it has been excavated. The results are set out in a study by Jay Silverstein and colleagues, who say it is evidence of a previously undocumented Roman monument in what was a major administrative centre of the region.",
+                                        "Thmouis stood a short distance from the older city of Mendes and gradually took over its role as the capital of the district. In the Roman period it was a place where taxes were recorded and goods moved through, and earlier finds there include charred papyrus documents that preserve details of local administration.",
+                                        "The Delta is a difficult place for archaeology. High groundwater, farming and the reuse of stone over centuries have destroyed or buried much of what once stood there, so intact collapse layers are valuable. Because the fallen columns sealed what lay beneath them, the objects can be studied together as a group from a particular moment in the life of the building.",
+                                        "Coverage so far comes largely from specialist news sites summarising the paper, so details such as the coin count and dating are best treated as the team\u0027s reported figures."
+                                    ],
+                        "context":  "Thmouis became one of the most important towns of the eastern Delta in Greek and Roman times, but its remains have been far less studied than sites further south.",
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/monumental-roman-building-discovered-in-egypts-nile-delta/"
+                                        },
+                                        {
+                                            "name":  "Greek Reporter",
+                                            "url":  "https://greekreporter.com/2026/12/08/roman-building-ancient-coins-egypt/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/thmouis.jpg",
+                                      "caption":  "A mosaic of Queen Berenice II found at ancient Thmouis in an earlier era of excavation (file photo)",
+                                      "credit":  "Following Hadrian, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Mosaic from Thmouis"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/thmouis-2.jpg",
+                                       "caption":  "A shrine at Timai, the site of ancient Thmouis, in a historical engraving",
+                                       "credit":  "William Angus / After Henry Salt, Public domain, via Wikimedia Commons",
+                                       "alt":  "Engraving of a shrine at Timai"
+                                   }
+                    },
+                    {
+                        "id":  "flood",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "flooding",
+                                     "climate"
+                                 ],
+                        "headline":  "New Flood Strategy Puts 6 Million Homes in Focus",
+                        "deck":  "The Environment Agency wants communities to share the planning, and is asking the public for views",
+                        "body":  [
+                                     "The Environment Agency has published a new strategy for flooding and coastal erosion in England, with more than six million properties currently at risk.",
+                                     "The government points to 4.2 billion pounds of defence funding, which is not new money."
+                                 ],
+                        "article":  [
+                                        "With the wet season under way, the Environment Agency has set out how it thinks England should cope with floods and crumbling coasts from 2027. The draft was published on 8 December and is open for comment until 12 January.",
+                                        "Reports put the number of properties now at risk at between 6.2 and 6.3 million, a figure that could rise to about 8 million by the middle of the century as the climate changes.",
+                                        "The strategy puts more weight on local partnerships. Mayors, new regional water bodies, infrastructure operators and community groups would help shape a rolling programme of projects, alongside work by National Highways and Network Rail to reduce disruption. It also seeks views on public education, better forecasting, help for farmers and the use of nature to slow water.",
+                                        "The government says it is investing 4.2 billion pounds between April 2026 and March 2029 to repair and build defences, protecting about 200,000 properties and avoiding an estimated 27.9 billion pounds of economic damage. Reports note that this is existing programme funding, not a fresh allocation.",
+                                        "Flood Re, the scheme that helps make home insurance affordable in flood-prone areas, has urged ministers to treat insurance as a central part of preparing people.",
+                                        "England has suffered a series of damaging winters, with rivers, surface water and the sea all capable of causing harm. Surface water flooding, when heavy rain overwhelms drains, can strike places far from any river and often with little warning. Coastal communities face the added problem of erosion, where in some locations defending every home may not be practical.",
+                                        "Anyone who wants to check their own risk can look up their address on the government\u0027s flood maps and sign up for free flood warnings. People are also encouraged to take part in the consultation, particularly where local knowledge about drains, ditches and past floods could affect which projects are chosen first.",
+                                        "Separately, government climate advisers have warned that Scotland is not ready for the risks it faces."
+                                    ],
+                        "context":  "Flooding is one of the most serious climate risks facing the UK, with heavier winter rain expected as the world warms.",
+                        "sources":  [
+                                        {
+                                            "name":  "Energy Live News",
+                                            "url":  "https://www.energylivenews.com/2026/12/09/new-flood-plan-to-protect-homes-and-infrastructure-from-changing-climate/"
+                                        },
+                                        {
+                                            "name":  "Nature World News",
+                                            "url":  "https://www.natureworldnews.com/articles/74367/20261211/englands-environment-agency-unveils-new-flood-strategy-leaning-farmers-nature-based-defences.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/flood.jpg",
+                                      "caption":  "The Thames Barrier, one of England\u0027s best-known flood defences (file photo)",
+                                      "credit":  "Stephen Craven, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Thames Barrier"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/flood-2.jpg",
+                                       "caption":  "A flood defence bank beside the River Vyrnwy (file photo)",
+                                       "credit":  "Andrew Shannon, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Grassy flood bank beside a river"
+                                   }
+                    },
+                    {
+                        "id":  "pound",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "retail",
+                                     "jobs",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Poundland Rescue Hangs on Bids as Sale Begins",
+                        "deck":  "Administrators launch a weekend sale on one of the busiest shopping weekends while they weigh offers",
+                        "body":  [
+                                     "Poundland is in administration and its future is still unresolved as shoppers head out for one of the busiest weekends before Christmas.",
+                                     "Potential buyers were asked to submit binding offers on Friday."
+                                 ],
+                        "article":  [
+                                        "One of the most familiar names on British high streets is waiting to learn whether it can be rescued.",
+                                        "The administrator, AlixPartners, set Friday as the deadline for binding offers. No signed deal had been reported by the time of writing.",
+                                        "The field has narrowed. Reports say Xyra and the German investment firm Zachert have pulled out, while Martin Property Group and Premier Quality Foods were still among the names linked to a bid.",
+                                        "A sale has been ordered for this weekend to bring in shoppers. One report said it was a genuine effort to increase footfall rather than a closing-down sale.",
+                                        "If nobody offers to take on the whole business, administrators are expected to continue talking to firms interested in parts of it. Tesco, B\u0026M and Lidl are among those that have been linked with store sites.",
+                                        "Poundland\u0027s owners met the Business Secretary in the run-up to the collapse, but the government has ruled out a bailout, according to City AM.",
+                                        "Poundland opened its first shop in 1990, built on the simple promise that everything cost one pound. In recent years it moved to a range of price points as costs rose and the single price became harder to sustain. It grew into a chain with hundreds of stores, many of them in town centres where other retailers have left.",
+                                        "That is why the outcome matters beyond the company. A busy discount shop can draw people to a high street and support neighbouring businesses, and its closure can leave a large empty unit. Gift card holders and customers with returns are usually advised in an administration to use vouchers and resolve any problems promptly, since terms can change. For customers, stores are trading as normal for now. For staff, the coming days are likely to show how many shops and jobs can be saved."
+                                    ],
+                        "context":  "Discount retailers have faced rising wage, tax and rent costs, together with intense competition from supermarkets and online sellers.",
+                        "sources":  [
+                                        {
+                                            "name":  "Express and Star",
+                                            "url":  "https://www.expressandstar.com/news/poundland-launches-pre-christmas-sale-for-busiest-weekend-of-the-year-for-retailers-as-bidding-deadline-nears-9501120"
+                                        },
+                                        {
+                                            "name":  "City AM",
+                                            "url":  "https://cityam.com/government-snubs-poundland-bailout-hopes"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/pound.jpg",
+                                      "caption":  "A Poundland in Thetford holding an administration sale, December 2026",
+                                      "credit":  "Frankinnit, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Poundland shop with sale signs"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/pound-2.jpg",
+                                       "caption":  "A Poundland branch in Newport (file photo)",
+                                       "credit":  "Editor5807, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Poundland shop front"
+                                   }
+                    },
+                    {
+                        "id":  "strictly",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "television",
+                                     "strictly come dancing"
+                                 ],
+                        "headline":  "Five Couples Dance for a Place in the Strictly Final",
+                        "deck":  "Tonight\u0027s semi-final asks each pair to perform twice before the results on Sunday",
+                        "body":  [
+                                     "Strictly Come Dancing reaches its semi-final on BBC One at 6.30 this evening.",
+                                     "Five couples remain, with the final a week today."
+                                 ],
+                        "article":  [
+                                        "The glitterball is almost within reach. Five couples take to the floor tonight, each dancing two routines, with a place in next Saturday\u0027s final at stake.",
+                                        "The pairs are Dani Dyer with Nikita Kuzmin, Tabby Stoecker with Mark Karmalita, Delta Goodrem with Kai Widdrington, John Nellis with Katya Jones, and Lacey Turner with Vito Coppola. Turner is reported to be the bookmakers\u0027 favourite.",
+                                        "The show is hosted by Emma Willis, Josh Widdicombe and Johannes Radebe and runs until 8.25pm.",
+                                        "As usual, the judges\u0027 marks are combined with the public vote. The two couples at the bottom of the combined leaderboard face each other in a dance-off, shown in the results programme on Sunday at 7.15pm.",
+                                        "The final is on Saturday 19 December at 6.30pm, and a Christmas special follows on Christmas Day.",
+                                        "Each series begins in September with a larger line-up of celebrities, each paired with a professional dancer, and one couple usually leaves each week. By this stage the judges expect polished technique as well as performance, and a single poor routine can be decisive. Scores from the panel count for half of the combined ranking, with viewers\u0027 votes supplying the other half.",
+                                        "The programme\u0027s format has been sold around the world under the title Dancing with the Stars. At home it remains one of the few shows that large audiences still watch live, partly because the public vote gives viewers a direct say in who goes through.",
+                                        "The semi-final is often regarded as one of the most demanding nights of the series, because dancers must learn and perform two routines in the same week."
+                                    ],
+                        "context":  "Strictly has been a fixture of autumn Saturday nights on the BBC since 2004.",
+                        "sources":  [
+                                        {
+                                            "name":  "Gazet Magazine",
+                                            "url":  "https://gazetmagazine.com/stories/strictly-come-dancing-2026-final-date-time-semi-final-couples"
+                                        },
+                                        {
+                                            "name":  "World Today News",
+                                            "url":  "https://www.world-today-news.com/strictly-come-dancing-semi-final-airs-6-30pm-saturday-december-12-with-six-couples-performing-two-dances-each/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/strictly.jpg",
+                                      "caption":  "Semi-finalist Lacey Turner (file photo)",
+                                      "credit":  "AnemoneProjectors, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Lacey Turner"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/strictly-2.jpg",
+                                       "caption":  "Semi-finalist Delta Goodrem (file photo)",
+                                       "credit":  "Granada, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Delta Goodrem"
+                                   }
+                    },
+                    {
+                        "id":  "xmas",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "music",
+                                     "christmas",
+                                     "charity"
+                                 ],
+                        "headline":  "Mr Blobby Joins a Crowded Race for Christmas Number One",
+                        "deck":  "Broadcasters, farmers and a pink legend of the 1990s are all releasing songs, several of them for charity",
+                        "body":  [
+                                     "The battle for the Christmas number one is filling up, with several charity singles among the contenders.",
+                                     "The winner will be revealed on Christmas Day."
+                                 ],
+                        "article":  [
+                                        "It would not be December without a scramble for the top of the charts, and this year\u0027s field is a colourful one.",
+                                        "Mr Blobby, who had a Christmas number one in 1993, has teamed up with The Wild Things for a song called Alone at Christmas.",
+                                        "Jeremy Clarkson\u0027s Hawkstone Farmers Choir has released Let\u0027s Raise a Glass, with money going to five charities.",
+                                        "Sam Thompson and Pete Wicks, with Florrie Bark, are behind a single called Chrismassy, raising money for the children\u0027s cancer charity Be More Fab. And the talkSPORT presenters Jamie O\u0027Hara and Jason Cundy have released Merry Guffmas in aid of Solving Kids\u0027 Cancer UK. Bet365 initially offered odds of 200 to 1 on it.",
+                                        "The newcomers face a formidable opponent. Wham!\u0027s Last Christmas, a regular presence in the festive charts, is the bookmakers\u0027 favourite.",
+                                        "The first Christmas number one, Al Martino\u0027s Here in My Heart, topped the charts in 1952, the year the British singles chart began. Since then the title has gone to carols, pop ballads, novelty songs and campaigns organised online. In the late 2010s and early 2020s the food-themed songs of LadBaby dominated, raising money for food bank charities.",
+                                        "Streaming has made the task harder for new releases, because older festive favourites are played millions of times each December. Charity singles often rely on fans buying downloads, which carry more weight in the chart than a single stream. That gives a well-organised campaign a chance against the classics, particularly if it gathers momentum in the final days before the deadline.",
+                                        "The official Christmas number one, the 75th, will be announced on BBC Radio 1\u0027s chart show on 25 December. With downloads, streams and physical sales all counting, the campaigns will be asking supporters to act in the week that matters."
+                                    ],
+                        "context":  "The Christmas number one has been a British preoccupation for decades, and charity songs and novelty records have often competed for it.",
+                        "sources":  [
+                                        {
+                                            "name":  "Official Charts",
+                                            "url":  "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+                                        },
+                                        {
+                                            "name":  "PPC Land",
+                                            "url":  "https://ppc.land/sam-thompson-and-pete-wicks-join-the-christmas-number-1-race-for-charity/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/xmas.jpg",
+                                      "caption":  "Mr Blobby, back in the race (file photo)",
+                                      "credit":  "Annie Mole from London, UK, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Mr Blobby"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/xmas-2.jpg",
+                                       "caption":  "Jeremy Clarkson, whose Hawkstone choir has released a single (file photo)",
+                                       "credit":  "Ed Perchick, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Jeremy Clarkson"
+                                   }
+                    },
+                    {
+                        "id":  "darts",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "luke littler"
+                                 ],
+                        "headline":  "Littler Starts Title Defence With a 3-0 Win",
+                        "deck":  "A switch back to an old set of darts helps the champion average over 102 at Alexandra Palace",
+                        "body":  [
+                                     "Luke Littler opened the defence of his World Darts Championship title by beating Christian Kist without losing a set.",
+                                     "He averaged 102.10 and hit six 180s."
+                                 ],
+                        "article":  [
+                                        "The champion is off to a flying start. Luke Littler beat Christian Kist 3-0 on the opening night of the World Darts Championship at Alexandra Palace on Friday.",
+                                        "Littler averaged 102.10, and Kist did not get a single shot at a double in the first four legs. One report credited the winner with six maximum scores of 180 and nine successful doubles from 14 attempts.",
+                                        "It was a welcome performance after an uneven autumn. He lost in the first round of the World Grand Prix in October, and after a heavy defeat by Joe Cullen he went back to an older set of darts, which he calls his Gen 1s.",
+                                        "Littler is aiming to win the world title for a third year running.",
+                                        "Next he faces the winner of the match between Maik Kuivenhoven and Adam Sevada.",
+                                        "The match was the first chance for a large crowd to judge the champion\u0027s form. Averages above 100, the score per three darts, are regarded as excellent at this level, especially on an opening night when nerves and unfamiliar conditions often drag standards down.",
+                                        "Alexandra Palace, the north London venue known to fans as Ally Pally, has hosted the championship for many years, and its sessions are known for fancy dress and singing as much as for the darts. Matches are played in sets, with each set made up of legs counting down from 501, and the number of sets needed rises as the tournament goes on. Early rounds are therefore short, leaving little room for a slow start.",
+                                        "The championship runs over the Christmas period and into the new year, and has become one of the most watched events of the British sporting winter."
+                                    ],
+                        "context":  "Littler became a household name as a teenager and has since dominated much of the professional game.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.co.uk/darts/story/_/id/50753336/world-darts-championship-2027-first-round-luke-littler-live"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/darts.png",
+                                      "caption":  "Luke Littler (file photo)",
+                                      "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Luke Littler"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/darts-2.jpg",
+                                       "caption":  "Alexandra Palace in north London, home of the championship (file photo)",
+                                       "credit":  "The wub, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Alexandra Palace"
+                                   }
+                    },
+                    {
+                        "id":  "wwc",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "women\u0027s football",
+                                     "lionesses",
+                                     "world cup"
+                                 ],
+                        "headline":  "Lionesses Draw Morocco, Colombia and Denmark",
+                        "deck":  "England\u0027s route at next summer\u0027s World Cup in Brazil starts on 25 June",
+                        "body":  [
+                                     "England\u0027s women have been drawn in Group B of the 2027 World Cup, alongside Denmark, Colombia and Morocco.",
+                                     "They cannot meet the holders, Spain, before the final if both win their groups."
+                                 ],
+                        "article":  [
+                                        "England know their opponents for next summer\u0027s Women\u0027s World Cup after Friday\u0027s draw in Rio de Janeiro.",
+                                        "The Lionesses, ranked second in the world, face Morocco, ranked 65th, Colombia, 22nd, and Denmark, 11th. Their opening match is against Morocco on 25 June, the second day of the tournament, with the venue reported to be either Brasilia or Sao Paulo and still to be confirmed.",
+                                        "Two of the three are familiar. At the 2023 World Cup England beat Denmark 1-0 in the group stage and Colombia 2-1 in the quarter-finals.",
+                                        "Views differ on how hard the group is. Some coverage calls it rough, others a fair outcome for one of the highest-ranked teams.",
+                                        "The draw keeps the top four sides apart until the semi-finals. If England and Spain, the reigning champions, both win their groups, they could meet only in the final.",
+                                        "The 2027 tournament will be the first Women\u0027s World Cup held in South America. It follows the 2023 edition in Australia and New Zealand, where large crowds and television audiences were widely seen as a turning point for the women\u0027s game.",
+                                        "England go into it with a strong record under head coach Sarina Wiegman, who led them to the European title in 2022 and retained it in 2025, as well as to the 2023 World Cup final. A world title is the major prize still missing. The long journey and conditions in Brazil will be part of the planning, and the confirmation of venues will determine how far the squad must travel between group matches.",
+                                        "The Republic of Ireland were drawn with the United States, Sweden and the Philippines. Brazil, the hosts, are in Group A."
+                                    ],
+                        "context":  "England reached the final of the 2023 World Cup, losing to Spain.",
+                        "sources":  [
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.co.uk/football/story/_/id/50752603/england-2027-womens-world-cup-draw-denmark-colombia"
+                                        },
+                                        {
+                                            "name":  "England Football",
+                                            "url":  "https://www.englandfootball.com/articles/2026/Dec/11/fifa-womens-world-cup-2027-finals-draw-20261112"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/wwc.jpg",
+                                      "caption":  "England\u0027s Lionesses celebrating their 2025 European title (file photo)",
+                                      "credit":  "Department for Culture, Media and Sport, Public domain, via Wikimedia Commons",
+                                      "alt":  "Lionesses celebrating"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/wwc-2.jpg",
+                                       "caption":  "England head coach Sarina Wiegman (file photo)",
+                                       "credit":  "James Boyes from UK, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Sarina Wiegman"
+                                   }
+                    },
+                    {
+                        "id":  "cricket",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket"
+                                 ],
+                        "headline":  "England Cruise Through Their Only Test Warm-Up",
+                        "deck":  "Gus Atkinson takes four cheap wickets in Durban before the series with South Africa begins next week",
+                        "body":  [
+                                     "England have finished their single warm-up match in South Africa on top, after bowling a home invitation side out for 52.",
+                                     "The first Test starts in Johannesburg on 17 December."
+                                 ],
+                        "article":  [
+                                        "England\u0027s preparations for the series in South Africa could hardly have started better with the ball. At Kingsmead in Durban they dismissed a Cricket South Africa Invitation XI for just 52, with Gus Atkinson taking four wickets for 15 runs.",
+                                        "England had batted first and made 369. In their second innings Ben Duckett and Emilio Gay both scored half-centuries as the lead grew beyond 300.",
+                                        "The home side offered far more resistance second time around, with Jorich van Schalkwyk finishing unbeaten on 105 on the final day.",
+                                        "Most reports give the match to England by 311 runs, although at least one scorecard lists it as a draw. It was a three-day practice game rather than a full international, so the result does not count towards any official record.",
+                                        "The real business starts on 17 December with the first of three Tests, in Johannesburg. The second is in Centurion from 26 December and the third in Cape Town from 3 January, with one-day internationals to follow.",
+                                        "Touring sides now often play only one warm-up match before a Test series, leaving little time to adjust to the pitches, the light and, in places, the altitude. Johannesburg in particular sits high above sea level, where the ball tends to travel further through the air than at coastal grounds such as Durban.",
+                                        "South Africa are a formidable opponent at home, and won the World Test Championship final at Lord\u0027s in 2025. England will need their batters to convert starts into large scores and their bowlers to stay fit through three matches packed into less than three weeks. Matches in this period, including the traditional Boxing Day Test, usually draw large crowds and many travelling supporters.",
+                                        "South African pitches have traditionally offered help to quick bowlers, which makes Atkinson\u0027s form an encouraging sign for the tourists."
+                                    ],
+                        "context":  "England\u0027s winter tour is one of the most anticipated series of the cricket calendar, with the Tests spanning Christmas and New Year.",
+                        "sources":  [
+                                        {
+                                            "name":  "SA Cricket Magazine",
+                                            "url":  "https://www.sacricketmag.com/england-skittle-csa-invitation-xi-for-52/"
+                                        },
+                                        {
+                                            "name":  "Cricket World",
+                                            "url":  "https://www.cricketworld.com/england-beat-csa-invitation-xi-by-311-runs-in-tour-warm-up/114753.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-12-morning/cricket.jpg",
+                                      "caption":  "England batter Ben Duckett, who made a half-century in Durban (file photo)",
+                                      "credit":  "Charltonkyle, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Ben Duckett raising his bat"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-12-morning/cricket-2.jpg",
+                                       "caption":  "Newlands in Cape Town, venue for the third Test (file photo)",
+                                       "credit":  "EGilham, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Newlands cricket ground below Table Mountain"
+                                   }
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "General Killed in Kyiv Car Bombing",
+                       "text":  "Brigadier General Serhii Sirchenko was among four people killed by a car bomb in central Kyiv on Friday, police say. Ukraine is treating it as a terrorist attack and blames Russia.",
+                       "source":  {
+                                      "name":  "Kyiv Independent",
+                                      "url":  "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Manchester City Host Chelsea This Evening",
+                       "text":  "The pick of today\u0027s Premier League games kicks off at the Etihad at 5.30pm. Leaders Arsenal are at home to Bournemouth this weekend.",
+                       "source":  {
+                                      "name":  "World in Sport",
+                                      "url":  "https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Bath Visit Cardiff in Champions Cup",
+                       "text":  "Cardiff host Bath at the Arms Park today in the second round of European rugby\u0027s top competition.",
+                       "source":  {
+                                      "name":  "RugbyPass",
+                                      "url":  "https://www.rugbypass.com/live/bath-vs-cardiff-blues/head-to-head/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Meteor Shower Peaks Sunday Night",
+                       "text":  "The Geminids are best watched from about 10pm on Sunday, with little moonlight. Forecasters warn that cloud and rain may spoil the view in many places.",
+                       "source":  {
+                                      "name":  "ITV News",
+                                      "url":  "https://www.itv.com/news/2026-12-10/geminid-meteor-shower-up-to-120-shooting-stars-an-hour-expected-this-weekend"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Milder, Wetter Days on the Way",
+                       "text":  "The Met Office expects a drier Sunday in the south, then much milder weather on Monday and Tuesday with rain at times.",
+                       "source":  {
+                                      "name":  "Met Office",
+                                      "url":  "https://weather.metoffice.gov.uk/forecast/uk"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Ministers Probe Passport Data Claims",
+                       "text":  "The government says it is urgently investigating a possible breach of British nationals\u0027 data held on overseas immigration systems. A researcher\u0027s claim of about 830,000 exposed applications has not been independently verified.",
+                       "source":  {
+                                      "name":  "Business Upturn",
+                                      "url":  "https://businessupturn.com/technology/uk-orders-a-review-as-nigeria-confirms-breach-of-world-leaders-passport-data/"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Fifth Person Charged Over Nottingham Police Shooting",
+                       "text":  "A 30-year-old man has been charged with perverting the course of justice in connection with the shooting of PC Lee Lane in Nottingham city centre.",
+                       "source":  {
+                                      "name":  "BBC News via Beloud",
+                                      "url":  "https://www.beloud.com/news/151820353"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "Virginia Sets Out AI Safety Plans",
+                       "text":  "Governor Abigail Spanberger has proposed rules including criminal penalties for stripping safeguards from openly released AI models, and has called for national guardrails.",
+                       "source":  {
+                                      "name":  "WSLS",
+                                      "url":  "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Indian Firms Pledge UK Investment",
+                       "text":  "Indian companies have announced more than 550 million pounds of investment in Britain, expected to create over 1,400 jobs.",
+                       "source":  {
+                                      "name":  "Sunday Guardian Live",
+                                      "url":  "https://sundayguardianlive.com/news/indian-companies-announce-over-550-million-investment-in-uk-expected-to-create-more-than-1400-jobs-334243/"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Monarch Butterflies Bounce Back",
+                       "text":  "The conservation group WWF reports a 64 per cent rise in the monarch butterfly population in its review of the year, though the long-term trend is still downward.",
+                       "source":  {
+                                      "name":  "WWF",
+                                      "url":  "https://www.worldwildlife.org/news/stories/conservation-highlights-of-2026/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Digging Resumes at Sinai Site After 16 Years",
+                       "text":  "Archaeologists have returned to Tell el-Ghaba in northern Sinai and found well-preserved pottery and buildings.",
+                       "source":  {
+                                      "name":  "Archaeology Magazine",
+                                      "url":  "https://archaeology.org/news/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "First Views From New Space Telescope Keep Coming",
+                       "text":  "NASA says its Roman Space Telescope is at its observing position and will send home about 1.4 terabytes of data a day once routine science begins early next year.",
+                       "source":  {
+                                      "name":  "Space.com",
+                                      "url":  "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Iran Reports More Mine Strikes in Hormuz",
+                       "text":  "Iran\u0027s Revolutionary Guards claim more ships are hitting sea mines in the Strait of Hormuz despite US air cover. The claims have not been independently confirmed.",
+                       "source":  {
+                                      "name":  "CBS News",
+                                      "url":  "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Craigavon Store to Bring 50 Jobs",
+                       "text":  "The homeware chain Dunelm is creating 50 jobs at a new shop in Craigavon.",
+                       "source":  {
+                                      "name":  "NewsNow Northern Ireland",
+                                      "url":  "https://www.newsnow.co.uk/h/UK/Northern+Ireland"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "New Spider Found Between the Tides",
+                       "text":  "Korean researchers have described Paratheuma wido, a spider that lives on the shore of Wido island where the sea covers the rocks at high tide.",
+                       "source":  {
+                                      "name":  "Discover Wildlife",
+                                      "url":  "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/paratheuma-wido-discovery"
+                                  }
+                   }
+               ]
+}
