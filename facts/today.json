@@ -1,895 +1,855 @@
 {
-    "date":  "2026-12-12",
+    "date":  "2026-12-13",
     "facts":  [
                   {
-                      "id":  "voyager-one-light-day",
-                      "category":  "Space",
-                      "title":  "A radio message now takes a whole day to reach Voyager 1",
-                      "fact":  "On 18 November 2026, Voyager 1 became the first human-made object to get one light-day from Earth: about 26 billion kilometres.",
+                      "id":  "earliest-sunset",
+                      "category":  "Science",
+                      "title":  "Britain\u0027s earliest sunset is around now, not on the shortest day",
+                      "fact":  "In London the earliest sunset of the year falls around 12 December, more than a week before the shortest day. The latest sunrise does not arrive until about 30 or 31 December.",
                       "sections":  [
                                        {
-                                           "heading":  "How it got there",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "NASA launched Voyager 1 in 1977 to fly past Jupiter and Saturn. Flybys of those giant planets flung it outwards so fast that it never needed to stop. In 2012 it became the first spacecraft to cross into interstellar space, the region beyond the bubble of particles blown out by the Sun. It has simply kept coasting ever since."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What a light-day means",
-                                           "paragraphs":  [
-                                                              "A light-day is the distance light, or a radio signal, travels in 24 hours. So a command sent to Voyager on Monday arrives on Tuesday, and any reply gets home on Wednesday. Engineers still listen to the craft every day and send it commands weekly, knowing they must wait about two days to learn whether something worked. For scale, sunlight reaches Earth in a little over eight minutes. After nearly half a century, the most distant thing we have built has covered just one day of a light year. Its power supply is slowly running down, so instruments have been switched off one by one."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "NASA: Voyager 1 makes history reaching one light-day from Earth",
-                                          "url":  "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
-                                      },
-                                      {
-                                          "name":  "NASA Science: What is a light-day?",
-                                          "url":  "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tyler-grandson",
-                      "category":  "History",
-                      "title":  "A US president born in 1790 had a grandson alive until 2025",
-                      "fact":  "John Tyler, who took office in 1841, had a grandson, Harrison Ruffin Tyler, who died in May 2025 aged 96.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "The trick is two very late fathers. John Tyler was born in 1790, while George Washington was president. Widowed while in the White House, he married a much younger woman and kept having children into his sixties. One of them, Lyon Gardiner Tyler, was born in 1853. Lyon also remarried late in life, and his son Harrison was born in 1928, when Lyon was in his seventies."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it makes people stop",
-                                           "paragraphs":  [
-                                                              "Just three generations covered almost the whole history of the United States. Harrison became a chemical engineer, founded a water treatment company and worked to preserve his grandfather\u0027s plantation home. His brother Lyon Junior died in 2020, leaving him as the last surviving grandson. It is a neat reminder that history is not as far away as dates suggest: a long life, plus a couple of late births, can stretch a family across more than two centuries. So when someone says the 1840s are ancient history, you can point out that one family only recently lost a direct link to them."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Smithsonian Magazine: Last surviving grandson of President John Tyler dies at 96",
-                                          "url":  "https://www.smithsonianmag.com/smart-news/last-surviving-grandson-of-president-john-tyler-who-took-office-in-1841-dies-at-96-180986724/"
-                                      },
-                                      {
-                                          "name":  "NPR: Harrison Ruffin Tyler dies at 96",
-                                          "url":  "https://npr.org/2025/05/29/nx-s1-5415207/president-tyler-grandson-harrison-ruffin-tyler"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "iceland-mosquitoes",
-                      "category":  "Nature",
-                      "title":  "Iceland had no wild mosquitoes on record until October 2025",
-                      "fact":  "Three mosquitoes found north of Reykjavík in October 2025 were the first ever recorded living in Iceland\u0027s natural environment.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How they were found",
-                                           "paragraphs":  [
-                                                              "An insect enthusiast, Björn Hjaltason, spotted them at Kiðafell in the Kjós area and sent them to experts. The Natural Science Institute of Iceland confirmed they were Culiseta annulata, a large, hardy mosquito common elsewhere in northern Europe. It can see out the winter by sheltering in places such as outbuildings and cellars. Before this, the only Icelandic record was a single mosquito of another species found aboard a plane."
+                                                              "Our clocks assume every day is exactly 24 hours, but the time from one solar noon to the next varies through the year. This is because Earth\u0027s orbit is slightly oval and its axis is tilted. In December a solar day runs about half a minute long, so the Sun\u0027s midday drifts later by the clock, and it drags both sunrise and sunset later with it. The effect is rather like a clock that runs slightly out of step with the sky, and astronomers call the gap the equation of time."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Iceland had been famous as one of the very few places on Earth, along with Antarctica, without mosquitoes. Scientists are careful about the cause. The insects probably arrived on freight, and Iceland may already have been liveable for this species, so the find is not proof that warming alone let them in. Still, a warmer Arctic makes it easier for newcomers to settle, and researchers will be watching to see whether these ones stay. A single sighting is one thing; an established, breeding population is another, and that will take further surveys to judge."
+                                                              "Around the solstice, day length changes very slowly, so the drift wins for a while. Evenings start getting lighter in mid-December even though the total daylight is still shrinking, while mornings keep getting darker into the new year. If winter gloom gets you down, the good news is that the afternoons have just turned the corner. The shortest day this year is 21 December. The same quirk explains why sundials and wristwatches disagree by several minutes at certain times of the year."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NPR: Iceland mosquitoes found for the first time",
-                                          "url":  "https://www.npr.org/2025/10/22/nx-s1-5582748/iceland-mosquitoes-first-time"
-                                      },
-                                      {
-                                          "name":  "CNN: Iceland just found its first mosquitoes",
-                                          "url":  "https://www.cnn.com/2025/10/21/climate/iceland-mosquito-discovery"
+                                          "name":  "timeanddate: Sunrise and sunset in London",
+                                          "url":  "https://www.timeanddate.com/sun/uk/london?month=12"
                                       }
                                   ]
                   },
                   {
-                      "id":  "shortest-flight",
-                      "category":  "Geography",
-                      "title":  "The world\u0027s shortest scheduled flight is in Scotland, lasting about a minute",
-                      "fact":  "Loganair\u0027s hop between Westray and Papa Westray in Orkney covers about 2.7 km, and with a helpful wind has taken under a minute.",
+                      "id":  "shrew-shrinking-brain",
+                      "category":  "Nature",
+                      "title":  "Shrews shrink their own brains for winter, then grow them back",
+                      "fact":  "Common shrews get through winter by shrinking their skulls, brains and other organs, then regrowing them in spring. One study found the brain lost about 9% of its volume.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "The flight uses a small twin-engine Britten-Norman Islander with only a handful of seats. The timetable allows a minute and a half or so, including a little taxiing, and time in the air can be shorter still. The distance is less than the length of some major airport runway systems, and passengers barely have time to fasten their belts before they are preparing to land."
+                                                              "The effect is called Dehnel\u0027s phenomenon, after the Polish zoologist who described it. A Max Planck team scanned the same shrews with MRI as the seasons changed. The winter loss turned out to come mainly from water moving out of brain cells, rather than from the cells dying, which helps explain how the brain can bounce back. Because each animal was scanned more than once, the researchers could follow the change within individuals rather than comparing different shrews."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it exists",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "This is no tourist gimmick, although visitors do come for it. The route began in 1967 as a lifeline for people living on small islands where sea crossings can be slow or cut off by rough weather. Teachers, pupils, health workers and residents use it to get about. It is part of a wider network of inter-island flights from Kirkwall, and Guinness World Records recognises it as the shortest scheduled passenger flight of its kind. Some visitors make the trip purely to say they have done it, and the islands, with their ancient sites and seabirds, reward a longer stay too."
+                                                              "A shrew has a furious metabolism, cannot hibernate and has very little fat to fall back on. Brains are expensive to run, so having less of one in the leanest months saves energy. Scientists are interested because shrinking and recovering a brain without lasting damage is exactly what human brains struggle to do, and understanding the trick could one day inform research into brain disease. It is a striking example of a body being rebuilt to match the season, instead of simply enduring it."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Westray to Papa Westray flight",
-                                          "url":  "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight"
-                                      },
-                                      {
-                                          "name":  "CNN Travel: Flying the world\u0027s shortest scheduled flight",
-                                          "url":  "https://www.cnn.com/travel/article/worlds-shortest-flight-orkney-scotland/index.html"
+                                          "name":  "Max Planck Society: Seasonal brain shrinkage in shrews",
+                                          "url":  "https://www.mpg.de/25258209/rare-seasonal-brain-shrinkage-in-shrews-is-driven-by-water-loss"
                                       }
                                   ]
                   },
                   {
-                      "id":  "jingle-bells-space",
-                      "category":  "Culture",
-                      "title":  "The first tune played on instruments in space was Jingle Bells",
-                      "fact":  "In December 1965 the Gemini 6A astronauts played Jingle Bells to Mission Control on a tiny harmonica and a set of small bells.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "With Christmas near, Wally Schirra and Tom Stafford planned a prank. Over the radio they reported a mysterious object in a low orbit, with a command module and several smaller craft in front, and a pilot in a red suit. Before controllers could puzzle it out, out came the smuggled instruments: a miniature Hohner harmonica and some little bells."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it is remembered",
-                                           "paragraphs":  [
-                                                              "It was a light moment in a serious programme. Gemini 6A had just carried out the first close rendezvous between two crewed spacecraft, a skill NASA needed before it could go to the Moon. The harmonica ended up in the Smithsonian\u0027s National Air and Space Museum. One footnote for pedants: it was not the first music in space, as the Soviet cosmonaut Pavlo Popovych had already sung a Ukrainian song in orbit in 1962. Jingle Bells itself was written by James Lord Pierpont and published in 1857, and its words never actually mention Christmas at all."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Guinness World Records: First song played in space",
-                                          "url":  "https://www.guinnessworldrecords.com/world-records/105444-first-song-played-in-space"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: List of items smuggled into space",
-                                          "url":  "https://en.wikipedia.org/wiki/List_of_items_smuggled_into_space"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "geminids-asteroid",
-                      "category":  "Space",
-                      "title":  "Tomorrow night\u0027s meteor shower comes from an asteroid, not a comet",
-                      "fact":  "The Geminids, peaking on the night of 13 to 14 December, are debris linked to an asteroid called 3200 Phaethon.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Most meteor showers happen when Earth ploughs through dusty trails shed by icy comets. The Geminids are unusual. Their parent, Phaethon, looks like a rocky asteroid and loops round the Sun every 1.4 years, passing very close to it. Each December we cross the stream of grit that shares its orbit, and the fragments burn up high in the atmosphere as bright streaks."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How to see them",
-                                           "paragraphs":  [
-                                                              "This is a good year: the Moon is only a thin crescent and sets soon after the Sun. Get away from streetlights, wrap up very warmly, lie back and give your eyes at least 20 minutes to adjust. You do not need a telescope. Under perfect dark skies the rate can reach about 120 an hour, though most people will see far fewer. Meteors seem to stream from the constellation Gemini, but can appear anywhere in the sky. Quite how a rocky body sheds so much material is still a puzzle, with fierce heating near the Sun among the suggested explanations."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "NASA Science: Phaethon\u0027s Brood",
-                                          "url":  "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
-                                      },
-                                      {
-                                          "name":  "The Planetary Society: Meteor shower guide",
-                                          "url":  "https://www.planetary.org/articles/your-guide-meteor-shower"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "xmas-chi",
-                      "category":  "Language",
-                      "title":  "The X in Xmas stands for Christ, not for crossing him out",
-                      "fact":  "The X is the Greek letter chi, the first letter of the Greek word for Christ, and scribes used it as shorthand for centuries.",
+                      "id":  "first-traffic-light-exploded",
+                      "category":  "History",
+                      "title":  "London\u0027s first traffic light blew up",
+                      "fact":  "The world\u0027s first traffic signal, installed outside the Houses of Parliament in December 1868, ran on gas. Within weeks it exploded, badly injuring the police officer working it.",
                       "sections":  [
                                        {
                                            "heading":  "The history",
                                            "paragraphs":  [
-                                                              "In Greek, Christ is written Christos, beginning with a letter shaped like an X. Early Christians used it, often combined with the next letter, rho, as a sacred symbol. Writers copying texts by hand saved time and expensive parchment with such abbreviations. English scribes were using X for Christ around 900 years ago, and forms such as Xmas followed in later centuries."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why people think otherwise",
-                                           "paragraphs":  [
-                                                              "Because X now often means an unknown, a mistake or something deleted, Xmas can look like a modern attempt to take Christ out of Christmas. It is really the reverse of secular: the abbreviation grew out of religious writing. You can find the same habit in old forms such as Xtian for Christian. Many style guides still treat Xmas as too informal for serious writing, but that is a question of tone rather than theology. The same Greek letters still appear as the Chi Rho symbol in many churches, so you may well have seen the X of Xmas carved in stone or stitched on cloth without realising."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Xmas",
-                                          "url":  "https://en.wikipedia.org/wiki/Xmas"
-                                      },
-                                      {
-                                          "name":  "Dictionary.com: Why is Christmas abbreviated as Xmas?",
-                                          "url":  "https://www.dictionary.com/e/xmas-christogram/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "platypus-no-stomach",
-                      "category":  "Nature",
-                      "title":  "The platypus has no true stomach",
-                      "fact":  "A platypus\u0027s gullet leads more or less straight to its intestine, and it has lost the genes for making stomach acid and pepsin.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What the genes show",
-                                           "paragraphs":  [
-                                                              "A stomach in the usual sense is an acid bath where the enzyme pepsin starts breaking down protein. When scientists read the platypus genome, they found that several of the genes for this job had been deleted or disabled. There is a small widened pouch where you might expect a stomach, which is why some conservationists dislike the blunt claim, but it does not do a stomach\u0027s digestive work."
+                                                              "The design came from John Peake Knight, a railway signalling engineer. By day it used moving arms, like a railway signal, and by night red and green gas lamps. A constable had to operate it by hand. In January 1869 a leaking gas supply caused it to explode in the officer\u0027s face. Some accounts say he later died, but the better-supported version is that he was seriously burned. The signal was meant to help people, including Members of Parliament, cross a busy junction crowded with horse-drawn traffic."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The platypus is not alone. Many fish, including lungfish and some carp relatives, have also given up their stomachs, along with its cousins the echidnas. Studies suggest diet may play a part, though nobody knows for certain why it happened. Because the genes are gone, evolution is very unlikely to rebuild the organ. Add this to egg laying, venomous spurs on the males and a bill that senses electricity, and it is a truly odd mammal. Its food, mostly small water creatures, is ground up in the mouth with horny pads, as adults have no true teeth."
+                                                              "The accident put London off the idea, and the signal was taken away. Traffic lights did not return to the capital until the electric age in the 1920s. The episode is a neat example of a good idea arriving before the technology was ready. The colours survived, though: red for stop and green for go were borrowed from the railways and are still with us. Until electric signals arrived, busy junctions relied largely on police officers directing the traffic by hand, whatever the weather."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Genome Biology: Loss of gastric genes in platypus evolution",
-                                          "url":  "https://genomebiology.biomedcentral.com/articles/10.1186/gb-2008-9-5-r81"
+                                          "name":  "Smithsonian: When the street light first came to London",
+                                          "url":  "https://www.smithsonianmag.com/history/when-street-light-first-came-london-disaster-ensued-180970965/"
                                       },
                                       {
-                                          "name":  "Smithsonian Magazine: Many animals lost their stomachs",
-                                          "url":  "https://www.smithsonianmag.com/smart-news/many-animals-including-the-platypus-lost-their-stomachs-180948103/"
+                                          "name":  "Wikipedia: History of traffic lights",
+                                          "url":  "https://en.wikipedia.org/wiki/History_of_traffic_lights"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tut-meteorite-dagger",
-                      "category":  "History",
-                      "title":  "Tutankhamun was buried with a dagger made from a meteorite",
-                      "fact":  "Analysis in 2016 showed the iron blade found with the pharaoh has the nickel and cobalt levels typical of meteorite metal.",
+                      "id":  "krakatoa-heard-4800km",
+                      "category":  "Science",
+                      "title":  "Krakatoa\u0027s eruption was heard almost 3,000 miles away",
+                      "fact":  "When Krakatoa erupted in August 1883, people on the island of Rodrigues, about 4,800 km away in the Indian Ocean, heard it and took it for distant gunfire.",
                       "sections":  [
                                        {
-                                           "heading":  "How we know",
+                                           "heading":  "What happened",
                                            "paragraphs":  [
-                                                              "Howard Carter\u0027s team found the dagger among the wrappings of the mummy in the 1920s. Researchers later used X-ray fluorescence, which identifies elements without damaging an object. The blade contains nearly 11 per cent nickel, far more than you would expect in iron smelted from ore, plus cobalt in the proportion seen in iron meteorites."
+                                                              "The volcano, between Java and Sumatra, tore itself apart in a series of enormous explosions on 26 and 27 August. Ash darkened the region, and tsunamis caused most of the more than 36,000 recorded deaths. The sound that reached Rodrigues had travelled for around four hours. It is roughly like hearing in Britain a bang made in eastern Canada. Most of the island that held the volcano vanished, and a new cone, Anak Krakatau or \u0027child of Krakatoa\u0027, later rose from the sea."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it was precious",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Tutankhamun reigned more than 3,300 years ago, in the Bronze Age, before iron smelting was widespread. Workable iron was rare, and metal that had fallen from the sky may have seemed more special than gold. A 2022 study looked at how the blade was made and suggested it may have reached Egypt as a royal gift from Mitanni, a kingdom to the north. That idea is still debated, as is exactly which meteorite supplied the metal. It sits today with the rest of the king\u0027s treasures in Egypt. The next time you see an iron kitchen knife, it is worth remembering that the same metal was once rare enough to bury with royalty."
+                                                              "The pressure wave did not stop when it became inaudible. Barometers around the world registered it, and it circled the globe more than three times over the following days. Scientists could track it because weather stations were by then recording pressure and telegraphs could spread the news. It was one of the first natural disasters that the whole world followed, and measured, almost as it happened. Ash and gas high in the atmosphere also cooled global temperatures slightly and produced vividly red sunsets as far away as Britain."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Meteoritics \u0026 Planetary Science: The meteoritic origin of Tutankhamun\u0027s iron dagger blade",
-                                          "url":  "https://onlinelibrary.wiley.com/doi/10.1111/maps.12664"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Tutankhamun\u0027s meteoric iron dagger",
-                                          "url":  "https://en.wikipedia.org/wiki/Tutankhamun%27s_meteoric_iron_dagger"
+                                          "name":  "Wikipedia: 1883 eruption of Krakatoa",
+                                          "url":  "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
                                       }
                                   ]
                   },
                   {
-                      "id":  "christmas-banned",
-                      "category":  "History",
-                      "title":  "England\u0027s Parliament once banned Christmas",
-                      "fact":  "In 1647 Parliament abolished the feast of Christmas, and the ban stayed in force until the monarchy returned in 1660.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Puritans saw Christmas as having no basis in the Bible and as an excuse for drinking, gambling and disorder. After siding with Parliament in the Civil War, they were able to act. A 1645 directory of worship dropped the festival, and a 1647 ordinance abolished it along with Easter and Whitsun. Shops were expected to open as normal, and services and festive displays could be broken up."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The backlash",
-                                           "paragraphs":  [
-                                                              "People did not take it quietly. In Canterbury, efforts to make traders open on Christmas Day led to a riot, with footballs kicked about the streets, and trouble was reported elsewhere. Many families carried on celebrating in private. Oliver Cromwell often gets the blame, but the ordinance came before he became Lord Protector, although he belonged to the side that passed it. When Charles II was restored, Christmas came back with him. Scotland\u0027s reformed church was warier still, and Christmas did not become a public holiday there until 1958."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "National Army Museum: The war on Christmas",
-                                          "url":  "https://www.nam.ac.uk/explore/war-christmas"
-                                      },
-                                      {
-                                          "name":  "Institute of Advanced Legal Studies: On this day, 25 December 1647",
-                                          "url":  "https://ials.sas.ac.uk/news-events/blogs/day-25-december-1647-christmas-was-cancelled"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "alaska-east-west",
-                      "category":  "Geography",
-                      "title":  "Alaska is the most northerly, westerly and easterly US state",
-                      "fact":  "Because the Aleutian Islands cross the 180th meridian, some of Alaska lies in the eastern hemisphere, making it easternmost by longitude.",
+                      "id":  "online-14-day-cancel",
+                      "category":  "Life Pro Tip",
+                      "title":  "Bought it online? You usually get 14 days to change your mind",
+                      "fact":  "In the UK, most things bought online or by phone can be cancelled for any reason up to 14 days after delivery. There is no such automatic right for non-faulty goods bought in a shop.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Longitude is measured east and west from Greenwich, up to 180 degrees each way. The Aleutians stretch so far from mainland Alaska that they spill over that line. Amatignak Island, just on the western side, is the westernmost point of the United States, while Semisopochnoi Island, just over the line, technically has the highest eastern longitude. They are not far from each other."
+                                                              "The right comes from the Consumer Contracts Regulations. You tell the seller you are cancelling within the 14 days, then you have a further 14 days to send the item back. The refund is due within 14 days of the seller receiving it, or of you showing proof that you posted it. It covers buying from a business, not from a private individual. A clear email is the easiest way to cancel, because it leaves a dated record."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it is a bit of a trick",
+                                           "heading":  "The caveats",
                                            "paragraphs":  [
-                                                              "Nobody travelling across America would call a remote Aleutian island \u0027east\u0027. In everyday terms Maine is still the eastern end of the country. The International Date Line also bends around the islands so they share a date with the rest of Alaska. So the claim is true on the map\u0027s coordinates and odd in common sense, which is exactly what makes it a good pub question. The northernmost part is less contentious: it is at Point Barrow. If you want to win the argument, it pays to say by longitude before anyone else does."
+                                                              "Personalised or made-to-order items and perishable goods are excluded, as are some things once unsealed. You may have to pay return postage. With Christmas presents, the clock starts when the item arrives, not on 25 December, and the contract is with whoever bought it. Many retailers extend their returns windows for the festive season, but that is their choice, so check before you order. Faulty goods have separate, stronger rights. Keep the proof of postage, and photograph anything valuable before you send it back."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Aleutian Islands",
-                                          "url":  "https://en.wikipedia.org/wiki/Aleutian_Islands"
+                                          "name":  "GOV.UK: Accepting returns and giving refunds",
+                                          "url":  "https://www.gov.uk/accepting-returns-and-giving-refunds"
                                       },
                                       {
-                                          "name":  "Wikipedia: Geography of Alaska",
-                                          "url":  "https://en.wikipedia.org/wiki/Geography_of_Alaska"
+                                          "name":  "Which?: Returning something bought online",
+                                          "url":  "https://www.which.co.uk/consumer-rights/advice/i-want-to-return-something-bought-online-aqsD32m9r5P3"
                                       }
                                   ]
                   },
                   {
-                      "id":  "mistletoe-name",
+                      "id":  "deadline-prison-line",
                       "category":  "Language",
-                      "title":  "\u0027Mistletoe\u0027 may well mean \u0027dung on a twig\u0027",
-                      "fact":  "The word comes from Old English misteltān, \u0027mistel twig\u0027, and one explanation links mistel to an old Germanic word for dung.",
+                      "title":  "A \u0027deadline\u0027 was once a line you could be shot for crossing",
+                      "fact":  "During the American Civil War, a \u0027dead line\u0027 was a boundary inside a prison camp. Guards could shoot any prisoner who stepped over it.",
                       "sections":  [
                                        {
-                                           "heading":  "How the word was built",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "The second half is the more certain part: tān meant a twig. Later speakers misread the ending and it drifted into the modern \u0027toe\u0027. The first half is murkier. Some etymologists connect it with a word for dung, others with something sticky, so treat the less romantic version as a good theory rather than settled fact."
+                                                              "Captive soldiers mentioned the dead line in diaries from 1863. It was often just a rail or a rope set a short way inside the outer fence. The term became notorious through Andersonville, a badly overcrowded Confederate camp in Georgia, whose commander, Henry Wirz, was tried and executed after the war. The dead line featured in the evidence against him. Prisoners who reached across it, sometimes simply to get cleaner water or shade, risked being fired upon without warning."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why dung would make sense",
+                                           "heading":  "How the meaning changed",
                                            "paragraphs":  [
-                                                              "Mistletoe is a partial parasite that grows on the branches of trees such as apple, lime and poplar, taking water and nutrients from them while making some of its own food. Birds eat its white berries, then deposit or wipe off the very sticky seeds on other branches, where new plants sprout. To people watching, it could seem that mistletoe sprang from bird droppings. Not an image to dwell on during a festive kiss. The berries are also poisonous to people, so keep them away from children and pets. Kissing beneath it is a much later custom, which was well established in England by the eighteenth century."
+                                                              "The grim phrase faded after the war. It resurfaced in American newspaper offices around 1920, meaning the last moment at which copy could reach the printer. From there it spread to every office, classroom and tax return. There is some debate over how directly the newsroom sense descends from the prison one, but the prison line is the earliest well-documented use of the word for a limit on people. It is a useful thought the next time a looming date feels like a matter of life and death."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Merriam-Webster: mistletoe",
-                                          "url":  "https://www.merriam-webster.com/dictionary/mistletoe"
+                                          "name":  "Merriam-Webster: The bloody history of \u0027deadline\u0027",
+                                          "url":  "https://www.merriam-webster.com/wordplay/your-deadline-wont-kill-you"
                                       },
                                       {
-                                          "name":  "Dictionary.com: What is mistletoe and why do we kiss under it?",
-                                          "url":  "https://www.dictionary.com/articles/mistletoe"
+                                          "name":  "Etymonline: deadline",
+                                          "url":  "https://www.etymonline.com/word/deadline"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pineapple-two-years",
-                      "category":  "Food",
-                      "title":  "A pineapple can take two years to grow",
-                      "fact":  "From planting to harvest, a pineapple plant typically needs 18 to 24 months to produce a single main fruit.",
+                      "id":  "tongue-map-myth",
+                      "category":  "Body",
+                      "title":  "The tongue \u0027taste map\u0027 you learnt at school is wrong",
+                      "fact":  "You do not taste sweet only at the tip of your tongue or bitter only at the back. All the basic tastes can be detected wherever there are taste buds.",
                       "sections":  [
                                        {
-                                           "heading":  "How it grows",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Pineapples do not grow on trees. The plant is a low rosette of stiff, spiky leaves, and the fruit forms on a stalk rising from its centre. It takes many months to build up enough leaves before it can flower, and then about five more months for the fruit to ripen. Each pineapple is actually many small flowers\u0027 fruits fused together, which explains the pattern of segments on the skin."
+                                                              "In 1901 the German scientist David Hänig measured how sensitive different parts of the tongue\u0027s edge were to sweet, sour, salty and bitter. He found small differences. Later retellings, especially an influential 1942 account by the psychologist Edwin Boring, turned those slight variations into a diagram that looked like exclusive zones. The tidy picture then spread through textbooks for decades. Part of the problem was that the original graph had no clear scale, so modest differences in sensitivity looked far more dramatic than they were."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Try it at home",
+                                           "heading":  "How it really works",
                                            "paragraphs":  [
-                                                              "You can grow a new plant from the leafy top of a shop pineapple. Twist it off, strip the lowest leaves, let it dry briefly and set it in free-draining soil somewhere warm and bright. In Britain that means indoors or a heated greenhouse. Be patient: a crown is slower than the side shoots commercial growers often use, and a houseplant may take longer still, or never fruit at all. That long wait helps explain why pineapples were once such a luxury in Britain that wealthy hosts displayed them as status symbols."
+                                                              "Each taste bud holds cells able to respond to different kinds of chemicals, and there are buds on the soft palate and throat as well as the tongue. There is also a fifth taste, umami, the savoury quality of parmesan, mushrooms and soy sauce, which was not part of Hänig\u0027s study. You can test the myth yourself: put something salty on the tip of your tongue. You should notice it straight away, even though the old diagram suggests the tip is mainly for sweetness."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "University of Florida IFAS: Pineapple growing",
-                                          "url":  "https://ask.ifas.ufl.edu/publication/MG055"
+                                          "name":  "Smithsonian: The taste map is all wrong",
+                                          "url":  "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/"
                                       },
                                       {
-                                          "name":  "LSU AgCenter: A guide to homegrown pineapples",
-                                          "url":  "https://www.lsuagcenter.com/articles/page1684505748908"
+                                          "name":  "Wikipedia: Tongue map",
+                                          "url":  "https://en.wikipedia.org/wiki/Tongue_map"
                                       }
                                   ]
                   },
                   {
-                      "id":  "banana-radiation",
-                      "category":  "Science",
-                      "title":  "Bananas are slightly radioactive, and there\u0027s a unit for it",
-                      "fact":  "The \u0027banana equivalent dose\u0027, about 0.1 microsieverts, is an informal yardstick for explaining tiny amounts of radiation.",
+                      "id":  "pluto-first-orbit",
+                      "category":  "Space",
+                      "title":  "Pluto has not finished one orbit since we discovered it",
+                      "fact":  "Pluto was found in 1930, but takes about 248 years to go round the Sun. It will not complete its first lap since discovery until 2178.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Bananas are rich in potassium, and a small fraction of all natural potassium is potassium-40, which is radioactive. An average banana therefore gives off a handful of radioactive decays every second. So do potatoes, beans, nuts and, for that matter, you: potassium is essential for nerves and muscles, so your body always carries some."
+                                                              "The farther an object is from the Sun, the weaker the pull it feels and the longer its path, so it travels more slowly over a much greater distance. Pluto\u0027s orbit is also stretched and tilted. At times it comes closer to the Sun than Neptune does, although the two never collide because their orbits are locked in a repeating rhythm. It is also far smaller than our own Moon, which is one reason it was so hard to find and study."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The catch",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The unit is handy for comparing small exposures, but it should not be taken literally. Your body keeps its potassium level tightly controlled, so when you eat a banana you excrete a matching amount of the potassium you already had. Ten bananas do not leave you ten times more radioactive. The real lesson is that radiation is a normal part of everyday life, from rocks, food, cosmic rays and radon gas, and that the size of a dose matters far more than the mere word. Public health bodies compare real risks using the same unit family, microsieverts and millisieverts, so it is worth knowing they exist."
+                                                              "In the time since its discovery, Pluto has been named, taught to generations as the ninth planet, demoted to dwarf planet in 2006 and visited by NASA\u0027s New Horizons probe in 2015. All of that happened while it covered well under half of a single circuit. The American astronomer Clyde Tombaugh, who spotted it aged 24, worked from photographs of just a tiny arc of its journey. Tombaugh found it by comparing photographs taken on different nights and spotting the one dot that had moved."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Banana equivalent dose",
-                                          "url":  "https://en.wikipedia.org/wiki/Banana_equivalent_dose"
+                                          "name":  "Wikipedia: Pluto",
+                                          "url":  "https://en.wikipedia.org/wiki/Pluto"
                                       },
                                       {
-                                          "name":  "University of Groningen: Banana equivalent dose",
-                                          "url":  "https://www.rug.nl/education/courses/other-education/radiation-protection/a-z/a-z-data/banana-equivalent-dose?lang=en"
+                                          "name":  "NASA: Pluto fact sheet",
+                                          "url":  "https://www.nasa.gov/wp-content/uploads/2009/12/pluto_lithograph.pdf"
                                       }
                                   ]
                   },
                   {
-                      "id":  "robin-compass",
+                      "id":  "rubber-hand-illusion",
+                      "category":  "Mind",
+                      "title":  "Your brain can be fooled into adopting a rubber hand",
+                      "fact":  "If a hidden real hand and a visible rubber one are stroked at the same moment, many people soon feel that the fake hand is theirs.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Matthew Botvinick and Jonathan Cohen described the illusion in 1998. Your brain constantly combines sight, touch and your sense of where your limbs are. When what you see being stroked matches what you feel, it concludes that the seen hand must be the one doing the feeling. People often misjudge where their real hand is, placing it closer to the rubber one. Some people even flinch when the rubber hand is suddenly threatened, as though their own were about to be hurt."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "It suggests that the feeling of owning your body is not simply given. It is a best guess, assembled moment by moment. The effect weakens if the strokes are out of step or the fake hand sits at an impossible angle. Researchers use it to study body ownership, and the same principles inform work on prosthetic limbs and virtual reality. You can try it with a washing-up glove and two soft brushes. All you need besides is a piece of card to hide your real hand, and a patient friend to do the stroking."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Journal of Neuroscience: Touching a rubber hand",
+                                          "url":  "https://www.jneurosci.org/content/25/45/10564"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Body transfer illusion",
+                                          "url":  "https://en.wikipedia.org/wiki/Body_transfer_illusion"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "pharmacy-first",
+                      "category":  "Life Pro Tip",
+                      "title":  "In England, a pharmacist can treat seven ailments without a GP",
+                      "fact":  "Under Pharmacy First, pharmacists can assess sore throats, earache, sinusitis, shingles, impetigo, infected insect bites and some urine infections, and supply prescription medicines if needed.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Just walk in or ring a participating pharmacy; no referral or appointment is required. You are seen in a private consultation room. Age limits apply: sinusitis from 12, sore throat from 5, earache from 1 to 17, impetigo and insect bites from 1, and shingles from 18. The urinary infection service is for women aged 16 to 64 with uncomplicated symptoms. The pharmacist follows a set clinical checklist, and your GP practice can be told what was done so that your records stay complete."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it helps",
+                                           "paragraphs":  [
+                                                              "It can save days of waiting for a GP appointment, and frees those appointments for people who need them. Antibiotics or antivirals are given only where the clinical guidelines say they will help, and normal prescription charges and exemptions apply. The pharmacist will send you to a doctor if something looks more serious. The scheme covers England; Scotland, Wales and Northern Ireland run their own pharmacy services. Ring ahead if you can, since not every pharmacy takes part and earache usually needs to be examined in person."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS England: Pharmacy First",
+                                          "url":  "https://www.england.nhs.uk/primary-care/pharmacy/pharmacy-services/pharmacy-first/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "nickname-an-ekename",
+                      "category":  "Language",
+                      "title":  "\u0027Nickname\u0027 is a mistake: it was once \u0027an eke name\u0027",
+                      "fact":  "An \u0027eke name\u0027 meant an extra name. Said quickly, \u0027an ekename\u0027 was heard as \u0027a nekename\u0027, and the stray n stuck.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "\u0027Eke\u0027 is an old word meaning also or in addition. Because \u0027an\u0027 sits right against the next word in speech, listeners could not always tell where one ended and the other began. Over the medieval period the n slid across the gap, and \u0027nekename\u0027 eventually became \u0027nickname\u0027. Linguists call this rebracketing. The word therefore carries the fossil of a slip of the ear that was made hundreds of years ago and never corrected."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "It went both ways",
+                                           "paragraphs":  [
+                                                              "Sometimes the n travelled in the opposite direction. An apron was originally \u0027a napron\u0027, related to the word napkin. The snake we call an adder was once \u0027a nadder\u0027. In each case, enough people carved up the sounds differently that the new version replaced the old. It happened more easily when most people heard words far more often than they saw them written down. Once printing and dictionaries fixed spellings, such shifts became much rarer, which is why the forms we have today have largely stayed put."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Rebracketing",
+                                          "url":  "https://en.wikipedia.org/wiki/Rebracketing"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "holly-prickly-browsing",
                       "category":  "Nature",
-                      "title":  "Robins may \u0027see\u0027 Earth\u0027s magnetic field using quantum physics",
-                      "fact":  "A light-sensitive protein in European robins\u0027 eyes responds to magnetic fields, and is a leading candidate for their built-in compass.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it might work",
-                                           "paragraphs":  [
-                                                              "The protein is called cryptochrome 4. When blue light hits it, an electron jumps, leaving a pair of particles whose quantum states are linked. A magnetic field can subtly change how that pair behaves, which in turn changes the chemistry. In theory the bird\u0027s brain could read this across the retina and sense direction. In 2021 researchers showed the robin version was more magnetically sensitive than that from chickens or pigeons."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What is still unproven",
-                                           "paragraphs":  [
-                                                              "The laboratory tests used fields much stronger than the Earth\u0027s, and nobody has yet shown that this protein is definitely the sensor inside a living bird. It remains a hypothesis, though a well-supported one. It matters because many robins from northern Europe migrate, some spending winter in Britain. Earlier experiments also found that electrical radio noise in towns can disrupt robins\u0027 magnetic sense, a hint that something delicate is going on. If confirmed, it would be one of the clearest examples of quantum effects doing a useful job inside a living animal."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "University of Oldenburg: Quantum birds",
-                                          "url":  "https://uol.de/en/news/article/quantum-birds"
-                                      },
-                                      {
-                                          "name":  "Science News: A proposed quantum compass for songbirds",
-                                          "url":  "https://www.sciencenews.org/article/quantum-mechanics-compass-songbird-physics"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "smell-of-rain",
-                      "category":  "Science",
-                      "title":  "Your nose can detect the smell of rain at astonishingly tiny levels",
-                      "fact":  "Geosmin, a key part of the earthy scent after rain, can be noticed by people at just a few parts per trillion.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Where the smell comes from",
-                                           "paragraphs":  [
-                                                              "The scent has a name, petrichor, coined by Australian scientists in the 1960s. It mixes oils that plants release during dry spells with geosmin, made by soil bacteria, especially a group called Streptomyces. When raindrops hit porous ground, they trap little air bubbles that burst and fling fine droplets into the air, carrying those compounds to your nose."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why we might be so sensitive",
-                                           "paragraphs":  [
-                                                              "Sensitivity varies between people, and published thresholds range from about 5 to a few hundred parts per trillion. Even the higher figures are remarkably low. One idea is that noticing damp earth helped our ancestors find water, but that is speculation. The same molecule has a less charming side: it gives beetroot its earthy taste and can make tap water or farmed fish seem muddy, even when it is perfectly harmless. A dash of acid, such as vinegar or lemon juice, helps break geosmin down, which is one reason they pair so well with beetroot and freshwater fish."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "American Chemical Society: Petrichor, the smell of rain",
-                                          "url":  "https://www.acs.org/content/dam/acsorg/education/students/highschool/chemistryclubs/infographics/petrichor-the-smell-of-rain.pdf"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Geosmin",
-                                          "url":  "https://en.wikipedia.org/wiki/Geosmin"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "urine-tax",
-                      "category":  "History",
-                      "title":  "A Roman emperor taxed urine and defended the money as odourless",
-                      "fact":  "Emperor Vespasian taxed the trade in urine, and when his son objected, held a coin to his nose and asked if it smelled.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Urine was useful in ancient Rome. As it stands it releases ammonia, which helps to remove grease and dirt, so fullers used it to clean woollen cloth, and tanners used it too. Some was collected from public pots. Vespasian, who took power in AD 69 with the state\u0027s finances in poor shape, was happy to raise money wherever he could."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The legacy",
-                                           "paragraphs":  [
-                                                              "According to the historian Suetonius, his son Titus thought the tax was beneath them. When Titus admitted the coin did not smell, Vespasian pointed out that it came from urine all the same. The snappy Latin motto \u0027pecunia non olet\u0027, money does not stink, is a later summary rather than a recorded quotation. The emperor\u0027s name lives on regardless: a public urinal is a vespasiano in Italian and a vespasienne in French. It remains a neat shorthand for the idea that money is judged apart from where it came from, a debate that has not gone away."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Pecunia non olet",
-                                          "url":  "https://en.wikipedia.org/wiki/Pecunia_non_olet"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "peak-end-rule",
-                      "category":  "Mind",
-                      "title":  "Adding extra, milder pain can make an ordeal seem less bad",
-                      "fact":  "We tend to judge an experience by its most intense moment and how it ended, and largely ignore how long it lasted.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The experiments",
-                                           "paragraphs":  [
-                                                              "In a 1993 study, volunteers held a hand in painfully cold water for 60 seconds. In another round they did the same, then kept it in for 30 more seconds while the water was warmed very slightly. Asked which to repeat, most chose the longer one. A later trial of 682 colonoscopy patients found that adding a gentler final few minutes improved how people remembered the procedure."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Daniel Kahneman and colleagues argued that there is a difference between the self that lives through an experience and the self that remembers it, and it is the second that makes future decisions. You can use this kindly. End a meeting, a workout, a child\u0027s dentist visit or a holiday on a good note, and the whole thing is likely to be remembered more fondly. It is a tendency, not an iron law. It also works in reverse: a sour final moment, such as a long queue to get out, can colour an otherwise happy day."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Peak-end rule",
-                                          "url":  "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule"
-                                      },
-                                      {
-                                          "name":  "The Decision Lab: Peak-end rule",
-                                          "url":  "https://thedecisionlab.com/biases/peak-end-rule"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "ikea-effect",
-                      "category":  "Mind",
-                      "title":  "We value things more if we built them ourselves",
-                      "fact":  "In experiments, people put a higher value on boxes, origami and Lego they had assembled, a quirk researchers named the IKEA effect.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What the research found",
-                                           "paragraphs":  [
-                                                              "Michael Norton, Daniel Mochon and Dan Ariely published the work in 2012. People would pay more for their own creations, and even amateur origami makers rated their wonky efforts surprisingly highly. It happened among keen do-it-yourselfers and novices alike. There was an important catch: the effect vanished when people failed to finish, or had to take their work apart."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Effort and a sense of competence seem to turn an object into something that is partly ours. It helps explain attachment to home-grown tomatoes and self-built shelves. It can also mislead: a team may cling to its own mediocre plan and dismiss a better one from outside. When judging something you made, it is worth asking a neutral person what they would pay, or whether they would choose it at all. Even a small contribution can help others feel invested, so inviting people to add to a plan early may win more support than presenting it finished."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Harvard Business School: The IKEA effect, when labor leads to love",
-                                          "url":  "https://www.hbs.edu/faculty/Pages/item.aspx?num=41121"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: IKEA effect",
-                                          "url":  "https://en.wikipedia.org/wiki/IKEA_effect"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "turkey-name",
-                      "category":  "Food",
-                      "title":  "The turkey is named after Turkey, but comes from America",
-                      "fact":  "Europeans confused the American bird with the African guinea fowl, which the English already called a \u0027turkey cock\u0027.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How the mix-up happened",
-                                           "paragraphs":  [
-                                                              "Guinea fowl reached Europe through lands ruled by the Ottoman Turks, and English speakers tended to label exotic imports after the traders or the region they came through: there were \u0027Turkey rugs\u0027 too. When English settlers met a large, speckled, edible bird in North America, they reused the familiar name. The guinea fowl later got a different one, and the American bird kept \u0027turkey\u0027."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Everyone else got it wrong too",
-                                           "paragraphs":  [
-                                                              "Other languages made their own geographical muddle. The French name, dinde, comes from \u0027poulet d\u0027Inde\u0027, chicken from India, reflecting the early belief that the Americas were the Indies. In Turkish the bird is called hindi, which also points to India. So the English name points to Turkey, the Turkish name points to India, and the bird itself had never been near either. It is a handy one to mention at Christmas dinner. The bird was domesticated in Mexico long before Europeans arrived, and reached England in the sixteenth century."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "NPR: Why a turkey is called a turkey",
-                                          "url":  "https://www.npr.org/2008/11/27/97541602/why-a-turkey-is-called-a-turkey"
-                                      },
-                                      {
-                                          "name":  "Dictionary.com: Which turkey came first?",
-                                          "url":  "https://www.dictionary.com/articles/turkey"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "christmas-cracker",
-                      "category":  "Business",
-                      "title":  "Christmas crackers were a London sweet seller\u0027s sales gimmick",
-                      "fact":  "Tom Smith, a Clerkenwell confectioner, developed the cracker from French-style wrapped bonbons to get people buying his sweets.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Smith admired the French sugared almonds that came twisted in paper. His own version sold well at Christmas, so to keep interest up he slipped a little love motto inside the wrapper. The V\u0026A says he patented a first cracker device in 1847 and perfected the snapping mechanism in the 1860s. A popular story says a crackling log fire inspired the bang, though accounts of where the snap really came from differ."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How it evolved",
-                                           "paragraphs":  [
-                                                              "The sweets gradually gave way to small gifts, and after Smith\u0027s death in 1869 his sons carried on the business. His son Walter is credited with adding paper hats. The Tom Smith name still appears on crackers today. It is a fine example of how a marketing idea can harden into tradition: something devised to shift confectionery is now, for many British households, a part of Christmas dinner that nobody would dream of skipping. The paper crown, meanwhile, is often linked to much older midwinter feasting customs, though that connection is hard to prove."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "V\u0026A: The Christmas cracker",
-                                          "url":  "https://www.vam.ac.uk/articles/the-christmas-cracker"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Tom Smith (confectioner)",
-                                          "url":  "https://en.wikipedia.org/wiki/Tom_Smith_(confectioner)"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "first-christmas-card",
-                      "category":  "Business",
-                      "title":  "The first commercial Christmas card caused a row over child drinking",
-                      "fact":  "The card Henry Cole commissioned in 1843 showed a family toasting, including a small child sipping wine, which upset temperance campaigners.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it was made",
-                                           "paragraphs":  [
-                                                              "Henry Cole was a busy civil servant with more friends than time. Writing individual seasonal letters was a chore, so he asked the artist John Callcott Horsley to design a printed card with a greeting, to which he could simply add a name. Spare copies were put on sale. Cole had helped with the reforms that brought in the Penny Post in 1840, which made sending such things affordable."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What happened next",
-                                           "paragraphs":  [
-                                                              "The print run was small, and at the reported price the card was no cheap trifle for most people. The custom took off later, as colour printing and postage became cheaper. Cole went on to help organise the Great Exhibition of 1851 and became the first director of what is now the Victoria and Albert Museum. Surviving copies of his card are rare and much prized by collectors. So if the seasonal card list feels like a burden, remember that the whole idea began as a labour-saving shortcut."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Library of Congress: Here\u0027s the first Christmas card",
-                                          "url":  "https://blogs.loc.gov/loc/2019/12/dear-whoever-you-are-heres-the-first-christmas-card/?loclr=ealocb"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Christmas card",
-                                          "url":  "https://en.wikipedia.org/wiki/Christmas_card"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "cold-runny-nose",
-                      "category":  "Body",
-                      "title":  "Your nose runs in the cold because it is busy conditioning air",
-                      "fact":  "Cold, dry air makes the nose pump out extra fluid to moisten it, and your warm breath condenses at the nostrils too.",
+                      "title":  "Holly can turn pricklier where animals nibble it",
+                      "fact":  "A single holly tree can carry both smooth and spiky leaves. A Spanish study found prickly ones were more common on trees whose lower branches had been browsed.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Your lungs like air that is warm and damp, and the nose does much of the preparation in the short distance available. Cold air stimulates nerves in the lining, which increases blood flow to warm it and prompts glands to produce more moisture. When there is more liquid than can be cleared, it drips out. On the way out, moist breath meets the chilly tip of your nose and condenses, adding to the flow."
+                                                              "Researchers Carlos Herrera and Pilar Bazaga examined 40 holly trees in south-eastern Spain. Neighbouring prickly and smooth leaves showed differences in DNA methylation, chemical tags that help switch genes up or down without changing the genetic code. They inferred that browsing triggers these changes, so that new leaves grow better armed. That link is a well-supported inference rather than a proven chain of cause and effect. One of the 40 trees had only prickly leaves, while the rest carried a mixture of the two kinds on their branches."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "A runny nose on a frosty walk is not, on its own, a sign of a cold. It usually stops soon after you get indoors. A scarf worn loosely over the nose traps warmth and moisture from your breath and can reduce it. If it lasts more than a week or two, comes with other symptoms or happens all year round, it is worth speaking to a pharmacist or GP. Dabbing gently rather than rubbing will help keep the skin around your nostrils from getting sore."
+                                                              "Plants cannot run away, so they adjust their bodies instead. Spines are costly, which makes it sensible to produce them mainly where mouths can reach. That is why the top of a tall holly often has gentler, smoother leaves than the bottom. Worth remembering when you are cutting sprigs for the mantelpiece: reach high if you want to spare your fingers. The study also shows that genes are not the whole story: how and when they are used matters enormously."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Upstate Medical University: Why does the cold make my nose run?",
-                                          "url":  "https://www.upstate.edu/whatsup/2015/1216-why-does-the-cold-weather-make-my-nose-run.php"
+                                          "name":  "Linnean Society: Why is holly prickly?",
+                                          "url":  "https://www.linnean.org/news/2012/12/03/december-2012-why-is-holly-prickly"
                                       },
                                       {
-                                          "name":  "Smithsonian Magazine: Why does my nose run when it\u0027s cold?",
-                                          "url":  "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/"
+                                          "name":  "National Geographic: Hollies get prickly for a reason",
+                                          "url":  "https://www.nationalgeographic.com/science/article/121220-holly-leaves-prickly-plants-science"
                                       }
                                   ]
                   },
                   {
-                      "id":  "blind-spot",
+                      "id":  "run-for-manhattan",
+                      "category":  "History",
+                      "title":  "England gave up a nutmeg island, and kept Manhattan",
+                      "fact":  "In the 1667 Treaty of Breda, England dropped its claim to tiny Run in Indonesia, while the Dutch gave up New Amsterdam, now New York.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Run is only about 3 km long, but it was one of very few places on Earth where nutmeg grew, and the spice fetched extraordinary prices in Europe. England had seized New Amsterdam in 1664. The treaty that ended the Second Anglo-Dutch War largely let each side keep what it already held. The Dutch East India Company wanted complete control of the nutmeg trade, and the Banda Islands were the key to it, sometimes with great brutality towards the islanders."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it needs a footnote",
+                                           "paragraphs":  [
+                                                              "It is often told as a straight swap, or as the worst property deal in history. In reality neither side knew what Manhattan would become, and at the time a nutmeg monopoly looked far more valuable than a modest fur-trading town. The Dutch advantage faded once nutmeg trees were successfully planted elsewhere. Run is now a quiet Indonesian island where nutmeg still grows. Meanwhile the small settlement on the Hudson went on to become one of the richest and most influential cities in the world."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Treaty of Breda (1667)",
+                                          "url":  "https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "apples-from-pips",
+                      "category":  "Food",
+                      "title":  "Plant an apple pip and you will not get the same apple",
+                      "fact":  "Apple seedlings are a new genetic mix, so every Bramley is descended by grafting or cuttings from one tree grown from a pip in Southwell, Nottinghamshire.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "An apple blossom usually needs pollen from a different tree, so each pip has two parents and its own combination of genes, much like a human child. The fruit might be delicious, but it is more often small or sour. To keep a variety, growers join a cutting from it onto a rootstock, producing what is in effect a clone. This is why orchards are full of identical trees, and why an apple core tossed into a hedge can produce something entirely new."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Mary Ann Brailsford planted the pip in 1809. Decades later a local nurseryman, Henry Merryweather, asked to take cuttings. Matthew Bramley, who then owned the cottage, agreed on condition that the apple carried his name. That is why one of Britain\u0027s favourite cookers is not called the Brailsford. The original tree became so precious that scientists cloned it to preserve it. Grafts taken from that line are still planted today, more than two centuries after the pip went into the ground."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Bramley apple",
+                                          "url":  "https://en.wikipedia.org/wiki/Bramley_apple"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Fruit tree propagation",
+                                          "url":  "https://en.wikipedia.org/wiki/Fruit_tree_propagation"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "reno-west-of-la",
+                      "category":  "Geography",
+                      "title":  "Reno, in Nevada, is farther west than Los Angeles",
+                      "fact":  "Although Nevada lies inland from California, the city of Reno sits at about 119.8 degrees west, while coastal Los Angeles is at about 118.2.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Most of us picture the west coast of the United States as running straight up and down. In fact California\u0027s coast slants strongly south-eastwards. By the time you reach Los Angeles, the shoreline has moved so far east that it has passed the longitude of western Nevada. Reno sits in the north-western part of that state, close to the California border. The state line between California and Nevada itself runs diagonally for much of its length, following that same south-eastward slant."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it surprises us",
+                                           "paragraphs":  [
+                                                              "Our mental maps tidy up the world. We remember that one state is west of another and assume every point in it follows suit. Psychologists have studied this kind of error, in which people straighten coastlines and line up places more neatly than they really are. It is a handy pub question, and a reminder to check an actual map before arguing about directions. Try it with British places too: Edinburgh, on the east coast of Scotland, is actually west of Bristol."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Reno, Nevada",
+                                          "url":  "https://en.wikipedia.org/wiki/Reno,_Nevada"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Los Angeles",
+                                          "url":  "https://en.wikipedia.org/wiki/Los_Angeles"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "reopen-tab-clipboard",
+                      "category":  "Life Pro Tip",
+                      "title":  "Closed a tab by mistake? Press Ctrl+Shift+T",
+                      "fact":  "Ctrl+Shift+T (Cmd+Shift+T on a Mac) reopens your last closed browser tab. On Windows, Windows key+V shows your clipboard history.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Browsers keep a short memory of what you have closed, so pressing the tab shortcut repeatedly brings pages back in reverse order. It works in Chrome and most other major browsers. It will not necessarily recover everything after a very large clear-out, and it does not bring back pages from private browsing windows once they have been shut. It can also bring back a whole window if that was the last thing you closed, which is a relief after an accidental click on the cross."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The clipboard trick",
+                                           "paragraphs":  [
+                                                              "Normally, copying something new overwrites the last thing you copied. Clipboard history keeps a list, so you can paste an address, then a phone number, then a paragraph without going back and forth. It is off by default: press Windows key+V and choose to turn it on. Think twice on a shared computer, and avoid copying passwords into it. You can also pin items you reuse often, such as an email address, so that they stay in the list after the rest is cleared."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Google Chrome Help: Keyboard shortcuts",
+                                          "url":  "https://support.google.com/chrome/answer/157179?hl=en-GB"
+                                      },
+                                      {
+                                          "name":  "Microsoft Support: Keyboard shortcuts in Windows",
+                                          "url":  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "perihelion-january",
+                      "category":  "Space",
+                      "title":  "Earth is closest to the Sun in early January",
+                      "fact":  "In the depths of the British winter we are about 5 million km nearer the Sun than in July. The next closest approach is on 3 January 2027.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Earth\u0027s orbit is slightly oval. The near point, called perihelion, is about 147.1 million km from the Sun, and the far point, in early July, about 152.1 million km. The difference of roughly 3% means a little more sunlight reaches the planet as a whole in January, though not enough to decide the seasons. Earth also moves slightly faster when it is closer in, which makes northern winter a few days shorter than northern summer."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it is still cold",
+                                           "paragraphs":  [
+                                                              "Seasons come from the tilt of Earth\u0027s axis, about 23.4 degrees. In December and January the northern hemisphere leans away from the Sun, so it stays low in the sky, its light is spread thinly and the days are short. Australia, leaning towards it, has summer. If distance were the cause, the whole world would have summer at the same time. You can see the same effect with a torch: tilt it, and the pool of light spreads out and grows dimmer."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Apsis",
+                                          "url":  "https://en.wikipedia.org/wiki/Apsis"
+                                      },
+                                      {
+                                          "name":  "Vatican Observatory: Earth at perihelion 2027",
+                                          "url":  "https://www.vaticanobservatory.org/event/earth-at-perihelion/2027-01-02/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tesco-name",
+                      "category":  "Business",
+                      "title":  "\u0027Tesco\u0027 is a tea merchant\u0027s initials plus Jack Cohen\u0027s surname",
+                      "fact":  "The name joins TES, from the tea supplier T. E. Stockwell, to CO, from Jack Cohen, the market trader who founded the business.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Jack Cohen began selling surplus groceries from a London market stall after the First World War. In 1924 he bought a shipment of tea from Stockwell and sold it under his own label, stitching the two names together to make \u0027Tesco Tea\u0027. The brand name came first; the shops that carried it followed a few years later. He had served in the Royal Flying Corps during the war and started out with stock bought using his demobilisation money."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Cohen\u0027s motto was to pile it high and sell it cheap, and he was an early British champion of self-service shopping. The business grew from a barrow into the country\u0027s largest supermarket chain. It is one of many household names built from scraps of other names, and a reminder that a brand can sound solid and deliberate while having been improvised for a single batch of tea. The company opened its first proper Tesco shop in north London around 1930, and the name has stayed on the signs ever since."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Jack Cohen (businessman)",
+                                          "url":  "https://en.wikipedia.org/wiki/Jack_Cohen_(businessman)"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cornea-breathes-air",
                       "category":  "Body",
-                      "title":  "Each of your eyes has a blind spot your brain hides",
-                      "fact":  "Where the optic nerve leaves the retina there are no light-detecting cells, yet you never notice the hole in your vision.",
+                      "title":  "The front of your eye takes its oxygen straight from the air",
+                      "fact":  "The cornea, the clear window at the front of the eye, has no blood vessels. It gets much of its oxygen from the air, dissolved through your tears.",
                       "sections":  [
                                        {
-                                           "heading":  "Find yours",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Close your left eye and hold both thumbs together at arm\u0027s length. Keep your right eye fixed on the left thumb while slowly moving the right thumb out to the side. A short distance out, around 15 cm, the tip of the right thumb will vanish, then reappear as you carry on. It can take a try or two, and the trick is not to let your eye follow the moving thumb."
+                                                              "Blood vessels would cloud your view, so the cornea does without them. Oxygen dissolves into the thin tear film and diffuses into the tissue, while nourishment seeps in from both the tears and the watery fluid behind it. Nerves in the cornea also release substances that help keep it healthy. It manages all this while staying clear enough for light to pass straight through. It is also one of the most sensitive parts of the body, packed with nerve endings, which is why a tiny speck of grit feels so enormous."
                                                           ]
                                        },
-                                       {
-                                           "heading":  "Why you never notice",
-                                           "paragraphs":  [
-                                                              "The other eye usually covers the missing patch, and even with one eye shut the brain fills the gap using the surrounding colours and patterns. What you see is partly a well-informed guess. A normal blind spot is nothing to worry about, but a new dark or missing area, especially one that appears suddenly or grows, needs urgent attention from an optician or doctor. Octopuses, incidentally, have no such blind spot, because their retina is wired the other way round, with the nerve fibres behind the light-sensing cells."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Blind spot (vision)",
-                                          "url":  "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
-                                      },
-                                      {
-                                          "name":  "All About Vision: Blind spot",
-                                          "url":  "https://www.allaboutvision.com/eye-care/eye-anatomy/eye-structure/blind-spot/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-deice-safely",
-                      "category":  "Life Pro Tip",
-                      "title":  "Never pour a kettle on a frozen windscreen, or leave it idling",
-                      "fact":  "Hot water can crack the glass; use de-icer and a scraper, and stay with the car while the engine runs.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "Glass expands when heated. Pour very hot water on to a freezing windscreen and one part expands much faster than the rest, which can turn a tiny chip into a long crack or even shatter the screen. Spray de-icer first, then scrape with a proper plastic scraper. Clear every window and the mirrors, not just a peephole in front of the driver, and brush snow off the roof."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The legal catch",
-                                           "paragraphs":  [
-                                                              "Leaving your engine running while parked on a public road is an offence, with a fixed penalty, even if you are only warming the car up. An unattended running car is also an easy target for thieves, and many insurers will not pay out if it is taken with the keys inside. Driving off with an obscured view can bring a heavier fine and penalty points. Allow an extra ten minutes on frosty mornings. A windscreen cover or an old towel laid on the glass the night before can save most of the job."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "RAC: Could you get fined for de-icing your car?",
-                                          "url":  "https://www.rac.co.uk/drive/advice/winter-driving/dont-get-fined-for-de-icing-your-car/"
-                                      },
-                                      {
-                                          "name":  "RAC: Are you damaging your car when de-icing?",
-                                          "url":  "https://www.rac.co.uk/drive/news/motoring-news/are-you-damaging-your-car-windscreen/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-pay-local-currency",
-                      "category":  "Life Pro Tip",
-                      "title":  "Abroad, always choose to pay in the local currency, not pounds",
-                      "fact":  "When a card machine or cash point offers to charge you in pounds, say no: its exchange rate is usually worse than your card\u0027s.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "The offer is called dynamic currency conversion. It sounds reassuring, because you see the sterling amount straight away, but the shop\u0027s or machine\u0027s provider sets the rate and builds in a mark-up, often of several per cent. Choose euros, dollars or whatever is local, and your own card network does the conversion, generally at a much better rate."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Watch out for",
-                                           "paragraphs":  [
-                                                              "Cash machines can word the screen cleverly, asking whether you want to \u0027lock in\u0027 or \u0027accept\u0027 a rate. Look for the option to continue without conversion. Choosing local currency does not remove your own bank\u0027s charges: many cards add a foreign transaction fee, and cash withdrawals may cost more, especially on credit cards, which can charge interest at once. Before travelling, check your card\u0027s terms. If a waiter has already chosen pounds for you, ask them to cancel and run it again. The same applies to some online shops and booking sites that offer to show the final bill in sterling."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Post Office: Avoid dynamic currency conversion",
-                                          "url":  "https://www.postoffice.co.uk/travel-money/guides/avoid-dynamic-currency-conversion"
-                                      },
-                                      {
-                                          "name":  "Bankrate: Say no to dynamic currency conversion",
-                                          "url":  "https://www.bankrate.com/credit-cards/advice/say-no-to-dynamic-currency-conversion"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-boiler-flow",
-                      "category":  "Life Pro Tip",
-                      "title":  "Turning down your combi boiler\u0027s flow temperature can cut gas use",
-                      "fact":  "Nesta estimates that lowering a suitable combi from 75°C to 60°C could save around £57 a year, without touching the thermostat.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "The flow temperature is how hot the water is when it leaves the boiler for your radiators. A modern condensing boiler is most efficient when the water returning to it is cool enough for steam in the exhaust to condense and give up its heat. Many are set much hotter than necessary. Your radiators will feel less fierce and rooms may take longer to warm, so you might need to start the heating a bit earlier."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Caveats",
-                                           "paragraphs":  [
-                                                              "This advice is for combi boilers, which have no hot water tank. If you have a cylinder, do not go so low that stored water fails to get hot enough to kill bacteria; the Energy Saving Trust suggests not going below 65°C. Check your manual, change the heating setting rather than guessing at dials, and turn it back up if your home cannot stay comfortably warm, especially if anyone is elderly or unwell. The hot water temperature at your taps is usually a separate setting on a combi, so this change need not affect your showers."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Energy Saving Trust: Should I turn my boiler\u0027s flow temperature down?",
-                                          "url":  "https://energysavingtrust.org.uk/should-i-turn-boilers-flow-temperature-down/"
-                                      },
-                                      {
-                                          "name":  "EDF: Lower flow temperature on a combi boiler",
-                                          "url":  "https://www.edfenergy.com/energywise/lower-flow-temperature-on-combi-boiler"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-priority-register",
-                      "category":  "Life Pro Tip",
-                      "title":  "A free register gets vulnerable households extra help in power cuts",
-                      "fact":  "The Priority Services Register offers extra support, such as advance warning of planned cuts, to older, disabled or unwell people and young families.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Who can join",
-                                           "paragraphs":  [
-                                                              "Ofgem lists people who have reached state pension age, are pregnant or have young children, have a disability or long-term health condition, or struggle with English. Temporary situations can count too, such as recovering from an injury or a hospital stay, or a recent bereavement. A carer or relative can help with registration. It is worth checking for older parents or neighbours who may never have heard of it."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How to sign up",
-                                           "paragraphs":  [
-                                                              "Contact your energy supplier and your local electricity network operator, which may be a different company. If gas and electricity come from separate firms, tell both. Water companies run their own registers, so ask yours separately. Mention any medical equipment that relies on electricity. Sign up again if you switch supplier. Registration does not guarantee your power stays on, so anyone dependent on equipment should still have a back-up plan. Some suppliers can also set up a password so you know a caller is genuine, or send bills in large print or Braille."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Ofgem: Join your supplier\u0027s Priority Services Register",
-                                          "url":  "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-text-999",
-                      "category":  "Life Pro Tip",
-                      "title":  "You can text 999, but only if you register your phone first",
-                      "fact":  "Text the word \u0027register\u0027 to 999, then follow the reply and answer \u0027yes\u0027, to set up the emergency SMS service on your mobile.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it is worth doing",
-                                           "paragraphs":  [
-                                                              "The service was designed for people who are deaf, hard of hearing or have speech difficulties, but anyone with a UK mobile can register. It could help if you cannot speak safely, or are somewhere with a signal too weak for a clear call but strong enough for a text to get through, such as on a hillside. It takes a couple of minutes now and cannot be set up in the middle of an emergency."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How to use it",
-                                           "paragraphs":  [
-                                                              "Say which service you need, what has happened and exactly where you are, with road names and landmarks. Wait for a reply before assuming help is coming, as texts can be delayed or lost. A voice call is still the best and fastest option when you can make one. The service does not work abroad, and you will need to register again if you change your number. It is worth doing for older relatives too, and showing them what a clear message looks like."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Relay UK: Contact 999 using Relay UK",
-                                          "url":  "https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html"
-                                      },
-                                      {
-                                          "name":  "Nottinghamshire Fire and Rescue: Emergency SMS service",
-                                          "url":  "https://www.notts-fire.gov.uk/community/in-an-emergency/emergency-sms-service"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-defrost-turkey",
-                      "category":  "Life Pro Tip",
-                      "title":  "A big turkey can need four days to thaw in the fridge",
-                      "fact":  "Allow about 10 to 12 hours per kilogram in the fridge, so a 6 to 7 kg frozen bird may need up to four days.",
-                      "sections":  [
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "A turkey that is still icy in the middle cooks unevenly. The outside can look done while parts inside never get hot enough to kill food poisoning bacteria. Thawing on the worktop is risky for the opposite reason: the outer meat warms up and lets germs multiply while the centre is still frozen. The fridge keeps the whole bird safely cold as it thaws."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How to do it",
-                                           "paragraphs":  [
-                                                              "Check the packaging instructions first. Put the bird on the bottom shelf in a covered container large enough to catch the juices, so nothing drips on to other food. Wash your hands, surfaces and utensils with soap and hot water afterwards, and do not rinse the turkey. Work back from Christmas lunch and write the start date on your calendar now. Before cooking, make sure there are no ice crystals left inside. Once thawed, cook it promptly, and check that the thickest part is steaming hot with juices running clear."
+                                                              "This is why contact lens rules are worth following. A lens sits between the cornea and its air supply, and wearing one too long, or sleeping in lenses not designed for it, can starve the tissue. The cornea may swell, the risk of infection rises, and in time blood vessels can start growing into the clear area. Take them out as your optician advises. Sore, red or blurry eyes after wearing lenses are a reason to remove them and seek advice promptly."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "GOV.UK: Christmas food hygiene",
-                                          "url":  "https://www.gov.uk/government/publications/christmas-food-hygiene/christmas-food-hygiene"
+                                          "name":  "Wikipedia: Cornea",
+                                          "url":  "https://en.wikipedia.org/wiki/Cornea"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "canary-islands-dogs",
+                      "category":  "Language",
+                      "title":  "The Canary Islands are probably named after dogs, not birds",
+                      "fact":  "The name likely comes from the Latin \u0027Canariae Insulae\u0027, islands of the dogs. The canary bird is named after the islands, not the other way round.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The Roman writer Pliny the Elder reported that the island called Canaria had great numbers of very large dogs. The name originally seems to have applied to Gran Canaria alone, and later spread to the whole group. The birds, native to these and neighbouring Atlantic islands, were taken to Europe as pets after the Spanish conquest and carried the name with them. Pliny was writing in the first century AD, drawing on reports of an expedition sent to explore the islands."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The uncertainty",
+                                           "paragraphs":  [
+                                                              "Nobody is completely sure what Pliny\u0027s sources saw. Some suggest the \u0027dogs\u0027 were monk seals, known in Latin as sea dogs. Others think the name may come from a North African people called the Canarii. The dog explanation is the best known, and dogs still appear on the islands\u0027 coat of arms. The colour \u0027canary yellow\u0027 is then named after a bird named after a place named, probably, after dogs. Either way, the small yellow songbird in a cage had no part in naming the place where its ancestors lived."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Canary Islands",
+                                          "url":  "https://en.wikipedia.org/wiki/Canary_Islands"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "charlotte-christmas-tree",
+                      "category":  "Culture",
+                      "title":  "Prince Albert did not bring the first Christmas tree to Britain",
+                      "fact":  "Queen Charlotte, the German-born wife of George III, had a decorated tree at Windsor in 1800, decades before Albert arrived.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Charlotte came from Mecklenburg-Strelitz, where decorating greenery was a Christmas custom. At first she dressed a single yew branch. In December 1800 she set up a whole yew tree at Queen\u0027s Lodge for a children\u0027s party, hung with sweets, small presents and lit candles. The fashion spread among aristocratic families, though it did not yet reach most households. Guests were reported to have been delighted by the sight, and the custom was repeated at court in later years."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why Albert gets the credit",
+                                           "paragraphs":  [
+                                                              "In 1848 the Illustrated London News published a picture of Queen Victoria, Prince Albert and their children around a candlelit tree. It reached a huge readership, and families wanted to copy the royals. Albert, another German, certainly loved the tradition, so the story attached itself to him. Charlotte introduced it; Victoria and Albert made it a craze. By the later nineteenth century, decorated trees had become a familiar part of Christmas in many British homes, including far more modest ones."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Christmas tree",
+                                          "url":  "https://en.wikipedia.org/wiki/Christmas_tree"
                                       },
                                       {
-                                          "name":  "Food Standards Agency: Christmas food hygiene",
-                                          "url":  "https://www.food.gov.uk/safety-hygiene/christmas-food-hygiene"
+                                          "name":  "History Today: The first Christmas tree",
+                                          "url":  "https://www.historytoday.com/archive/history-matters/first-christmas-tree"
+                                      },
+                                      {
+                                          "name":  "Royal Collection Trust: Royal Christmas trees",
+                                          "url":  "https://www.rct.uk/articles/royal-christmas-trees"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "medical-id-lock-screen",
+                      "category":  "Life Pro Tip",
+                      "title":  "Add medical details that rescuers can see on your locked phone",
+                      "fact":  "iPhones and many Android phones can show your allergies, medication and emergency contacts from the lock screen, without your passcode.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How to set it up",
+                                           "paragraphs":  [
+                                                              "On an iPhone, open the Health app, tap your profile picture, choose Medical ID and switch on \u0027Show When Locked\u0027. On many Android phones, open the Safety app, add your details and allow access when locked. Exact menus vary between makers. To check it works, lock your phone, tap Emergency on the passcode screen and look for your information. It takes only a few minutes, and you can also add organ donation wishes, your blood group and any long-term conditions where the phone offers those fields."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "If you are unconscious or confused, a responder or passer-by can learn that you take blood thinners, have diabetes or are allergic to a medicine, and who to ring. The trade-off is privacy: anyone holding your phone can read what you add, so include only what would help in an emergency. Review it when your medication or contacts change. It is worth helping older relatives to set it up over Christmas, when you are sitting together anyway."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Apple Support: Set up your Medical ID",
+                                          "url":  "https://support.apple.com/en-us/105072"
+                                      },
+                                      {
+                                          "name":  "Android Help: Get help during an emergency",
+                                          "url":  "https://support.google.com/android/answer/9319337?hl=en"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "nokia-paper-mill",
+                      "category":  "Business",
+                      "title":  "Nokia began as a paper mill, and later made wellies",
+                      "fact":  "The phone and networks company traces its roots to a wood pulp mill set up in Finland in 1865. Its name later appeared on rubber boots too.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The mining engineer Fredrik Idestam built his first mill at Tampere, then another by the Nokianvirta river, which gave the company its name. A Finnish rubber works moved to the same town in the early 1900s and sold boots under the Nokia name. In 1967 the paper, rubber and cable businesses formally merged into Nokia Corporation. The town that grew up around the works is also called Nokia, and it still exists today, just west of Tampere."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "From that unlikely mixture, the cable and electronics side grew into what became, for a time, the world\u0027s biggest maker of mobile phones. The boot business was split off and still trades as Nokian Footwear, and Nokian tyres went their own way too. It shows how far a long-lived firm can travel from its first product, and that reinvention is often how companies survive at all. By the 1990s the company had shed most of its older businesses to concentrate on telecommunications, a gamble that paid off spectacularly for a while."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Nokia",
+                                          "url":  "https://en.wikipedia.org/wiki/Nokia"
+                                      },
+                                      {
+                                          "name":  "Nokian Footwear: Long history",
+                                          "url":  "https://www.nokianfootwear.com/nokian-footwear-story/long-history/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "open-label-placebo",
+                      "category":  "Mind",
+                      "title":  "A placebo can seem to help even when you know it is one",
+                      "fact":  "In a 2010 trial, 59% of irritable bowel patients openly given dummy pills reported adequate relief, against 35% of those given no treatment.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The study",
+                                           "paragraphs":  [
+                                                              "Ted Kaptchuk and colleagues told patients plainly that the pills contained no active medicine, while explaining that placebo effects can be powerful. The trial involved 80 people and lasted three weeks. Possible reasons for the effect include expectation, the ritual of taking a pill and the attention that comes with being looked after. The finding challenged the old assumption that a placebo can only work if the patient is fooled into thinking it is real medicine."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The caveats",
+                                           "paragraphs":  [
+                                                              "It was a small, short study, and patients knew which group they were in, which can colour self-reported results. A larger later trial found that open placebo reduced symptom severity compared with no pills, but did not repeat the clear difference in \u0027adequate relief\u0027. Placebos may ease how symptoms feel; there is no good evidence that they shrink tumours or cure infections. Anyone with persistent bowel symptoms should still see a doctor, so that more serious causes can be ruled out."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "PLOS ONE: Placebos without deception",
+                                          "url":  "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0015591"
+                                      },
+                                      {
+                                          "name":  "PMC: Open-label vs double-blind placebo for IBS",
+                                          "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8357842/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "wasabi-horseradish",
+                      "category":  "Food",
+                      "title":  "That green sushi paste is usually horseradish",
+                      "fact":  "Much of the \u0027wasabi\u0027 served outside Japan is mainly horseradish with colouring. Real wasabi is a different plant that is hard and costly to grow.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why the swap happens",
+                                           "paragraphs":  [
+                                                              "True wasabi is fussy: it likes cool, shady conditions and clean, running or very well-drained water, and takes a long time to mature. Horseradish belongs to the same broad plant family, delivers a similar nose-tingling heat and is cheap and plentiful. Check the ingredients on a tube from the supermarket and you will often find horseradish near the top. Powdered versions often add mustard as well, and a dash of green colouring completes the disguise."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The real thing",
+                                           "paragraphs":  [
+                                                              "Genuine wasabi is grated fresh from a knobbly stem. The heat only develops when the cells are crushed and compounds inside react, and it starts to fade within minutes, which is why good sushi chefs grate it as they need it. The flavour is usually described as sweeter and more delicate than the imitation. A few growers, including some in Britain, sell the fresh stems. If you try the fresh kind, put a little directly on the fish rather than stirring it all into the soy sauce."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Wasabi",
+                                          "url":  "https://en.wikipedia.org/wiki/Wasabi"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "giraffe-seven-bones",
+                      "category":  "Nature",
+                      "title":  "A giraffe has the same number of neck bones as you",
+                      "fact":  "Giraffes and humans both have seven neck vertebrae. The giraffe\u0027s are simply enormously long, each roughly 25 cm or more.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Almost every mammal, from mice to whales, has seven bones in its neck. Rather than adding more, evolution stretched the ones giraffes already had. Birds are different: the number varies widely, and a swan has more than 20. The mammal rule seems to be locked in because the genes that set up the spine also affect much else in the developing body. The joints between them work a little like ball and socket joints, giving the animal a surprising amount of flexibility for drinking and fighting."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The rule-breakers",
+                                           "paragraphs":  [
+                                                              "The best-known exceptions are manatees, with six, and sloths, some of which have fewer than seven and others more. Scientists have suggested that their slow metabolisms may let them get away with developmental changes that would cause trouble in other mammals, but that idea is still a hypothesis. So when a sloth turns its head remarkably far, extra neck bones are part of the reason in some species. Male giraffes even swing those long necks like clubs when they compete with one another."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "PMC: On sloths, manatees and homeotic mutations",
+                                          "url":  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3120709/"
+                                      },
+                                      {
+                                          "name":  "San Diego Zoo Wildlife Alliance: When longer is better",
+                                          "url":  "https://sandiegozoowildlifealliance.org/story-hub/zoonooz/when-longer-is-better"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "chopping-board-cloth",
+                      "category":  "Life Pro Tip",
+                      "title":  "A damp cloth under your chopping board stops it sliding",
+                      "fact":  "Lay a damp cloth or towel flat under the board before you cut. It grips both surfaces and makes knife work much safer.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "A hard board on a smooth worktop touches it only at a few points and can skate about. A damp cloth moulds to both, adding friction. A board that moves is dangerous because the knife lands somewhere you did not intend, often near your fingers. Wring the cloth out well and smooth it flat so the board does not rock. It costs nothing and takes a few seconds, which is why many cooks and cookery teachers do it automatically."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The caveats",
+                                           "paragraphs":  [
+                                                              "Damp fabric is a comfortable home for bacteria, so use a freshly laundered cloth and put it in the wash afterwards, not back on the hook. A sheet of damp kitchen paper is a throwaway alternative. Do not leave a wooden board sitting on a wet cloth, as it can warp. A non-slip mat or a board with rubber feet does the same job permanently. Whatever you use, keep separate boards for raw meat and ready-to-eat food, and wash them well in hot, soapy water."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Penn State Extension: Use knives safely",
+                                          "url":  "https://extension.psu.edu/use-knives-safely"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "anthem-no-official-version",
+                      "category":  "Culture",
+                      "title":  "Britain\u0027s national anthem has no authorised version",
+                      "fact":  "\u0027God Save the King\u0027 was never adopted by Act of Parliament or royal proclamation. The Royal Family\u0027s website says the words are a matter of tradition.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The author and composer are unknown, and the tune may be older than the song\u0027s fame. It was publicly performed in London in 1745, when support for George II was running high during the Jacobite rising. It caught on, and by the early nineteenth century people were calling it the national anthem, a status it holds through custom. Early printed versions date from the same year, including one in a popular magazine of the day."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Much of British public life works this way, resting on habit rather than a written rule. Usually only the first verse is sung, and the words change between King and Queen with the monarch. The tune has travelled widely too: Americans know it as \u0027My Country, \u0027Tis of Thee\u0027, and Liechtenstein uses the same melody for its own anthem, which can cause confusion at football matches. Wales and Scotland often use their own songs, such as \u0027Hen Wlad Fy Nhadau\u0027 and \u0027Flower of Scotland\u0027, at sporting events."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: God Save the King",
+                                          "url":  "https://en.wikipedia.org/wiki/God_Save_the_King"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "prison-treadmill",
+                      "category":  "History",
+                      "title":  "The treadmill started out as a prison punishment",
+                      "fact":  "In 1818 the engineer William Cubitt designed a treadwheel for English prisons, where inmates trod steps for hours on end.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it worked",
+                                           "paragraphs":  [
+                                                              "Prisoners stood side by side on the steps of a huge wooden wheel, holding a rail, and climbed as it turned beneath them. Some wheels ground corn or pumped water, but many did nothing useful at all, turning against a brake. Reformers of the time believed hard, regular labour would instil discipline; in practice it was exhausting and often harmful, especially on a poor prison diet. Shifts could add up to thousands of feet of climbing in a single day, with only short breaks to rest."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it ended",
+                                           "paragraphs":  [
+                                                              "Attitudes gradually turned against punishment for its own sake, and the Prison Act of 1898 effectively finished the treadwheel in Britain. Oscar Wilde served hard labour in the 1890s, in the system\u0027s final years. The running machine in today\u0027s gyms was developed separately in the twentieth century, but it shares the name and, some would say, the feeling of getting nowhere. Cubitt, a millwright by training, went on to become a distinguished civil engineer and was later knighted."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Penal treadmill",
+                                          "url":  "https://en.wikipedia.org/wiki/Penal_treadmill"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "chip-pan-no-water",
+                      "category":  "Life Pro Tip",
+                      "title":  "Never put water on burning oil: get out and call 999",
+                      "fact":  "Water thrown on a burning pan turns instantly to steam and flings flaming oil across the room. Leave the pan, shut the door and ring 999.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why water is so dangerous",
+                                           "paragraphs":  [
+                                                              "Burning oil is far hotter than the boiling point of water. Water is also denser than oil, so it sinks beneath the surface, flashes into steam and expands enormously, hurling burning droplets upwards. A cupful can produce a fireball. Fire services also warn against moving the pan, and against using an ordinary extinguisher, whose jet can splash the oil about. Flour and sugar are no help either, since fine powders can themselves flare up when thrown at flames."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What to do",
+                                           "paragraphs":  [
+                                                              "Turn off the heat only if you can do so safely. Then get everyone out, close the kitchen door behind you, stay out and call 999. To avoid the problem, never fill a pan more than a third full of oil, never leave it unattended, and consider a thermostat-controlled electric fryer or an oven or air fryer instead. A working smoke or heat alarm buys precious time. Test your alarms regularly, and make sure everyone at home knows how they would get out if the kitchen were blocked."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Bedfordshire Fire and Rescue: Cooking fire safety",
+                                          "url":  "https://www.bedsfire.gov.uk/cooking-fire-safety"
+                                      },
+                                      {
+                                          "name":  "Cleveland Fire Brigade: Deep frying safety",
+                                          "url":  "https://www.clevelandfire.gov.uk/safety/home-safety/kitchen-safety/deep-frying-safety/"
                                       }
                                   ]
                   }
