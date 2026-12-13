@@ -1,0 +1,1820 @@
+{
+    "label":  "Evening Edition",
+    "number":  12,
+    "publishedAt":  "2026-12-13T22:20:24+00:00",
+    "stories":  [
+                    {
+                        "id":  "assyrian-payment",
+                        "lead":  true,
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "assyria",
+                                     "ancient history",
+                                     "writing"
+                                 ],
+                        "headline":  "A 2,700-Year-Old Payment Demand Surfaces in Jerusalem",
+                        "deck":  "A clay scrap smaller than a matchbox appears to chase an overdue debt to the Assyrian empire.",
+                        "body":  [
+                                     "Archaeologists have identified a tiny fragment of clay from Jerusalem as part of an official Assyrian document, written about 2,700 years ago, that sets a deadline for a payment.",
+                                     "Researchers think it may concern money owed by the kingdom of Judah to the empire, although the surviving text names no king."
+                                 ],
+                        "article":  [
+                                        "The object is just 2.5 centimetres across. It turned up while soil from excavations on the western edge of the Ophel, in Jerusalem, was being sifted, and Moriah Cohen was the person who spotted it. The digs were directed by Dr Ayala Zilberstein for the Israel Antiquities Authority.",
+                                        "The marks on it are cuneiform, the wedge-shaped script of Mesopotamia, and the language is Akkadian. The Antiquities Authority says it is the first Assyrian inscription of its kind from the First Temple period to be found in the city. Older Akkadian texts from the earlier Canaanite period had already come to light there.",
+                                        "Dr Filip Vukosavovic and Dr Anat Cohen-Weinberger of the Antiquities Authority, with Dr Peter Zilberg of Bar-Ilan University, read it as part of an official document connected to a royal seal. It refers to a payment deadline falling on the first day of the month of Av.",
+                                        "It also mentions an official described as \"one who holds the reins\". That was a chariot officer\u0027s title, used for a senior person who carried messages for the king. The researchers suggest the letter may have been about a payment from Judah that was late.",
+                                        "The clay itself supports the idea that the message travelled a long way. Analysis shows it is unlike local Jerusalem material and broadly matches the Tigris basin, where the great Assyrian cities of Nineveh, Ashur and Kalhu stood. Further work on its origin is under way.",
+                                        "It is tempting to connect the fragment with one of the best-known episodes of the period. In the eighth century BC King Hezekiah of Judah stopped paying tribute to Assyria, and in 701 BC the Assyrian king Sennacherib campaigned against him, a story told both in the Hebrew Bible and in Assyrian records.",
+                                        "The researchers stress that this link is only a possibility. The fragment does not name Hezekiah, Sennacherib or any ruler of Judah, and it is dated broadly to the eighth or seventh century BC. What it does offer is a rare physical trace of how an empire kept its accounts with a smaller neighbour: in writing, with a date attached."
+                                    ],
+                        "context":  "Assyria, based in what is now northern Iraq, dominated the Near East in the eighth and seventh centuries BC. Smaller kingdoms such as Judah were expected to pay it regular tribute.",
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/rare-neo-assyrian-cuneiform-inscription-found-in-jerusalem/160351"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/assyrian-payment.jpg",
+                                      "caption":  "Excavations at the Ophel in Jerusalem, on whose western edge the dug soil came to light (file photo).",
+                                      "credit":  "Bukvoed, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Stone walls exposed in an excavation trench"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/assyrian-payment-2.jpg",
+                                       "caption":  "An Assyrian relief of Sennacherib\u0027s siege of Lachish in Judah, now in the British Museum.",
+                                       "credit":  "Mike Peel, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Carved stone Assyrian relief showing soldiers"
+                                   }
+                    },
+                    {
+                        "id":  "greaves-wade",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "beau greaves",
+                                     "records"
+                                 ],
+                        "headline":  "Beau Greaves Whitewashes James Wade to Make Darts History",
+                        "deck":  "The 22-year-old from Doncaster is only the second woman to win a match at the World Championship.",
+                        "body":  [
+                                     "Beau Greaves beat eighth seed James Wade 3-0 at Alexandra Palace on Saturday night, becoming only the second woman to win a match at the PDC World Darts Championship.",
+                                     "There was another shock on Sunday, when Norway\u0027s Cor Dekker knocked out 16th seed Chris Dobey in a deciding set. Greaves next meets Germany\u0027s Gabriel Clemens."
+                                 ],
+                        "article":  [
+                                        "Greaves opened with a 180 and followed it with a 140, and the pattern held. She won by nine legs to three, averaging 94.81 against Wade\u0027s 83.34, and hit six maximums to his none.",
+                                        "There was early quality. In the first set she won one leg in ten darts, the first eight of them perfect, and took the set with her seventh attempt at a finishing double. The second set went without a dropped leg and included a 116 checkout. Wade levelled at two legs each in the third, but Greaves closed the match on double six.",
+                                        "Only Fallon Sherrock had previously won a match at the championship, when she beat Ted Evetts in December 2019 and became a national talking point. Greaves, a three-time women\u0027s world champion, lost her first-round match last year 3-2 to Daryl Gurney.",
+                                        "She was emotional afterwards and generous to her opponent. \"It wasn\u0027t James\u0027 day,\" she told Sky Sports. \"He just struggled to get going, and I had to take full advantage of it.\" She said she had been surprised by how far below his usual standard Wade played, and added: \"I\u0027m so glad I tried to ignore how he was playing. I\u0027m so happy.\"",
+                                        "Next she faces Germany\u0027s Gabriel Clemens, a former semi-finalist, who came through a deciding set against Mal Cuming.",
+                                        "Sunday afternoon brought its own upset. Cor Dekker won four straight legs to beat Chris Dobey 3-2, despite Dobey hitting a 170 checkout, the highest possible finish, in the deciding set. It was Dekker\u0027s first win at Alexandra Palace, and he now meets Ian White, who beat Kam Weng Cheng of Macau.",
+                                        "Wade is one of the most experienced players in the professional game and arrived in good form, having averaged nearly 96 in televised matches over the previous three months. That made the margin all the more striking. Greaves had set her marker early, and Wade never found the scoring to disturb it, failing to record a single maximum in the match.",
+                                        "Andrew Gilding and Connor Scutt also went through, Scutt averaging 100 in coming from a set down against debutant Carl Wilson. Gary Anderson and last year\u0027s beaten finalist Gian van Veen were due on stage on Sunday night."
+                                    ],
+                        "context":  "The World Championship, staged over Christmas and the new year at Alexandra Palace, is the sport\u0027s biggest event. It is open to men and women, but the field has been overwhelmingly male.",
+                        "sources":  [
+                                        {
+                                            "name":  "Flashscore",
+                                            "url":  "https://www.flashscore.com/news/greaves-crushes-wade-to-become-second-female-winner-at-world-darts-championship/6aO05S97/"
+                                        },
+                                        {
+                                            "name":  "DartsNews",
+                                            "url":  "https://dartsnews.com/pdc/live-world-darts-championship-chris-dobey-and-andrew-gilding-headline-sunday-afternoon-as-first-round-continues"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/greaves-wade.jpg",
+                                      "caption":  "Beau Greaves, pictured earlier in 2026.",
+                                      "credit":  "Oche180, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Darts player Beau Greaves"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/greaves-wade-2.png",
+                                       "caption":  "James Wade, the eighth seed beaten by Greaves (file photo, 2025).",
+                                       "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Darts player James Wade"
+                                   }
+                    },
+                    {
+                        "id":  "g20-burnham",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "ai",
+                                     "g20"
+                                 ],
+                        "headline":  "Burnham Arrives in Miami Seeking Global Rules for AI",
+                        "deck":  "The Prime Minister says humans must always keep control, and that he will confront Russia if Putin appears by video.",
+                        "body":  [
+                                     "Andy Burnham arrived in Miami on Sunday for his first G20 summit, hoping to start talks on international rules to keep artificial intelligence under human control.",
+                                     "Britain takes over the group\u0027s presidency as the summit closes on Tuesday, and Mr Burnham wants an AI agreement ready to sign in Manchester next November."
+                                 ],
+                        "article":  [
+                                        "The Prime Minister is putting artificial intelligence at the top of Britain\u0027s plans for its year in charge of the group of leading economies, its first since 2009. He has set out four principles: human control, openness from developers, independent checking and the use of AI for good.",
+                                        "He is taking with him draft safety standards for the most advanced systems, prepared by the UK\u0027s AI Security Institute. They cover how failures would be detected and stopped, openness about how quickly the technology is developing, and how risks are checked and recorded.",
+                                        "The obstacles are considerable. Mr Burnham needs the support of President Donald Trump, who opposes rules that would limit growth, although he has signalled some openness to safeguards. The Prime Minister has also said it is crucial to bring China into any agreement.",
+                                        "Ukraine will be another test. Russia\u0027s President Vladimir Putin is not attending in person but is expected to take part by video link. Asked about walking out, Mr Burnham said the right thing to do was to stay in the room and \"unequivocally call out Russia\u0027s illegal invasion\". He also plans to call for an immediate ceasefire.",
+                                        "The government is framing the trip around household budgets. \"What happens around the world shows up in the shops, in pay packets and in the jobs market here at home,\" Mr Burnham said, adding that Britain was back as \"a stable, serious partner\". Ministers note that the UK was joint fastest-growing economy in the G7 in the first half of 2026.",
+                                        "The idea has a domestic history too. Britain hosted the first international summit on AI safety at Bletchley Park in 2023, and the AI Security Institute grew out of the work begun around it. Mr Burnham admitted last month that he had not foreseen how urgent the subject would become.",
+                                        "The last time Britain led the G20, in 2009, the group met in London in the middle of the financial crisis. The Prime Minister has contrasted that moment with what he called a period of drift and division, and hopes a Manchester summit next November can produce something concrete.",
+                                        "The visit is his first global summit since he set out a new approach to foreign policy at the Lord Mayor\u0027s Banquet. Back home, his government says it will publish a ten-year \"Plan for Britain\" this week."
+                                    ],
+                        "context":  "The G20 brings together the world\u0027s largest economies. The member holding the presidency sets the agenda for a year and hosts the leaders\u0027 summit.",
+                        "perspectives":  "Mr Burnham argues that international rules are needed while humans can still set them. The Trump administration has been wary of regulation that could slow American companies, and China\u0027s participation in any deal is uncertain.",
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/prime-minister-putting-british-values-back-on-the-world-stage-as-he-heads-to-g20-in-miami"
+                                        },
+                                        {
+                                            "name":  "Reuters via ThePrint",
+                                            "url":  "https://theprint.in/world/uks-burnham-arrives-at-g20-with-ai-aims-challenge-to-putin/3125695/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/g20-burnham.jpg",
+                                      "caption":  "Prime Minister Andy Burnham (official portrait).",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Portrait of Andy Burnham"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/g20-burnham-2.jpg",
+                                       "caption":  "President Donald Trump, whose support Mr Burnham needs, at his Doral club in May.",
+                                       "credit":  "The White House, Public domain, via Wikimedia Commons",
+                                       "alt":  "Donald Trump at the Doral golf club"
+                                   }
+                    },
+                    {
+                        "id":  "g20-summit",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "g20",
+                                     "us",
+                                     "china",
+                                     "trade"
+                                 ],
+                        "headline":  "Trump\u0027s G20 Opens With a Xi Dinner and Putin on Video",
+                        "deck":  "World leaders gather at the President\u0027s own golf resort, with Ukraine not invited and Saudi Arabia\u0027s crown prince staying away.",
+                        "body":  [
+                                     "Leaders of the world\u0027s biggest economies are gathering at Donald Trump\u0027s Doral club in Miami for a two-day summit starting on Monday.",
+                                     "China\u0027s Xi Jinping will dine with Mr Trump on Tuesday, their fourth meeting of the year. Russia\u0027s Vladimir Putin will join by video, and Ukraine\u0027s Volodymyr Zelensky has not been invited."
+                                 ],
+                        "article":  [
+                                        "The official programme focuses on growth, cutting regulation and energy supply. In practice the wars in Ukraine and Iran are expected to hang over the talks.",
+                                        "Mr Trump said of Mr Putin that he \"will be going through Zoom\", with Foreign Minister Sergei Lavrov attending in person. The Kremlin said the arrangement was proposed by the American President in a phone call on Friday. Explaining the absence of Mr Zelensky, Mr Trump said the Ukrainian leader was not a member of the G20.",
+                                        "The most closely watched meeting will be the dinner with Mr Xi. The two sides may extend a trade truce that runs out on 10 January, but White House spokeswoman Anna Kelly said: \"We are not expecting any announcements from this event.\"",
+                                        "Other deals are expected. US officials say a trade agreement with Vietnam is due to be signed, and they see a good chance of one with India, but none with Mexico or Canada. Vice President JD Vance told a business gathering in Miami that \"the era of globalism is over\" and urged executives to put American interests and workers first.",
+                                        "There are notable gaps. Saudi Crown Prince Mohammed bin Salman has cancelled as his country faces frequent attacks by Yemen\u0027s Houthi movement. Several delegations have chosen not to stay at the President\u0027s resort, whose use as the venue has drawn accusations of a conflict of interest.",
+                                        "Security is heavy, with a long stretch of Florida\u0027s Turnpike due to close on Monday so that leaders can travel to a dinner at Mar-a-Lago. Forecasters have also warned that severe thunderstorms could disrupt plans.",
+                                        "The United States has run its year in charge differently from recent hosts, narrowing the agenda and leaving several countries uneasy about who has been asked to take part. Mr Trump told reporters on Friday that he had negotiated two Christmas truces in the Ukraine war, and that he expected Mr Putin to stop further escalation. Whether that holds will be watched closely by European leaders in the room, several of whom back Kyiv strongly.",
+                                        "A 15-foot gilded statue of the President stands at the club where delegations will meet. The summit ends on Tuesday, when the presidency passes to Britain."
+                                    ],
+                        "context":  "Mr Trump hosts the summit weakened at home after his party\u0027s heavy losses in the midterm elections. The meeting is the first chance for several new leaders to deal with him in this setting.",
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
+                                        },
+                                        {
+                                            "name":  "Anadolu Agency",
+                                            "url":  "https://aa.com.tr/en/politics/putin-to-address-g20-summit-in-us-via-videoconference/4157252"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/g20-summit.jpg",
+                                      "caption":  "Trump National Doral in Miami, the summit venue (file photo).",
+                                      "credit":  "Albert Boneta, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "The Trump National Doral resort"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/g20-summit-2.jpg",
+                                       "caption":  "China\u0027s President Xi Jinping, who is due to dine with Mr Trump (file photo).",
+                                       "credit":  "The White House, Public domain, via Wikimedia Commons",
+                                       "alt":  "Portrait of Xi Jinping"
+                                   }
+                    },
+                    {
+                        "id":  "towns-pledge",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "uk politics",
+                                     "libraries",
+                                     "communities",
+                                     "youth"
+                                 ],
+                        "headline":  "Every Town Promised a Library, Youth Club and Green Space",
+                        "deck":  "The government says the most deprived places will have all three by 2030, and every community in England by 2036.",
+                        "body":  [
+                                     "Ministers have pledged that every community in England will have access to a youth club, a library and good-quality green space by 2036.",
+                                     "The most deprived towns are due to get all three by 2030, although the government has not yet said how much money will be involved."
+                                 ],
+                        "article":  [
+                                        "The first areas will be named in the new year, when government teams are due to begin working with local people. A roadmap and new dedicated funding will be set out at the 2027 Spending Review.",
+                                        "The announcement is presented as a reversal of cuts made over the past decade and a half. According to the government, about 300 libraries closed in England between 2010 and 2024, and spending on youth services fell by more than 70 per cent. It says people in the most deprived communities are more than twice as likely as others to live where there is little natural space.",
+                                        "\"Youth clubs closed. Libraries gone,\" the Prime Minister said, describing the plan as \"a decisive break\" with years of centralised power, privatisation and industrial decline. Ministers argue that every pound cut has created nearly three pounds of extra costs through crime and poorer results in education.",
+                                        "The package goes beyond the three services. A 65 million pound Community Ownership Fund is due to open shortly to help residents take over local assets. Councils receiving emergency financial support will not be forced to sell those assets.",
+                                        "There are also measures aimed at the high street. Councils are to get powers to charge higher rates on empty shops, limit the spread of vape and gambling premises and allow cafes to open later, while Trading Standards enforcement against rogue traders is to be strengthened.",
+                                        "The pledge applies to England. The government says it will work with Scotland, Wales and Northern Ireland with the aim of extending the commitment across the United Kingdom.",
+                                        "Libraries in particular have taken on wider roles in recent years, offering free internet access, warm space in winter and help with forms for people who are not online. Youth workers argue that clubs do similar double duty, giving young people somewhere safe to go and adults a chance to spot problems early. Councils and campaigners are likely to ask how running costs, not just buildings, will be paid for over the long term.",
+                                        "The test will be delivery. No total budget has been published, and many councils remain under severe financial pressure."
+                                    ],
+                        "context":  "Local authority funding fell sharply during the 2010s, and discretionary services such as libraries and youth work bore much of the impact.",
+                        "perspectives":  "The government says the plan rebuilds services that communities lost. The funding, which will decide how far it goes, has yet to be announced.",
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/towns-pledge.jpg",
+                                      "caption":  "A closed Carnegie library in Thorne, South Yorkshire (file photo).",
+                                      "credit":  "Richard Croft, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A closed stone library building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/towns-pledge-2.jpg",
+                                       "caption":  "A youth club in Handbridge, Chester (file photo).",
+                                       "credit":  "Rept0n1x, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A youth club building in Chester"
+                                   }
+                    },
+                    {
+                        "id":  "social-care",
+                        "topic":  "Health",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "social care",
+                                     "nhs",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Major Verdict on England\u0027s Care System Expected This Week",
+                        "deck":  "Louise Casey is reported to be preparing to call adult social care dysfunctional and in need of fundamental reform.",
+                        "body":  [
+                                     "The first part of Baroness Casey\u0027s review of adult social care in England is due this week, and early reports say it will deliver a severe judgement.",
+                                     "She is expected to argue that the government\u0027s promise of free personal care at home will not on its own repair the system."
+                                 ],
+                        "article":  [
+                                        "The review has not yet been published, so what follows is based on advance reporting. The Guardian has reported that Lady Casey will describe the system as dysfunctional, chaotic and unjust, and argue that its structure must be fixed before decisions are taken about how to pay for it.",
+                                        "She has already been blunt in public, saying social care is held together with \"sticking plaster and glue\", that successive governments were \"asleep at the wheel\", and that it \"still behaves as if we are living in 1948\". She has highlighted the reliance on unpaid carers, most of them women, and on poorly paid care staff.",
+                                        "Other criticisms expected include profiteering by some private providers, confusing rules and families facing very large bills that can force the sale of homes.",
+                                        "Prime Minister Andy Burnham held cross-party talks on the subject last week, with the leaders of the Conservatives, Liberal Democrats, Reform UK and Greens expected to attend. Downing Street says its goal is a National Care Service free at the point of use and based on need, and that the Prime Minister is willing to spend political capital to achieve it.",
+                                        "Liberal Democrat leader Sir Ed Davey wants unpaid carers put first, saying their support has been cut by almost a third in real terms since 2014-15.",
+                                        "Money remains the hardest question. The Nuffield Trust, a health think tank, has pointed out that even Denmark asks families to contribute, and polling by YouGov suggests the public prefers a system that caps what individuals pay over a much more expensive free service.",
+                                        "Adult social care covers help for older and disabled people with everyday tasks such as washing, dressing and eating, whether at home or in a residential setting. In England, people with savings above a set limit generally pay for it themselves, which is why the cost can fall so unevenly: two people with similar incomes can face very different bills depending on how long they need care.",
+                                        "The pressures are felt in the NHS as well, because hospital patients who are well enough to leave cannot always do so until care is arranged. This week\u0027s report is a diagnosis. Lady Casey\u0027s final recommendations, including on funding, are not expected until summer 2027."
+                                    ],
+                        "context":  "Unlike the NHS, adult social care in England is means-tested. Governments of different parties have promised reform for decades without settling how to fund it.",
+                        "perspectives":  "The government favours free care based on need. Some experts argue that any affordable system will require families to contribute, and opposition parties differ on priorities.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian via AOL",
+                                            "url":  "https://www.aol.co.uk/articles/scathing-casey-report-adult-social-200047000.html"
+                                        },
+                                        {
+                                            "name":  "Social Care Today",
+                                            "url":  "https://socialcare.today/2026/12/09/burnham-to-hold-cross-party-social-care-talks-as-first-casey-report-expected-next-week/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/social-care.jpg",
+                                      "caption":  "Baroness Louise Casey, who is leading the review (file photo).",
+                                      "credit":  "UK Government, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Portrait of Louise Casey"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/social-care-2.jpg",
+                                       "caption":  "A residential care home for older people in England (file photo).",
+                                       "credit":  "N Chadwick, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A care home building"
+                                   }
+                    },
+                    {
+                        "id":  "harry-security",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "royal family",
+                                     "prince harry",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Cross-Party MPs Urge Review of Prince Harry\u0027s Security",
+                        "deck":  "A letter to the Home Secretary asks her to look again at the refusal of police protection for the Duke and his family.",
+                        "body":  [
+                                     "Politicians from several parties have asked Home Secretary Shabana Mahmood to personally review a decision not to give Prince Harry and his family police protection.",
+                                     "They also want her to consider temporary protection while the matter is looked at again. The Home Office committee that handles royal protection has refused him state security."
+                                 ],
+                        "article":  [
+                                        "The letter, seen by Sky News, was organised by the former Home Office minister Mike Tapp. Those who have signed include Reform UK leader Nigel Farage, former armed forces minister Al Carns, former head of the Army Lord Dannatt, Liberal Democrat president Josh Babarinde and Conservative shadow minister Gregg Smith.",
+                                        "The decision was taken by Ravec, the committee that determines which royals and public figures receive protection. The signatories want to know what its risk advisers recommended and whether the committee used its own discretion in reaching a different or similar view.",
+                                        "Their argument is partly about timing. Ms Mahmood has ordered a wide review of protective security for people in public life, led by Sir Stephen Lovegrove, and the MPs question why a decision on the Duke was taken before it finished. \"You do not commission a root-and-branch review of a system you trust,\" the letter says. It also points out that the Duke is the King\u0027s son and served two tours in Afghanistan.",
+                                        "According to Sky News, the Duke will not get state security despite his recent return to the country. He has instead been placed on the committee\u0027s permanent list for annual risk assessment and given the number of a liaison officer.",
+                                        "Prince Harry lost automatic publicly funded protection in 2020 after stepping back from royal duties, and lost a legal challenge over that change last year.",
+                                        "The Duke has argued for several years that he cannot safely bring his wife and children to Britain without police protection. Private bodyguards do not have the same powers or access to intelligence as police officers, which was central to his case in court. The courts ruled that the committee had been entitled to take the approach it did.",
+                                        "Ministers do not normally decide individual cases, and it is not yet clear how Ms Mahmood will respond. The letter also asks her to consider whether interim protection could be provided while any further review is carried out.",
+                                        "The government has previously said its system of protective security is \"rigorous and proportionate\" and that it does not comment on individual arrangements."
+                                    ],
+                        "context":  "Who pays for royal security, and on what basis, has been in dispute since the Duke and Duchess of Sussex gave up working royal roles.",
+                        "perspectives":  "The signatories argue the Duke\u0027s family faces risks that justify protection. The official position is that protection is decided case by case according to assessed threat, not status alone.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky News via Great Driffield Radio",
+                                            "url":  "https://greatdriffieldradio.co.uk/uk/cross-party-mps-urge-home-secretary-to-intervene-over-prince-harrys-security/"
+                                        },
+                                        {
+                                            "name":  "Newsweek",
+                                            "url":  "https://www.newsweek.com/prince-harry-police-security-uk-government-review-12559184"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/harry-security.jpg",
+                                      "caption":  "Prince Harry (file photo, 2020).",
+                                      "credit":  "Defense Flash News, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Prince Harry"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/harry-security-2.jpg",
+                                       "caption":  "Home Secretary Shabana Mahmood, to whom the MPs have written (file photo).",
+                                       "credit":  "UK Home Office, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Portrait of Shabana Mahmood"
+                                   }
+                    },
+                    {
+                        "id":  "bank-rate",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "interest rates",
+                                     "bank of england",
+                                     "cost of living",
+                                     "mortgages"
+                                 ],
+                        "headline":  "Mortgage Holders Braced for a Possible Rate Rise on Thursday",
+                        "deck":  "Markets expect the Bank of England to lift its rate again, though some forecasters think it will wait.",
+                        "body":  [
+                                     "The Bank of England announces its last interest rate decision of the year at noon on Thursday, with Bank Rate currently at 4 per cent.",
+                                     "Most market pricing points to a quarter-point rise to 4.25 per cent, a move that would matter to borrowers and savers alike. Some forecasters expect the Bank to wait until the new year."
+                                 ],
+                        "article":  [
+                                        "The decision follows a rise from 3.75 per cent on 5 November, which the Monetary Policy Committee approved by eight votes to one.",
+                                        "The case for another increase rests largely on prices. Consumer price inflation was 3.6 per cent in the year to October, up from 3.5 per cent in September and well above the Bank\u0027s 2 per cent target. One important piece of evidence is still to come: November\u0027s inflation figures are published on Wednesday, the day before the announcement.",
+                                        "According to figures from the data firm LSEG cited in previews, markets put the chance of a quarter-point rise at about 85 per cent. The bank UBS is among those expecting an increase.",
+                                        "Not everyone agrees. The OECD, an international economic body, expects the Bank to hold in December and move early next year. Deutsche Bank suggested in early November that the committee could narrowly vote to leave the rate unchanged.",
+                                        "Governor Andrew Bailey has said the November rise should not be read as the first of a long series. That leaves the wording of Thursday\u0027s statement, and the split of the vote, as important as the decision itself.",
+                                        "For households, a higher Bank Rate usually feeds through quickly to tracker and variable mortgages. People on fixed deals are unaffected until those end, although the price of new fixed loans reflects what markets expect to happen next. Savers would generally see some improvement in returns, though banks do not always pass on the full amount.",
+                                        "The Monetary Policy Committee has nine members, including the Governor, and each has one vote. They weigh the pace of price rises against the risk of slowing the economy too sharply. Figures published this week showing little growth in October will be part of that judgement, alongside evidence on wages and jobs.",
+                                        "Borrowers whose fixed deals end in the coming months may want to check what their lender is offering now; many allow a new rate to be reserved some way ahead, with the option to switch if something cheaper appears. The following decision is due on 4 February."
+                                    ],
+                        "context":  "The Bank raises rates to slow spending and bring inflation back to its 2 per cent target. Energy costs linked to disruption in the Gulf have added to price pressures this year.",
+                        "sources":  [
+                                        {
+                                            "name":  "Admiral Markets",
+                                            "url":  "https://admiralmarkets.com/education/articles/fundamental-analysys/bank-of-england-decision-17-december-2026-preview"
+                                        },
+                                        {
+                                            "name":  "ABC Money",
+                                            "url":  "https://www.abcmoney.co.uk/2026/12/bank-rate-stands-at-4-after-november-rise-as-next"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/bank-rate.jpg",
+                                      "caption":  "The Bank of England on Threadneedle Street (file photo).",
+                                      "credit":  "Robin Sones, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "The Bank of England building in the City of London"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/bank-rate-2.jpg",
+                                       "caption":  "Andrew Bailey, Governor of the Bank of England (file photo).",
+                                       "credit":  "UK Government, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Portrait of Andrew Bailey"
+                                   }
+                    },
+                    {
+                        "id":  "poundland-bid",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "retail",
+                                     "jobs",
+                                     "poundland",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Late Bidder Emerges as Poundland Faces Possible Break-Up",
+                        "deck":  "A family-owned property group is trying to buy the whole chain before administrators turn to a managed closure.",
+                        "body":  [
+                                     "A Lancashire-based property group has been in talks to rescue Poundland outright, according to Sky News reporting on Sunday.",
+                                     "If no sale of the whole business can be agreed, administrators are expected to pursue a managed liquidation, putting around 600 shops and some 10,000 jobs at risk. Talks may continue beyond Monday."
+                                 ],
+                        "article":  [
+                                        "The unnamed company, understood to be family-owned, has been talking to AlixPartners, the firm running Poundland\u0027s administration, for about a week. Discussions may continue beyond Monday, and there is no guarantee that they will succeed.",
+                                        "Poundland went into administration on 25 November after its owner, the investment firm Gordon Brothers, failed to find a buyer. Shops and distribution centres have remained open while options are examined. Estimates of the number of jobs involved range from about 10,000 to 12,000 across Britain and Ireland.",
+                                        "The alternative to a full rescue is a break-up. Tesco, Lidl, B\u0026M and The Range are among retailers reported to have shown interest in taking over individual stores, and administrators would continue to discuss sales of groups of shops.",
+                                        "Hilco Capital has been lined up to run the sale of stock and closure of stores if it comes to that. Gordon Brothers, which had been expected to take on that work, stepped aside after strong criticism of its handling of the business.",
+                                        "The collapse has been described as the biggest on the British high street since that of the department store chain BHS in 2016.",
+                                        "Poundland\u0027s budget prices have made it a fixture in many town centres, particularly where household budgets are tight, and the loss of a large store can reduce footfall for neighbouring businesses.",
+                                        "For workers the timing is especially difficult, coming in the busiest trading weeks of the year and just before Christmas. Administration protects a company from its creditors while a buyer is sought, but it does not guarantee that shops or jobs will survive. A buyer of the whole chain could still choose to close weaker branches, while individual sales would leave some sites without a taker. Poundland has been part of British shopping since its first stores opened in the early 1990s, built on the simple promise of a single price, although it has sold goods at a range of prices in recent years.",
+                                        "Shoppers can continue to use stores as normal while the process goes on. Anyone holding a gift card or expecting a refund should check the latest terms, which can change once a company is in administration. Staff and customers should treat the outcome as open. No final decision had been announced on Sunday evening."
+                                    ],
+                        "context":  "Discount chains expanded rapidly after the financial crisis but have since faced higher wage, rent and energy costs and tougher competition from supermarkets and online sellers.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky News via Great Yorkshire Radio",
+                                            "url":  "https://greatyorkshireradio.co.uk/uk/lancashire-based-property-group-in-last-gasp-bid-to-rescue-poundland/"
+                                        },
+                                        {
+                                            "name":  "Yahoo Finance",
+                                            "url":  "https://uk.finance.yahoo.com/news/uk-retailer-poundland-preparing-administration-141946593.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/poundland-bid.jpg",
+                                      "caption":  "A sale at Poundland in Thetford after the company entered administration, December 2026.",
+                                      "credit":  "Frankinnit, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A Poundland shop advertising a sale"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/poundland-bid-2.jpg",
+                                       "caption":  "A Poundland store in a retail park (file photo).",
+                                       "credit":  "Airear, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Exterior of a Poundland store"
+                                   }
+                    },
+                    {
+                        "id":  "gwr-public",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "rail",
+                                     "transport",
+                                     "nationalisation"
+                                 ],
+                        "headline":  "Great Western Railway Passes Into Public Ownership",
+                        "deck":  "The operator linking London with the West and Wales changed hands at 2am, with tickets unaffected.",
+                        "body":  [
+                                     "Great Western Railway moved into public ownership early on Sunday, the eleventh rail service to transfer as the government builds Great British Railways.",
+                                     "Existing tickets remain valid, and a new timetable promises 22,000 extra seats a week. The government says the change will put passengers first, and passengers are advised to check train times under the new schedule."
+                                 ],
+                        "article":  [
+                                        "The change took effect at 2am on 13 December, the same day as the annual national timetable switch. Passengers do not need to exchange season or advance tickets, but are advised to check train times because some have changed.",
+                                        "The government says the new timetable, which runs until May, adds 22,000 seats a week. It also plans to refurbish more than 41,500 long-distance seats and has begun rolling out an improved onboard wi-fi service that can switch between mobile and satellite signals.",
+                                        "Welsh-language announcements start this weekend at Cardiff Central, Newport and at the Severn Tunnel Junction, and are due on intercity trains from 2027. More than 3,000 staff who deal with customers will receive extra training, and more than 100 stations are to have round-the-clock security monitoring.",
+                                        "Transport Secretary Heidi Alexander said the operator was returning to public hands on a railway \"run for passengers, not profit\". Welsh Secretary Stephen Kinnock said ministers were committed to delivering the network Wales deserves, and the company\u0027s managing director, Mark Hopwood, said his priority was safe and reliable journeys.",
+                                        "Great British Railways is intended to bring track and train under one body that will run services and sell tickets. Transport for Wales services remain the responsibility of the Welsh Government.",
+                                        "The company is one of the country\u0027s biggest operators, running high-speed services from Paddington to Bristol, Cardiff, Swansea, Devon and Cornwall, together with many local and branch lines across the West. Its name revives that of the railway built under Isambard Kingdom Brunel in the nineteenth century.",
+                                        "Fares are not changing as a result of the transfer. Over time the government intends the separate operators to be absorbed into Great British Railways, with a single organisation responsible for how trains and track work together.",
+                                        "Passengers face disruption soon for a separate reason. Engineering work means no GWR trains on 25 and 26 December, and from 27 December to 3 January services will not use London Paddington, with trains to Bristol and Swansea starting from Euston and those to Plymouth and Penzance from Reading."
+                                    ],
+                        "context":  "Private companies ran Britain\u0027s passenger franchises from the 1990s. The current government is bringing them into public ownership as contracts allow.",
+                        "perspectives":  "Ministers argue public ownership will put passengers first. Critics of nationalisation have questioned whether a change of owner on its own will improve fares or reliability.",
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership"
+                                        },
+                                        {
+                                            "name":  "Travelling for Business",
+                                            "url":  "https://travellingforbusiness.co.uk/news/gwr-public-ownership-13-december/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/gwr-public.jpg",
+                                      "caption":  "GWR intercity trains at London Paddington (file photo).",
+                                      "credit":  "TheGreatWesternVillager, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Great Western Railway trains at a platform"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/gwr-public-2.jpg",
+                                       "caption":  "A GWR train at Bristol Temple Meads (file photo).",
+                                       "credit":  "Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A train at Bristol Temple Meads station"
+                                   }
+                    },
+                    {
+                        "id":  "mild-wet-week",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "weather",
+                                     "uk",
+                                     "rain"
+                                 ],
+                        "headline":  "Very Mild Week Ahead, With Heavy Rain for the West",
+                        "deck":  "After a chilly weekend, temperatures could reach the mid-teens while some hills see as much as 100mm of rain.",
+                        "body":  [
+                                     "The UK is heading for an unusually mild week for December, with temperatures reaching 14 to 16 degrees Celsius in places.",
+                                     "It will also be wet and at times windy, particularly in north Wales, north-west England and western Scotland. Rain is expected to arrive in the north-west on Monday, and conditions could turn stormy towards next weekend."
+                                 ],
+                        "article":  [
+                                        "Atlantic weather systems are expected to bring the change. Rain is forecast to reach north-western areas on Monday, turning heavy in places, before sliding south on Tuesday and probably returning north on Wednesday.",
+                                        "Forecasts for the peak temperature differ slightly. One report citing the Met Office gives highs of up to 16 degrees, while another puts the figure nearer 14. Either way it would be well above what is usual for the middle of December.",
+                                        "The heaviest totals are expected over western hills, where as much as 100mm could accumulate over the week. That could lead to some localised flooding or travel disruption, especially where the ground is already saturated after a wet start to the month.",
+                                        "There are early signs that conditions could become stormy towards next weekend, although forecasts that far ahead are much less certain. At the time of the latest outlook, no Met Office warnings had been issued for the period up to Friday.",
+                                        "Ireland faces a similar pattern, with Met Eireann expecting above-average rainfall over the coming week, heaviest in the west and north.",
+                                        "The mild air follows a cold, frosty spell. Longer-range guidance issued at the end of November had suggested colder northerly winds might develop around the middle of this month, a reminder that outlooks can change.",
+                                        "Mild December days often come with a catch: the warmth is carried on moist air, so cloud tends to be thick and sunshine limited, particularly on western coasts and hills. Nights are likely to stay well above freezing for much of the week, giving drivers a break from frost and ice after the weekend. Commuters in the wettest areas should allow extra time, as surface water and spray can slow roads, and strong winds can bring down leaves and branches that affect rail lines as well as traffic.",
+                                        "Those in flood-prone areas can check the latest river and surface water alerts from the Environment Agency, Natural Resources Wales or the Scottish Environment Protection Agency, and sign up to receive warnings directly. Anyone with travel plans in the run-up to Christmas is advised to keep an eye on updated forecasts and any warnings."
+                                    ],
+                        "context":  "Winds from the south-west can bring very mild but moisture-laden air to the British Isles in winter. This season is also being influenced by a strong El Nino pattern in the Pacific.",
+                        "sources":  [
+                                        {
+                                            "name":  "YourWeather",
+                                            "url":  "https://yourweather.co.uk/news/forecasts/uk-weather-met-office-forecasts-temperatures-of-16-c-and-up-to-100mm-of-rain-in-unseasonably-mild-december.html"
+                                        },
+                                        {
+                                            "name":  "The Independent via NewsBreak",
+                                            "url":  "https://www.newsbreak.com/the-independent-517119/5065572179147-milder-temperatures-reaching-14c-to-hit-uk-after-days-of-december-icy-weather"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/mild-wet-week.jpg",
+                                      "caption":  "A rain gauge and weather station at Croasdale in the north of England (file photo).",
+                                      "credit":  "Tom Richardson, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A rain gauge on open hillside"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/mild-wet-week-2.jpg",
+                                       "caption":  "A weather radar station, used to track rain across Britain (file photo).",
+                                       "credit":  "Trevor Pearce-Jones, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A white radar dome on a steel tower"
+                                   }
+                    },
+                    {
+                        "id":  "ukaea-cyber",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cyber security",
+                                     "science",
+                                     "fusion"
+                                 ],
+                        "headline":  "Britain\u0027s Fusion Research Agency Hit by Cyber Attack",
+                        "deck":  "The Atomic Energy Authority shut down some Microsoft services, but says its facilities remain safe.",
+                        "body":  [
+                                     "The UK Atomic Energy Authority, which leads Britain\u0027s research into fusion power, says it has contained a cyber security incident that began last week.",
+                                     "Email and some other office systems remain disrupted while specialists investigate. The authority has not said who was behind it or whether data was taken."
+                                 ],
+                        "article":  [
+                                        "The authority said it shut down some Microsoft services as a precaution after finding a breach. In a statement on Saturday it said: \"The incident is contained.\" Its facilities and operations, it added, remain safe and secure, and systems are being restored in stages.",
+                                        "The National Cyber Security Centre, part of the intelligence agency GCHQ, has confirmed that it is helping. Outside experts have also been brought in.",
+                                        "Several important points are unknown. The authority has not disclosed which services were affected beyond those taken offline, how the intruders got in or whether any information was copied. Some reports, based on a leaked internal email, say parts of its work were suspended and outside visitors barred from its Oxfordshire site. That has not been officially confirmed.",
+                                        "The organisation is not a nuclear power station operator. Its main work is research into fusion, the process that powers the Sun, at the Culham campus near Oxford, where scientists hope eventually to produce abundant low-carbon electricity.",
+                                        "The episode comes during a run of cyber incidents. Ryanair and Jet2 have disclosed breaches involving a payment company, and Gumtree and Whitbread, the owner of Premier Inn, have also reported or been investigating problems.",
+                                        "On Wednesday the security minister, Dan Jarvis, warned that the country faced a moment of \"national reckoning\" on cyber security. The government points to 200 million pounds committed under its National Cyber Action Plan, including an AI-based system intended to protect public services.",
+                                        "Fusion works by forcing light atomic nuclei together at temperatures of more than 100 million degrees, far hotter than the centre of the Sun. The fuel forms a glowing gas called plasma, held in place by powerful magnets. No fusion plant yet supplies electricity to a grid, and turning the science into working power stations is expected to take many years. The authority is a public body sponsored by the government, so the investigation is likely to be followed closely in Whitehall as well as by its international research partners.",
+                                        "Cyber incidents at research bodies can take some time to unpick, since investigators must establish what was accessed before systems can be trusted again. The authority says it will restore services in phases. The investigation is continuing."
+                                    ],
+                        "context":  "Research organisations are attractive targets because of the value of their technical information. Britain has invested heavily in fusion in the hope of leading a future industry.",
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+                                        },
+                                        {
+                                            "name":  "IBTimes UK",
+                                            "url":  "https://www.ibtimes.co.uk/ukaea-cyber-incident-microsoft-services-disrupted-1838404"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/ukaea-cyber.jpg",
+                                      "caption":  "The Culham Science Centre in Oxfordshire, home of the authority\u0027s fusion research (file photo).",
+                                      "credit":  "UK Atomic Energy Authority, OGL v1.0, via Wikimedia Commons",
+                                      "alt":  "Aerial view of the Culham Science Centre"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/ukaea-cyber-2.jpg",
+                                       "caption":  "Plasma, the superheated gas at the heart of fusion research (file photo).",
+                                       "credit":  "Dobbin74, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Glowing plasma inside a fusion device"
+                                   }
+                    },
+                    {
+                        "id":  "ryanair-breach",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cyber security",
+                                     "aviation",
+                                     "consumer"
+                                 ],
+                        "headline":  "Half a Million Ryanair Passengers Caught in Data Breach",
+                        "deck":  "Names and booking references were taken from a payment company, and some Jet2 customers are affected too.",
+                        "body":  [
+                                     "Ryanair says details of about 500,000 passengers were exposed after an intruder accessed data held by its payment processor, APEXX.",
+                                     "The airline says its own systems were not breached and that payment card information for its customers was not affected. Jet2 customers have also been affected, and passengers are being warned to watch for scam messages."
+                                 ],
+                        "article":  [
+                                        "The information involved includes names, contact details and booking reference numbers. Reports say an unauthorised party accessed APEXX\u0027s database on or around 3 December, and Ryanair made the incident public on Friday.",
+                                        "APEXX is not processing any Ryanair payments while the matter remains unresolved. The airline has reported the breach to Ireland\u0027s Data Protection Commission, which regulates it, and APEXX has declined to give more detail while its investigation continues.",
+                                        "Ryanair is not alone. Jet2 customers were also caught up, with about 75,000 reported to be affected. According to figures attributed to the Financial Times, payment details of 23 of them were accessed.",
+                                        "Although card numbers were not taken in Ryanair\u0027s case, the stolen details could still be useful to fraudsters. Someone who knows a passenger\u0027s name, email address and booking reference can write a message that looks convincing.",
+                                        "The usual advice applies. Be wary of unexpected emails, texts or calls about a booking, especially any that ask for payment or login details, and go to an airline\u0027s website or app directly rather than following a link. Anyone who has handed over bank details should contact their bank straight away.",
+                                        "The breach adds to a busy few weeks for cyber incidents in Britain and Ireland, including one at the UK Atomic Energy Authority and reports from other consumer companies.",
+                                        "Under data protection law, organisations must report serious breaches to a regulator, usually within 72 hours of becoming aware of them, and tell affected people without undue delay where the risk to them is high. The Irish commission can investigate and impose penalties if it finds that safeguards were inadequate. Booking references are worth protecting because, together with a surname, they can sometimes be used to view or change details of a trip. Anyone concerned can check their booking and change their account password as a precaution.",
+                                        "Customers who are unsure whether they are affected should rely on messages in their airline account or contact the airline directly. A genuine company will not ask for a full card number or password in an unsolicited email or phone call. The number affected could be revised as inquiries go on."
+                                    ],
+                        "context":  "Companies often rely on outside firms to handle payments, which means a weakness at one supplier can affect the customers of many businesses at once.",
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+                                        },
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/ryanair-breach.jpg",
+                                      "caption":  "A Ryanair Boeing 737 (file photo).",
+                                      "credit":  "Hugo LUC, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A Ryanair aircraft"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/ryanair-breach-2.jpg",
+                                       "caption":  "A Ryanair check-in desk at Dublin Airport in 2025.",
+                                       "credit":  "CAPTAIN RAJU, CC0, via Wikimedia Commons",
+                                       "alt":  "Ryanair check-in desk"
+                                   }
+                    },
+                    {
+                        "id":  "kane-spoty",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "harry kane",
+                                     "awards",
+                                     "football"
+                                 ],
+                        "headline":  "Harry Kane Named Sports Personality of the Year",
+                        "deck":  "The England captain caps a year of goals and trophies, with sprinter Amy Hunt second.",
+                        "body":  [
+                                     "Harry Kane was voted BBC Sports Personality of the Year on Sunday night, accepting the award by video from Germany.",
+                                     "He had been the favourite after a season that brought the Ballon d\u0027Or, two domestic trophies with Bayern Munich and a World Cup semi-final with England."
+                                 ],
+                        "article":  [
+                                        "\"To be captain of the England team is my biggest dream and I\u0027m so proud to be able to do it,\" Kane said at the ceremony in Salford, where he appeared on screen and was later joined by his three children in their pyjamas.",
+                                        "His record for the year is remarkable. He scored 73 goals in 65 matches in 2025-26, won the German league and cup, and in October was awarded the Ballon d\u0027Or, given to the world\u0027s best player. He was the first British player to win it since Michael Owen. He also scored six goals as England reached the last four of the World Cup, and passed Peter Shilton to become the country\u0027s most-capped men\u0027s player.",
+                                        "He is only the third men\u0027s footballer to take the BBC award this century, after David Beckham in 2001 and Ryan Giggs in 2009.",
+                                        "Amy Hunt, who won four gold medals at the European Championships in Birmingham, was runner-up. The other nominees were middle-distance runner Josh Kerr, who broke a mile record that had stood since 1999, world darts champion Luke Littler, golfer Rory McIlroy, last year\u0027s winner, and skeleton racer Matt Weston, a double Olympic champion.",
+                                        "Boxer Katie Taylor, who retired in September, received the lifetime achievement award and said she felt privileged to have played a part in the growth of women\u0027s boxing. Cyclist Erin Boothman was named young sports personality, Archie Goodburn received the Helen Rollason Award and Europe\u0027s Solheim Cup side was team of the year.",
+                                        "Tadej Pogacar was chosen as world sport star, and Danny Mackey as coach of the year.",
+                                        "Kane\u0027s rise has been unusually steady. A boyhood product of Tottenham\u0027s academy who spent spells on loan at smaller clubs, he became Spurs\u0027 record goalscorer before moving to Germany in 2023. For years the one criticism was a lack of trophies, which Bayern has now answered. He is also England\u0027s leading goalscorer.",
+                                        "The award is decided by the public, so it reflects popularity as well as achievement, and this year\u0027s field was unusually strong, spanning athletics, darts, golf and winter sport. Kane had ankle ligament surgery three weeks ago and hopes to return around February."
+                                    ],
+                        "context":  "The BBC has presented the award since 1954. The winner is chosen by public vote from a shortlist.",
+                        "sources":  [
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.co.uk/football/story/_/id/50770391/harry-kane-bbc-spoty-2026"
+                                        },
+                                        {
+                                            "name":  "Yahoo Sports",
+                                            "url":  "https://ca.sports.yahoo.com/news/kane-named-bbc-mens-footballer-190230463.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/kane-spoty.jpg",
+                                      "caption":  "Harry Kane captaining England against Ghana in June.",
+                                      "credit":  "Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Harry Kane in an England shirt with the captain\u0027s armband"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/kane-spoty-2.jpg",
+                                       "caption":  "BBC buildings at MediaCityUK in Salford, where the awards were held (file photo).",
+                                       "credit":  "G Laird, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "BBC buildings at MediaCityUK beside the water"
+                                   }
+                    },
+                    {
+                        "id":  "cross-country",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "athletics",
+                                     "laura muir",
+                                     "megan keith"
+                                 ],
+                        "headline":  "Double Gold for Britain at European Cross Country",
+                        "deck":  "The senior women\u0027s team and a mixed relay featuring Laura Muir triumph in Belgrade.",
+                        "body":  [
+                                     "Great Britain and Northern Ireland won two gold medals and a clutch of others at the European Cross Country Championships in Serbia on Sunday.",
+                                     "The senior women took the team title behind Megan Keith\u0027s individual silver, and Laura Muir helped to win the mixed relay. Younger British runners added several silver and bronze medals."
+                                 ],
+                        "article":  [
+                                        "The women\u0027s team scored 31 points to finish ahead of Spain on 34 and Belgium on 39. In cross country the lowest total wins, based on the finishing places of each team\u0027s leading runners.",
+                                        "Keith finished second in 25 minutes 55 seconds, behind Italy\u0027s Nadia Battocletti, who completed a third straight title in 25:47. It was Keith\u0027s fifth individual medal at these championships. \"I\u0027m happy with the consistency of second place,\" she said.",
+                                        "The relay produced the most dramatic finish. Jack Higgins, Molly Hudson, Muir and Tyler Bilyard made up the team, and Bilyard came from third place in the last 200 metres to win on the line from Norway. \"I thought I was done for,\" he said. For Muir the victory meant she now has senior European titles indoors, on the track and over the country.",
+                                        "The younger runners added to the haul. Innes FitzGerald, after three straight under-20 titles, took silver in her first under-23 race, with Rebecca Flaherty fifth. The under-20 women and under-23 women also won team silver, and the under-23 men took team bronze, led by George Couttie in fifth.",
+                                        "British Athletics gave the total as six medals in its headline, although its own report describes seven, so the official table is worth checking.",
+                                        "Cross country racing is run over grass, mud and uneven ground, with the emphasis on strength and tactics rather than the stopwatch. Times cannot be compared between courses, which is why championship places matter more than records. Teams count only their first few finishers, so depth is rewarded: one outstanding runner cannot win a team title alone.",
+                                        "The mixed relay is one of the newer events on the programme, with two men and two women each running one leg. The results suggest a promising group of younger British distance runners coming through. Belgrade provided the stage for a day that will encourage British selectors, with medals spread across age groups and both individual and team events. The championships move to a new host next December.",
+                                        "The senior men finished fourth. Michael Clark was also fourth in the under-20 men\u0027s race, and France\u0027s Yann Schrub won the senior men\u0027s title in a sprint."
+                                    ],
+                        "context":  "The championships, held every December, are a key winter test for European distance runners.",
+                        "sources":  [
+                                        {
+                                            "name":  "British Athletics",
+                                            "url":  "https://www.britishathletics.org.uk/super-six-medals-for-novuna-gb-ni-team-at-european-cross-country-championships-in-belgrade/"
+                                        },
+                                        {
+                                            "name":  "Athletics Weekly",
+                                            "url":  "http://athleticsweekly.com/news/great-britain-win-relay-gold-as-battocletti-completes-euro-cross-hat-trick-1040014479/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/cross-country.jpg",
+                                      "caption":  "The senior women\u0027s race at Sunday\u0027s European Cross Country Championships in Belgrade.",
+                                      "credit":  "Limes Sorabicus, CC0, via Wikimedia Commons",
+                                      "alt":  "Runners in the women\u0027s cross country race in Belgrade"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/cross-country-2.jpg",
+                                       "caption":  "Laura Muir, part of the winning relay team (file photo, 2020).",
+                                       "credit":  "Daniel, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Runner Laura Muir"
+                                   }
+                    },
+                    {
+                        "id":  "carrington-shootout",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "snooker",
+                                     "underdog"
+                                 ],
+                        "headline":  "World No 114 Carrington Wins His First Snooker Ranking Title",
+                        "deck":  "A single pot on the blue earns the Grimsby player 50,000 pounds, a year after he lost his place on the tour.",
+                        "body":  [
+                                     "Stuart Carrington, ranked 114th in the world, won the Snooker Shoot Out in Blackpool, his first ranking title.",
+                                     "The final against Cheung Ka Wai was settled by a sudden-death contest on the blue ball. The 36-year-old, from Grimsby, had to win back his place on the professional tour earlier this year."
+                                 ],
+                        "article":  [
+                                        "The Shoot Out is unlike other tournaments. Matches last a single frame, against a shot clock, and if the scores are level when time runs out the players take turns to pot the blue until one misses.",
+                                        "That is how Saturday\u0027s final ended. Carrington had scored 43 points first and Cheung drew level. Carrington went first in the shoot-out and potted his blue; Cheung could not match it.",
+                                        "The victory carries a cheque for 50,000 pounds and completes a striking recovery. Carrington, 36, was relegated from the professional tour in 2025 and had to win his place back through Q School, the qualifying competition, this year. His previous highest ranking was 38th.",
+                                        "His route was not an easy one. He beat Michael Holt, former top-ten player Ali Carter, Long Zehuang and Hossein Vafaei on the way to the final.",
+                                        "Elsewhere in the week, Mark Williams, a three-time world champion, ended the run of women\u0027s world number one Bai Yulu in the last 32 before losing to Julien Leclercq of Belgium. The defending champion, Alfie Burden, went out in the fourth round.",
+                                        "The event is played with a crowd that is encouraged to make noise, a far cry from the hush of a normal snooker arena. A visible clock limits the time for each shot, shortening further as the frame goes on, and a ball must hit a cushion or be potted on every turn. Fouls give the opponent the cue ball in hand.",
+                                        "That makes upsets common and seedings unreliable, which is part of its appeal to lower-ranked players. For Carrington, who had to rebuild his career through qualifying only months ago, it offered a chance he took. Carrington\u0027s success also earns him a higher profile on a tour where many players outside the leading group struggle to cover travel and accommodation costs from prize money alone, so a single good week can matter enormously.",
+                                        "The format divides opinion. Because its rules differ so much from the normal game, some commentators question whether it should count towards the world rankings. It does, and for a player outside the top hundred the prize money and ranking points can change the course of a career."
+                                    ],
+                        "context":  "Ranking titles count towards the official world list, which decides who keeps a place on the professional tour and who qualifies for the biggest events.",
+                        "sources":  [
+                                        {
+                                            "name":  "SnookerHQ",
+                                            "url":  "https://snookerhq.com/2026/12/13/stuart-carrington-2026-snooker-shoot-out-champion/"
+                                        },
+                                        {
+                                            "name":  "TNT Sports",
+                                            "url":  "https://www.tntsports.co.uk/snooker/9club-shoot-out/2026/stuart-carrington-ranking-title-win-cheung-ka-wai-blue-ball-nerves-blackpool_sto23364152/story.shtml"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/carrington-shootout.jpg",
+                                      "caption":  "Stuart Carrington (file photo, 2016).",
+                                      "credit":  "Benutzer:Bill da Flute, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Snooker player Stuart Carrington"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/carrington-shootout-2.jpg",
+                                       "caption":  "The Blackpool Tower Circus arena, where the Shoot Out was staged (file photo, 2025).",
+                                       "credit":  "FromTheElectricComic, CC0, via Wikimedia Commons",
+                                       "alt":  "The circular arena of the Blackpool Tower Circus"
+                                   }
+                    },
+                    {
+                        "id":  "perth-test",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cricket",
+                                     "australia",
+                                     "new zealand"
+                                 ],
+                        "headline":  "Cummins and Carey Block Out New Zealand to Save Test",
+                        "deck":  "Australia bat through two sessions in Perth to draw the opening match of the series.",
+                        "body":  [
+                                     "Australia held on for a draw in the first Test against New Zealand in Perth, thanks to a long stand between Pat Cummins and Alex Carey.",
+                                     "The four-match series is level at nil-nil, with the next Test starting in Adelaide on Thursday. Alex Carey finished unbeaten on 60 after New Zealand had pushed for victory."
+                                 ],
+                        "article":  [
+                                        "New Zealand had the better of much of the match and began the final day with a chance of victory. Will O\u0027Rourke removed Josh Inglis in the morning and Cameron Green, for 48, shortly before lunch, finishing with five wickets for 44.",
+                                        "That left Carey and Cummins with most of two sessions to survive. They did it through patience. Carey finished unbeaten on 60 from 202 balls, while Cummins made 16 from 151, his longest Test innings by balls faced. Their unbroken partnership was worth 52 from 288 balls.",
+                                        "Australia declared on 307 for six late in the day, 206 ahead, and the match was called off as a draw. They had scored 379 in their first innings, to which New Zealand replied with 480.",
+                                        "The match award went to Australia\u0027s debutant Jack Clayton, who scored 144 and 65, reported to be a record for an Australian in a first Test.",
+                                        "Cummins was reported as calling it a fair result, saying the pitch had not broken up enough to help the bowlers. The former Australia coach Darren Lehmann said New Zealand probably took the honours and that Australia needed to field and score better.",
+                                        "A draw in Test cricket means that time ran out with neither side having completed a win, however far ahead one team may have been. That rule gives batsmen in a tight spot a clear goal: simply stay in. Scoring is secondary, and a long innings of very few runs can be worth as much as a century.",
+                                        "Cummins is better known as a fast bowler and captain than as a blocker, which made his vigil of 151 balls the more unusual. Both sides now have only a short break before the series resumes. For New Zealand, scoring 480 in Perth was a statement of intent, on a ground where visiting sides have often found life difficult. Their challenge now is to turn that sort of dominance into victory, which means taking all ten wickets.",
+                                        "Australia also have an injury problem. Spinner Corey Rocchioccioli broke a finger and will miss the rest of the series, with Mitchell Swepson and Matthew Kuhnemann joining the squad."
+                                    ],
+                        "context":  "New Zealand have rarely beaten Australia in Test matches on Australian soil, so their strong showing sets up an intriguing series.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002"
+                                        },
+                                        {
+                                            "name":  "ESPNcricinfo",
+                                            "url":  "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/full-scorecard"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/perth-test.jpg",
+                                      "caption":  "Australia captain Pat Cummins (file photo).",
+                                      "credit":  "Kolkata Knight Riders - Official, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Cricketer Pat Cummins"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/perth-test-2.jpg",
+                                       "caption":  "Alex Carey keeping wicket at Perth Stadium in 2022.",
+                                       "credit":  "Calistemon, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Alex Carey behind the stumps"
+                                   }
+                    },
+                    {
+                        "id":  "champions-cup",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "rugby union",
+                                     "champions cup"
+                                 ],
+                        "headline":  "Connacht Win in England as Sale Stun Leinster",
+                        "deck":  "A weekend of close finishes in Europe\u0027s top club rugby competition.",
+                        "body":  [
+                                     "Connacht won 28-19 at Exeter on Sunday, their first victory on English soil in 17 years.",
+                                     "On Saturday Sale ended Leinster\u0027s long winning run in the pool stage, while Leicester and Bath also won. Saracens lost narrowly to La Rochelle, and Munster kept up their perfect start with a one-point win at Bristol."
+                                 ],
+                        "article":  [
+                                        "Connacht\u0027s win at Sandy Park was their second in a row over a former European champion, a notable step for the smallest of the Irish provinces.",
+                                        "Sale produced perhaps the result of the round, beating Leinster 34-31 in Dublin. Leinster have been among the most dominant sides in the competition in recent seasons and rarely lose at this stage.",
+                                        "Leicester came from seven points behind at half-time to beat Clermont 28-14 at Welford Road. Orlando Bailey scored two tries early in the second half and Billy Searle kicked four conversions.",
+                                        "Bath won a high-scoring match 40-35 in Cardiff, with Ollie Lawrence and Will Muir each crossing twice.",
+                                        "It was a harder weekend for Saracens, who lost 29-26 at home to La Rochelle, their second defeat of the campaign. La Rochelle raced into a 14-0 lead after nine minutes, with former Saracen Theo McFarland scoring two early tries. Theo Dan replied with two of his own.",
+                                        "Munster edged Bristol 15-14 despite being reduced to 12 men for a period in the first half. In South Africa, Toulouse beat the Lions 28-7, with Antoine Dupont scoring the last try, and the Bulls won 29-26 at Montpellier after leading by 17 points at the break.",
+                                        "Each result in the pool stage matters because clubs play only a handful of matches before the knockout rounds. Points are awarded for wins and draws, with bonus points for scoring four tries or losing narrowly, so even a defeat can prove valuable later. Saracens, Bristol and Leinster will all have taken something from close games, although they will regret chances missed. Connacht will take particular satisfaction from the manner of a result few would have predicted before the tournament began, and it keeps their hopes of reaching the knockout stage very much alive.",
+                                        "For English clubs it was a mixed weekend, with Sale, Leicester and Bath winning while Exeter, Saracens and Bristol fell short. The competition resumes after the Christmas and new year domestic fixtures. The pool stage continues in the new year, with places in the knockout rounds still very much open."
+                                    ],
+                        "context":  "The Champions Cup brings together the leading clubs from England, France, the United Rugby Championship and elsewhere.",
+                        "sources":  [
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/sport/rugby/2026/1212/1602677-champions-cup-round-up-bailey-brace-powers-leicester/"
+                                        },
+                                        {
+                                            "name":  "RTE",
+                                            "url":  "https://www.rte.ie/sport/rugby/2026/1213/1602741-champions-cup-exeter-chiefs-v-connacht-updates/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/champions-cup.jpg",
+                                      "caption":  "Sandy Park, Exeter, where Connacht won on Sunday (file photo).",
+                                      "credit":  "Valerie Huggins, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "The Sandy Park rugby stadium"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/champions-cup-2.jpg",
+                                       "caption":  "Connacht, in green, in a European match at Bath in 2006.",
+                                       "credit":  "supernova3688 from Flickr, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Connacht rugby players around a scrum"
+                                   }
+                    },
+                    {
+                        "id":  "strictly-final",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "television",
+                                     "strictly"
+                                 ],
+                        "headline":  "Strictly Finalists Decided as Dani Dyer Bows Out",
+                        "deck":  "Three couples will compete for the Glitterball Trophy on Saturday.",
+                        "body":  [
+                                     "Delta Goodrem, Tabby Stoecker and John Nellis have reached the final of Strictly Come Dancing with their professional partners.",
+                                     "Dani Dyer and Nikita Kuzmin were eliminated after losing the semi-final dance-off. Goodrem topped Saturday\u0027s leaderboard with 79 points out of 80, and viewers will decide the winner in the grand final."
+                                 ],
+                        "article":  [
+                                        "Dyer and Kuzmin finished at the bottom of Saturday\u0027s leaderboard on 70 points and faced John Nellis and Katya Jones in the dance-off. Dyer and her partner performed an Argentine tango, Nellis and Jones a waltz, and all four judges chose to keep Nellis.",
+                                        "Singer Delta Goodrem and Kai Widdrington go into the final as the form couple, having topped the semi-final with 79 points out of 80. Skeleton racer Tabby Stoecker and Mark Karmalita were second on 74, followed by social media star Nellis and Jones on 72.",
+                                        "Normally four couples would contest the semi-final\u0027s three final places alongside one another, but the field had already been reduced after EastEnders actress Lacey Turner withdrew through injury.",
+                                        "For Dyer the appearance was itself a second chance. A fractured ankle had forced her out of last year\u0027s series before the first live show. \"It was worth waiting a year to dance with you,\" Kuzmin told her.",
+                                        "Stoecker has had a memorable year away from the ballroom. She won Olympic gold in the skeleton team event alongside Matt Weston, who was among the nominees for Sports Personality of the Year.",
+                                        "The grand final is on Saturday 19 December. As is traditional, the public vote will decide the winner, whatever the judges\u0027 scores say.",
+                                        "The final traditionally asks couples to dance more than once, usually including a showdance created for the occasion, so the leaderboard can change quickly. Previous winners have not always been the judges\u0027 favourites, and a strong story over the series often counts with viewers as much as technique. The winners will have their names added to the roll of champions and take home the new trophy, after a series that began in September with a much larger field of celebrities.",
+                                        "Goodrem, who represented Australia at this year\u0027s Eurovision Song Contest, brings stage experience. Stoecker brings the discipline of elite sport, and Nellis the support of a large online following. Voting details will be announced during Saturday\u0027s live programme. The results show also gave viewers a first look at a new version of the Glitterball Trophy."
+                                    ],
+                        "context":  "Strictly has been a fixture of BBC One\u0027s autumn schedule since 2004, and its final is usually among the most watched programmes of the season.",
+                        "sources":  [
+                                        {
+                                            "name":  "Evening Standard via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/strictly-come-dancing-reveals-2026-200124256.html"
+                                        },
+                                        {
+                                            "name":  "Midweek Herald",
+                                            "url":  "https://www.midweekherald.co.uk/news/national/uk-today/26814391.strictly-come-dancing-2026-couples-final/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/strictly-final.jpg",
+                                      "caption":  "Delta Goodrem, one of the three finalists, performing at Eurovision in May.",
+                                      "credit":  "René Pudschedl, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Singer Delta Goodrem on stage"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/strictly-final-2.jpg",
+                                       "caption":  "Professional dancer Katya Jones, who reached the final with John Nellis (file photo, 2026).",
+                                       "credit":  "JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Dancer Katya Jones at the BAFTAs"
+                                   }
+                    },
+                    {
+                        "id":  "gotye-doechii",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "music",
+                                     "copyright"
+                                 ],
+                        "headline":  "Gotye Sues Doechii for $10 Million Over Sample",
+                        "deck":  "The singer says the rapper\u0027s hit used his song before a deal was ever agreed.",
+                        "body":  [
+                                     "Gotye has filed a lawsuit seeking at least 10 million dollars from the American rapper Doechii over her use of his song Somebody That I Used to Know.",
+                                     "He says her hit Anxiety was released while talks over the sample were still going on. The claims have not been tested in court."
+                                 ],
+                        "article":  [
+                                        "The singer, whose real name is Wouter De Backer, brought a single claim of copyright infringement against Doechii, her label Top Dawg Entertainment, Capitol Records and Universal Music Group.",
+                                        "Sampling means building a new recording partly out of an existing one, and it normally requires permission from the owners of both the recording and the song. According to the complaint, terms were still being negotiated when Anxiety came out. It says a clearance agency emailed two days later seeking to confirm financial terms that Gotye\u0027s label had already rejected.",
+                                        "Later attempts to agree a deal failed, the filing says, and he has received no payment. The figure of at least 10 million dollars reflects the plaintiffs\u0027 estimate of profits linked to the alleged infringement.",
+                                        "One detail makes the case unusual. At the Grammy Awards in February, Doechii publicly thanked Gotye for clearing the sample and supporting her record.",
+                                        "Doechii and the companies had not responded publicly when the suit was reported.",
+                                        "Somebody That I Used to Know, a duet with the New Zealand singer Kimbra, was one of the biggest songs of the early 2010s. Its plucked guitar figure is itself based on an older recording, which shows how layered the ownership of popular music can become.",
+                                        "Courts generally treat the recording and the underlying song as separate rights, which can be owned by different people. That is why clearing a sample often involves two sets of negotiations, and why a release made before both are complete can lead to trouble even when everyone expected a deal. A judge could be asked to decide what was agreed, what was merely discussed and how much of any profit is owed. The case also shows how quickly a song can travel before its paperwork is complete, when tracks can be released online within days of being recorded and become popular worldwide almost immediately.",
+                                        "Anxiety became one of Doechii\u0027s best-known songs, helped by wide sharing on social media. The dispute could be settled privately, as many sampling cases are, or could go to a full hearing."
+                                    ],
+                        "context":  "Sampling has been central to hip-hop and pop for decades, and disagreements over permission and payment regularly reach the courts.",
+                        "sources":  [
+                                        {
+                                            "name":  "Rolling Stone",
+                                            "url":  "https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/"
+                                        },
+                                        {
+                                            "name":  "Billboard",
+                                            "url":  "https://www.billboard.com/pro/gotye-sues-doechii-over-anxiety-sample-from-somebody/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/gotye-doechii.jpg",
+                                      "caption":  "Gotye performing in Montreal in 2012.",
+                                      "credit":  "eastscene, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Singer Gotye on stage"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/gotye-doechii-2.jpg",
+                                       "caption":  "Doechii performing in Washington (file photo).",
+                                       "credit":  "Thesavagenorwegian, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Rapper Doechii on stage"
+                                   }
+                    },
+                    {
+                        "id":  "serbia-toll",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "serbia",
+                                     "explosion"
+                                 ],
+                        "headline":  "Serbia Mourns as Factory Blast Toll Rises to 13",
+                        "deck":  "Two more bodies were found near the explosives plant, and a minister has not ruled out sabotage.",
+                        "body":  [
+                                     "Serbia began three days of mourning on Sunday after explosions at a military explosives factory near Belgrade. The death toll rose to at least 13, with more than 1,700 injured.",
+                                     "The cause is still unknown. One later BBC report put the number of dead at 14."
+                                 ],
+                        "article":  [
+                                        "The blasts began at about 3.30am on Saturday at the Prva Iskra plant in Baric, roughly 20 kilometres south-west of the capital. More than ten detonations were recorded within 15 minutes, shaking the ground with the force of a small earthquake, and about 6,000 people were evacuated.",
+                                        "The toll rose on Sunday when two people were found dead in homes near the site. More than 200 of the injured were reported to be still in hospital.",
+                                        "The factory\u0027s general manager, Stanoje Biocanin, said the first explosion happened in a unit storing large quantities of explosives, setting off a chain reaction. The plant produces military explosives including TNT.",
+                                        "Investigators from the organised crime prosecutor\u0027s office are working with police, the army and the security services. Defence Minister Bratislav Gasic said sabotage had not been ruled out, but offered no evidence for it. A separate fire at an armoured vehicle factory in Kragujevac hours later added to speculation. Russian officials have denied any involvement, and Acting President Aleksandar Cupic urged the media not to speculate.",
+                                        "The site has a history of accidents: an explosion there in 2006 killed three workers.",
+                                        "Residents of Baric and nearby villages faced broken windows and damaged homes as well as the evacuation order, and some detonations were reported to be continuing after the first blasts, which complicated the work of emergency teams. Donations of more than two million euros were reported within a day.",
+                                        "The government has said investigators need time to establish the sequence of events. Until the site is safe to examine fully, both accident and deliberate action remain open possibilities, and officials have presented no proof of either. Neighbouring countries and European partners have offered sympathy, and attention in Belgrade is likely to turn to safety rules at military industrial sites, especially those close to where people live.",
+                                        "It also matters to the economy. Serbia\u0027s largely state-owned defence sector is the biggest in the western Balkans, and one analyst told the BBC that without Prva Iskra the industry would not be competitive. Serbian ammunition has reached Ukraine, something Russia has criticised. Belgrade formally suspended military exports in 2025, though they are believed to have resumed."
+                                    ],
+                        "context":  "Serbia is an arms producer that has tried to keep good relations with both Russia and the West, which makes questions about the cause particularly sensitive.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
+                                        },
+                                        {
+                                            "name":  "CBC",
+                                            "url":  "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/serbia-toll.jpg",
+                                      "caption":  "The Prva Iskra explosives factory in Baric, photographed in 2015.",
+                                      "credit":  "Bjoertvedt, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Buildings of the Baric explosives factory"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/serbia-toll-2.jpg",
+                                       "caption":  "The River Sava beside the Baric explosives plant (file photo).",
+                                       "credit":  "Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The River Sava with industrial buildings on the bank"
+                                   }
+                    },
+                    {
+                        "id":  "belgium-pm",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "belgium",
+                                     "europe",
+                                     "economy"
+                                 ],
+                        "headline":  "Belgium\u0027s Prime Minister Quits Over Budget Deadlock",
+                        "deck":  "Bart De Wever\u0027s five-party coalition could not agree how to find 10 billion euros of savings.",
+                        "body":  [
+                                     "Belgian Prime Minister Bart De Wever has resigned after talks on next year\u0027s budget collapsed.",
+                                     "King Philippe accepted the resignation and asked the government to carry on in a caretaker role. The coalition had struggled for more than a year to agree how to cut the country\u0027s budget deficit."
+                                 ],
+                        "article":  [
+                                        "\"The prime minister tendered his government\u0027s resignation after budget negotiations broke down,\" the royal palace said after Mr De Wever met the King on Saturday.",
+                                        "The dispute was about how to cut 10 billion euros from the deficit by 2029, with next year\u0027s budget containing the first steps. The coalition of five parties had struggled with the question for more than a year. Leaders held further talks this week, but the final round broke down overnight.",
+                                        "It was not the first time Mr De Wever had tried to step down over the issue. The King had earlier declined to accept a resignation, giving him more time to find a compromise. The Prime Minister had set the end of the year as his deadline.",
+                                        "A conservative Flemish nationalist, Mr De Wever took office in February 2025. His appointment was notable because his party has long sought greater autonomy for Dutch-speaking Flanders.",
+                                        "For now he remains in charge of day-to-day business. What happens next is unclear: the options include further attempts to rebuild a majority, a different coalition or, eventually, elections. A Belgian official told Reuters that the resignation would not affect the country\u0027s part in negotiations on the European Union\u0027s next long-term budget.",
+                                        "Belgium\u0027s political system makes budget agreements especially hard. Parties are organised largely along language lines, so a national government usually needs partners from both Dutch-speaking Flanders and French-speaking Wallonia, often with very different views on taxes, welfare and public spending. Any package of cuts has to be acceptable to all of them.",
+                                        "A caretaker government can handle routine business and urgent matters but has limited authority to introduce major new policies. That leaves the question of how to reduce the deficit unresolved until a new agreement is reached. Financial markets and the European Commission will be watching how long the uncertainty lasts, since delay makes it harder to meet the targets Belgium has been set for bringing down its borrowing.",
+                                        "Belgium is no stranger to long spells without a full government. Forming coalitions across its Dutch and French-speaking divide can take many months."
+                                    ],
+                        "context":  "Belgium has one of the heavier public debt burdens in the eurozone and is under European Union pressure to narrow its deficit.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"
+                                        },
+                                        {
+                                            "name":  "Washington Times (AP)",
+                                            "url":  "https://www.washingtontimes.com/news/2026/dec/12/prime-minister-bart-de-wever-resigns-belgium-failing-break-budget/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/belgium-pm.jpg",
+                                      "caption":  "Bart De Wever, who has resigned as Belgian prime minister (file photo, 2025).",
+                                      "credit":  "Dati Bendo, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Bart De Wever"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/belgium-pm-2.jpg",
+                                       "caption":  "The Royal Palace in Brussels (file photo).",
+                                       "credit":  "Daniel Huet, CC0, via Wikimedia Commons",
+                                       "alt":  "The facade of the Royal Palace of Brussels"
+                                   }
+                    },
+                    {
+                        "id":  "israel-rallies",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "israel",
+                                     "middle east",
+                                     "protests"
+                                 ],
+                        "headline":  "Rival Crowds Take to Tel Aviv Over Israel\u0027s New Government",
+                        "deck":  "Police report arrests and injured officers as Netanyahu declares the start of a struggle.",
+                        "body":  [
+                                     "Thousands rallied in Tel Aviv for and against Prime Minister Gadi Eisenkot\u0027s new government on Saturday, with some opponents blocking a main highway.",
+                                     "Police said about 30 people were arrested and five officers injured. Benjamin Netanyahu, now leader of the opposition, urged his supporters on."
+                                 ],
+                        "article":  [
+                                        "The rallies came at the end of the government\u0027s second full day in office. A larger crowd of supporters gathered at Hostages Square, some carrying signs reading \"Make Israel sane again\".",
+                                        "Opponents met on Kaplan Street, and hundreds went on to block a major road. Police reported stone-throwing, fireworks and burning tyres. At least two local journalists said they were attacked. The French news agency AFP reported chants of \"Death to Arabs\".",
+                                        "Mr Netanyahu did not attend but sent a recorded message saying: \"Tonight we launch the struggle to return the State of Israel to the Jewish people and their loyal partners.\" He later wrote that \"we have only just begun\". The far-right former security minister Itamar Ben-Gvir joined the protest and said demonstrators would shut down the country if necessary.",
+                                        "The new national security minister, Yair Golan, said the freedom to protest was not a licence to incite violence, and Joint List leader Yousef Jabareen also condemned the chants. A lawmaker from Mr Netanyahu\u0027s Likud party accused police of brutality.",
+                                        "Mr Eisenkot leads a fragile minority coalition spanning left and right, which relies on support from Arab-led parties and others outside government. It won its confidence vote by 58 to 50, and opponents have made that reliance a central line of attack.",
+                                        "Changes of government in Israel depend on the arithmetic of the 120-seat parliament, the Knesset, where no single party has ever held a majority on its own. A minority government can survive so long as enough lawmakers outside it decline to bring it down, but that leaves it exposed on contentious votes.",
+                                        "Police have said they will protect the right to demonstrate while acting against violence. Organisers on both sides have signalled that more rallies are likely, making public order an early test for the new security minister. The government\u0027s first weeks are likely to be judged on whether it can pass legislation with so narrow a base, while managing the war in Gaza and repairing relations with Western allies.",
+                                        "The cabinet is expected to approve on Monday a state inquiry into the events of October 2023. Military strikes in Gaza have continued during the handover."
+                                    ],
+                        "context":  "Mr Netanyahu had dominated Israeli politics for most of the past two decades. The change of government is one of the most significant in the country for years.",
+                        "perspectives":  "The government\u0027s supporters see a return to stability and accountability. Its opponents argue it lacks legitimacy because it depends on Arab-led parties to survive.",
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+                                        },
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/israel-rallies.jpg",
+                                      "caption":  "Prime Minister Gadi Eisenkot (file photo).",
+                                      "credit":  "U.S. Department of State from United States, Public domain, via Wikimedia Commons",
+                                      "alt":  "Portrait of Gadi Eisenkot"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/israel-rallies-2.jpg",
+                                       "caption":  "Benjamin Netanyahu, now leader of the opposition (file photo, 2025).",
+                                       "credit":  "Office of Senator John Thune, Public domain, via Wikimedia Commons",
+                                       "alt":  "Benjamin Netanyahu"
+                                   }
+                    },
+                    {
+                        "id":  "cuba-defence",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cuba",
+                                     "us",
+                                     "defence"
+                                 ],
+                        "headline":  "Cuba Puts Defence First Amid Reports of US Plans",
+                        "deck":  "Havana says its forces are on a higher state of readiness, while Trump says no immediate action is planned.",
+                        "body":  [
+                                     "Cuba\u0027s Communist Party has declared national defence its top priority, following American media reports about possible US military action.",
+                                     "President Donald Trump says the United States is not considering immediate action, though he added that something would probably happen soon. Cuba\u0027s military chief says combat readiness has been raised."
+                                 ],
+                        "article":  [
+                                        "\"Today, the homeland\u0027s number one priority is defence,\" President Miguel Diaz-Canel told the party\u0027s Central Committee on Saturday. The country\u0027s military chief said forces had raised their combat readiness in response to what he described as direct threats from the United States.",
+                                        "Officials say all defence plans have been updated this year, from local zones up to the national level. Mr Diaz-Canel described the approach as purely defensive and based on the participation of the whole population.",
+                                        "The Atlantic magazine reported that a US military incursion could take place before the end of the year, with plans awaiting approval from Mr Trump and Secretary of State Marco Rubio. Those reports have not been confirmed.",
+                                        "Separately, the New York Times reported that the administration had offered several Cuban officials, including Mr Diaz-Canel and former President Raul Castro, the chance of exile in Turkey. The Cuban President dismissed that account as clumsy and deceitful.",
+                                        "Asked about the reports, Mr Trump played down the prospect of immediate military moves while leaving the longer term open.",
+                                        "The exchange comes at a time of severe hardship on the island, which has struggled with shortages and power cuts, and after a year in which Washington has increased pressure on Havana.",
+                                        "The doctrine cited by Mr Diaz-Canel, known as the War of All the People, dates from the Cold War. It plans for resistance by civilians and reservists as well as the regular army, organised through local defence zones, on the assumption that an opponent would have far greater firepower. Governments in the region have generally opposed military intervention in Latin America, and any move would be likely to prompt strong reactions abroad as well as debate in the United States Congress.",
+                                        "The United States tried and failed to overthrow Cuba\u0027s government through the Bay of Pigs invasion by exiles in 1961, and the missile crisis a year later brought Washington and Moscow close to nuclear war. That history gives any talk of intervention particular weight across the region. What happens next is uncertain. Much depends on decisions in Washington that have not been announced."
+                                    ],
+                        "context":  "The United States has maintained an economic embargo on Cuba since the early 1960s, and relations have swung between confrontation and limited thaw.",
+                        "perspectives":  "Cuba says it faces an unprovoked threat to its sovereignty. The US administration has been highly critical of the Cuban government but has not announced any military plan.",
+                        "sources":  [
+                                        {
+                                            "name":  "Anadolu Agency",
+                                            "url":  "https://aa.com.tr/en/world/cuba-declares-national-defense-top-priority-amid-reports-of-possible-us-military-intervention/4157157"
+                                        },
+                                        {
+                                            "name":  "The Defense Post",
+                                            "url":  "https://thedefensepost.com/2026/12/13/cuba-raises-combat-readiness-over-us-military-threats-army-chief-says/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/cuba-defence.jpg",
+                                      "caption":  "Cuban President Miguel Diaz-Canel (file photo, 2023).",
+                                      "credit":  "Casa Rosada, CC BY 2.5 ar, via Wikimedia Commons",
+                                      "alt":  "Portrait of Miguel Diaz-Canel"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/cuba-defence-2.jpg",
+                                       "caption":  "The Capitol in Havana, seat of Cuba\u0027s National Assembly (file photo).",
+                                       "credit":  "Nigel Pacquette, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "The domed Capitol building in Havana"
+                                   }
+                    },
+                    {
+                        "id":  "hormuz-claims",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "strait of hormuz",
+                                     "oil",
+                                     "shipping"
+                                 ],
+                        "headline":  "US Rejects Iran\u0027s Claim That Mines Struck Tankers",
+                        "deck":  "Revolutionary Guards say ships caught fire in the Strait of Hormuz; American commanders call the account false.",
+                        "body":  [
+                                     "Iran\u0027s Revolutionary Guards say several oil tankers hit mines and caught fire in the Strait of Hormuz over the weekend despite US air escort.",
+                                     "US Central Command says the claim is false. No independent confirmation had emerged on Sunday. Iran also says it shot down an American drone."
+                                 ],
+                        "article":  [
+                                        "The Guards first reported that three tankers had struck mines, one in the eastern part of the strait and two off Oman\u0027s Musandam Peninsula, while using routes Iran has not authorised. Later accounts raised the number to five. No ships were named and no casualties reported.",
+                                        "US Central Command rejected the account, saying: \"No ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz.\"",
+                                        "The Guards also said they had shot down an American MQ-9 Reaper drone over southern Iran on Saturday night.",
+                                        "The waterway has seen real attacks this month. A liquefied natural gas tanker was set ablaze by a projectile near Khasab, in Oman, on 7 December, and Qatar blamed Iran for the strike on its vessel. Another tanker was hit by an unidentified projectile on Friday, with its crew reported safe. The international centre that monitors shipping rates the threat in the strait as severe.",
+                                        "Iran has also announced that from 1 January ships which call at Israeli ports will be barred from passing through the strait for two years.",
+                                        "Sea mines are cheap to lay and slow to clear, so even an unproven report of them can raise insurance premiums and persuade owners to delay sailings. That is one reason claims and denials are fought so hard. Ships\u0027 positions, photographs and reports from owners would normally help to establish what happened, and none had confirmed the Guards\u0027 account by Sunday evening.",
+                                        "The narrowest part of the strait is only about 21 miles wide, with shipping lanes running close to the coasts of Oman and Iran. Shipping companies typically take advice from naval monitoring centres before deciding whether to make the passage, and some have preferred to wait, which adds cost and delay to cargoes heading to Asia and Europe.",
+                                        "The dispute matters far beyond the region. A large share of the world\u0027s oil and gas exports normally passes through the narrow channel between Iran and Oman, and disruption there has fed into fuel prices paid by households this year."
+                                    ],
+                        "context":  "Control of the Strait of Hormuz has been a central issue in the conflict involving Iran, the United States and Israel.",
+                        "perspectives":  "Iran says it is enforcing rules on which routes ships may use. The US and Gulf states say the strait is an international waterway that must stay open.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Defense Post",
+                                            "url":  "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/"
+                                        },
+                                        {
+                                            "name":  "gCaptain",
+                                            "url":  "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/hormuz-claims.jpg",
+                                      "caption":  "The Strait of Hormuz seen from a NASA satellite in 2020.",
+                                      "credit":  "MODIS Land Rapid Response Team, NASA GSFC, Public domain, via Wikimedia Commons",
+                                      "alt":  "Satellite view of the Strait of Hormuz"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/hormuz-claims-2.jpg",
+                                       "caption":  "A US MQ-9 Reaper drone, the type Iran says it shot down (file photo, 2007).",
+                                       "credit":  "U.S. Air Force photo/Staff Sgt. Brian Ferguson, Public domain, via Wikimedia Commons",
+                                       "alt":  "An MQ-9 Reaper drone in flight"
+                                   }
+                    },
+                    {
+                        "id":  "puigdemont-return",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "spain",
+                                     "catalonia",
+                                     "europe"
+                                 ],
+                        "headline":  "Puigdemont Returns to Barcelona After Nine Years Away",
+                        "deck":  "The former Catalan president is free to come home after an amnesty closed the case against him.",
+                        "body":  [
+                                     "Carles Puigdemont, who led Catalonia\u0027s failed bid for independence in 2017, has flown back to Barcelona after nine years living mainly in Belgium.",
+                                     "He was received in the Catalan parliament and told supporters that independence would still be achieved. He had faced arrest if he returned before the courts applied the amnesty."
+                                 ],
+                        "article":  [
+                                        "Mr Puigdemont, 63, left Brussels on Saturday morning with his wife and two daughters and landed at El Prat airport shortly after 10am. Supporters on the flight sang the Catalan anthem as it touched down.",
+                                        "He described the return as \"a form of victory and of defeat for those who have stubbornly tried to make me give up\". He met pro-independence groups and the former regional president Jordi Pujol, and the speaker of the Catalan parliament welcomed him as the 130th president of the regional government.",
+                                        "In his speech he defended the 2017 referendum and declaration of independence as legal and legitimate. Spain\u0027s courts ruled at the time that the vote was unlawful.",
+                                        "Mr Puigdemont fled by car after Madrid suspended the region\u0027s self-government and removed him from office. He was later briefly detained in Germany and Italy, sat as a Member of the European Parliament, and made a fleeting appearance in Barcelona in 2024 before slipping away again. This time the arrest warrant has been lifted following the courts\u0027 application of an amnesty law.",
+                                        "He returns to a changed political landscape. His party, Junts, broke with Spain\u0027s governing Socialists last year, and polling suggests it is losing ground to a newer pro-independence rival.",
+                                        "The amnesty was the price of a political deal. Spain\u0027s Socialist-led government needed the votes of Catalan separatist parties to stay in office, and agreed to a law covering people prosecuted over the independence drive. Its application to Mr Puigdemont was delayed for a long period by disputes over whether alleged misuse of public money was included.",
+                                        "He plans to attend parliamentary sessions this week and to set out his view of the independence movement\u0027s next steps. Support for independence has cooled since 2017, according to successive opinion polls, although it remains substantial. For Spain\u0027s government, his homecoming closes one chapter of a long dispute, though the underlying argument over Catalonia\u0027s relationship with the rest of the country is far from settled.",
+                                        "He has signalled that he will not lead the opposition in the regional parliament. His first wish, he said, is to visit his parents\u0027 graves in his home village of Amer."
+                                    ],
+                        "context":  "The 2017 crisis was Spain\u0027s gravest constitutional confrontation in decades. The amnesty for those involved has been deeply divisive.",
+                        "perspectives":  "Supporters see the return as vindication. Many Spaniards, including parties of the right, argue the amnesty let political leaders escape justice.",
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/12/carles-puigdemont-returns-to-spain-says-his-return-is-a-form-of-victory"
+                                        },
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/puigdemont-return.jpg",
+                                      "caption":  "Carles Puigdemont (file photo, 2025).",
+                                      "credit":  "Jordi Gili, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Carles Puigdemont"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/puigdemont-return-2.jpg",
+                                       "caption":  "The chamber of the Catalan parliament (file photo).",
+                                       "credit":  "Enfo, CC BY-SA 3.0 es, via Wikimedia Commons",
+                                       "alt":  "The debating chamber of the Parliament of Catalonia"
+                                   }
+                    },
+                    {
+                        "id":  "egypt-furniture",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient egypt"
+                                 ],
+                        "headline":  "Egyptian Tomb Yields Furniture Seen Only in Paintings",
+                        "deck":  "A chair, a stool and a table still wearing its straw mat have survived for 3,500 years near Luxor.",
+                        "body":  [
+                                     "Archaeologists in Egypt have opened a tomb containing real wooden furniture like that shown in ancient funerary art.",
+                                     "It belonged to Titi Nefer, an official who lived about 3,500 years ago and was buried near the Temple of Hatshepsut. The finds are due to go on display in Cairo."
+                                 ],
+                        "article":  [
+                                        "Egypt\u0027s Ministry of Tourism and Antiquities announced the discovery on Saturday. An Egyptian team led by the archaeologist Zahi Hawass excavated the tomb in the East Asasif cemetery at Luxor.",
+                                        "Inside were a wooden chair, a stool with curved legs and an open seat, described as used for bathing, and an offering table with its straw mat still in place. Photographs also show a carved bed frame, a jackal-headed jar of the kind used to hold organs removed during mummification, and a dish that may contain food offerings.",
+                                        "Scenes of the dead seated before tables piled with bread, beer and meat appear on countless tomb walls and carved stones, some more than four thousand years old. The Egyptians believed the dead still needed sustenance in the afterlife. What is unusual here is finding the physical furniture that such scenes depict.",
+                                        "Titi Nefer held a title indicating that he was a local governor. He lived late in what historians call the Second Intermediate Period, when foreign rulers known as the Hyksos controlled the north of Egypt and kings based at Thebes held the south.",
+                                        "Relatively little furniture survives from that time, so the pieces could tell specialists a good deal about woodworking and household life. No scientific analysis of the mat or of any food remains has been announced yet, and it is not certain whether the stool was used in daily grooming or only in funeral rites.",
+                                        "Luxor stands on the site of ancient Thebes, whose west bank holds royal temples, the Valley of the Kings and hundreds of tombs belonging to officials and their families. The East Asasif area, close to Hatshepsut\u0027s temple, has yielded burials from several periods and is still being explored.",
+                                        "Titi Nefer would have lived shortly before Ahmose I drove out the Hyksos and reunited the country, opening the New Kingdom, the age of rulers such as Hatshepsut and Tutankhamun. The tomb therefore offers a glimpse of life in Thebes just before its greatest period.",
+                                        "The objects are to be moved to the Egyptian Museum in Tahrir Square, Cairo, where a special display is planned."
+                                    ],
+                        "context":  "Egypt\u0027s dry climate preserves wood, fibre and food far better than most places, which is why its tombs offer such a detailed picture of everyday life.",
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/3500-year-old-egyptian-tomb-reveals-the-real-furniture-depicted-in-ancient-funerary-art/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/egypt-furniture.jpg",
+                                      "caption":  "The Temple of Hatshepsut at Deir el-Bahari, near which the tomb lies (file photo).",
+                                      "credit":  "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "The terraced temple of Hatshepsut below cliffs"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/egypt-furniture-2.jpg",
+                                       "caption":  "A chair of the 15th century BC from another Theban tomb, now at the Metropolitan Museum, New York.",
+                                       "credit":  "Unknown author, CC0, via Wikimedia Commons",
+                                       "alt":  "An ancient Egyptian wooden chair"
+                                   }
+                    },
+                    {
+                        "id":  "hittite-archive",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient history",
+                                     "writing",
+                                     "turkey"
+                                 ],
+                        "headline":  "Hittite Archive Tells of an Epidemic and a Besieged Army",
+                        "deck":  "Clay tablets found in Turkey record a sick princess and generals pleading for reinforcements 3,400 years ago.",
+                        "body":  [
+                                     "Excavators in central Turkey have recovered 131 clay tablets and fragments from a Hittite royal archive this year.",
+                                     "The texts describe a fever that struck children, a princess who died and an army warning that it could be destroyed. The tablets were found in Sivas province and date from the reign of King Tudhaliya II."
+                                 ],
+                        "article":  [
+                                        "The tablets were found at Kayalipinar in Sivas province, the site of the ancient city of Samuha. With 53 pieces from last year thought to belong to the same collection, the total is now 184. The excavation team calls it the most comprehensive Hittite archive found this century.",
+                                        "It dates from the reign of King Tudhaliya II, about 3,400 years ago, and is written in Hittite and Hurrian. It includes letters, rituals, prayers and records of divination, the practice of seeking answers from the gods.",
+                                        "One theme is disease. The texts describe an epidemic with high fever that spread between cities and was especially dangerous to children and infants. Diviners were asked about the health of the children of royals and senior officials.",
+                                        "One group of texts follows a baby princess, still being breastfed, who fell ill in a city called Ziulila, which archaeologists have not yet located. Another tablet records her death and the funeral ritual that followed.",
+                                        "War is the other. Generals campaigning in western Anatolia reported that they were surrounded and asked for soldiers, horses and chariots. They warned that the army could be destroyed and said they would not take responsibility if help did not arrive.",
+                                        "There are quieter details too. One tablet reads almost like a diary of travelling bird diviners, noting their routes, stopping places and the birds they saw.",
+                                        "The Hittite capital was Hattusa, near the modern village of Bogazkale, where tens of thousands of tablet fragments have been found over more than a century. Discoveries of large archives elsewhere are much rarer, which is why Samuha is attracting attention: it can show how the kingdom was run away from its centre.",
+                                        "The Hittites wrote on clay using cuneiform, a script borrowed from Mesopotamia. Theirs is the oldest Indo-European language known from substantial written records, a distant relative of English that was deciphered during the First World War. Excavations at the site have been led since 2021 by Cigdem Maner of Koc University. Study of the texts will take considerably longer than digging them up."
+                                    ],
+                        "context":  "The Hittites ruled a powerful Bronze Age empire from Anatolia and rivalled Egypt. Their archives are a main source for the history of the period.",
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/3400-year-old-hittite-royal-archive-reveals-epidemic-and-military-crisis/160345"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/hittite-archive.jpg",
+                                      "caption":  "The excavation site at Kayalipinar, ancient Samuha (file photo).",
+                                      "credit":  "Ingeborg Simon, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Archaeological remains at Kayalipinar"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/hittite-archive-2.jpg",
+                                       "caption":  "A Hittite cuneiform tablet from an earlier find.",
+                                       "credit":  "Didia, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A clay tablet covered in cuneiform writing"
+                                   }
+                    },
+                    {
+                        "id":  "etruscan-sanctuary",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "etruscans",
+                                     "italy"
+                                 ],
+                        "headline":  "Etruscan Sanctuary Found With Offerings Still on the Altars",
+                        "deck":  "A site near Lake Bolsena that was thought to be exhausted turns out to be far larger than anyone knew.",
+                        "body":  [
+                                     "Italian archaeologists have uncovered altars with offerings still around them at an Etruscan sanctuary north of Rome.",
+                                     "Hundreds of tiny vessels, coins and oil lamps suggest worshippers may have gathered there at night. Roof tiles name the goddess Cavatha, who was linked to the underworld."
+                                 ],
+                        "article":  [
+                                        "The site, at Pozzarello near Lake Bolsena, was first excavated in 1904 and again in 1961. After those digs, and looting in the nineteenth century, many assumed there was little left to find. The first results of new work, announced on Saturday, show otherwise.",
+                                        "Some altars still have their offerings in place, including a previously unknown one shaped like an hourglass. Around them the team found hundreds of fragments of miniature vessels, coins used in ritual, many oil lamps and thick layers of ash and lime.",
+                                        "Jacopo Tabolli, co-director of the excavation, said the number of lamps suggested that ceremonies may have been held after dark, although some lamps may simply have been left as gifts.",
+                                        "Roof tiles repeatedly name the goddess Cavatha, who was associated both with the underworld and with the heavens and has some overlap with the Greek Persephone. Earlier scholars had proposed other deities for the site. A terracotta dolphin, probably a roof ornament, was also recovered.",
+                                        "Beneath the later buildings lies an older structure with thick, high walls. The sanctuary may date from the late fourth century BC, before Rome captured the Etruscan city of Velzna, today\u0027s Orvieto, in 264 BC and moved its people. That dating still needs to be confirmed.",
+                                        "Sanctuaries were places where people asked the gods for help or gave thanks, often leaving small objects as gifts. Miniature pots, coins, lamps and terracotta figures are common finds, and the way they are arranged can reveal how ceremonies were carried out. Finding offerings still beside their altars is therefore far more informative than finding the same objects scattered or collected by looters.",
+                                        "The area around Lake Bolsena was closely tied to Velzna, one of the most important Etruscan cities and a religious centre for the Etruscan league. Future seasons should reveal how large the complex really was and whether the deeper structure belongs to an earlier phase of worship.",
+                                        "The work is being carried out by the University for Foreigners of Siena and the University of Chieti-Pescara, and excavations are planned to continue until late 2029."
+                                    ],
+                        "context":  "The Etruscans dominated much of central Italy before Rome absorbed them. Because little of their literature survives, sanctuaries and tombs are vital evidence.",
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/vast-etruscan-sanctuary-unearthed-with-intact-altars-sacred-offerings-and-goddess-inscriptions/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/etruscan-sanctuary.jpg",
+                                      "caption":  "Lake Bolsena, near the sanctuary, seen from Montefiascone (file photo).",
+                                      "credit":  "Jackyd101, Public domain, via Wikimedia Commons",
+                                      "alt":  "A wide view of Lake Bolsena"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/etruscan-sanctuary-2.jpg",
+                                       "caption":  "An Etruscan terracotta offering from Cerveteri, a different site, showing the kind of gift left at sanctuaries.",
+                                       "credit":  "Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons",
+                                       "alt":  "An Etruscan terracotta votive object"
+                                   }
+                    },
+                    {
+                        "id":  "plesiosaur-vomit",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "dinosaurs",
+                                     "fossils"
+                                 ],
+                        "headline":  "Jurassic Sea Reptile Vomit Reveals What Was for Dinner",
+                        "deck":  "Clumps of shells from drill cores off Norway appear to be meals brought back up more than 100 million years ago.",
+                        "body":  [
+                                     "A palaeontologist has identified what appear to be fossilised vomits, probably from plesiosaurs, the long-necked reptiles of the Jurassic seas.",
+                                     "The clumps are packed with shellfish and sea lilies, offering a rare direct glimpse of an ancient diet. The samples came from rock cores drilled off Norway."
+                                 ],
+                        "article":  [
+                                        "Dr Dirk Knaust examined more than 20 of the objects, known scientifically as regurgitalites, ranging in size from a walnut to a mango. They came from cores of rock drilled about 50 kilometres off the Norwegian coast, mostly during work to develop a site for storing carbon dioxide under the seabed.",
+                                        "Inside are the remains of bivalve shellfish, tube-building worms, sea lilies and belemnites, squid-like animals with a bullet-shaped internal shell. There are no identifiable fish bones.",
+                                        "The clue that something carried them there is the setting. The rocks were laid down in deltas and coastal waters, but the creatures in the clumps needed seas with a steady level of salt. The most likely explanation, Dr Knaust argues, is that plesiosaurs between four and eight metres long fed in deeper water, then swam inshore to rest and brought up the indigestible parts, much as fur seals and marine crocodiles do.",
+                                        "That remains an inference, and the paper itself describes the objects as supposed plesiosaur vomit. Other candidates, including sharks, fish and crocodiles, were judged less likely.",
+                                        "Survival required luck. \"This vomit survived partly because it was so compacted and covered in mucus,\" Dr Knaust said. Quick burial, sometimes in the burrows of crustaceans, also helped.",
+                                        "Drill cores are narrow cylinders of rock pulled from deep underground, usually to check whether a site is suitable for engineering work. Because they sample only a thin column, finding so many of these clumps suggests they may be far from rare in the surrounding layers.",
+                                        "Plesiosaurs were not dinosaurs but marine reptiles that breathed air and moved with four paddle-like limbs. Many species had very long necks and small heads. They flourished for well over a hundred million years before disappearing at the same time as the dinosaurs, about 66 million years ago. The find is also a reminder that rock samples collected for industry can answer questions about ancient life that their drillers never set out to ask.",
+                                        "The study appears in the Geological Magazine. Its author, who has examined rock cores for more than 30 years, works for the Norwegian energy company Equinor."
+                                    ],
+                        "context":  "Fossil droppings and vomit are valued by scientists because they record what animals actually ate, rather than what their teeth suggest they could have eaten.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/plesiosaur-vomit.jpg",
+                                      "caption":  "A skeleton of Cryptoclidus, the type of plesiosaur thought responsible (museum display).",
+                                      "credit":  "Vince Smith from London, United Kingdom, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A mounted plesiosaur skeleton"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/plesiosaur-vomit-2.jpg",
+                                       "caption":  "Fossil belemnites, one of the foods identified in the clumps (file photo).",
+                                       "credit":  "Anne Burgess, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Bullet-shaped belemnite fossils in rock"
+                                   }
+                    },
+                    {
+                        "id":  "whale-shark-cameras",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "ocean",
+                                     "wildlife",
+                                     "sharks"
+                                 ],
+                        "headline":  "Fin-Mounted Cameras Reveal the Secret Life of Whale Sharks",
+                        "deck":  "The world\u0027s biggest fish does far more than skim the surface, including feeding along the seabed.",
+                        "body":  [
+                                     "Scientists who clipped cameras to young whale sharks off Western Australia have recorded 36 distinct behaviours, the largest catalogue yet.",
+                                     "The footage shows the giants feeding at every depth available to them, down to the seafloor 70 metres below. The work took place at Ningaloo Reef with cameras that dropped off after a day."
+                                 ],
+                        "article":  [
+                                        "Snorkellers attached the camera and movement tags to the sharks\u0027 dorsal fins at Ningaloo Reef. Each tag released itself after 24 hours, leaving nothing on the animal.",
+                                        "The researchers, including Christine Barry and Luciana Ferreira, combined the footage with a review of more than 100 published studies. Their central question, as they put it, was what whale sharks do when no one is watching.",
+                                        "The answer challenges a common picture. Whale sharks have often been thought of mainly as surface feeders, partly because that is where people see them. The tags showed them feeding throughout the water column and along the bottom, in one case sinking with their mouths open.",
+                                        "Most of their feeding time was spent on six low-effort methods, switching to more energetic tactics when they met dense food such as swarms of krill. Their range of techniques is much wider than that of basking sharks or filter-feeding whales.",
+                                        "There are limits to what can be concluded. All the tagged animals were juveniles from a single population, and adults or sharks elsewhere may behave differently.",
+                                        "Animal-borne cameras have changed marine biology by letting researchers see what happens far from boats and divers. Alongside the pictures, motion sensors record how fast an animal is swimming, how steeply it is diving and how often its tail beats, which helps to show how much energy each way of feeding costs.",
+                                        "Ningaloo, a World Heritage site, is one of the best places in the world to see whale sharks, which gather there each year and support a tourism industry that follows rules on how close swimmers and boats may approach. The researchers hope further tagging at other sites will show whether adults, which are seen far less often, behave in the same way, and how much feeding happens at night or in deeper water.",
+                                        "The findings, published in the journal Marine Biology, could help conservation. The species is classed as endangered, and knowing how deep and where it feeds helps to identify risks. The authors also warn that climate change may make food scarcer for these animals in future."
+                                    ],
+                        "context":  "Whale sharks can grow longer than a bus yet live on tiny animals filtered from seawater. They are threatened by ship strikes, fishing and accidental capture.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/whale-shark-cameras.jpg",
+                                      "caption":  "A whale shark at Ningaloo Reef, where the study took place (file photo).",
+                                      "credit":  "NeilsPhotography, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "A whale shark swimming at Ningaloo Reef"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/whale-shark-cameras-2.jpg",
+                                       "caption":  "A whale shark filter feeding in the Gulf of Mexico (file photo).",
+                                       "credit":  "Simon Pierce / MarineMegafauna, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A whale shark feeding with its mouth open"
+                                   }
+                    },
+                    {
+                        "id":  "black-hole-pair",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "black holes",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Tightest Pair of Giant Black Holes Found in Young Universe",
+                        "deck":  "A natural cosmic magnifying glass revealed two monsters just 570 light-years apart.",
+                        "body":  [
+                                     "Astronomers have confirmed two supermassive black holes separated by only 570 light-years, seen as they were when the universe was about two billion years old.",
+                                     "It is the closest confirmed pair known from such an early period. Gravitational lensing, which magnifies distant light, made the discovery possible."
+                                 ],
+                        "article":  [
+                                        "The system, catalogued as MG B2016+112, is so distant that its light has travelled for about 11.8 billion years. It was studied with NASA\u0027s Chandra X-ray Observatory and an instrument on the European Southern Observatory\u0027s Very Large Telescope, with infrared images from Hubble.",
+                                        "Such a small separation would normally be impossible to make out at that distance. The team was helped by gravitational lensing, in which the gravity of a galaxy in the foreground bends and magnifies the light of objects behind it.",
+                                        "The effect also created a puzzle. Observers saw three sources of X-rays but concluded there are only two black holes, because one appears twice. Earlier data could not rule out that the second source was merely a jet fired by the first. Deeper observations showed it is a separate black hole, wrapped in a thick cocoon of gas. Both are producing jets.",
+                                        "The two are not yet locked together by gravity, which would require them to be much closer, well under 100 light-years apart. They are thought to have been brought together by a collision between their home galaxies, and a final merger could take about two billion years.",
+                                        "The work was reported in two studies, one led by Daniel Schwartz of the Center for Astrophysics and another co-led by Julia Sisk-Reynes and Jianghao Huyan, in astrophysics journals.",
+                                        "Supermassive black holes can weigh millions or even billions of times as much as the Sun. They cannot be seen directly, but gas falling towards them heats up and shines brightly, especially in X-rays. Objects powered in this way are known as active galactic nuclei, and the brightest are called quasars.",
+                                        "When two of them merge they produce gravitational waves, ripples in space itself. Future observatories, including a European mission called LISA planned for the 2030s, are designed to detect waves from some of these collisions, though the heaviest pairs produce signals at other frequencies.",
+                                        "Finding pairs like this helps astronomers test how the largest black holes grew so quickly after the Big Bang, one of the open questions in the field."
+                                    ],
+                        "context":  "Most large galaxies have a giant black hole at the centre. When galaxies merge, their black holes can eventually merge too, sending ripples through space.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (NASA Chandra)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/black-hole-pair.jpg",
+                                      "caption":  "An artist\u0027s illustration of the black hole pair MG B2016+112.",
+                                      "credit":  "NASA/CXC/SAO/M.Weiss, Public domain, via Wikimedia Commons",
+                                      "alt":  "Illustration of two black holes with jets"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/black-hole-pair-2.png",
+                                       "caption":  "A model of NASA\u0027s Chandra X-ray Observatory.",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                       "alt":  "The Chandra X-ray space telescope"
+                                   }
+                    },
+                    {
+                        "id":  "spinosaurus-bites",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "dinosaurs",
+                                     "palaeontology",
+                                     "fossils"
+                                 ],
+                        "headline":  "Spinosaurus Jaw Shows the Giants Bit Each Other\u0027s Faces",
+                        "deck":  "Healed tooth marks on a 95-million-year-old bone suggest one animal survived as many as three fights.",
+                        "body":  [
+                                     "A fragment of lower jaw from Morocco carries deep, healed bite marks that match the teeth of another Spinosaurus.",
+                                     "Researchers say it is the first direct skeletal evidence that members of the species fought one another. The wounds had healed, showing that the animal lived through the attacks."
+                                 ],
+                        "article":  [
+                                        "The specimen is a piece of the left lower jaw about 22 centimetres long. It bears 11 deep wounds, seven of them arranged in two rows that correspond to the pattern of a rival\u0027s teeth.",
+                                        "Most of the injuries had partly or completely healed, showing that the animal lived through them. Differences in the stage of healing point to three separate episodes, possibly months or more apart.",
+                                        "\"We can say with confidence that, at some point, these animals were biting each other in the face and fighting,\" said the study\u0027s lead author, Dr Megan Jacobs of the University of Portsmouth. What they were fighting about, whether territory, mates or food, cannot be determined from the bone.",
+                                        "The attacker is thought to have been a Spinosaurus of similar size. The injured animal was probably an adult with a skull more than one and a half metres long, although that is an estimate from a partial bone.",
+                                        "The fossil has an everyday origin story. It was bought in 2017 from a commercial dealer in the Moroccan town of Erfoud by Dr Nick Longrich of the University of Bath.",
+                                        "Face-biting is already well documented in tyrannosaurs, so the finding suggests the habit was not confined to one group of large predators.",
+                                        "The first Spinosaurus fossils were described by the German palaeontologist Ernst Stromer in 1915, from remains found in Egypt. Those originals were destroyed when Munich was bombed during the Second World War, and for decades the animal was known mainly from drawings and descriptions. Newer finds in Morocco have since reshaped ideas about how it looked and lived, including how much time it spent in water. Injuries of this kind give a rare window on behaviour, something that bones seldom record, and suggest that life for even the largest hunters involved serious risks from their own kind.",
+                                        "Scientists still debate whether it swam after its prey or waded and snatched fish from the shallows. Spinosaurus, among the biggest meat-eating dinosaurs known, had a long, narrow snout often compared to a crocodile\u0027s and is widely thought to have eaten fish. The study was published last week in the Journal of Vertebrate Paleontology."
+                                    ],
+                        "context":  "Healed injuries are especially useful to scientists because they show an animal was alive when hurt, rather than scavenged after death.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/paleontology/spinosaurus-intraspecific-combat-15255.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/spinosaurus-bites.jpg",
+                                      "caption":  "A cast of a Spinosaurus skeleton (museum display).",
+                                      "credit":  "Ryan Somma, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "A mounted Spinosaurus skeleton"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/spinosaurus-bites-2.jpg",
+                                       "caption":  "A fossil Spinosaurus jaw, a different specimen from the one studied.",
+                                       "credit":  "Ghedoghedo, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A long fossil jaw with tooth sockets"
+                                   }
+                    },
+                    {
+                        "id":  "lake-manly",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "weather",
+                                     "deserts",
+                                     "nature"
+                                 ],
+                        "headline":  "A Lost Lake Returns to Death Valley",
+                        "deck":  "Two days of rain brought about 80 per cent of a year\u0027s supply to one of the driest places on Earth.",
+                        "body":  [
+                                     "A shallow lake has reappeared in Death Valley\u0027s Badwater Basin, California, after exceptional rain at the start of December.",
+                                     "The water is only a few inches deep and will not last, but it has turned part of the desert into a mirror. It is a rare chance to see water in one of the hottest and driest places on the planet."
+                                 ],
+                        "article":  [
+                                        "Storms on 1 and 2 December dropped 1.73 inches, about 44 millimetres, of rain on Death Valley, roughly 80 per cent of what normally falls in a whole year. It set a record for the wettest December there and caused flash flooding across southern California.",
+                                        "The water drained into Badwater Basin, the lowest point in North America, which covers about 200 square miles. Satellite images showed the lake by 6 December. The National Park Service says it is closed to boating, and nearly two weeks after the storms it reopened the first 17 miles of the road into the area. Snow also fell on the surrounding peaks.",
+                                        "The lake is known as Lake Manly, a name it shares with a far larger body of water that filled the valley during the last ice ages. That ancient lake was about 180 metres deep and nearly 100 miles long.",
+                                        "Because the basin has no outlet, water can only leave by evaporating or soaking into the ground. Over thousands of years that process has left behind the salt flats for which the valley is known. The waters also support a small snail found nowhere else.",
+                                        "Visitors are drawn to the sight of mountains reflected in still water in a place better known for extreme heat. Rangers generally advise caution: wet salt flats can be soft and muddy, footprints may remain for a long time and vehicles must stay on roads. Flash floods can also damage routes with little warning.",
+                                        "The lake has formed only a handful of times in recent decades. It reappeared after the remains of Hurricane Hilary crossed California in 2023, and before that was notably seen in 2005.",
+                                        "Winter is the busiest season for the park, when daytime temperatures are far more comfortable than in summer.",
+                                        "Forecasters have linked the storms to a powerful El Nino, the periodic warming of the Pacific that can steer more winter rain towards California, and more wet weather is expected in the months ahead. That could prolong the lake\u0027s stay, although how long it survives will depend on temperatures and wind as well as rainfall."
+                                    ],
+                        "context":  "Death Valley holds the record for some of the highest temperatures measured on Earth. Temporary lakes form there only after unusually heavy rain.",
+                        "sources":  [
+                                        {
+                                            "name":  "Gizmodo",
+                                            "url":  "https://gizmodo.com/californias-torrential-rains-revive-a-rare-death-valley-wonder-2000851313"
+                                        },
+                                        {
+                                            "name":  "Fox Weather",
+                                            "url":  "https://www.foxweather.com/earth-space/ancient-lake-manly-reemerges-death-valley-national-park-record-rainfall"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-13-evening/lake-manly.jpg",
+                                      "caption":  "A salt pool at Badwater Basin, where the lake has formed (file photo from before the storms).",
+                                      "credit":  "Christian David, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Water pooled on the salt flats of Badwater Basin"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-13-evening/lake-manly-2.jpg",
+                                       "caption":  "Badwater Basin seen from Dante\u0027s View (file photo, before the lake\u0027s return).",
+                                       "credit":  "HappyJake, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "View down onto the salt flats of Death Valley"
+                                   }
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Milwaukee Mosque Gunman Cited British MP\u0027s Report",
+                       "text":  "A manifesto attributed to the Milwaukee gunman says he was moved to act by a privately funded grooming gangs report from MP Rupert Lowe; police have not confirmed he wrote it. Mr Lowe said those using the attack to shut down debate should be ashamed.",
+                       "source":  {
+                                      "name":  "The New Arab",
+                                      "url":  "https://newarab.com/news/milwaukee-gunmans-manifesto-cites-debunked-uk-rape-gang-study"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Geminids Peak Tonight Behind Plenty of Cloud",
+                       "text":  "The year\u0027s richest meteor shower peaks overnight into Monday, but cloud and rain are forecast for much of the UK, with the best chance of breaks in the far south and later in north-west Scotland. Meteors will still be visible on later nights.",
+                       "source":  {
+                                      "name":  "Bedford Independent",
+                                      "url":  "https://www.bedfordindependent.co.uk/geminid-meteor-shower-peaks-above-bedford-tonight-but-clouds-might-hide-the-show/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Manchester United Beaten at Crystal Palace",
+                       "text":  "Jean-Philippe Mateta scored twice as bottom club Crystal Palace won 2-1 at Selhurst Park, leaving the two sides level on points at the foot of the Premier League.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Two Bodies Found After Caravan Park Fire",
+                       "text":  "Police say two people\u0027s bodies were discovered after a fire at a caravan park in Dumfries and Galloway.",
+                       "source":  {
+                                      "name":  "Sky News",
+                                      "url":  "https://news.sky.com/story/bodies-of-two-people-discovered-after-fire-at-caravan-park-police-say-13623345"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Drone Attacks Kill Colombian Soldiers",
+                       "text":  "A drone attack in Abrego killed six soldiers and injured others, while further attacks in Bolivar and Narino wounded 11 people, including civilians.",
+                       "source":  {
+                                      "name":  "Wikipedia Current Events",
+                                      "url":  "https://en.wikipedia.org/wiki/Portal:Current_events"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Twelve Die in Kenya Road Crash",
+                       "text":  "A collision between a minibus and a bus on the Mombasa to Nairobi road killed 12 people and seriously injured two.",
+                       "source":  {
+                                      "name":  "Wikipedia Current Events",
+                                      "url":  "https://en.wikipedia.org/wiki/Portal:Current_events"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Transnistria Votes for a New Leader",
+                       "text":  "Moldova\u0027s breakaway region held a presidential election on Sunday with two approved candidates. The outgoing leader was not able to stand again.",
+                       "source":  {
+                                      "name":  "Wikipedia",
+                                      "url":  "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Trump Signs Bill to Avert Shutdown",
+                       "text":  "The US President signed a stopgap measure on Saturday that funds most federal agencies until 19 March.",
+                       "source":  {
+                                      "name":  "Long Story Short",
+                                      "url":  "https://sheets.works/news/2026-12-13/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Canada and India Conclude Trade Talks",
+                       "text":  "The two countries have finished negotiating a free trade agreement that would cut or remove tariffs on more than 95 per cent of trade.",
+                       "source":  {
+                                      "name":  "Long Story Short",
+                                      "url":  "https://sheets.works/news/2026-12-13/"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Australia Remembers Bondi Beach Victims",
+                       "text":  "Commemorations are planned on Monday, one year after the attack on a Hanukkah gathering, including a minute\u0027s silence at 6.42pm local time.",
+                       "source":  {
+                                      "name":  "ABC News",
+                                      "url":  "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Nativity Film Tops US Box Office",
+                       "text":  "Zero A.D.: The Birth of Christ opened with about 14 million dollars, ending the three-week run of The Hunger Games: Sunrise on the Reaping at number one, on early estimates.",
+                       "source":  {
+                                      "name":  "Box Office Mojo",
+                                      "url":  "https://www.boxofficemojo.com/weekend/2026W50/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Antonsen and Wang Win Badminton Finals",
+                       "text":  "Denmark\u0027s Anders Antonsen and China\u0027s Wang Zhiyi took the singles titles at the World Tour Finals in Hangzhou, each for a second time.",
+                       "source":  {
+                                      "name":  "Wikipedia Current Events",
+                                      "url":  "https://en.wikipedia.org/wiki/Portal:Current_events"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Pigeons Spot Hawks by Watching Each Other",
+                       "text":  "A study of simulated raptor attacks found pigeons often detected danger by following where their neighbours were looking, without any alarm call.",
+                       "source":  {
+                                      "name":  "Sci.News",
+                                      "url":  "https://www.sci.news/biology/gaze-following-pigeons-15258.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Storm Uncovers Ancient Marble Horse Head",
+                       "text":  "Heavy waves at Apollonia in Libya exposed a marble horse\u0027s head built into the old city wall.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/storm-exposes-ancient-marble-horse-head-in-libya/160336"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Bronze Age Bird Chariot Puzzles Experts",
+                       "text":  "A 3,000-year-old object from Poland, two small vessels on a handle decorated with water birds, has no known direct parallel. Researchers suggest it symbolically carried the dead.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/mysterious-3000-year-old-bird-chariot-symbolically-carried-souls-to-the-afterlife/160359"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Toddlers to Trial Flu Nasal Spray",
+                       "text":  "A study in England will offer the spray vaccine to 3,000 children aged 12 to 23 months, which could lead to it being given routinely from a younger age.",
+                       "source":  {
+                                      "name":  "Brit Brief",
+                                      "url":  "https://britbrief.co.uk/health/public/nhs-flu-jab-trial-to-include-3000-toddlers.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "negative",
+                       "headline":  "Florida Sets Dengue Record",
+                       "text":  "More than 700 locally acquired cases have been recorded this year, the most for any US state in a calendar year since at least the 1940s, though the outbreak is waning.",
+                       "source":  {
+                                      "name":  "Long Story Short",
+                                      "url":  "https://sheets.works/news/2026-12-13/"
+                                  }
+                   }
+               ]
+}
