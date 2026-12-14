@@ -1,855 +1,843 @@
 {
-    "date":  "2026-12-13",
+    "date":  "2026-12-14",
     "facts":  [
                   {
-                      "id":  "earliest-sunset",
-                      "category":  "Science",
-                      "title":  "Britain\u0027s earliest sunset is around now, not on the shortest day",
-                      "fact":  "In London the earliest sunset of the year falls around 12 December, more than a week before the shortest day. The latest sunrise does not arrive until about 30 or 31 December.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Our clocks assume every day is exactly 24 hours, but the time from one solar noon to the next varies through the year. This is because Earth\u0027s orbit is slightly oval and its axis is tilted. In December a solar day runs about half a minute long, so the Sun\u0027s midday drifts later by the clock, and it drags both sunrise and sunset later with it. The effect is rather like a clock that runs slightly out of step with the sky, and astronomers call the gap the equation of time."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Around the solstice, day length changes very slowly, so the drift wins for a while. Evenings start getting lighter in mid-December even though the total daylight is still shrinking, while mornings keep getting darker into the new year. If winter gloom gets you down, the good news is that the afternoons have just turned the corner. The shortest day this year is 21 December. The same quirk explains why sundials and wristwatches disagree by several minutes at certain times of the year."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "timeanddate: Sunrise and sunset in London",
-                                          "url":  "https://www.timeanddate.com/sun/uk/london?month=12"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "shrew-shrinking-brain",
+                      "id":  "immortal-jellyfish",
                       "category":  "Nature",
-                      "title":  "Shrews shrink their own brains for winter, then grow them back",
-                      "fact":  "Common shrews get through winter by shrinking their skulls, brains and other organs, then regrowing them in spring. One study found the brain lost about 9% of its volume.",
+                      "title":  "One tiny jellyfish can turn back into its younger self",
+                      "fact":  "When injured, starved or ageing, Turritopsis dohrnii can revert from an adult jellyfish to a polyp, the juvenile stage, and start its life again.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "The effect is called Dehnel\u0027s phenomenon, after the Polish zoologist who described it. A Max Planck team scanned the same shrews with MRI as the seasons changed. The winter loss turned out to come mainly from water moving out of brain cells, rather than from the cells dying, which helps explain how the brain can bounce back. Because each animal was scanned more than once, the researchers could follow the change within individuals rather than comparing different shrews."
+                                                              "Most jellyfish begin as a polyp stuck to a surface, which buds off free-swimming adults that breed and die. This species, only a few millimetres across, can run the film backwards. The stressed adult pulls in its tentacles, settles as a blob and reorganises into a new polyp colony. Its cells change from one specialised type into another, a process called transdifferentiation."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "Not quite immortal",
                                            "paragraphs":  [
-                                                              "A shrew has a furious metabolism, cannot hibernate and has very little fat to fall back on. Brains are expensive to run, so having less of one in the leanest months saves energy. Scientists are interested because shrinking and recovering a brain without lasting damage is exactly what human brains struggle to do, and understanding the trick could one day inform research into brain disease. It is a striking example of a body being rebuilt to match the season, instead of simply enduring it."
+                                                              "The nickname \u0027immortal jellyfish\u0027 oversells it. It can still be eaten or killed by disease, and most probably are. The reversal has mainly been watched in laboratory cultures, so how often it happens at sea is unclear. Scientists study it because it shows that a grown animal\u0027s cells can be reprogrammed, which is of real interest to research on ageing and repair. That does not mean a human treatment is round the corner."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Max Planck Society: Seasonal brain shrinkage in shrews",
-                                          "url":  "https://www.mpg.de/25258209/rare-seasonal-brain-shrinkage-in-shrews-is-driven-by-water-loss"
+                                          "name":  "Wikipedia: Turritopsis dohrnii",
+                                          "url":  "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+                                      },
+                                      {
+                                          "name":  "Discover: The immortal jellyfish cheats death",
+                                          "url":  "https://www.discovermagazine.com/the-immortal-jellyfish-cheats-death-by-reverting-to-a-polyp-when-injured-or-stressed-49845"
                                       }
                                   ]
                   },
                   {
-                      "id":  "first-traffic-light-exploded",
+                      "id":  "pig-war",
                       "category":  "History",
-                      "title":  "London\u0027s first traffic light blew up",
-                      "fact":  "The world\u0027s first traffic signal, installed outside the Houses of Parliament in December 1868, ran on gas. Within weeks it exploded, badly injuring the police officer working it.",
+                      "title":  "Britain and America nearly went to war over a pig",
+                      "fact":  "The 1859 \u0027Pig War\u0027 began when an American farmer shot a British company\u0027s pig in his potato patch. The pig was the only casualty.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "An 1846 treaty set the border along the 49th parallel but left it unclear who owned the San Juan Islands, off what is now Washington State and British Columbia. Both sides moved in. The Hudson\u0027s Bay Company ran a sheep farm there, and American settlers staked claims. In June 1859 Lyman Cutlar shot one of the company\u0027s pigs after finding it rooting among his potatoes."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How it ended",
+                                           "paragraphs":  [
+                                                              "The row escalated absurdly fast. American soldiers landed, British warships arrived, and within weeks the two were facing off. Cooler heads held back. The two nations agreed to a joint military occupation, with a camp at each end of the island, which lasted about twelve years. In 1872 an arbitration by Germany\u0027s Kaiser Wilhelm I awarded the islands to the United States. Both camps are now preserved as a national historical park."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "US National Park Service: The Pig War",
+                                          "url":  "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "old-sunlight-energy",
+                      "category":  "Space",
+                      "title":  "The energy in today\u0027s sunshine left the Sun\u0027s core millennia ago",
+                      "fact":  "Sunlight reaches us from the Sun\u0027s surface in about eight minutes, but its energy takes thousands of years, by some estimates 170,000, to get out from the core.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The Sun makes its energy by nuclear fusion deep in the core, where matter is extraordinarily dense. A packet of light cannot travel far before it is absorbed and re-emitted in a random direction. It staggers outwards like someone lost in a crowd, a so-called random walk. In a straight line the trip from centre to surface would take only a couple of seconds."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Estimates vary widely, roughly from 10,000 to 170,000 years, because they depend on models of the Sun\u0027s interior. It is also not one original particle of light making the journey, but energy passed along countless times. Neutrinos, ghostly particles made in the same reactions, barely interact with anything and leave in seconds. Catching them lets physicists see what the core is doing now, not what it was doing in the distant past."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Sun",
+                                          "url":  "https://en.wikipedia.org/wiki/Sun"
+                                      },
+                                      {
+                                          "name":  "NASA: The random walk problem (Odenwald)",
+                                          "url":  "https://assets.science.nasa.gov/content/dam/science/hpd/heat/heat-pdfs/hby-and-math-slide-decks/HBY%20and%20Math%209_%20The%20Random%20Walk%20Problem.pdf"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "vanilla-albius",
+                      "category":  "Food",
+                      "title":  "A 12-year-old enslaved boy cracked the secret of growing vanilla",
+                      "fact":  "In 1841 Edmond Albius, enslaved on the island of Réunion, found a quick way to pollinate vanilla by hand. Growers still use it.",
                       "sections":  [
                                        {
                                            "heading":  "The history",
                                            "paragraphs":  [
-                                                              "The design came from John Peake Knight, a railway signalling engineer. By day it used moving arms, like a railway signal, and by night red and green gas lamps. A constable had to operate it by hand. In January 1869 a leaking gas supply caused it to explode in the officer\u0027s face. Some accounts say he later died, but the better-supported version is that he was seriously burned. The signal was meant to help people, including Members of Parliament, cross a busy junction crowded with horse-drawn traffic."
+                                                              "Vanilla comes from the seed pod of an orchid native to Mexico. Planted elsewhere it often flowered but produced nothing, because it was not being pollinated. A Belgian botanist, Charles Morren, had described a slower hand method in the 1830s, but it was Albius\u0027s simple technique that made commercial growing practical. Using a small stick, he lifted the flap separating the flower\u0027s male and female parts and pressed them together with his thumb."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The accident put London off the idea, and the signal was taken away. Traffic lights did not return to the capital until the electric age in the 1920s. The episode is a neat example of a good idea arriving before the technology was ready. The colours survived, though: red for stop and green for go were borrowed from the railways and are still with us. Until electric signals arrived, busy junctions relied largely on police officers directing the traffic by hand, whatever the weather."
+                                                              "The method turned Réunion, and later Madagascar, into major vanilla producers. Because each flower opens only briefly and must be pollinated by hand, then the pods cured for months, real vanilla remains expensive. Albius gained little from it. He was freed when France abolished slavery in 1848, never received an official reward, and died in poverty in 1880. His story is now far better known than it was."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Smithsonian: When the street light first came to London",
-                                          "url":  "https://www.smithsonianmag.com/history/when-street-light-first-came-london-disaster-ensued-180970965/"
+                                          "name":  "Wikipedia: Edmond Albius",
+                                          "url":  "https://en.wikipedia.org/wiki/Edmond_Albius"
                                       },
                                       {
-                                          "name":  "Wikipedia: History of traffic lights",
-                                          "url":  "https://en.wikipedia.org/wiki/History_of_traffic_lights"
+                                          "name":  "Smithsonian Searchable Museum: Edmond Albius",
+                                          "url":  "https://www.searchablemuseum.com/edmond-albius-horticulturist/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "krakatoa-heard-4800km",
-                      "category":  "Science",
-                      "title":  "Krakatoa\u0027s eruption was heard almost 3,000 miles away",
-                      "fact":  "When Krakatoa erupted in August 1883, people on the island of Rodrigues, about 4,800 km away in the Indian Ocean, heard it and took it for distant gunfire.",
+                      "id":  "antarctic-desert",
+                      "category":  "Geography",
+                      "title":  "The world\u0027s largest desert is covered in ice",
+                      "fact":  "Antarctica is the biggest desert on Earth: much of its interior gets less than 50 mm of precipitation a year.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "A desert is defined by how little rain or snow falls, not by heat or sand. The usual threshold is under 250 mm a year. Antarctic air is so cold that it can hold very little moisture, and the high interior is far from the sea. Snow that does fall rarely melts, so over vast spans of time it has piled up into an ice sheet kilometres thick."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "At around 14 million square kilometres, Antarctica is far bigger than the Sahara, which only holds the title of largest hot desert. The coast is much wetter and snowier than the middle. The ice holds most of the world\u0027s fresh water, and bubbles trapped inside it preserve samples of ancient air, which is how scientists can trace carbon dioxide levels back hundreds of thousands of years."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Desert",
+                                          "url":  "https://en.wikipedia.org/wiki/Desert"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Polar ecology",
+                                          "url":  "https://en.wikipedia.org/wiki/Polar_ecology"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "choking-back-blows",
+                      "category":  "Life Pro Tip",
+                      "title":  "Someone choking? Cough first, then five back blows, then thrusts",
+                      "fact":  "If an adult cannot cough a blockage out, give up to five sharp blows between the shoulder blades, then up to five abdominal thrusts, and call 999 if it stays stuck.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What to do",
+                                           "paragraphs":  [
+                                                              "If they can speak or cough, encourage them to keep coughing. If not, lean them forward and strike firmly between the shoulder blades with the heel of your hand, checking after each blow. If that fails, stand behind them, put your fist just above the belly button, grasp it with your other hand and pull sharply in and up. Call 999 and keep alternating five and five until help arrives."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it works and caveats",
+                                           "paragraphs":  [
+                                                              "Back blows jolt the object loose; thrusts squeeze air up from the lungs to push it out. Anyone who has had abdominal thrusts should be checked by a doctor, as they can cause internal injury. Do not use them on a baby under one or on a pregnant woman. If the person becomes unconscious and is not breathing, start CPR. A short first aid course is well worth it."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "North West Ambulance Service (NHS): Choking",
+                                          "url":  "https://www.nwas.nhs.uk/services/emergency-advice/choking/"
+                                      },
+                                      {
+                                          "name":  "Kent Community Health NHS: Choking",
+                                          "url":  "https://www.kentcht.nhs.uk/leaflet/choking-and-what-to-do-if-it-happens/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "guinness-plover",
+                      "category":  "Business",
+                      "title":  "Guinness World Records was born from an argument about a bird",
+                      "fact":  "After a 1951 shooting party argument over Europe\u0027s fastest game bird, the boss of the Guinness brewery commissioned a book to settle such disputes.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Sir Hugh Beaver, managing director of Guinness, missed a shot at a golden plover in County Wexford. An argument followed over whether the plover or the red grouse was faster, and no reference book could say. He realised pubs everywhere must be having similar rows. In 1954 he asked Norris and Ross McWhirter, twins who ran a fact-finding agency in Fleet Street, to compile the answers."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What happened next",
+                                           "paragraphs":  [
+                                                              "The first edition appeared in August 1955. Intended partly as a promotion for the brewery, it became a bestseller in its own right and grew into a global brand that is now separately owned from the drink. The twins became familiar faces on the BBC\u0027s Record Breakers. As for the original question, the golden plover is faster than the red grouse, but neither is the fastest game bird in Europe."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Guinness World Records: Our story",
+                                          "url":  "https://www.guinnessworldrecords.com/about-us/our-story"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Guinness World Records",
+                                          "url":  "https://en.wikipedia.org/wiki/Guinness_World_Records"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "bacteria-ratio",
+                      "category":  "Body",
+                      "title":  "Bacteria don\u0027t outnumber your cells ten to one after all",
+                      "fact":  "A 2016 study put a typical body at about 38 trillion bacteria and 30 trillion human cells: roughly one for one, not ten for one.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Where the old number came from",
+                                           "paragraphs":  [
+                                                              "For decades, textbooks and health articles said bacteria in your body outnumber your own cells ten to one. It traced back to a rough, back-of-an-envelope estimate from the 1970s that was repeated until it sounded like established fact. Ron Sender, Shai Fuchs and Ron Milo went through the evidence again for a \u0027reference man\u0027 weighing 70 kg and arrived at a ratio of about 1.3 to one."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The small print",
+                                           "paragraphs":  [
+                                                              "These are estimates with sizeable uncertainty, and they differ between people. Most of your human cells are red blood cells, which have no nucleus; count only cells with a nucleus and bacteria do win by around ten to one. Either way, most of those bacteria live in the large intestine, where they help break down fibre. The lesson is that a much-repeated figure is not necessarily a checked one."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "PLOS Biology: Revised estimates for the number of human and bacteria cells",
+                                          "url":  "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "london-bridge-arizona",
+                      "category":  "History",
+                      "title":  "An old London Bridge now stands in the Arizona desert",
+                      "fact":  "In 1968 the American businessman Robert McCulloch paid $2.46 million for London Bridge and had its granite facing shipped to Lake Havasu City.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The bridge opened in 1831 and was slowly sinking under modern traffic, so the City of London put it up for sale rather than simply demolishing it. McCulloch had founded a new town in the desert and wanted something to draw visitors and buyers. The exterior blocks were numbered, shipped out and fitted over a new concrete structure. It was rededicated in 1971."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The famous myth",
+                                           "paragraphs":  [
+                                                              "The popular story says McCulloch thought he was buying Tower Bridge and was horrified by what arrived. It is widely regarded as an urban legend. The man who sold it has denied it, and McCulloch\u0027s grandson has said it is not true, adding that the tale brought free publicity. The stunt worked: the bridge became one of Arizona\u0027s best-known attractions and helped the young town grow."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: London Bridge (Lake Havasu City)",
+                                          "url":  "https://en.wikipedia.org/wiki/London_Bridge_(Lake_Havasu_City)"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "mcgurk-effect",
+                      "category":  "Mind",
+                      "title":  "What you see can change what you hear",
+                      "fact":  "Play the sound \u0027ba\u0027 over video of lips saying \u0027ga\u0027 and many people clearly hear \u0027da\u0027, a syllable that is in neither.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Harry McGurk and John MacDonald noticed the illusion by accident while studying how infants perceive speech, and published it in 1976 in a paper titled Hearing Lips and Seeing Voices. Faced with ears and eyes that disagree, the brain does not simply pick one. It settles on a best guess that fits both, and you experience that guess as the sound itself."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Knowing the trick barely helps: close your eyes and you hear \u0027ba\u0027, open them and it changes again. Not everyone is equally susceptible. It shows that we all lip-read to some degree, especially in noisy places, which is one reason video calls with poor sync feel tiring and why a hidden mouth can make speech harder to follow. Online demonstrations are well worth thirty seconds. It is a humbling demonstration that perception is something your brain builds."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: McGurk effect",
+                                          "url":  "https://en.wikipedia.org/wiki/McGurk_effect"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "nice-meant-foolish",
+                      "category":  "Language",
+                      "title":  "\u0027Nice\u0027 used to be an insult meaning foolish",
+                      "fact":  "\u0027Nice\u0027 comes from the Latin nescius, meaning ignorant, and when English borrowed it from French around 1300 it meant silly or foolish.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Latin nescius is built from \u0027not\u0027 and \u0027to know\u0027, the same verb that gives us \u0027science\u0027. In Old French the word meant simple or stupid. Over the following centuries in English it drifted through a remarkable string of senses, including timid, fussy, delicate and precise, before arriving at pleasant in the eighteenth century and kind in the nineteenth."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The older sense of precision still survives in the phrase \u0027a nice distinction\u0027, meaning a subtle one. Such drift is normal: \u0027silly\u0027 once meant blessed or happy, travelling almost in the opposite direction. It is a useful reminder when reading old texts, where a familiar word may not mean what you expect, and when complaining that a word is being used wrongly today. Dictionaries record what people mean by a word, and that keeps on moving."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Merriam-Webster: nice",
+                                          "url":  "https://www.merriam-webster.com/dictionary/nice"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "polar-bear-black-skin",
+                      "category":  "Nature",
+                      "title":  "Polar bears have black skin under see-through hair",
+                      "fact":  "A polar bear\u0027s hairs have no white pigment: they are transparent with hollow cores, and the skin underneath is black.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The fur looks white for much the same reason snow does. Light bounces around inside the hollow, colourless hairs and scatters in all directions, so all colours come back to your eye together. The dark skin gets its colour from melanin, the same pigment that colours human skin. Exactly why it is so dark is still not settled."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A myth to skip",
+                                           "paragraphs":  [
+                                                              "You may have heard that each hair acts like an optical fibre, piping sunlight down to the black skin to warm the bear. It appeared in textbooks and documentaries for years, but physicist Daniel Koon measured light passing along the hairs and found very little gets through. The bear\u0027s warmth comes mainly from thick fur and blubber, which insulate so well that overheating can be a bigger problem than cold. So a polar bear is, in a sense, a black animal in a very good disguise."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "North American Bear Center: Polar bears are not solar",
+                                          "url":  "https://bear.org/bear-facts/myth-polar-bears-are-solar/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "gas-emergency-number",
+                      "category":  "Life Pro Tip",
+                      "title":  "Smell gas? Get out and call 0800 111 999",
+                      "fact":  "The National Gas Emergency number is free and open 24 hours, and also covers suspected carbon monoxide. Save it in your phone.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What to do",
+                                           "paragraphs":  [
+                                                              "Open doors and windows. Do not switch anything electrical on or off, and do not light matches or anything else with a flame. Turn the gas off at the meter if you know how and it is safe, but not if the meter is in a cellar. Then leave and ring from outside or a neighbour\u0027s home. The engineer who makes things safe does not charge for the visit."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Even the tiny spark inside a light switch can ignite a build-up of gas, which is why switches are left alone. Gas is given its strong smell deliberately so leaks get noticed. Carbon monoxide is different: it has no smell at all, so fit an audible alarm. Headaches, dizziness or sickness that ease when you leave the house are a warning; get fresh air and medical advice."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "National Gas: Emergency contacts",
+                                          "url":  "https://www.nationalgas.com/emergency-contacts"
+                                      },
+                                      {
+                                          "name":  "Cadent: What to do if you smell gas",
+                                          "url":  "https://cadentgas.com/smell-gas"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "molasses-flood",
+                      "category":  "History",
+                      "title":  "A wave of treacle once killed 21 people in Boston",
+                      "fact":  "On 15 January 1919 a giant storage tank burst, sending roughly 2.3 million gallons of molasses through Boston\u0027s North End at up to 35 mph.",
                       "sections":  [
                                        {
                                            "heading":  "What happened",
                                            "paragraphs":  [
-                                                              "The volcano, between Java and Sumatra, tore itself apart in a series of enormous explosions on 26 and 27 August. Ash darkened the region, and tsunamis caused most of the more than 36,000 recorded deaths. The sound that reached Rodrigues had travelled for around four hours. It is roughly like hearing in Britain a bang made in eastern Canada. Most of the island that held the volcano vanished, and a new cone, Anak Krakatau or \u0027child of Krakatoa\u0027, later rose from the sea."
+                                                              "The tank, about 50 feet tall, gave way without much warning on an unusually mild winter day. The thick brown wave knocked down buildings and damaged an elevated railway. Twenty-one people died and around 150 were injured. As the syrup cooled it grew thicker, trapping victims and making rescue desperately hard. The clean-up took weeks."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The pressure wave did not stop when it became inaudible. Barometers around the world registered it, and it circled the globe more than three times over the following days. Scientists could track it because weather stations were by then recording pressure and telegraphs could spread the news. It was one of the first natural disasters that the whole world followed, and measured, almost as it happened. Ash and gas high in the atmosphere also cooled global temperatures slightly and produced vividly red sunsets as far away as Britain."
+                                                              "The tank had been built quickly and poorly tested, and later analysis found its walls were far too thin for the load. The company blamed anarchist saboteurs, but after years of hearings it was held responsible and paid damages. The case is often cited as a landmark in the push for engineers to sign off calculations and for construction to be properly inspected. For decades afterwards, locals claimed you could still smell molasses on hot summer days."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: 1883 eruption of Krakatoa",
-                                          "url":  "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+                                          "name":  "Wikipedia: Great Molasses Flood",
+                                          "url":  "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+                                      },
+                                      {
+                                          "name":  "Smithsonian: Why the molasses disaster was so deadly",
+                                          "url":  "https://www.smithsonianmag.com/smart-news/why-boston-molasses-disaster-was-so-deadly-180961209/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "online-14-day-cancel",
-                      "category":  "Life Pro Tip",
-                      "title":  "Bought it online? You usually get 14 days to change your mind",
-                      "fact":  "In the UK, most things bought online or by phone can be cancelled for any reason up to 14 days after delivery. There is no such automatic right for non-faulty goods bought in a shop.",
+                      "id":  "humongous-fungus",
+                      "category":  "Nature",
+                      "title":  "One of Earth\u0027s biggest living things is a fungus in Oregon",
+                      "fact":  "A single honey fungus in Oregon\u0027s Malheur National Forest spreads across more than 2,000 acres, about 9 square kilometres, and is thousands of years old.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "The right comes from the Consumer Contracts Regulations. You tell the seller you are cancelling within the 14 days, then you have a further 14 days to send the item back. The refund is due within 14 days of the seller receiving it, or of you showing proof that you posted it. It covers buying from a business, not from a private individual. A clear email is the easiest way to cancel, because it leaves a dated record."
+                                                              "Most of a fungus is not the mushroom you see but a hidden web of threads. This one, Armillaria ostoyae, sends dark, bootlace-like strands through the soil from root to root, feeding on trees and often killing them. Clusters of honey-coloured mushrooms appear only briefly. Investigators mapping patches of dying trees used DNA tests to show that samples from across the area were one genetic individual."
                                                           ]
                                        },
                                        {
                                            "heading":  "The caveats",
                                            "paragraphs":  [
-                                                              "Personalised or made-to-order items and perishable goods are excluded, as are some things once unsealed. You may have to pay return postage. With Christmas presents, the clock starts when the item arrives, not on 25 December, and the contract is with whoever bought it. Many retailers extend their returns windows for the festive season, but that is their choice, so check before you order. Faulty goods have separate, stronger rights. Keep the proof of postage, and photograph anything valuable before you send it back."
+                                                              "Estimates of its age, from around 2,000 to nearly 10,000 years, and of its weight differ enormously, because nobody can dig it up and weigh it. There is also a debate about what counts as one organism, since parts may no longer be connected. Even so, it is a striking case of something enormous living almost entirely out of sight. Gardeners know its relatives as a destructive pest."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "GOV.UK: Accepting returns and giving refunds",
-                                          "url":  "https://www.gov.uk/accepting-returns-and-giving-refunds"
+                                          "name":  "Oregon Encyclopedia: Humongous Fungus",
+                                          "url":  "https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae/"
                                       },
                                       {
-                                          "name":  "Which?: Returning something bought online",
-                                          "url":  "https://www.which.co.uk/consumer-rights/advice/i-want-to-return-something-bought-online-aqsD32m9r5P3"
+                                          "name":  "Wikipedia: Armillaria ostoyae",
+                                          "url":  "https://en.wikipedia.org/wiki/Armillaria_ostoyae"
                                       }
                                   ]
                   },
                   {
-                      "id":  "deadline-prison-line",
-                      "category":  "Language",
-                      "title":  "A \u0027deadline\u0027 was once a line you could be shot for crossing",
-                      "fact":  "During the American Civil War, a \u0027dead line\u0027 was a boundary inside a prison camp. Guards could shoot any prisoner who stepped over it.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "Captive soldiers mentioned the dead line in diaries from 1863. It was often just a rail or a rope set a short way inside the outer fence. The term became notorious through Andersonville, a badly overcrowded Confederate camp in Georgia, whose commander, Henry Wirz, was tried and executed after the war. The dead line featured in the evidence against him. Prisoners who reached across it, sometimes simply to get cleaner water or shade, risked being fired upon without warning."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How the meaning changed",
-                                           "paragraphs":  [
-                                                              "The grim phrase faded after the war. It resurfaced in American newspaper offices around 1920, meaning the last moment at which copy could reach the printer. From there it spread to every office, classroom and tax return. There is some debate over how directly the newsroom sense descends from the prison one, but the prison line is the earliest well-documented use of the word for a limit on people. It is a useful thought the next time a looming date feels like a matter of life and death."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Merriam-Webster: The bloody history of \u0027deadline\u0027",
-                                          "url":  "https://www.merriam-webster.com/wordplay/your-deadline-wont-kill-you"
-                                      },
-                                      {
-                                          "name":  "Etymonline: deadline",
-                                          "url":  "https://www.etymonline.com/word/deadline"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tongue-map-myth",
-                      "category":  "Body",
-                      "title":  "The tongue \u0027taste map\u0027 you learnt at school is wrong",
-                      "fact":  "You do not taste sweet only at the tip of your tongue or bitter only at the back. All the basic tastes can be detected wherever there are taste buds.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "In 1901 the German scientist David Hänig measured how sensitive different parts of the tongue\u0027s edge were to sweet, sour, salty and bitter. He found small differences. Later retellings, especially an influential 1942 account by the psychologist Edwin Boring, turned those slight variations into a diagram that looked like exclusive zones. The tidy picture then spread through textbooks for decades. Part of the problem was that the original graph had no clear scale, so modest differences in sensitivity looked far more dramatic than they were."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How it really works",
-                                           "paragraphs":  [
-                                                              "Each taste bud holds cells able to respond to different kinds of chemicals, and there are buds on the soft palate and throat as well as the tongue. There is also a fifth taste, umami, the savoury quality of parmesan, mushrooms and soy sauce, which was not part of Hänig\u0027s study. You can test the myth yourself: put something salty on the tip of your tongue. You should notice it straight away, even though the old diagram suggests the tip is mainly for sweetness."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Smithsonian: The taste map is all wrong",
-                                          "url":  "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Tongue map",
-                                          "url":  "https://en.wikipedia.org/wiki/Tongue_map"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "pluto-first-orbit",
-                      "category":  "Space",
-                      "title":  "Pluto has not finished one orbit since we discovered it",
-                      "fact":  "Pluto was found in 1930, but takes about 248 years to go round the Sun. It will not complete its first lap since discovery until 2178.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "The farther an object is from the Sun, the weaker the pull it feels and the longer its path, so it travels more slowly over a much greater distance. Pluto\u0027s orbit is also stretched and tilted. At times it comes closer to the Sun than Neptune does, although the two never collide because their orbits are locked in a repeating rhythm. It is also far smaller than our own Moon, which is one reason it was so hard to find and study."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "In the time since its discovery, Pluto has been named, taught to generations as the ninth planet, demoted to dwarf planet in 2006 and visited by NASA\u0027s New Horizons probe in 2015. All of that happened while it covered well under half of a single circuit. The American astronomer Clyde Tombaugh, who spotted it aged 24, worked from photographs of just a tiny arc of its journey. Tombaugh found it by comparing photographs taken on different nights and spotting the one dot that had moved."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Pluto",
-                                          "url":  "https://en.wikipedia.org/wiki/Pluto"
-                                      },
-                                      {
-                                          "name":  "NASA: Pluto fact sheet",
-                                          "url":  "https://www.nasa.gov/wp-content/uploads/2009/12/pluto_lithograph.pdf"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "rubber-hand-illusion",
-                      "category":  "Mind",
-                      "title":  "Your brain can be fooled into adopting a rubber hand",
-                      "fact":  "If a hidden real hand and a visible rubber one are stroked at the same moment, many people soon feel that the fake hand is theirs.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Matthew Botvinick and Jonathan Cohen described the illusion in 1998. Your brain constantly combines sight, touch and your sense of where your limbs are. When what you see being stroked matches what you feel, it concludes that the seen hand must be the one doing the feeling. People often misjudge where their real hand is, placing it closer to the rubber one. Some people even flinch when the rubber hand is suddenly threatened, as though their own were about to be hurt."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "It suggests that the feeling of owning your body is not simply given. It is a best guess, assembled moment by moment. The effect weakens if the strokes are out of step or the fake hand sits at an impossible angle. Researchers use it to study body ownership, and the same principles inform work on prosthetic limbs and virtual reality. You can try it with a washing-up glove and two soft brushes. All you need besides is a piece of card to hide your real hand, and a patient friend to do the stroking."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Journal of Neuroscience: Touching a rubber hand",
-                                          "url":  "https://www.jneurosci.org/content/25/45/10564"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Body transfer illusion",
-                                          "url":  "https://en.wikipedia.org/wiki/Body_transfer_illusion"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "pharmacy-first",
+                      "id":  "delay-repay",
                       "category":  "Life Pro Tip",
-                      "title":  "In England, a pharmacist can treat seven ailments without a GP",
-                      "fact":  "Under Pharmacy First, pharmacists can assess sore throats, earache, sinusitis, shingles, impetigo, infected insect bites and some urine infections, and supply prescription medicines if needed.",
+                      "title":  "Train 15 minutes late? You may be owed money",
+                      "fact":  "Many British train companies refund part of your fare from 15 minutes\u0027 delay (others from 30), but you must claim, usually within 28 days.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Just walk in or ring a participating pharmacy; no referral or appointment is required. You are seen in a private consultation room. Age limits apply: sinusitis from 12, sore throat from 5, earache from 1 to 17, impetigo and insect bites from 1, and shingles from 18. The urinary infection service is for women aged 16 to 64 with uncomplicated symptoms. The pharmacist follows a set clinical checklist, and your GP practice can be told what was done so that your records stay complete."
+                                                              "Under Delay Repay you claim from the train company that delayed you, through its website or a form. Keep your ticket or booking confirmation. Typical 15-minute schemes pay 25% of a single fare for 15 to 29 minutes, 50% for 30 to 59 minutes and 100% for an hour or more. Longer delays on return tickets can refund more. Season ticket holders can claim too."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it helps",
+                                           "heading":  "Why it works and caveats",
                                            "paragraphs":  [
-                                                              "It can save days of waiting for a GP appointment, and frees those appointments for people who need them. Antibiotics or antivirals are given only where the clinical guidelines say they will help, and normal prescription charges and exemptions apply. The pharmacist will send you to a doctor if something looks more serious. The scheme covers England; Scotland, Wales and Northern Ireland run their own pharmacy services. Ring ahead if you can, since not every pharmacy takes part and earache usually needs to be examined in person."
+                                                              "It is a compensation scheme, not a goodwill gesture, so there is no need to be apologetic. Rules and thresholds differ between operators, and some exclude shorter delays caused by things outside the railway\u0027s control. What counts is when you reach your destination, so a short delay that makes you miss a connection can add up. Set a phone reminder before you forget."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NHS England: Pharmacy First",
-                                          "url":  "https://www.england.nhs.uk/primary-care/pharmacy/pharmacy-services/pharmacy-first/"
+                                          "name":  "National Rail: Compensation and refunds",
+                                          "url":  "https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "nickname-an-ekename",
+                      "id":  "happy-birthday-copyright",
+                      "category":  "Culture",
+                      "title":  "\u0027Happy Birthday\u0027 was claimed as private property until 2016",
+                      "fact":  "Warner/Chappell collected fees for \u0027Happy Birthday to You\u0027 until a US judge ruled in 2015 that it did not own the lyrics; a $14 million settlement followed.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The tune comes from \u0027Good Morning to All\u0027, written by the American sisters Mildred and Patty Hill for schoolchildren in the 1890s. The birthday words attached themselves later. A 1935 copyright registration was long treated as covering the whole song, so films and television paid to use it, and some restaurants had staff sing other ditties instead."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How it was settled",
+                                           "paragraphs":  [
+                                                              "A documentary maker asked to pay a licence fee went to court instead. The judge found the 1935 registration covered particular piano arrangements, not the words. Warner agreed to repay $14 million to people who had paid fees, and court approval of the deal in 2016 left the song free for anyone to use. You can now sing it in your own film without sending anyone a cheque."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NBC News: Happy Birthday copyright suit settled",
+                                          "url":  "https://www.nbcnews.com/business/business-news/happy-birthday-copyright-suit-settled-n477671"
+                                      },
+                                      {
+                                          "name":  "Rolling Stone: Warner settles for $14 million",
+                                          "url":  "https://www.rollingstone.com/music/news/warner-music-settles-happy-birthday-lawsuit-for-14-million-20160209"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "kilogram-redefined",
+                      "category":  "Science",
+                      "title":  "The kilogram used to be a lump of metal in France",
+                      "fact":  "Until 20 May 2019 the kilogram was defined by a platinum-iridium cylinder kept near Paris. It is now defined by a constant of nature.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The problem",
+                                           "paragraphs":  [
+                                                              "Nicknamed Le Grand K, the cylinder was by definition exactly one kilogram. Official copies were made and occasionally compared with it, and tiny differences crept in over the decades. Since the original could not be wrong, a speck of dust or wear on it would in effect have changed the mass of everything else. That was a poor foundation for precise science."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How it works now",
+                                           "paragraphs":  [
+                                                              "The kilogram is now tied to the Planck constant, a fixed number from quantum physics. An instrument called a Kibble balance, first developed at Britain\u0027s National Physical Laboratory, weighs an object against an electromagnetic force measured in terms of that constant. In principle a suitably equipped laboratory anywhere can realise the kilogram. Your bathroom scales are unaffected, which was rather the point. The old cylinder is still carefully preserved."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "National Physical Laboratory: The kilogram",
+                                          "url":  "https://www.npl.co.uk/resources/the-si-units/kilogram"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "olympus-mons",
+                      "category":  "Space",
+                      "title":  "Mars has a volcano about two and a half times Everest\u0027s height",
+                      "fact":  "Olympus Mons rises roughly 22 km and spreads about 600 km across, an area comparable to the US state of Arizona.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it grew so big",
+                                           "paragraphs":  [
+                                                              "On Earth, moving tectonic plates carry volcanoes away from the hot spots that feed them, which is why Hawaii is a chain of islands. Mars has no such moving plates, so lava kept erupting in the same place over an immense span of time, building one giant pile. Weaker gravity, a little over a third of ours, also lets mountains stand taller."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What it would be like",
+                                           "paragraphs":  [
+                                                              "It is so broad and its slopes so gentle that someone standing on it might not realise they were on a mountain, with the edges hidden over the horizon. Exact heights differ between sources because Mars has no sea level, so scientists must choose a reference point. Comparisons with Everest, measured from our sea level, are therefore a handy guide rather than a like-for-like contest. Spacecraft images show a huge collapsed crater system at its summit."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Olympus Mons",
+                                          "url":  "https://en.wikipedia.org/wiki/Olympus_Mons"
+                                      },
+                                      {
+                                          "name":  "EBSCO Research Starters: Olympus Mons",
+                                          "url":  "https://www.ebsco.com/research-starters/astronomy-and-astrophysics/olympus-mons/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "ampersand-letter",
                       "category":  "Language",
-                      "title":  "\u0027Nickname\u0027 is a mistake: it was once \u0027an eke name\u0027",
-                      "fact":  "An \u0027eke name\u0027 meant an extra name. Said quickly, \u0027an ekename\u0027 was heard as \u0027a nekename\u0027, and the stray n stuck.",
+                      "title":  "The \u0027\u0026\u0027 sign was once recited as the 27th letter",
+                      "fact":  "Schoolchildren used to end the alphabet with \u0027\u0026\u0027, saying \u0027and per se and\u0027, which slurred into the word \u0027ampersand\u0027.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "\u0027Eke\u0027 is an old word meaning also or in addition. Because \u0027an\u0027 sits right against the next word in speech, listeners could not always tell where one ended and the other began. Over the medieval period the n slid across the gap, and \u0027nekename\u0027 eventually became \u0027nickname\u0027. Linguists call this rebracketing. The word therefore carries the fossil of a slip of the ear that was made hundreds of years ago and never corrected."
+                                                              "When reciting letters that could also stand as words, such as I or A, pupils added \u0027per se\u0027, Latin for \u0027by itself\u0027, to show they meant the letter alone. The symbol at the end of the list got the same treatment: \u0027\u0026 per se and\u0027, meaning \u0027\u0026 by itself is and\u0027. Said quickly by generations of children, it became ampersand, a form established in the nineteenth century."
                                                           ]
                                        },
                                        {
-                                           "heading":  "It went both ways",
+                                           "heading":  "The symbol itself",
                                            "paragraphs":  [
-                                                              "Sometimes the n travelled in the opposite direction. An apron was originally \u0027a napron\u0027, related to the word napkin. The snake we call an adder was once \u0027a nadder\u0027. In each case, enough people carved up the sounds differently that the new version replaced the old. It happened more easily when most people heard words far more often than they saw them written down. Once printing and dictionaries fixed spellings, such shifts became much rarer, which is why the forms we have today have largely stayed put."
+                                                              "The shape is far older than the name. It grew from scribes joining the letters e and t of \u0027et\u0027, Latin for \u0027and\u0027. In some typefaces, especially italic ones, you can still make out both letters. That also explains the old abbreviation \u0027\u0026c\u0027 for et cetera. It dropped out of alphabet recitals, leaving the tidy 26 we teach today. So the next time you type one, you are using a letter that was quietly retired."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Rebracketing",
-                                          "url":  "https://en.wikipedia.org/wiki/Rebracketing"
+                                          "name":  "Merriam-Webster: How the \u0026 came by its name",
+                                          "url":  "https://www.merriam-webster.com/grammar/the-history-of-ampersand"
                                       }
                                   ]
                   },
                   {
-                      "id":  "holly-prickly-browsing",
-                      "category":  "Nature",
-                      "title":  "Holly can turn pricklier where animals nibble it",
-                      "fact":  "A single holly tree can carry both smooth and spiky leaves. A Spanish study found prickly ones were more common on trees whose lower branches had been browsed.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Researchers Carlos Herrera and Pilar Bazaga examined 40 holly trees in south-eastern Spain. Neighbouring prickly and smooth leaves showed differences in DNA methylation, chemical tags that help switch genes up or down without changing the genetic code. They inferred that browsing triggers these changes, so that new leaves grow better armed. That link is a well-supported inference rather than a proven chain of cause and effect. One of the 40 trees had only prickly leaves, while the rest carried a mixture of the two kinds on their branches."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Plants cannot run away, so they adjust their bodies instead. Spines are costly, which makes it sensible to produce them mainly where mouths can reach. That is why the top of a tall holly often has gentler, smoother leaves than the bottom. Worth remembering when you are cutting sprigs for the mantelpiece: reach high if you want to spare your fingers. The study also shows that genes are not the whole story: how and when they are used matters enormously."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Linnean Society: Why is holly prickly?",
-                                          "url":  "https://www.linnean.org/news/2012/12/03/december-2012-why-is-holly-prickly"
-                                      },
-                                      {
-                                          "name":  "National Geographic: Hollies get prickly for a reason",
-                                          "url":  "https://www.nationalgeographic.com/science/article/121220-holly-leaves-prickly-plants-science"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "run-for-manhattan",
-                      "category":  "History",
-                      "title":  "England gave up a nutmeg island, and kept Manhattan",
-                      "fact":  "In the 1667 Treaty of Breda, England dropped its claim to tiny Run in Indonesia, while the Dutch gave up New Amsterdam, now New York.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "Run is only about 3 km long, but it was one of very few places on Earth where nutmeg grew, and the spice fetched extraordinary prices in Europe. England had seized New Amsterdam in 1664. The treaty that ended the Second Anglo-Dutch War largely let each side keep what it already held. The Dutch East India Company wanted complete control of the nutmeg trade, and the Banda Islands were the key to it, sometimes with great brutality towards the islanders."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it needs a footnote",
-                                           "paragraphs":  [
-                                                              "It is often told as a straight swap, or as the worst property deal in history. In reality neither side knew what Manhattan would become, and at the time a nutmeg monopoly looked far more valuable than a modest fur-trading town. The Dutch advantage faded once nutmeg trees were successfully planted elsewhere. Run is now a quiet Indonesian island where nutmeg still grows. Meanwhile the small settlement on the Hudson went on to become one of the richest and most influential cities in the world."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Treaty of Breda (1667)",
-                                          "url":  "https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "apples-from-pips",
-                      "category":  "Food",
-                      "title":  "Plant an apple pip and you will not get the same apple",
-                      "fact":  "Apple seedlings are a new genetic mix, so every Bramley is descended by grafting or cuttings from one tree grown from a pip in Southwell, Nottinghamshire.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "An apple blossom usually needs pollen from a different tree, so each pip has two parents and its own combination of genes, much like a human child. The fruit might be delicious, but it is more often small or sour. To keep a variety, growers join a cutting from it onto a rootstock, producing what is in effect a clone. This is why orchards are full of identical trees, and why an apple core tossed into a hedge can produce something entirely new."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "Mary Ann Brailsford planted the pip in 1809. Decades later a local nurseryman, Henry Merryweather, asked to take cuttings. Matthew Bramley, who then owned the cottage, agreed on condition that the apple carried his name. That is why one of Britain\u0027s favourite cookers is not called the Brailsford. The original tree became so precious that scientists cloned it to preserve it. Grafts taken from that line are still planted today, more than two centuries after the pip went into the ground."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Bramley apple",
-                                          "url":  "https://en.wikipedia.org/wiki/Bramley_apple"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Fruit tree propagation",
-                                          "url":  "https://en.wikipedia.org/wiki/Fruit_tree_propagation"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "reno-west-of-la",
+                      "id":  "lesotho-high",
                       "category":  "Geography",
-                      "title":  "Reno, in Nevada, is farther west than Los Angeles",
-                      "fact":  "Although Nevada lies inland from California, the city of Reno sits at about 119.8 degrees west, while coastal Los Angeles is at about 118.2.",
+                      "title":  "One entire country sits more than 1,000 metres up",
+                      "fact":  "Lesotho is the only independent state lying wholly above 1,000 m: its lowest point, about 1,400 m, is higher than Ben Nevis.",
                       "sections":  [
                                        {
-                                           "heading":  "How it works",
+                                           "heading":  "The land",
                                            "paragraphs":  [
-                                                              "Most of us picture the west coast of the United States as running straight up and down. In fact California\u0027s coast slants strongly south-eastwards. By the time you reach Los Angeles, the shoreline has moved so far east that it has passed the longitude of western Nevada. Reno sits in the north-western part of that state, close to the California border. The state line between California and Nevada itself runs diagonally for much of its length, following that same south-eastward slant."
+                                                              "Lesotho is a mountain kingdom completely surrounded by South Africa. Most of it is above 1,800 m, and its highest peak, Thabana Ntlenyana, reaches 3,482 m. The lowest spot, where two rivers meet on the border, sits higher than the summit of Ben Nevis at 1,345 m. No other country has such a lofty lowest point. It is nicknamed the Kingdom in the Sky."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it surprises us",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Our mental maps tidy up the world. We remember that one state is west of another and assume every point in it follows suit. Psychologists have studied this kind of error, in which people straighten coastlines and line up places more neatly than they really are. It is a handy pub question, and a reminder to check an actual map before arguing about directions. Try it with British places too: Edinburgh, on the east coast of Scotland, is actually west of Bristol."
+                                                              "The altitude brings cold winters and snow, surprising for southern Africa. The mountains also catch plenty of water, which Lesotho sells to drier South Africa through a major system of dams and tunnels. The rugged terrain helped the Basotho people, under King Moshoeshoe I in the nineteenth century, to defend their homeland, one reason it is a separate country today. It even has a ski resort, not something most people expect to find in this part of Africa."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Reno, Nevada",
-                                          "url":  "https://en.wikipedia.org/wiki/Reno,_Nevada"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Los Angeles",
-                                          "url":  "https://en.wikipedia.org/wiki/Los_Angeles"
+                                          "name":  "Wikipedia: Geography of Lesotho",
+                                          "url":  "https://en.wikipedia.org/wiki/Geography_of_Lesotho"
                                       }
                                   ]
                   },
                   {
-                      "id":  "reopen-tab-clipboard",
-                      "category":  "Life Pro Tip",
-                      "title":  "Closed a tab by mistake? Press Ctrl+Shift+T",
-                      "fact":  "Ctrl+Shift+T (Cmd+Shift+T on a Mac) reopens your last closed browser tab. On Windows, Windows key+V shows your clipboard history.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Browsers keep a short memory of what you have closed, so pressing the tab shortcut repeatedly brings pages back in reverse order. It works in Chrome and most other major browsers. It will not necessarily recover everything after a very large clear-out, and it does not bring back pages from private browsing windows once they have been shut. It can also bring back a whole window if that was the last thing you closed, which is a relief after an accidental click on the cross."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The clipboard trick",
-                                           "paragraphs":  [
-                                                              "Normally, copying something new overwrites the last thing you copied. Clipboard history keeps a list, so you can paste an address, then a phone number, then a paragraph without going back and forth. It is off by default: press Windows key+V and choose to turn it on. Think twice on a shared computer, and avoid copying passwords into it. You can also pin items you reuse often, such as an email address, so that they stay in the list after the rest is cleared."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Google Chrome Help: Keyboard shortcuts",
-                                          "url":  "https://support.google.com/chrome/answer/157179?hl=en-GB"
-                                      },
-                                      {
-                                          "name":  "Microsoft Support: Keyboard shortcuts in Windows",
-                                          "url":  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "perihelion-january",
-                      "category":  "Space",
-                      "title":  "Earth is closest to the Sun in early January",
-                      "fact":  "In the depths of the British winter we are about 5 million km nearer the Sun than in July. The next closest approach is on 3 January 2027.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Earth\u0027s orbit is slightly oval. The near point, called perihelion, is about 147.1 million km from the Sun, and the far point, in early July, about 152.1 million km. The difference of roughly 3% means a little more sunlight reaches the planet as a whole in January, though not enough to decide the seasons. Earth also moves slightly faster when it is closer in, which makes northern winter a few days shorter than northern summer."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it is still cold",
-                                           "paragraphs":  [
-                                                              "Seasons come from the tilt of Earth\u0027s axis, about 23.4 degrees. In December and January the northern hemisphere leans away from the Sun, so it stays low in the sky, its light is spread thinly and the days are short. Australia, leaning towards it, has summer. If distance were the cause, the whole world would have summer at the same time. You can see the same effect with a torch: tilt it, and the pool of light spreads out and grows dimmer."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Apsis",
-                                          "url":  "https://en.wikipedia.org/wiki/Apsis"
-                                      },
-                                      {
-                                          "name":  "Vatican Observatory: Earth at perihelion 2027",
-                                          "url":  "https://www.vaticanobservatory.org/event/earth-at-perihelion/2027-01-02/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tesco-name",
+                      "id":  "listerine-surgical",
                       "category":  "Business",
-                      "title":  "\u0027Tesco\u0027 is a tea merchant\u0027s initials plus Jack Cohen\u0027s surname",
-                      "fact":  "The name joins TES, from the tea supplier T. E. Stockwell, to CO, from Jack Cohen, the market trader who founded the business.",
+                      "title":  "Listerine began as a surgical antiseptic, then \u0027sold\u0027 bad breath",
+                      "fact":  "Created in 1879 and named after Joseph Lister, Listerine boomed in the 1920s when adverts made the obscure word \u0027halitosis\u0027 a household worry.",
                       "sections":  [
                                        {
-                                           "heading":  "How it came about",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "Jack Cohen began selling surplus groceries from a London market stall after the First World War. In 1924 he bought a shipment of tea from Stockwell and sold it under his own label, stitching the two names together to make \u0027Tesco Tea\u0027. The brand name came first; the shops that carried it followed a few years later. He had served in the Royal Flying Corps during the war and started out with stock bought using his demobilisation money."
+                                                              "Joseph Lawrence, an American chemist, named his antiseptic formula in honour of Lister, the British surgeon who pioneered antiseptic operations. It was promoted for surgical use and later to dentists, and went on open sale as a mouthwash in 1914. Its makers then found a far bigger market by presenting bad breath as a medical-sounding condition that could ruin your love life or career."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Cohen\u0027s motto was to pile it high and sell it cheap, and he was an early British champion of self-service shopping. The business grew from a barrow into the country\u0027s largest supermarket chain. It is one of many household names built from scraps of other names, and a reminder that a brand can sound solid and deliberate while having been improvised for a single batch of tea. The company opened its first proper Tesco shop in north London around 1930, and the name has stayed on the signs ever since."
+                                                              "The adverts showed lonely people who never knew why they were being avoided, preying neatly on social anxiety. Reported revenues rose from about $115,000 to over $8 million within seven years. It became a textbook example of marketing a problem as much as a product. Worth remembering next time an advert introduces you to a worry you had not heard of. Today it is still sold as a mouthwash around the world."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Jack Cohen (businessman)",
-                                          "url":  "https://en.wikipedia.org/wiki/Jack_Cohen_(businessman)"
+                                          "name":  "Wikipedia: Listerine",
+                                          "url":  "https://en.wikipedia.org/wiki/Listerine"
                                       }
                                   ]
                   },
                   {
-                      "id":  "cornea-breathes-air",
-                      "category":  "Body",
-                      "title":  "The front of your eye takes its oxygen straight from the air",
-                      "fact":  "The cornea, the clear window at the front of the eye, has no blood vessels. It gets much of its oxygen from the air, dissolved through your tears.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Blood vessels would cloud your view, so the cornea does without them. Oxygen dissolves into the thin tear film and diffuses into the tissue, while nourishment seeps in from both the tears and the watery fluid behind it. Nerves in the cornea also release substances that help keep it healthy. It manages all this while staying clear enough for light to pass straight through. It is also one of the most sensitive parts of the body, packed with nerve endings, which is why a tiny speck of grit feels so enormous."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "This is why contact lens rules are worth following. A lens sits between the cornea and its air supply, and wearing one too long, or sleeping in lenses not designed for it, can starve the tissue. The cornea may swell, the risk of infection rises, and in time blood vessels can start growing into the clear area. Take them out as your optician advises. Sore, red or blurry eyes after wearing lenses are a reason to remove them and seek advice promptly."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Cornea",
-                                          "url":  "https://en.wikipedia.org/wiki/Cornea"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "canary-islands-dogs",
-                      "category":  "Language",
-                      "title":  "The Canary Islands are probably named after dogs, not birds",
-                      "fact":  "The name likely comes from the Latin \u0027Canariae Insulae\u0027, islands of the dogs. The canary bird is named after the islands, not the other way round.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "The Roman writer Pliny the Elder reported that the island called Canaria had great numbers of very large dogs. The name originally seems to have applied to Gran Canaria alone, and later spread to the whole group. The birds, native to these and neighbouring Atlantic islands, were taken to Europe as pets after the Spanish conquest and carried the name with them. Pliny was writing in the first century AD, drawing on reports of an expedition sent to explore the islands."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The uncertainty",
-                                           "paragraphs":  [
-                                                              "Nobody is completely sure what Pliny\u0027s sources saw. Some suggest the \u0027dogs\u0027 were monk seals, known in Latin as sea dogs. Others think the name may come from a North African people called the Canarii. The dog explanation is the best known, and dogs still appear on the islands\u0027 coat of arms. The colour \u0027canary yellow\u0027 is then named after a bird named after a place named, probably, after dogs. Either way, the small yellow songbird in a cage had no part in naming the place where its ancestors lived."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Canary Islands",
-                                          "url":  "https://en.wikipedia.org/wiki/Canary_Islands"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "charlotte-christmas-tree",
-                      "category":  "Culture",
-                      "title":  "Prince Albert did not bring the first Christmas tree to Britain",
-                      "fact":  "Queen Charlotte, the German-born wife of George III, had a decorated tree at Windsor in 1800, decades before Albert arrived.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "Charlotte came from Mecklenburg-Strelitz, where decorating greenery was a Christmas custom. At first she dressed a single yew branch. In December 1800 she set up a whole yew tree at Queen\u0027s Lodge for a children\u0027s party, hung with sweets, small presents and lit candles. The fashion spread among aristocratic families, though it did not yet reach most households. Guests were reported to have been delighted by the sight, and the custom was repeated at court in later years."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why Albert gets the credit",
-                                           "paragraphs":  [
-                                                              "In 1848 the Illustrated London News published a picture of Queen Victoria, Prince Albert and their children around a candlelit tree. It reached a huge readership, and families wanted to copy the royals. Albert, another German, certainly loved the tradition, so the story attached itself to him. Charlotte introduced it; Victoria and Albert made it a craze. By the later nineteenth century, decorated trees had become a familiar part of Christmas in many British homes, including far more modest ones."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Christmas tree",
-                                          "url":  "https://en.wikipedia.org/wiki/Christmas_tree"
-                                      },
-                                      {
-                                          "name":  "History Today: The first Christmas tree",
-                                          "url":  "https://www.historytoday.com/archive/history-matters/first-christmas-tree"
-                                      },
-                                      {
-                                          "name":  "Royal Collection Trust: Royal Christmas trees",
-                                          "url":  "https://www.rct.uk/articles/royal-christmas-trees"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "medical-id-lock-screen",
+                      "id":  "stopcock-check",
                       "category":  "Life Pro Tip",
-                      "title":  "Add medical details that rescuers can see on your locked phone",
-                      "fact":  "iPhones and many Android phones can show your allergies, medication and emergency contacts from the lock screen, without your passcode.",
+                      "title":  "Find your stopcock now, before a pipe bursts",
+                      "fact":  "Knowing where your water stop tap is, and checking that it turns, can stop a burst pipe becoming a flooded home.",
                       "sections":  [
-                                       {
-                                           "heading":  "How to set it up",
-                                           "paragraphs":  [
-                                                              "On an iPhone, open the Health app, tap your profile picture, choose Medical ID and switch on \u0027Show When Locked\u0027. On many Android phones, open the Safety app, add your details and allow access when locked. Exact menus vary between makers. To check it works, lock your phone, tap Emergency on the passcode screen and look for your information. It takes only a few minutes, and you can also add organ donation wishes, your blood group and any long-term conditions where the phone offers those fields."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "If you are unconscious or confused, a responder or passer-by can learn that you take blood thinners, have diabetes or are allergic to a medicine, and who to ring. The trade-off is privacy: anyone holding your phone can read what you add, so include only what would help in an emergency. Review it when your medication or contacts change. It is worth helping older relatives to set it up over Christmas, when you are sitting together anyway."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Apple Support: Set up your Medical ID",
-                                          "url":  "https://support.apple.com/en-us/105072"
-                                      },
-                                      {
-                                          "name":  "Android Help: Get help during an emergency",
-                                          "url":  "https://support.google.com/android/answer/9319337?hl=en"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "nokia-paper-mill",
-                      "category":  "Business",
-                      "title":  "Nokia began as a paper mill, and later made wellies",
-                      "fact":  "The phone and networks company traces its roots to a wood pulp mill set up in Finland in 1865. Its name later appeared on rubber boots too.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "The mining engineer Fredrik Idestam built his first mill at Tampere, then another by the Nokianvirta river, which gave the company its name. A Finnish rubber works moved to the same town in the early 1900s and sold boots under the Nokia name. In 1967 the paper, rubber and cable businesses formally merged into Nokia Corporation. The town that grew up around the works is also called Nokia, and it still exists today, just west of Tampere."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "From that unlikely mixture, the cable and electronics side grew into what became, for a time, the world\u0027s biggest maker of mobile phones. The boot business was split off and still trades as Nokian Footwear, and Nokian tyres went their own way too. It shows how far a long-lived firm can travel from its first product, and that reinvention is often how companies survive at all. By the 1990s the company had shed most of its older businesses to concentrate on telecommunications, a gamble that paid off spectacularly for a while."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Nokia",
-                                          "url":  "https://en.wikipedia.org/wiki/Nokia"
-                                      },
-                                      {
-                                          "name":  "Nokian Footwear: Long history",
-                                          "url":  "https://www.nokianfootwear.com/nokian-footwear-story/long-history/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "open-label-placebo",
-                      "category":  "Mind",
-                      "title":  "A placebo can seem to help even when you know it is one",
-                      "fact":  "In a 2010 trial, 59% of irritable bowel patients openly given dummy pills reported adequate relief, against 35% of those given no treatment.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The study",
-                                           "paragraphs":  [
-                                                              "Ted Kaptchuk and colleagues told patients plainly that the pills contained no active medicine, while explaining that placebo effects can be powerful. The trial involved 80 people and lasted three weeks. Possible reasons for the effect include expectation, the ritual of taking a pill and the attention that comes with being looked after. The finding challenged the old assumption that a placebo can only work if the patient is fooled into thinking it is real medicine."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The caveats",
-                                           "paragraphs":  [
-                                                              "It was a small, short study, and patients knew which group they were in, which can colour self-reported results. A larger later trial found that open placebo reduced symptom severity compared with no pills, but did not repeat the clear difference in \u0027adequate relief\u0027. Placebos may ease how symptoms feel; there is no good evidence that they shrink tumours or cure infections. Anyone with persistent bowel symptoms should still see a doctor, so that more serious causes can be ruled out."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "PLOS ONE: Placebos without deception",
-                                          "url":  "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0015591"
-                                      },
-                                      {
-                                          "name":  "PMC: Open-label vs double-blind placebo for IBS",
-                                          "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8357842/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "wasabi-horseradish",
-                      "category":  "Food",
-                      "title":  "That green sushi paste is usually horseradish",
-                      "fact":  "Much of the \u0027wasabi\u0027 served outside Japan is mainly horseradish with colouring. Real wasabi is a different plant that is hard and costly to grow.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why the swap happens",
-                                           "paragraphs":  [
-                                                              "True wasabi is fussy: it likes cool, shady conditions and clean, running or very well-drained water, and takes a long time to mature. Horseradish belongs to the same broad plant family, delivers a similar nose-tingling heat and is cheap and plentiful. Check the ingredients on a tube from the supermarket and you will often find horseradish near the top. Powdered versions often add mustard as well, and a dash of green colouring completes the disguise."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The real thing",
-                                           "paragraphs":  [
-                                                              "Genuine wasabi is grated fresh from a knobbly stem. The heat only develops when the cells are crushed and compounds inside react, and it starts to fade within minutes, which is why good sushi chefs grate it as they need it. The flavour is usually described as sweeter and more delicate than the imitation. A few growers, including some in Britain, sell the fresh stems. If you try the fresh kind, put a little directly on the fish rather than stirring it all into the soy sauce."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Wasabi",
-                                          "url":  "https://en.wikipedia.org/wiki/Wasabi"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "giraffe-seven-bones",
-                      "category":  "Nature",
-                      "title":  "A giraffe has the same number of neck bones as you",
-                      "fact":  "Giraffes and humans both have seven neck vertebrae. The giraffe\u0027s are simply enormously long, each roughly 25 cm or more.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Almost every mammal, from mice to whales, has seven bones in its neck. Rather than adding more, evolution stretched the ones giraffes already had. Birds are different: the number varies widely, and a swan has more than 20. The mammal rule seems to be locked in because the genes that set up the spine also affect much else in the developing body. The joints between them work a little like ball and socket joints, giving the animal a surprising amount of flexibility for drinking and fighting."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The rule-breakers",
-                                           "paragraphs":  [
-                                                              "The best-known exceptions are manatees, with six, and sloths, some of which have fewer than seven and others more. Scientists have suggested that their slow metabolisms may let them get away with developmental changes that would cause trouble in other mammals, but that idea is still a hypothesis. So when a sloth turns its head remarkably far, extra neck bones are part of the reason in some species. Male giraffes even swing those long necks like clubs when they compete with one another."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "PMC: On sloths, manatees and homeotic mutations",
-                                          "url":  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3120709/"
-                                      },
-                                      {
-                                          "name":  "San Diego Zoo Wildlife Alliance: When longer is better",
-                                          "url":  "https://sandiegozoowildlifealliance.org/story-hub/zoonooz/when-longer-is-better"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "chopping-board-cloth",
-                      "category":  "Life Pro Tip",
-                      "title":  "A damp cloth under your chopping board stops it sliding",
-                      "fact":  "Lay a damp cloth or towel flat under the board before you cut. It grips both surfaces and makes knife work much safer.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "A hard board on a smooth worktop touches it only at a few points and can skate about. A damp cloth moulds to both, adding friction. A board that moves is dangerous because the knife lands somewhere you did not intend, often near your fingers. Wring the cloth out well and smooth it flat so the board does not rock. It costs nothing and takes a few seconds, which is why many cooks and cookery teachers do it automatically."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The caveats",
-                                           "paragraphs":  [
-                                                              "Damp fabric is a comfortable home for bacteria, so use a freshly laundered cloth and put it in the wash afterwards, not back on the hook. A sheet of damp kitchen paper is a throwaway alternative. Do not leave a wooden board sitting on a wet cloth, as it can warp. A non-slip mat or a board with rubber feet does the same job permanently. Whatever you use, keep separate boards for raw meat and ready-to-eat food, and wash them well in hot, soapy water."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Penn State Extension: Use knives safely",
-                                          "url":  "https://extension.psu.edu/use-knives-safely"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "anthem-no-official-version",
-                      "category":  "Culture",
-                      "title":  "Britain\u0027s national anthem has no authorised version",
-                      "fact":  "\u0027God Save the King\u0027 was never adopted by Act of Parliament or royal proclamation. The Royal Family\u0027s website says the words are a matter of tradition.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "The author and composer are unknown, and the tune may be older than the song\u0027s fame. It was publicly performed in London in 1745, when support for George II was running high during the Jacobite rising. It caught on, and by the early nineteenth century people were calling it the national anthem, a status it holds through custom. Early printed versions date from the same year, including one in a popular magazine of the day."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Much of British public life works this way, resting on habit rather than a written rule. Usually only the first verse is sung, and the words change between King and Queen with the monarch. The tune has travelled widely too: Americans know it as \u0027My Country, \u0027Tis of Thee\u0027, and Liechtenstein uses the same melody for its own anthem, which can cause confusion at football matches. Wales and Scotland often use their own songs, such as \u0027Hen Wlad Fy Nhadau\u0027 and \u0027Flower of Scotland\u0027, at sporting events."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: God Save the King",
-                                          "url":  "https://en.wikipedia.org/wiki/God_Save_the_King"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "prison-treadmill",
-                      "category":  "History",
-                      "title":  "The treadmill started out as a prison punishment",
-                      "fact":  "In 1818 the engineer William Cubitt designed a treadwheel for English prisons, where inmates trod steps for hours on end.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it worked",
-                                           "paragraphs":  [
-                                                              "Prisoners stood side by side on the steps of a huge wooden wheel, holding a rail, and climbed as it turned beneath them. Some wheels ground corn or pumped water, but many did nothing useful at all, turning against a brake. Reformers of the time believed hard, regular labour would instil discipline; in practice it was exhausting and often harmful, especially on a poor prison diet. Shifts could add up to thousands of feet of climbing in a single day, with only short breaks to rest."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it ended",
-                                           "paragraphs":  [
-                                                              "Attitudes gradually turned against punishment for its own sake, and the Prison Act of 1898 effectively finished the treadwheel in Britain. Oscar Wilde served hard labour in the 1890s, in the system\u0027s final years. The running machine in today\u0027s gyms was developed separately in the twentieth century, but it shares the name and, some would say, the feeling of getting nowhere. Cubitt, a millwright by training, went on to become a distinguished civil engineer and was later knighted."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Penal treadmill",
-                                          "url":  "https://en.wikipedia.org/wiki/Penal_treadmill"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "chip-pan-no-water",
-                      "category":  "Life Pro Tip",
-                      "title":  "Never put water on burning oil: get out and call 999",
-                      "fact":  "Water thrown on a burning pan turns instantly to steam and flings flaming oil across the room. Leave the pan, shut the door and ring 999.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why water is so dangerous",
-                                           "paragraphs":  [
-                                                              "Burning oil is far hotter than the boiling point of water. Water is also denser than oil, so it sinks beneath the surface, flashes into steam and expands enormously, hurling burning droplets upwards. A cupful can produce a fireball. Fire services also warn against moving the pan, and against using an ordinary extinguisher, whose jet can splash the oil about. Flour and sugar are no help either, since fine powders can themselves flare up when thrown at flames."
-                                                          ]
-                                       },
                                        {
                                            "heading":  "What to do",
                                            "paragraphs":  [
-                                                              "Turn off the heat only if you can do so safely. Then get everyone out, close the kitchen door behind you, stay out and call 999. To avoid the problem, never fill a pan more than a third full of oil, never leave it unattended, and consider a thermostat-controlled electric fryer or an oven or air fryer instead. A working smoke or heat alarm buys precious time. Test your alarms regularly, and make sure everyone at home knows how they would get out if the kitchen were blocked."
+                                                              "Look under the kitchen sink or wherever the water pipe enters the house; in flats it may be in a cupboard or communal area. Gently turn it off and on to check it is not seized, and make sure everyone at home knows where it is. If it will not budge, do not force it: ask a plumber. Lag exposed pipes in lofts and garages too."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it works and caveats",
+                                           "paragraphs":  [
+                                                              "Water expands as it freezes and can split a pipe, but the leak often appears only when the ice thaws. Turning off the stopcock cuts the supply. If a pipe has frozen, thaw it gently with warm towels or a hot water bottle, never a naked flame. Going away in winter? Check your home insurance, which may require the heating on or the water off."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Bedfordshire Fire and Rescue: Cooking fire safety",
-                                          "url":  "https://www.bedsfire.gov.uk/cooking-fire-safety"
+                                          "name":  "Consumer Council for Water: Winter advice",
+                                          "url":  "https://www.ccw.org.uk/advice-and-support/households/winter-advice/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cashew-shell",
+                      "category":  "Food",
+                      "title":  "You never see cashews in shells for a good reason",
+                      "fact":  "The cashew\u0027s shell holds a caustic liquid related to the irritant in poison ivy, so nuts are heated and shelled before sale, even \u0027raw\u0027 ones.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The cashew grows in a double shell hanging below a fleshy \u0027cashew apple\u0027. Between the layers is an oily liquid containing anacardic acid, a chemical cousin of urushiol in poison ivy, which can cause a blistering rash. Processors roast or steam the nuts to deal with it before cracking them open. \u0027Raw\u0027 cashews in shops have generally still been heat-treated; the label means they have not been further roasted."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Much of the hazard falls on processing workers, who can suffer skin damage if they lack protection, which is worth knowing about such a popular snack. The shell liquid is not simply waste: it is used industrially, for example in resins and coatings. Cashews belong to the same plant family as mangoes and pistachios, so people with some related allergies take care."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Cashew",
+                                          "url":  "https://en.wikipedia.org/wiki/Cashew"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "ocean-oxygen",
+                      "category":  "Science",
+                      "title":  "About half of Earth\u0027s oxygen is made in the ocean",
+                      "fact":  "Around half of the planet\u0027s oxygen production comes from the sea, mostly from drifting plankton too small to see.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Plankton such as microscopic algae and cyanobacteria photosynthesise just as plants do, using sunlight, water and carbon dioxide and releasing oxygen. One cyanobacterium, Prochlorococcus, is the smallest known photosynthetic organism, yet exists in such numbers that it is thought to produce a noticeable share of the world\u0027s oxygen on its own. Estimates of that share range from about 5% to 20%."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The catch",
+                                           "paragraphs":  [
+                                                              "This does not mean every other breath is a fresh gift from the sea. Marine life and decay use up roughly as much oxygen as ocean plankton produce, so the net addition is small. The oxygen we breathe built up over hundreds of millions of years. Plankton still matter enormously: they are the base of ocean food webs and help draw carbon out of the atmosphere. Warming and polluted seas are therefore worth watching closely."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Woods Hole Oceanographic Institution: Does the ocean produce oxygen?",
+                                          "url":  "https://www.whoi.edu/ocean-learning-hub/ocean-facts/does-the-ocean-produce-oxygen/"
                                       },
                                       {
-                                          "name":  "Cleveland Fire Brigade: Deep frying safety",
-                                          "url":  "https://www.clevelandfire.gov.uk/safety/home-safety/kitchen-safety/deep-frying-safety/"
+                                          "name":  "Smithsonian Ocean: Every breath you take",
+                                          "url":  "https://ocean.si.edu/ocean-life/plankton/every-breath-you-take-thank-ocean"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "silent-night-guitar",
+                      "category":  "Culture",
+                      "title":  "\u0027Silent Night\u0027 was first sung to a guitar",
+                      "fact":  "The carol was first performed on Christmas Eve 1818 in Oberndorf, Austria, with its lyricist, a young priest, playing guitar.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Joseph Mohr had written the words as a poem in 1816. Two years later he asked Franz Gruber, a local schoolteacher and organist, to set it for two voices, choir and guitar, and they performed it that same night. Mohr sang tenor and played; Gruber sang bass. An organ builder is credited with carrying the tune home to his own region, from where it spread."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The mouse story",
+                                           "paragraphs":  [
+                                                              "The much-loved tale says mice chewed the organ\u0027s bellows, forcing an emergency carol. The Silent Night Museum rejects the mice. The organ may well have been in poor shape, possibly after river flooding, but there is no firm evidence that this is why the carol was written. It has since been translated into well over a hundred languages and remains a fixture of carol services and Christmas Eve singing around the world."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "History Today: The first performance of Silent Night",
+                                          "url":  "https://www.historytoday.com/archive/months-past/first-performance-silent-night"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Silent Night",
+                                          "url":  "https://en.wikipedia.org/wiki/Silent_Night"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "nails-after-death",
+                      "category":  "Body",
+                      "title":  "Hair and nails do not keep growing after death",
+                      "fact":  "They only seem to: as the body dries, the skin shrinks back, exposing more nail and stubble.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Growing hair or nail needs living cells that are supplied with glucose and regulated by hormones. When the heart stops, that supply ends. What changes is the surrounding skin. It loses water and retracts from the fingertips and around the face, so nails look longer and a shadow of stubble can appear. It is an optical effect, not growth."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why the myth survives",
+                                           "paragraphs":  [
+                                                              "It is vivid and slightly gruesome, which helps any story travel, and it turns up in fiction, notably in the war novel All Quiet on the Western Front. It even catches out doctors. In a 2007 British Medical Journal article on medical myths, Rachel Vreeman and Aaron Carroll listed it alongside other beliefs that health professionals commonly repeat without good evidence. Funeral directors sometimes moisturise the skin, which helps to limit the effect."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "BMJ: Medical myths (Vreeman and Carroll)",
+                                          "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "prescription-ppc",
+                      "category":  "Life Pro Tip",
+                      "title":  "Regular prescriptions in England? A prepayment certificate can save money",
+                      "fact":  "At £9.90 an item, a £114.50 yearly certificate covering all your NHS prescriptions pays off if you need more than 11 items a year.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "A Prescription Prepayment Certificate is a season ticket for medicines. There is a three-month version for £32.05, worthwhile from four items in that time, and a 12-month one that can be paid in ten monthly Direct Debits. Two regular items a month would cost over £230 a year without it. There is also a separate £19.80 annual certificate for certain HRT medicines."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats",
+                                           "paragraphs":  [
+                                                              "Prescriptions are already free in Scotland, Wales and Northern Ireland, and in England for many people, including those aged 60 or over, under-16s and people with some medical conditions or on certain benefits. Check before buying, and never tick an exemption you are not entitled to, as penalties apply. Buy from the official NHS or GOV.UK pages or a registered pharmacy. Prices are those current in 2026."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Prescription prepayment certificates",
+                                          "url":  "https://www.nhs.uk/nhs-services/prescriptions/save-money-with-a-prescription-prepayment-certificate-ppc/"
+                                      },
+                                      {
+                                          "name":  "GOV.UK: Get a prescription prepayment certificate",
+                                          "url":  "https://www.gov.uk/get-a-ppc"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "great-stink",
+                      "category":  "History",
+                      "title":  "A smell so bad it got London its sewers",
+                      "fact":  "In the hot summer of 1858 the sewage-filled Thames stank so much that Parliament soaked its curtains in chloride of lime, then rushed through a law to fix it.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "London had grown enormously and much of its waste drained straight into the river. Flushing toilets made things worse by adding water and volume. Warnings had been ignored for years, but during the 1858 heatwave the stench reached MPs in their own building. A bill to pay for a solution passed in a matter of weeks."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The engineer Joseph Bazalgette built over 80 miles of large intercepting sewers that carried waste downstream, along with the Thames embankments, plus many more miles of street sewers. People then blamed disease on bad smells, which was wrong, but removing sewage from drinking water sharply reduced cholera anyway. Much of his system, generously sized for future growth, is still in use today. The embankments also made room for roads, gardens and part of the Underground."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "London Museum: The Great Stink of 1858",
+                                          "url":  "https://www.londonmuseum.org.uk/collections/london-stories/great-stink-of-1858/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "lost-pensions",
+                      "category":  "Life Pro Tip",
+                      "title":  "Changed jobs often? Trace your lost pensions for free",
+                      "fact":  "An estimated £31 billion sits in lost UK pension pots. GOV.UK\u0027s free service finds the contact details for old schemes.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What to do",
+                                           "paragraphs":  [
+                                                              "List every employer you have had, then search \u0027Find pension contact details\u0027 on GOV.UK using the employer or pension provider\u0027s name. Contact the scheme with your National Insurance number and dates of employment, and ask whether you have a pot. Update your address with every provider while you are at it, because moving house is a common way pensions get lost."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats",
+                                           "paragraphs":  [
+                                                              "The service gives contact details only: it cannot tell you whether you have a pension or what it is worth. The £31 billion figure is a 2024 estimate from the Pensions Policy Institute. Use GOV.UK itself, since lookalike commercial sites exist, and be very wary of anyone who calls unprompted offering to find or move your pension. Get proper advice before combining pots, as some carry valuable guarantees. Northern Ireland residents can also find guidance on the nidirect website."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "GOV.UK: Find pension contact details",
+                                          "url":  "https://www.gov.uk/find-pension-contact-details"
+                                      },
+                                      {
+                                          "name":  "Which?: Savers warned to check for lost pots",
+                                          "url":  "https://www.which.co.uk/news/article/thousands-call-pension-tracing-service-as-savers-warned-to-check-for-lost-pots-afYjm2e5tyPr"
                                       }
                                   ]
                   }
