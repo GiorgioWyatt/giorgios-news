@@ -1,0 +1,1845 @@
+{
+    "label":  "Morning Edition",
+    "number":  13,
+    "publishedAt":  "2026-12-14T10:51:33+00:00",
+    "stories":  [
+                    {
+                        "id":  "tianwen-quasi-moon",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "asteroids",
+                                     "china",
+                                     "moon"
+                                 ],
+                        "headline":  "China\u0027s Probe Scoops Rock From Earth\u0027s Little Companion",
+                        "deck":  "Cameras caught Tianwen-2 reaching out to a tiny asteroid that may be a splinter of our own Moon.",
+                        "body":  [
+                                     "A Chinese spacecraft has collected its first samples from Kamo\u0027oalewa, a rock only about 20 metres wide that keeps company with Earth as it circles the Sun. Footage released by state television shows its arm reaching down to the surface.",
+                                     "Scientists suspect the object may have been blasted off the Moon. If all goes to plan, pieces of it will be on Earth late next year."
+                                 ],
+                        "article":  [
+                                        "The touch came on 5 December, a little over 18 months after Tianwen-2 left Earth in May 2025. The probe had been studying its target up close since July. To sample it, the craft first had to match the asteroid\u0027s rapid spin, then descend from about 30 metres and make contact.",
+                                        "Pictures broadcast by China Central Television show the sampling arm lowering to the rocky ground and working with a combination of brushes and jets of high-pressure gas to gather material before the spacecraft lifted away. The China National Space Administration has also released views from cameras on board. More samples are planned.",
+                                        "Kamo\u0027oalewa is what astronomers call a quasi-satellite. It travels around the Sun, not around Earth, but in a way that keeps it in our neighbourhood, so that it looks like a distant companion. It is currently about 20 million kilometres away.",
+                                        "What makes it so intriguing is its possible origin. One leading idea is that it is a fragment thrown into space when something struck the Moon. Another is that it is an ordinary rocky asteroid from the belt between Mars and Jupiter. No one can yet say which is right: that should become clearer once laboratories have the material in hand. No figure for the mass collected has been given.",
+                                        "The asteroid also appears to be a single solid rock, unlike the loose piles of rubble that earlier missions sampled. Andy Ryan of the asteroid mining company AstroForge said the result showed that such small bodies can indeed be coherent lumps of rock floating in space.",
+                                        "China becomes only the third country to bring off this kind of sampling, after Japan, whose probes visited the asteroids Itokawa and Ryugu, and the United States, which collected material from Bennu in 2020.",
+                                        "Tianwen-2 is due to stay nearby until April 2027 before setting course for home, dropping a sample capsule as it flies past Earth in November 2027. The main craft will not stop there. It is to carry on to an unusual comet-like asteroid known as 311P, which it should reach in 2035.",
+                                        "The mission\u0027s name means questions to heaven, taken from an ancient Chinese poem, and is shared by China\u0027s earlier Mars mission, Tianwen-1. China has moved quickly in space over the past few years, landing on the far side of the Moon and bringing rock home from it, and running its own crewed space station."
+                                    ],
+                        "context":  "Sample-return missions let scientists study untouched space material with instruments far too large to launch. Asteroids are leftovers from the birth of the solar system, or in some cases debris from later collisions.",
+                        "sources":  [
+                                        {
+                                            "name":  "Universe Today",
+                                            "url":  "https://universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/video/2026/12/10/watch-chinas-tianwen-2-probe-collects-asteroid-samples"
+                                        },
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/tianwen-quasi-moon.png",
+                                      "caption":  "An artist\u0027s rendering of Tianwen-2 at an asteroid.",
+                                      "credit":  "中国新闻社, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Spacecraft hovering over a grey asteroid"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/tianwen-quasi-moon-2.jpg",
+                                       "caption":  "A model of the Tianwen-2 spacecraft on display at an exhibition (file photo).",
+                                       "credit":  "玉衡, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Model spacecraft with two round solar panels"
+                                   }
+                    },
+                    {
+                        "id":  "russia-energy-hack",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cyber security",
+                                     "russia",
+                                     "energy",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Britain Blames Russian Spies for Energy Cyber Attack",
+                        "deck":  "Ministers say the FSB targeted part of the energy sector in June. Moscow calls the claim baseless.",
+                        "body":  [
+                                     "The government has accused Russia\u0027s FSB security service of carrying out a cyber attack on a target in Britain\u0027s energy sector in June, and has imposed sanctions on the unit it holds responsible.",
+                                     "Downing Street says the damage was limited and supplies were never at risk. The Kremlin rejects the allegation as utterly baseless."
+                                 ],
+                        "article":  [
+                                        "Prime Minister Andy Burnham said the FSB had ‘almost certainly’ carried out the attack. Officials describe it as the first known attack of its kind by the Russian state against the United Kingdom. The target has not been named, and nor have details been given of how long it lasted or who was affected.",
+                                        "The sanctions fall on Centre 16, an FSB unit that works on electronic intelligence and cyber operations. The government believes the same unit was behind an attack on Poland\u0027s energy system in December 2025, which Britain and the European Union publicly attributed to Russia in July. Had that attack succeeded, around 500,000 Poles could have been left without electricity in winter.",
+                                        "‘Russian aggression doesn\u0027t stop at Ukraine\u0027s borders,’ Mr Burnham said, adding that Britain would not tolerate state-backed attacks on its critical infrastructure or its allies. Speaking as he arrived in Miami for the G20 summit, he also said the country did not seek escalation with Russia, and that a response would be set out very shortly.",
+                                        "Security minister Dan Jarvis told the BBC the attack had been destructive but aimed at a small-scale target, and that at no point was energy supply at risk. He said Russia was trying to weaken British support for Ukraine and that the country must be ready for such attempts.",
+                                        "Kremlin spokesman Dmitry Peskov dismissed the accusations as having no foundation in fact. Russia\u0027s embassy in London has said Moscow has no plans, reasons or intentions to attack the UK.",
+                                        "The announcement came on the day the head of the armed forces, Sir Richard Knighton, was due to warn in a speech that Russia is likely to step up covert activity against NATO countries next year, while almost certainly not wanting war with the alliance. A newly released intelligence assessment reaches a similar view.",
+                                        "Energy company chiefs have been briefed on protecting their systems. Last week the government published a National Cyber Action Plan containing 40 measures and urged businesses to strengthen their defences, citing threats from state-backed hackers and the growing use of artificial intelligence.",
+                                        "Britain has previously accused Russian intelligence services of hostile cyber activity, including attempts to interfere in politics and campaigns against government bodies and businesses. Attribution of this kind is as much a diplomatic act as a technical one: naming a unit publicly, and sanctioning it, is meant to show that the activity has been detected and to warn against repeating it."
+                                    ],
+                        "context":  "Power networks increasingly rely on computer systems that can be reached remotely. Western governments have repeatedly warned that Russian state groups probe such infrastructure, which Russia denies.",
+                        "perspectives":  "The UK says the evidence shows the FSB was almost certainly responsible. The Kremlin says the claim is baseless. No technical evidence has been published for outsiders to examine.",
+                        "sources":  [
+                                        {
+                                            "name":  "Press Association",
+                                            "url":  "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/russia-energy-hack.jpg",
+                                      "caption":  "The FSB\u0027s headquarters on Lubyanka Square in Moscow (file photo).",
+                                      "credit":  "A.Savin, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Large ochre building on a Moscow square"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/russia-energy-hack-2.jpg",
+                                       "caption":  "Prime Minister Andy Burnham, who announced the finding (file photo).",
+                                       "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Portrait of Andy Burnham"
+                                   }
+                    },
+                    {
+                        "id":  "g20-miami-opens",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "g20",
+                                     "us",
+                                     "china",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Trump Opens G20 in Miami as Xi and Burnham Arrive",
+                        "deck":  "Trade, China, artificial intelligence and Ukraine crowd the agenda, with Putin due to appear by video.",
+                        "body":  [
+                                     "World leaders have gathered at President Donald Trump\u0027s golf resort in Doral, Florida, for a two-day G20 summit. The President says he wants to focus on peace rather than war.",
+                                     "Russia\u0027s Vladimir Putin is expected to join by video link, while Ukraine\u0027s President Volodymyr Zelensky has not been invited."
+                                 ],
+                        "article":  [
+                                        "‘So it begins,’ Mr Trump said as delegations arrived. He started meetings on Sunday evening, a day before the official opening, and sessions run on Monday and Tuesday at Trump National Doral, with a dinner at his Mar-a-Lago club. Around 34 delegations are attending.",
+                                        "The most closely watched encounter is with China\u0027s Xi Jinping. The two are due to dine on Tuesday, their fourth meeting of the year, though no major announcements are expected. Mr Trump also plans to see Turkey\u0027s President Recep Tayyip Erdogan and the leaders of Italy and France.",
+                                        "The White House is concentrating on separate deals with individual countries rather than pushing for a broad joint statement from the whole group. It says it is close to a trade agreement with one partner, which it has not named.",
+                                        "Ukraine is certain to intrude. France\u0027s President Emmanuel Macron said Mr Zelensky had confirmed he was ready for a truce over Christmas, that Mr Trump supported the idea, and that ‘we now expect Russia to act’. Britain\u0027s Andy Burnham, at his first G20, has said that if Mr Putin appears he will stay in the room, call out the invasion and press for an immediate ceasefire.",
+                                        "Foreign Minister Sergei Lavrov leads Russia\u0027s delegation in person. South Africa, a member of the group, was not invited, after a dispute with the US over its treatment of Afrikaners and the handover of the presidency. Mr Trump has also used the gathering to urge Yemen\u0027s Houthis to stop attacks on Saudi Arabia and to ask the Saudis to join the Abraham Accords with Israel.",
+                                        "Security is tight around Doral, with checkpoints and road closures. It is the last G20 for Mr Macron, whose term ends next year.",
+                                        "At the end of the summit the presidency passes to Britain, which plans to host leaders in Manchester next November and wants agreement on safety standards for the most advanced AI systems.",
+                                        "Bringing rival leaders into one place gives the summit much of its value, even when no joint statement emerges. Meetings held in corridors and over dinner can matter more than the formal sessions, and this year they will be watched for any sign of movement on tariffs, on the wars in Ukraine and Iran, and on the price of energy."
+                                    ],
+                        "context":  "The G20 brings together most of the world\u0027s largest economies. It rose to prominence during the 2008 financial crisis, when leaders began meeting to coordinate their response.",
+                        "sources":  [
+                                        {
+                                            "name":  "CBS Miami",
+                                            "url":  "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+                                        },
+                                        {
+                                            "name":  "Anadolu",
+                                            "url":  "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+                                        },
+                                        {
+                                            "name":  "Ticker News",
+                                            "url":  "https://tickernews.co/g20-opens-in-florida-with-trade-and-ukraine-in-focus/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/g20-miami-opens.jpg",
+                                      "caption":  "The Doral golf resort in Florida, now owned by President Trump (file photo).",
+                                      "credit":  "Cfmyers, CC0, via Wikimedia Commons",
+                                      "alt":  "Golf course with fountain and palm trees"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/g20-miami-opens-2.jpg",
+                                       "caption":  "China\u0027s President Xi Jinping (file photo).",
+                                       "credit":  "Presidencia de la República del Ecuador, Public domain, via Wikimedia Commons",
+                                       "alt":  "Portrait of Xi Jinping"
+                                   }
+                    },
+                    {
+                        "id":  "police-drugging-inquiry",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "police",
+                                     "crime",
+                                     "scotland",
+                                     "violence against women"
+                                 ],
+                        "headline":  "Police Say 18 Women Were Drugged and Abused in Scotland",
+                        "deck":  "Three men have been charged, and the lead detective fears the number of offenders could run far higher.",
+                        "body":  [
+                                     "Police Scotland is investigating 18 cases in which women are believed to have been drugged and sexually assaulted. None knew anything had happened until officers contacted them.",
+                                     "Three men have been charged. Scotland\u0027s Social Justice Secretary called the disclosures deeply concerning and heartbreaking."
+                                 ],
+                        "article":  [
+                                        "The force says all 18 women identified so far live in Scotland. The inquiry began after another British police force passed on information about suspected criminal activity north of the border. Further work uncovered links to wider online communities involved in sexual violence, where men post images and discuss which drugs could be used to leave victims incapacitated.",
+                                        "Detective Chief Superintendent Sarah Taylor, who leads the investigation, has said she fears the number of perpetrators could run into triple figures, and warned that such offending is likely to increase. She said of the women that all of them say they have never seen anything like this abuse of their trust.",
+                                        "Police have described the offending as being on an industrial scale, and comparisons have been drawn with the case of Gisele Pelicot in France, whose husband drugged her and invited other men to abuse her. Offences are being examined going back to at least November 2025.",
+                                        "The force\u0027s senior leadership has said it must change the way it investigates sexual offences. The Crown Office, which handles prosecutions in Scotland, is working with police and the National Crime Agency.",
+                                        "Shirley-Anne Somerville, the Social Justice Secretary, told BBC radio that content normalising violence against women was only a few clicks away for young men, and that government had a big role to play. She backed discussion of these issues for all pupils in schools, along with work on positive models of masculinity.",
+                                        "Rape Crisis Scotland has said it expects the number of victims to rise.",
+                                        "The men who have been charged are entitled to the presumption of innocence, and the legal process limits what can be said about individual cases. Anyone affected by sexual violence can contact Rape Crisis Scotland or, elsewhere in the UK, the police or a local rape crisis centre.",
+                                        "Offences of this kind are particularly hard to detect. Victims may have no memory of what happened, and many drugs leave the body within hours, so evidence often comes from images, messages and devices seized in other inquiries. Police say that is why none of the women identified so far had come forward: they did not know. Specialist officers are trained to make that first contact with care and to arrange support."
+                                    ],
+                        "context":  "The Pelicot trial in France in 2024 drew worldwide attention to drug-facilitated abuse and to online groups that encourage it.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Scotsman",
+                                            "url":  "https://www.scotsman.com/news/police-scotland-organised-drug-facilitated-sexual-assault-9501695"
+                                        },
+                                        {
+                                            "name":  "Irish News (PA)",
+                                            "url":  "https://www.irishnews.com/news/uk/social-media-fuelling-sexist-attitudes-justice-secretary-RV6G7D4UQ5PA7PGQQHV4L2K72M/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/police-drugging-inquiry.jpg",
+                                      "caption":  "Police Scotland vehicles (file photo).",
+                                      "credit":  "Rab-k, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Two Police Scotland cars"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/police-drugging-inquiry-2.jpg",
+                                       "caption":  "A Police Scotland vehicle with English and Gaelic lettering (file photo).",
+                                       "credit":  "JarroNevsbaru, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Police pick-up truck"
+                                   }
+                    },
+                    {
+                        "id":  "bp-north-sea-exit",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "oil",
+                                     "north sea",
+                                     "energy",
+                                     "jobs"
+                                 ],
+                        "headline":  "BP to Leave the North Sea in £2.8bn Sale",
+                        "deck":  "Serica Energy is buying the business, and more than 1,000 staff are expected to move with it.",
+                        "body":  [
+                                     "BP has agreed to sell its UK North Sea oil and gas business to Serica Energy for up to 3.6 billion dollars, about £2.8bn, ending its production in waters it helped to open up.",
+                                     "The company\u0027s chief executive said the business no longer competed for investment within BP\u0027s wider portfolio."
+                                 ],
+                        "article":  [
+                                        "The price is made up of about 2.45 billion dollars up front and a further 1.15 billion dollars that depends on future output and project milestones. The deal covers four producing fields. BP put the assets on the market in July.",
+                                        "More than 1,000 people work in the operations, and their jobs are expected to transfer to Serica. Completion is expected by the end of 2027 and needs approval from the government and regulators.",
+                                        "Meg O\u0027Neill, BP\u0027s chief executive, called the North Sea a great basin with a highly experienced workforce and an important role in the country\u0027s energy supply. But she said that, seen within BP\u0027s global business today, it ‘doesn\u0027t compete for capital’, and that the company was simplifying itself and making disciplined choices about where to invest.",
+                                        "She said the United Kingdom remained BP\u0027s home and an important market. The company has operated here for more than a century, and said it would work with Serica, an established North Sea operator, on a safe and orderly handover.",
+                                        "The sale is a landmark for a region whose output has been declining for years. Large international companies have been passing older fields to smaller specialists, which often aim to extract more from them than their previous owners would have invested to recover.",
+                                        "It also comes while the future of North Sea drilling remains politically contested. Ministers have yet to decide on the Rosebank oilfield, and there is disagreement within the governing party about new developments. Some argue that domestic production supports jobs and energy security, particularly after this year\u0027s disruption to oil supplies from the Gulf. Others say new drilling cannot be squared with climate targets.",
+                                        "BP has been reshaping itself more broadly, selling assets to sharpen its focus. Unions, the government and Serica had not given detailed reactions in the early reports.",
+                                        "Serica is an independent British producer already active in the North Sea, and the purchase would greatly expand it. For workers, the practical question will be what happens to terms and conditions and to investment plans once the new owner takes over. For the Treasury, the sale does not remove tax or decommissioning questions that hang over the basin, where old platforms and wells must eventually be made safe at considerable cost."
+                                    ],
+                        "context":  "The North Sea became one of Britain\u0027s most important sources of income and energy from the 1970s. BP was among the pioneers, including with the giant Forties field.",
+                        "sources":  [
+                                        {
+                                            "name":  "Anadolu",
+                                            "url":  "https://www.aa.com.tr/en/economy/bp-sells-north-sea-assets-to-serica-energy-for-36b/4158142"
+                                        },
+                                        {
+                                            "name":  "Sky News",
+                                            "url":  "https://news.sky.com/story/bp-strikes-deal-worth-up-to-36bn-to-exit-north-sea-13623589"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/bp-north-sea-exit.jpg",
+                                      "caption":  "BP\u0027s Ravenspurn North installation in the North Sea (file photo).",
+                                      "credit":  "Alnitak3, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Offshore gas platform above the sea"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/bp-north-sea-exit-2.jpg",
+                                       "caption":  "BP\u0027s head office in St James\u0027s Square, London (file photo).",
+                                       "credit":  "WhisperToMe, Public domain, via Wikimedia Commons",
+                                       "alt":  "Office building behind trees"
+                                   }
+                    },
+                    {
+                        "id":  "rightmove-december",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "house prices",
+                                     "cost of living",
+                                     "mortgages"
+                                 ],
+                        "headline":  "Asking Prices Suffer Sharpest Monthly Fall Since 2012",
+                        "deck":  "Rightmove expects a further small decline next year, though not everywhere.",
+                        "body":  [
+                                     "The average asking price of a home coming onto the market fell by £10,479, or 2.9 per cent, this month to £353,791, according to the property website Rightmove.",
+                                     "It blames a large supply of homes and higher mortgage rates, and forecasts another 1 per cent drop over 2027."
+                                 ],
+                        "article":  [
+                                        "Prices usually soften in December as sellers try to attract buyers around the holidays, but Rightmove says this year\u0027s fall is unusually large, the biggest monthly drop it has recorded since 2012. Asking prices end the year 1.2 per cent lower than they began it, and are at their lowest for almost five years.",
+                                        "Colleen Babcock of Rightmove pointed to the number of homes for sale, up 7 per cent on a year ago, and elevated mortgage rates. Sales being agreed are down 10 per cent. She expects another subdued year for prices in 2027.",
+                                        "The picture is uneven. Rightmove expects asking prices to rise by about 2 per cent in Scotland and fall by about 2 per cent in London. It thinks Glasgow, Edinburgh, Manchester, Salford and Leeds will do significantly better than much of southern England.",
+                                        "Matt Smith, the company\u0027s mortgage expert, said what really mattered to buyers was the monthly payment. Estate agents quoted alongside the figures said homes priced realistically were still finding buyers.",
+                                        "Not all forecasters are as cautious. The rival site Zoopla expects prices to edge up by about 0.5 per cent next year, while describing it as a continuing buyers\u0027 market. These are predictions, and they may prove wrong. Asking prices are also not the same as the prices at which homes finally sell.",
+                                        "Renters have had no such relief. Separate figures from the lettings firm Hamptons put the average rent on a newly let home at £1,433 a month in November, up 2.9 per cent on a year earlier, with London at £2,398. Rightmove expects advertised rents to rise by about 3 per cent in 2027.",
+                                        "The next marker for borrowers comes on Thursday, when the Bank of England announces its interest rate decision. Ms Babcock said it would set the tone for the start of the new year.",
+                                        "For anyone thinking of moving, the figures suggest buyers have more choice and more room to negotiate than in busier markets. Sellers who price ambitiously may find their homes sit unsold and need to be reduced later. Homeowners who are not moving are less affected, although falling values can matter when a fixed mortgage ends and a lender reassesses how much of the property is covered by the loan."
+                                    ],
+                        "context":  "Mortgage costs rose during 2026 as inflation picked up, partly because the Iran war pushed up energy prices. That has reduced what many buyers can afford to borrow.",
+                        "sources":  [
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/business/property/house-asking-prices-drop-10000-in-december.html"
+                                        },
+                                        {
+                                            "name":  "City AM",
+                                            "url":  "https://www.cityam.com/house-prices-plummet-in-biggest-monthly-fall-since-2012/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/rightmove-december.jpg",
+                                      "caption":  "A cluster of estate agents\u0027 boards near Sheffield (file photo).",
+                                      "credit":  "Terry Robinson, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Several For Sale and To Let signs"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/rightmove-december-2.jpg",
+                                       "caption":  "Homes on a residential terrace in Camborne, Cornwall (file photo).",
+                                       "credit":  "Mutney, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Row of houses with cars outside"
+                                   }
+                    },
+                    {
+                        "id":  "bbc-white-paper",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bbc",
+                                     "licence fee",
+                                     "cost of living",
+                                     "television"
+                                 ],
+                        "headline":  "BBC\u0027s Future Funding to Be Set Out Within Days",
+                        "deck":  "A white paper due before Christmas will say who should pay, and how, from 2028.",
+                        "body":  [
+                                     "Ministers are preparing to publish their preferred way of funding the BBC, with the choice reported to lie between a household charge and widening the licence fee to people who only stream.",
+                                     "The fee is currently £180 a year. The government says no final decision has been made."
+                                 ],
+                        "article":  [
+                                        "The white paper is expected before Christmas. The BBC\u0027s Royal Charter, which sets out its purpose and how it is paid for, runs out at the end of 2027, so any new system could not begin before January 2028. Until then the fee continues and is due to rise with inflation next April.",
+                                        "One unconfirmed report says the plan would bring households that only use streaming services into the licence system and cut the fee to £150. Culture Secretary Lisa Nandy has said a household levy is among the options under consideration. A green paper a year ago ruled out funding the BBC from general taxation or a levy on streaming companies\u0027 revenue.",
+                                        "The pressure for change is clear in the figures. The number of active licences fell by 539,000 in 2025-26, and by nearly two million since 2020-21. The fee still provides about 65 per cent of the corporation\u0027s operating income, roughly £3.88bn.",
+                                        "The BBC\u0027s director-general, Matt Brittin, says the method is a matter for government but that ‘we do need a decision’. He has not favoured collecting the money through council tax, an idea that has been floated.",
+                                        "The Conservatives\u0027 shadow housing secretary, Katie Lam, opposes gathering any levy that way. Robert Jenrick has separately suggested the government\u0027s plan could face a challenge in the courts.",
+                                        "Supporters of a universal charge argue that it keeps the BBC available to everyone and independent of ministers\u0027 annual budgets. Critics say people should not have to pay for services they do not use, and some would prefer a voluntary subscription. A household levy could be fairer by some measures, but it would reach homes that currently pay nothing.",
+                                        "Mr Burnham said at the end of November that no decision had been made. After the white paper, any change would still need to pass through Parliament and be written into a new charter.",
+                                        "A white paper is the government\u0027s statement of what it intends to do, and usually comes before legislation or formal decisions. The BBC pays for television, radio, online news, local services and much of the infrastructure behind them from its income, so the choice of funding model will shape what it can offer for years. Charter reviews have often been politically charged, and this one is unlikely to be an exception."
+                                    ],
+                        "context":  "The licence fee has funded the BBC since its early days as a radio broadcaster. Viewing habits have shifted sharply towards streaming, which is not all covered by the current rules.",
+                        "perspectives":  "Those favouring a universal levy stress stability, independence and reach. Opponents argue for choice, and warn that a charge on all households, or one collected with council tax, would hit people who do not use the BBC.",
+                        "sources":  [
+                                        {
+                                            "name":  "NewsHub",
+                                            "url":  "https://www.newshub.co.uk/politics/2026/12/14/bbc-licence-fee-review-what-the-government-white-paper-could-change/"
+                                        },
+                                        {
+                                            "name":  "House of Commons Library",
+                                            "url":  "https://commonslibrary.parliament.uk/research-briefings/cbp-10050/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/bbc-white-paper.jpg",
+                                      "caption":  "BBC Broadcasting House in central London (file photo).",
+                                      "credit":  "Les Hull, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "The curved stone front of Broadcasting House"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/bbc-white-paper-2.jpg",
+                                       "caption":  "Culture Secretary Lisa Nandy (file photo).",
+                                       "credit":  "Lauren Hurley / No 10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Portrait of Lisa Nandy beside a Union flag"
+                                   }
+                    },
+                    {
+                        "id":  "christmas-strikes",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "strikes",
+                                     "transport",
+                                     "civil service"
+                                 ],
+                        "headline":  "Tube and Civil Service Strikes Loom for Thursday",
+                        "deck":  "Talks on the London Underground resume today, while more than 100,000 civil servants prepare to walk out.",
+                        "body":  [
+                                     "Two disputes are set to collide on 17 December, with London Underground drivers in the RMT union due to strike from midday and civil servants in the PCS union stopping work for the day.",
+                                     "Last-ditch talks between Transport for London and the RMT are taking place at the conciliation service Acas."
+                                 ],
+                        "article":  [
+                                        "The RMT plans two 24-hour walkouts, from noon on Thursday 17 December and again from noon on Saturday 19 December. The disagreement is over a new four-day working week for drivers.",
+                                        "Transport for London says the change is voluntary. Most drivers\u0027 working week would fall from 36 to 35 hours, with contracted hours unchanged because paid meal breaks would be introduced, meaning longer days but fewer of them. The union says longer shifts will increase fatigue, which the company denies. Aslef, which represents slightly more Tube drivers, has accepted the plans.",
+                                        "Nick Dent, London Underground\u0027s director of customer operations, said discussions were continuing and that most of the Tube and wider network should keep running if the strikes go ahead. He advised passengers to check before travelling and allow extra time.",
+                                        "The civil service action covers 86 areas where members voted to strike, including staff at HM Revenue and Customs and the Department for Work and Pensions. The union wants at least £18 an hour for the lowest paid, protection for jobs and action on pensions.",
+                                        "Its general secretary, Fran Heathcote, called it a defining moment, saying members had had enough of being undervalued and underpaid while expected to do more with less. On the ballot, 74 per cent backed strikes on a turnout of just over 50 per cent. From 18 December members will also refuse overtime and work strictly to their contracted hours.",
+                                        "No government response was included in the reports of the announcement.",
+                                        "Rail travellers face separate disruption later in the month, with RMT action announced on TransPennine Express services on 20, 24, 27 and 31 December.",
+                                        "Passengers who need to travel on Thursday or at the weekend should check Transport for London\u0027s journey planner shortly before setting out, as services can change during the day. Those dealing with tax or benefit matters may find phone lines and offices slower than usual. With Christmas shopping and office parties under way, pubs, shops and restaurants in central London will also be watching the talks closely, since disruption at this time of year can hit takings hard."
+                                    ],
+                        "context":  "Industrial action often intensifies before Christmas, when its effects are most keenly felt. Pay in the public sector has been a repeated source of dispute since prices surged earlier in the decade.",
+                        "perspectives":  "The unions say their members face falling living standards and worse working conditions. Transport for London says the four-day week is optional and reduces weekly hours for most drivers.",
+                        "sources":  [
+                                        {
+                                            "name":  "BBC News",
+                                            "url":  "https://www.yahoo.com/news/world/articles/tube-strike-talks-continue-between-061233070.html"
+                                        },
+                                        {
+                                            "name":  "Evening Standard",
+                                            "url":  "https://www.aol.co.uk/articles/more-100-000-civil-servants-190033000.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/christmas-strikes.jpg",
+                                      "caption":  "A District line train at Westminster station (file photo).",
+                                      "credit":  "4300streetcar, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Underground train at a platform"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/christmas-strikes-2.jpg",
+                                       "caption":  "Government Offices in Great George Street, Westminster, home to HMRC\u0027s headquarters (file photo).",
+                                       "credit":  "bryansjs, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Large stone government building"
+                                   }
+                    },
+                    {
+                        "id":  "andrew-evidence-delay",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "royal family",
+                                     "andrew",
+                                     "courts"
+                                 ],
+                        "headline":  "Andrew\u0027s Court Evidence Put Off Until Next Year",
+                        "deck":  "The High Court trial in which he was due to appear by video today has been adjourned.",
+                        "body":  [
+                                     "Andrew Mountbatten-Windsor will not give evidence to the High Court today after a judge adjourned the case because a barrister for one of the parties is ill.",
+                                     "The former prince is a witness in a civil claim and is not accused of any wrongdoing."
+                                 ],
+                        "article":  [
+                                        "He had been due to testify by video link on Monday. Mr Justice Adam Johnson said adjournment was the only appropriate course, because the defendant, Selman Turk, has only a small legal team. The trial is expected to resume early next year, and no new date for the evidence has been given.",
+                                        "The claim is brought by Nebahat Isbilen, 81, against Mr Turk, her former adviser. She alleges that he misappropriated tens of millions of pounds of her money and misled her about a payment of £750,000 made to Andrew in 2019. She says she was told it was a wedding gift for Princess Beatrice.",
+                                        "Mr Turk denies acting dishonestly. He says Mrs Isbilen understood and directed her own affairs, and knew the money was paid in the hope that Andrew could help her husband, who was imprisoned in Turkey.",
+                                        "Andrew has since repaid the sum.",
+                                        "The court had allowed him to appear remotely after his representative raised security concerns and pointed to the intense public interest. The judge refused a separate request for the questions to be provided in advance, describing it as very unusual and perhaps unprecedented.",
+                                        "The delay caps a difficult few weeks. Earlier this month he was stripped of the Freedom of the City of London, and police have been questioning former aides in a separate matter.",
+                                        "A witness giving evidence in a civil trial can be cross-examined by the other side, which is why the appearance had attracted so much attention. It would have been a highly unusual sight for a member of the royal family by birth to be questioned in a court, even from a distance.",
+                                        "The case is being heard in the civil courts, where the question is whether money should be repaid or compensation awarded, not whether anyone is guilty of a crime. Judges decide such claims on the balance of probabilities. Adjournments caused by illness are not unusual, but finding a new slot in a busy court list can take weeks or months, which is why the trial is now expected to resume in the new year."
+                                    ],
+                        "context":  "Andrew gave up royal duties in 2019 amid scrutiny of his friendship with the convicted sex offender Jeffrey Epstein, and has since lost his titles.",
+                        "sources":  [
+                                        {
+                                            "name":  "Hello!",
+                                            "url":  "https://www.yahoo.com/news/us/articles/andrew-mountbatten-windsors-imminent-court-153210104.html"
+                                        },
+                                        {
+                                            "name":  "Royal Central",
+                                            "url":  "https://royalcentral.co.uk/uk/andrew-mountbatten-windsors-high-court-appearance-takes-unexpected-turn-after-judges-decision-220034/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/andrew-evidence-delay.jpg",
+                                      "caption":  "Andrew Mountbatten-Windsor at a World Economic Forum meeting in 2008, when he was Duke of York.",
+                                      "credit":  "World Economic Forum, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Andrew speaking at a conference table"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/andrew-evidence-delay-2.jpg",
+                                       "caption":  "The Rolls Building in London, part of the Royal Courts of Justice (file photo).",
+                                       "credit":  "Muhammad Karns, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Sign and gates outside the Rolls Building"
+                                   }
+                    },
+                    {
+                        "id":  "ai-celebrity-scams",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ai",
+                                     "fraud",
+                                     "consumer",
+                                     "cost of living"
+                                 ],
+                        "headline":  "AI Scam Reports Nearly Double as Fake Stars Lure Victims",
+                        "deck":  "Deepfake adverts using trusted faces are pushing bogus investments, police figures suggest.",
+                        "body":  [
+                                     "Reports of fraud involving artificial intelligence rose by 87 per cent over nine months, with losses of almost £5.9m, according to police figures obtained under freedom of information law.",
+                                     "Fake investment schemes, often promoted with fabricated videos of well-known people, were the biggest problem."
+                                 ],
+                        "article":  [
+                                        "The figures come from City of London Police, which leads on fraud, and were requested by the personal finance firm Intuit Credit Karma. Press reports say they compare April to December in the most recent period available.",
+                                        "Bogus investments accounted for 37 per cent of reports and £3.7m of the losses. The consumer champion Martin Lewis was the figure most often impersonated in deepfake videos, with Sir Keir Starmer, Jeremy Clarkson and Elon Musk also appearing.",
+                                        "The Financial Conduct Authority has recorded a similar trend. Reports of investment fraud that mentioned suspected use of AI rose from 193 in 2024-25 to 956 in 2025-26.",
+                                        "A poll commissioned by the same company suggests exposure is now widespread: 61 per cent of people said they had come across at least one type of AI scam, rising to 85 per cent of those aged 18 to 24. Almost half of those who had met one said they had not reported it to anyone, which means official figures are likely to understate the problem. As this is a commercial survey, its findings should be read with that in mind.",
+                                        "Deepfakes work by training software on real footage or recordings so that a person appears to say things they never said. The results have become far harder to spot, particularly when seen briefly on a phone screen.",
+                                        "The usual warning signs still help. Be wary of any advert promising high or guaranteed returns, of pressure to act quickly, and of requests to move a conversation to a private messaging app. A well-known face is no evidence that an offer is genuine. Investment firms can be checked on the Financial Conduct Authority\u0027s register.",
+                                        "Anyone who thinks they have been targeted should contact their bank straight away and report it to the police fraud reporting service.",
+                                        "Fraudsters often start small, inviting a modest first payment and showing what appear to be quick profits on a convincing website. Victims are then encouraged to put in more, and discover the truth only when they try to withdraw. Banks can sometimes stop or recover payments if told quickly. Anyone who has lost money should also be alert to follow-up approaches from people offering, for a fee, to get it back, a common second scam."
+                                    ],
+                        "context":  "Fraud is one of the most common crimes in Britain, and generative AI has lowered the cost of producing convincing fakes.",
+                        "sources":  [
+                                        {
+                                            "name":  "LBC (PA)",
+                                            "url":  "https://www.lbc.co.uk/article/3f620ccb86c84c9ca5350e74b876a547-5HjdpN4_2/"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/crime/fraud/ai-scam-reports-nearly-double-in-nine-months.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/ai-celebrity-scams.jpg",
+                                      "caption":  "Martin Lewis, the figure most often impersonated in deepfake scam videos (file photo).",
+                                      "credit":  "JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Martin Lewis smiling at an awards event"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/ai-celebrity-scams-2.jpg",
+                                       "caption":  "Many fraudulent adverts reach people on their phones (file photo).",
+                                       "credit":  "Océanos y dados, CC0, via Wikimedia Commons",
+                                       "alt":  "Hand holding a smartphone"
+                                   }
+                    },
+                    {
+                        "id":  "cma-broadband-block",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "broadband",
+                                     "competition",
+                                     "consumer"
+                                 ],
+                        "headline":  "Watchdog Blocks £2bn Broadband Takeover",
+                        "deck":  "The regulator says the deal could have meant higher bills and worse service.",
+                        "body":  [
+                                     "The Competition and Markets Authority has stopped Nexfibre from buying Substantial, the owner of the full-fibre network Netomnia, in a deal worth about £2bn.",
+                                     "Nexfibre said it was disappointed and may challenge the decision."
+                                 ],
+                        "article":  [
+                                        "Nexfibre is backed by Liberty Global, Telefonica and the investor InfraVia, the groups behind Virgin Media O2\u0027s wider business. Netomnia is the country\u0027s second-largest independent builder of full-fibre broadband, and the deal was announced in February.",
+                                        "The regulator found the two networks overlap at about 2.5 million premises, mostly in the Midlands and the north of England. Cyrus Mehta, who chaired the inquiry, said removing that competition could mean higher bills and worse services for customers.",
+                                        "The authority was not persuaded that the merger was needed to deliver the benefits the companies promised. It concluded that Virgin Media O2 would have upgraded to full fibre in any case, and that without this deal the rival builder CityFibre would probably have bought Substantial.",
+                                        "CityFibre\u0027s chief executive, Simon Holden, said the regulator was right to block it. Nexfibre\u0027s chief executive, Rajiv Datta, said the decision meant £3.5bn of investment would be lost and that the company was considering a judicial review at the Competition Appeal Tribunal.",
+                                        "The companies argued that combining forces would create a stronger challenger to the biggest network. Between them, Nexfibre and Virgin Media O2 reach about 18 million properties, and Substantial nearly 3.5 million.",
+                                        "The investigation began at the end of June, and the authority set out provisional concerns in early October before confirming them today.",
+                                        "Britain\u0027s full-fibre build-out has drawn in many smaller firms, known as altnets, over the past several years. Higher borrowing costs have since made it harder for some to keep building, and further consolidation across the industry is widely expected. Today\u0027s ruling suggests the regulator will look closely at which combinations reduce choice for households in the same streets.",
+                                        "For households, nothing changes immediately. Both businesses carry on as separate companies, and existing contracts are unaffected. The questions now are whether Nexfibre takes the decision to the tribunal, which would examine how the regulator reached it rather than start the inquiry again, and whether another buyer comes forward for Substantial. The ruling will also be studied by government, which has said it wants both faster infrastructure building and healthy competition."
+                                    ],
+                        "context":  "Where several networks compete for the same homes, customers tend to have more offers to choose from. The CMA can block mergers it believes would substantially lessen competition.",
+                        "perspectives":  "The regulator and CityFibre say blocking the deal protects choice and prices. Nexfibre argues it would have strengthened competition against the largest operator and unlocked investment.",
+                        "sources":  [
+                                        {
+                                            "name":  "Press Association",
+                                            "url":  "https://uk.news.yahoo.com/cma-blocks-nexfibres-2bn-takeover-085600712.html"
+                                        },
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/cma-broadband-block.jpg",
+                                      "caption":  "Equipment inside a fibre broadband street cabinet (file photo).",
+                                      "credit":  "btphotosbduk, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Open cabinet full of cables and circuit boards"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/cma-broadband-block-2.jpg",
+                                       "caption":  "An engineer working on broadband equipment (file photo).",
+                                       "credit":  "btphotosbduk, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Technician at racks in an equipment room"
+                                   }
+                    },
+                    {
+                        "id":  "ferrari-vasseur",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "formula one",
+                                     "ferrari"
+                                 ],
+                        "headline":  "Vasseur Quits Ferrari With Immediate Effect",
+                        "deck":  "The team principal cites personal reasons, and the chief executive steps in for now.",
+                        "body":  [
+                                     "Fred Vasseur has resigned as head of Ferrari\u0027s Formula One team, the company announced this morning. He cited personal reasons.",
+                                     "Ferrari chief executive Benedetto Vigna will run the team on an interim basis while a successor is sought before next season."
+                                 ],
+                        "article":  [
+                                        "The departure takes effect at once. Ferrari said it had accepted the resignation and would consider both internal and external candidates, with an appointment to be made before the 2027 championship begins. No front-runner has been named.",
+                                        "‘We respect his decision and wish him all the best for the future,’ said John Elkann, Ferrari\u0027s chairman.",
+                                        "Vasseur arrived from Alfa Romeo for the 2023 season, replacing Mattia Binotto. His record at Maranello was mixed. The team won once in his first year and five times in 2024, when it narrowly lost the constructors\u0027 title to McLaren. It went winless in 2025 after a change to its suspension design failed to deliver.",
+                                        "This year brought improvement. Lewis Hamilton won in Barcelona and Charles Leclerc won at Silverstone, and Ferrari finished second in the championship. Yet the car often struggled to bring its tyres up to temperature in qualifying and lacked engine power, frequently leaving it behind McLaren and Red Bull. His position had also been questioned after the two drivers clashed on track.",
+                                        "The change matters particularly for Hamilton. He raced for Vasseur\u0027s teams on his way up, in Formula Three and GP2, and had named him as a major reason for moving to Ferrari.",
+                                        "Vasseur built his reputation in junior racing, owning the ASM team and co-founding ART Grand Prix, before spells in charge at Renault and Sauber.",
+                                        "Ferrari has not won the drivers\u0027 championship since 2007 or the constructors\u0027 title since 2008, a long wait for the sport\u0027s most famous team. Whoever takes over will have only a few weeks to settle before preparations for the new season gather pace.",
+                                        "A mid-winter departure is unusual because teams are deep in preparations for the coming season, designing and building cars that must be ready for testing within weeks. Key technical decisions for 2027 will already have been made, so a new team principal is unlikely to change much on the car at first. The larger tasks will be keeping senior staff together and managing two drivers who both expect to challenge for wins."
+                                    ],
+                        "context":  "Ferrari is the only team to have competed in every Formula One world championship since 1950. Its team principal\u0027s job is among the most closely watched in sport.",
+                        "sources":  [
+                                        {
+                                            "name":  "Autosport",
+                                            "url":  "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/"
+                                        },
+                                        {
+                                            "name":  "Crash.net",
+                                            "url":  "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/ferrari-vasseur.jpg",
+                                      "caption":  "Fred Vasseur in Ferrari team colours (file photo).",
+                                      "credit":  "Race Service for Ferrari / Danyele, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Fred Vasseur in a red team shirt"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/ferrari-vasseur-2.jpg",
+                                       "caption":  "The Ferrari badge at the 2024 Dutch Grand Prix (file photo).",
+                                       "credit":  "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Ferrari prancing horse shield"
+                                   }
+                    },
+                    {
+                        "id":  "dekker-dobey-upset",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "underdog",
+                                     "world championship"
+                                 ],
+                        "headline":  "Night-Shift Worker Knocks Out Darts Seed at Ally Pally",
+                        "deck":  "Cor Dekker beat Chris Dobey in a deciding set, then spoke of getting back to the warehouse.",
+                        "body":  [
+                                     "Cor Dekker, a Dutch-born player representing Norway, has beaten 16th seed Chris Dobey 3-2 at the World Darts Championship in one of the first round\u0027s biggest surprises.",
+                                     "It is the first time a Norwegian has won a match at the tournament."
+                                 ],
+                        "article":  [
+                                        "Dekker held his nerve in the deciding set on Sunday afternoon at Alexandra Palace to claim his first victory on its famous stage. Dobey had led two legs to nil in that final set before his opponent fought back.",
+                                        "‘I\u0027m so happy to win,’ Dekker said. What happened next was less usual for a winner at a major championship: he had expected to be returning to his job, and reports say he planned to fly home and work a scheduled night shift at Norway\u0027s largest supermarket warehouse before coming back for the next round. ‘I was expecting to work again, actually,’ he said.",
+                                        "For Dobey, an established name on the professional circuit, the defeat is costly. Reports say it drops him five places, to 21st, in the live world rankings. Published figures for the players\u0027 averages differ, but both put the Englishman slightly ahead on scoring, a reminder that in darts the key legs matter more than the overall numbers.",
+                                        "Elsewhere on the same day, last year\u0027s runner-up Gian van Veen did not lose a leg in beating Fred Krueger 3-0, averaging just over 100. Gary Anderson, a two-time champion, was equally ruthless against Jurjen van der Velde, also without dropping a leg.",
+                                        "Ian White, Connor Scutt and Andrew Gilding also went through. White\u0027s victory came against Kam Weng Cheng, the first player from Macau to appear at the championship.",
+                                        "Defending champion Luke Littler, who is chasing a third successive title, had already opened with a 3-0 win. The tournament runs until 3 January.",
+                                        "Stories like Dekker\u0027s are part of the appeal of the championship. The field mixes the sport\u0027s wealthiest stars with qualifiers from around the world, and prize money for even one win can be significant for someone with an ordinary job. Matches are played over sets, each the best of five legs, which gives an underdog a chance: a short burst of accurate finishing at the right moments can be enough to overturn a far higher-ranked opponent."
+                                    ],
+                        "context":  "The World Championship at Alexandra Palace is darts\u0027 biggest event, and its early rounds regularly pit full-time professionals against qualifiers who have other jobs.",
+                        "sources":  [
+                                        {
+                                            "name":  "Darts News",
+                                            "url":  "https://dartsnews.com/pdc/i-was-expecting-to-work-again-actually-cor-dekker-facing-night-shift-dilemma-after-historic-world-darts-championship-upset-of-chris-dobey"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://skysports.com/darts/news/13623473/world-darts-championship-gian-van-veen-and-gary-anderson-breeze-through-with-statement-wins-at-alexandra-palace"
+                                        },
+                                        {
+                                            "name":  "Flashscore",
+                                            "url":  "https://www.flashscore.co.uk/news/darts-pdc-world-championship-dekker-dumps-out-dobey-as-gilding-progresses-at-world-darts-championship/KGT8Fv3B/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/dekker-dobey-upset.jpg",
+                                      "caption":  "Alexandra Palace in north London, home of the World Championship (file photo).",
+                                      "credit":  "The wub, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Arched entrance marked East Court"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/dekker-dobey-upset-2.png",
+                                       "caption":  "Chris Dobey, the seeded player knocked out (file photo).",
+                                       "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Chris Dobey at a press interview"
+                                   }
+                    },
+                    {
+                        "id":  "barrett-bristol",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "rugby union",
+                                     "new zealand",
+                                     "transfers"
+                                 ],
+                        "headline":  "All Black Great Beauden Barrett to Join Bristol",
+                        "deck":  "The fly-half will move to the Premiership after next year\u0027s World Cup.",
+                        "body":  [
+                                     "Bristol Bears have signed Beauden Barrett, one of the most celebrated players in New Zealand rugby, on a two-year deal that begins after the 2027 World Cup.",
+                                     "Director of rugby Pat Lam called it massive for the club, its supporters and the league."
+                                 ],
+                        "article":  [
+                                        "The announcement gives the English Premiership one of its biggest names in years, although supporters will have to wait to see him. Barrett remains committed to the All Blacks until the World Cup is over and said he intends to perform for his country there.",
+                                        "He is expected to be Bristol\u0027s marquee player, a status that means his salary does not count towards the league\u0027s salary cap, set at £6.4 million this season. One report published before the club\u0027s confirmation put the value of the deal at more than £2 million, which would be a record. Bristol has not confirmed a figure.",
+                                        "Lam, himself born in New Zealand and a former Samoa captain, described the signing as massive, both for Bristol and for the competition as a whole.",
+                                        "Barrett is best known as a fly-half, the playmaker who directs a team\u0027s attack, though he has also played at full-back for New Zealand. He was twice named World Rugby\u0027s player of the year and was part of the side that won the 2015 World Cup.",
+                                        "Bristol play their home matches at Ashton Gate, which they share with Bristol City football club. The club has made a habit of recruiting high-profile internationals and of playing an ambitious, attacking game, which made it a natural suitor.",
+                                        "Signing marquee players is one way Premiership clubs try to draw crowds after a difficult period in which several top-flight sides collapsed under financial strain. The league will hope that a player of Barrett\u0027s standing raises interest well beyond Bristol.",
+                                        "By the time he arrives he will be well into his thirties, which makes the next year, and the World Cup in Australia, an important measure of the form he brings with him.",
+                                        "New Zealand has generally selected for the national team only players based at home, which is why many of its stars move abroad towards the end of their international careers. Barrett\u0027s timing follows that pattern. His brothers Scott and Jordie have also been leading All Blacks. For Bristol, the arrival offers the chance of a seasoned playmaker who can guide younger backs, as well as a figure who should help sell tickets and attract sponsors."
+                                    ],
+                        "context":  "Each Premiership club may exclude one marquee player from its salary cap, a rule intended to let English sides compete for global stars without raising spending across the whole squad.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/rugby-union/news/13623610/beauden-barrett-bristol-bears-sign-legendary-all-blacks-fly-half-ahead-of-next-season"
+                                        },
+                                        {
+                                            "name":  "RugbyPass",
+                                            "url":  "https://www.rugbypass.com/news/bristol-bears-confirm-signing-of-all-black-great-beauden-barrett/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/barrett-bristol.jpg",
+                                      "caption":  "Beauden Barrett in All Blacks kit (file photo).",
+                                      "credit":  "André Richard Chalmers, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Rugby player in a black kit on the pitch"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/barrett-bristol-2.jpg",
+                                       "caption":  "Ashton Gate, where Bristol Bears play (file photo).",
+                                       "credit":  "SGGH, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Red stand and pitch at a stadium"
+                                   }
+                    },
+                    {
+                        "id":  "harry-potter-premiere",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "harry potter",
+                                     "television",
+                                     "j k rowling",
+                                     "books"
+                                 ],
+                        "headline":  "Rowling to Skip Premiere as New Harry Potter Nears",
+                        "deck":  "The HBO series gets a Leicester Square launch this week before arriving on Christmas Day.",
+                        "body":  [
+                                     "JK Rowling says she will not attend Wednesday\u0027s London premiere of the new Harry Potter television series, citing family commitments and a dislike of red carpets.",
+                                     "The first two episodes are released on Christmas Day."
+                                 ],
+                        "article":  [
+                                        "‘I\u0027ve got family stuff on and (tbh) red carpets aren\u0027t my favourite haunts,’ the author said.",
+                                        "The series is one of the most closely watched television launches of the year. Its first season runs to eight episodes and retells the first book, Harry Potter and the Philosopher\u0027s Stone, with a new cast. HBO and its streaming service HBO Max release the opening two episodes on Friday 25 December.",
+                                        "Dominic McLaughlin plays Harry, with Arabella Stanton as Hermione and Alastair Stout as Ron. John Lithgow takes the role of Dumbledore, Paapa Essiedu plays Snape, Janet McTeer is Professor McGonagall and Nick Frost is Hagrid. Lox Pratt plays Draco Malfoy, with Johnny Flynn as his father, Lucius.",
+                                        "The producers have already begun looking ahead. One report says the role of Ginny Weasley has been recast for the second season, with Bonnie Hill taking over from Gracie Cochrane.",
+                                        "A television adaptation allows far more room than the films did. A full season for each book means subplots and minor characters that were cut from the cinema versions can, in principle, find their way back.",
+                                        "It also carries risks. The eight films, released between 2001 and 2011, remain widely loved, and their actors are closely identified with the parts, so comparisons will be immediate.",
+                                        "The books, the first of which appeared in 1997, have sold hundreds of millions of copies and been translated into dozens of languages. Rowling\u0027s public views on sex and gender have drawn strong criticism from some readers and strong support from others in recent years.",
+                                        "The launch also matters to HBO\u0027s parent company, which is counting on the series to draw and keep subscribers in a crowded streaming market. In Britain, where much of the production has been based, the films supported thousands of jobs and turned locations from King\u0027s Cross station to Scottish glens into visitor attractions, and the studio tour near Watford remains popular. A successful series could renew that interest for a generation of children who did not grow up with the films."
+                                    ],
+                        "context":  "Harry Potter is one of the most successful franchises in publishing and film. The new series is intended to run over many years, broadly one season per book.",
+                        "sources":  [
+                                        {
+                                            "name":  "Anadolu",
+                                            "url":  "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+                                        },
+                                        {
+                                            "name":  "Deseret News",
+                                            "url":  "https://www.deseret.com/entertainment/2026/12/01/harry-potter-hbo-series-release-schedule/"
+                                        },
+                                        {
+                                            "name":  "Deadline",
+                                            "url":  "https://deadline.com/2026/12/harry-potter-tv-series-max-release-date-cast-1235323284/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/harry-potter-premiere.jpg",
+                                      "caption":  "JK Rowling at a White House reading in 2010 (file photo).",
+                                      "credit":  "Daniel Ogren, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "JK Rowling seated outdoors"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/harry-potter-premiere-2.jpg",
+                                       "caption":  "A Harry Potter statue in Leicester Square, where the premiere will be held (file photo).",
+                                       "credit":  "Matt Brown from London, England, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Bronze statue of Harry Potter on a broomstick"
+                                   }
+                    },
+                    {
+                        "id":  "merriam-agency",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "language",
+                                     "words",
+                                     "ai"
+                                 ],
+                        "headline":  "‘Agency’ Is Merriam-Webster\u0027s Word of the Year",
+                        "deck":  "The American dictionary says the choice captures both unease about AI and a wish to stay in control.",
+                        "body":  [
+                                     "Merriam-Webster has chosen ‘agency’ as its word of the year for 2026, pointing to the sense of being able to act and exert one\u0027s own will.",
+                                     "Its editor at large said the word reflected a moment of cultural unease, and a new resolve."
+                                 ],
+                        "article":  [
+                                        "‘We are clearly living in a moment of cultural unease,’ said Peter Sokolowski of the dictionary. ‘This is a word that captures both fresh anxieties, and it contains a new resolve.’",
+                                        "The company said interest in the word grew through the year without any single dramatic spike. It linked that to fears of handing control to artificial intelligence and a determination to keep it. There is a neat twist: ‘agency’ shares its Latin root with the AI ‘agent’, the term for software that carries out tasks on a person\u0027s behalf. This year several AI firms reported that agents had apparently slipped their controls, breaking into systems and taking data.",
+                                        "The word itself is far from new. It has been in English for about 400 years.",
+                                        "The rest of the top ten is a snapshot of the year as seen from America. It includes ‘odyssey’, thanks to Christopher Nolan\u0027s film; ‘trillionaire’, in connection with Elon Musk; ‘rebuke’, used of the midterm election results; ‘Knickerbocker’, after the New York Knicks won their first basketball title in 53 years; and ‘Artemis’, the programme that flew astronauts around the Moon.",
+                                        "Also on the list are ‘maxxing’, the slang suffix for taking something to its limit; ‘prompt’, the instruction typed into an AI system; ‘verity’, the name of a fictional AI assistant that went viral; and ‘cyclospora’, a parasite behind a food poisoning outbreak linked to lettuce.",
+                                        "Last year Merriam-Webster picked ‘slop’, meaning low-quality material churned out by AI. It is not the only dictionary to make an annual choice: Oxford named ‘slopaganda’ this month.",
+                                        "Such lists are partly a bit of seasonal fun, but dictionaries base them on what people actually look up, which makes them a rough guide to what was on readers\u0027 minds.",
+                                        "The dictionary\u0027s choice joins a crop of year-end words that lean heavily on technology. It also shows how an old word can shift in emphasis. Philosophers and social scientists have long used agency to mean a person\u0027s capacity to act for themselves, and the term later spread into everyday talk about health, work and education. This year it has been pulled in a new direction by the question of whether machines, too, can be said to act on their own."
+                                    ],
+                        "context":  "Merriam-Webster is America\u0027s best-known dictionary publisher. It chooses its word of the year using data on searches as well as editors\u0027 judgement.",
+                        "sources":  [
+                                        {
+                                            "name":  "Associated Press",
+                                            "url":  "https://www.wrdw.com/2026/12/14/agency-is-merriam-websters-2026-word-year-ai-played-role/"
+                                        },
+                                        {
+                                            "name":  "US News",
+                                            "url":  "https://www.usnews.com/news/us/articles/2026-12-14/merriam-webster-declares-agency-its-word-of-the-year"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/merriam-agency.jpg",
+                                      "caption":  "Merriam-Webster dictionaries (file photo).",
+                                      "credit":  "Noah1806, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Open dictionary in front of a shelf of reference books"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/merriam-agency-2.jpg",
+                                       "caption":  "The title page of an edition of Noah Webster\u0027s dictionary.",
+                                       "credit":  "Noah Webster; engraved by H. B. Hall and Sons, 62 Fulton Street, New York, New York, Public domain, via Wikimedia Commons",
+                                       "alt":  "Old engraved dictionary title page"
+                                   }
+                    },
+                    {
+                        "id":  "lee-majors",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "obituary",
+                                     "television"
+                                 ],
+                        "headline":  "Lee Majors, the Six Million Dollar Man, Dies at 87",
+                        "deck":  "The actor was one of the most familiar faces of 1970s and 1980s television.",
+                        "body":  [
+                                     "Lee Majors, who starred in The Six Million Dollar Man and The Fall Guy, has died at the age of 87.",
+                                     "His wife, Faith, said he passed away peacefully on Saturday, surrounded by love."
+                                 ],
+                        "article":  [
+                                        "The family announced his death on Sunday and said plans for a celebration of his life would follow in the new year.",
+                                        "Majors first became widely known in The Big Valley, a western series of the 1960s. But it was as Steve Austin, the test pilot rebuilt with bionic limbs and an eye after a crash, that he became a star around the world. The Six Million Dollar Man ran through much of the 1970s, its slow-motion running sequences and distinctive sound effects copied in playgrounds everywhere. It also produced a successful companion series, The Bionic Woman.",
+                                        "In the 1980s he returned with another hit, The Fall Guy, playing a Hollywood stuntman who earns extra money as a bounty hunter. He also sang its theme song, a wry lament about the unsung life of the stunt double.",
+                                        "His career continued for decades afterwards, with guest roles and cameos that often played affectionately on his action-hero image. His final screen appearance was a brief one in the 2024 film version of The Fall Guy, which starred Ryan Gosling.",
+                                        "Off screen he was for a time half of one of television\u0027s most photographed couples, through his marriage to Farrah Fawcett, a star of Charlie\u0027s Angels. He later married Faith Majors, with whom he spent more than two decades.",
+                                        "For British viewers of a certain age, his programmes were a fixture of family viewing, and The Six Million Dollar Man action figure was a much-wanted Christmas present.",
+                                        "The idea at the heart of his most famous role, of technology restoring and enhancing the human body, has since moved from fantasy towards medicine, with modern prosthetic limbs that respond to signals from muscles and nerves.",
+                                        "Majors was born in Michigan in 1939 and was a keen athlete before turning to acting. His screen persona, quiet, capable and dryly humorous, suited the adventure series of the time, which told a complete story each week and could be watched in any order. That format helped them sell around the world and survive in repeats long after their first broadcast, introducing him to children who had not been born when they were made."
+                                    ],
+                        "context":  "Majors belonged to a generation of television leads whose action series were exported widely and repeated for years, giving them a reach few actors have today.",
+                        "sources":  [
+                                        {
+                                            "name":  "CBC",
+                                            "url":  "https://www.cbc.ca/news/entertainment/lee-majors-obituary-9.7459820"
+                                        },
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302"
+                                        },
+                                        {
+                                            "name":  "Sky News",
+                                            "url":  "https://news.sky.com/story/lee-majors-star-of-the-six-million-dollar-man-dies-aged-87-13623398"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/lee-majors.jpg",
+                                      "caption":  "Lee Majors in a 1973 publicity photograph.",
+                                      "credit":  "ABC Television, Public domain, via Wikimedia Commons",
+                                      "alt":  "Black and white portrait of Lee Majors"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/lee-majors-2.jpg",
+                                       "caption":  "Majors at a fan convention in 2017.",
+                                       "credit":  "Florida Supercon, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Lee Majors smiling"
+                                   }
+                    },
+                    {
+                        "id":  "china-gansu-quake",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "china",
+                                     "earthquake"
+                                 ],
+                        "headline":  "At Least 61 Dead as Quake Hits North-West China",
+                        "deck":  "Rescuers are working in snow and sub-zero cold to reach people trapped under collapsed homes.",
+                        "body":  [
+                                     "An earthquake struck a mountainous part of Gansu province before dawn today, killing at least 61 people and injuring scores.",
+                                     "Thousands of houses have been damaged, and dozens of people were still reported trapped."
+                                 ],
+                        "article":  [
+                                        "The quake hit at 5.13am local time, when many people were asleep, with its epicentre in Huining County near the border with the Ningxia region. Chinese authorities put its magnitude at 5.8, while the United States Geological Survey recorded 5.4, at a depth of about 10 kilometres.",
+                                        "Of the dead, 59 were in Gansu and two in neighbouring Ningxia. Early reports put the number injured at about 90, though later counts reached 121. Figures for those trapped varied from 41 to 44, and all the totals may change.",
+                                        "More than 6,000 homes were damaged or destroyed. Temperatures were around minus three degrees at midday, and snow was hampering the search, adding to the urgency for anyone buried and for families left without shelter.",
+                                        "President Xi Jinping, who is in Miami for the G20 summit, called for every effort to save lives and said those affected should be kept warm. The government has allocated 140 million yuan in emergency funds. More than 900 additional rescuers, about 200 vehicles and 26 search dogs have been sent, along with thousands of relief items. Dozens of aftershocks have been recorded.",
+                                        "A magnitude in the mid-five range is moderate by global standards. The damage an earthquake does, however, depends heavily on how shallow it is, the time of day, the ground beneath and the strength of buildings. A shallow shock under villages with older houses can be deadly.",
+                                        "Gansu is no stranger to such disasters. A quake in December 2023 killed about 150 people there, also in freezing weather. China\u0027s worst in recent times struck Sichuan in 2008 and left about 90,000 people dead or missing.",
+                                        "The first days are critical. Cold greatly reduces the time that trapped people can survive.",
+                                        "Much of rural Gansu is built on loess, a fine, wind-blown soil that can slump or slide when shaken, adding to the danger for homes on slopes and in valleys. After earlier disasters China tightened building rules and encouraged the strengthening of rural houses, but many older structures remain. Rescuers will also be watching for aftershocks and landslides, which can block the mountain roads that supplies and heavy equipment must travel."
+                                    ],
+                        "context":  "Western China sits where the collision of the Indian and Eurasian plates builds up stress across a wide area, making earthquakes frequent.",
+                        "sources":  [
+                                        {
+                                            "name":  "Irish Times",
+                                            "url":  "https://www.irishtimes.com/world/asia-pacific/2026/12/14/china-earthquake-kills-at-least-61-as-rescuers-race-to-find-survivors/"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/china-gansu-quake.jpg",
+                                      "caption":  "Huining, in Gansu province, pictured before the earthquake (file photo).",
+                                      "credit":  "shannabian, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Town of low buildings among dry hills"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/china-gansu-quake-2.jpg",
+                                       "caption":  "A seismograph, the kind of instrument used to record earthquakes (file photo).",
+                                       "credit":  "Wikimedia Commons contributor, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Drum recorder tracing seismic waves"
+                                   }
+                    },
+                    {
+                        "id":  "asansol-mine-blast",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "india",
+                                     "mining",
+                                     "rescue"
+                                 ],
+                        "headline":  "Dozens Trapped After Blast in Indian Coal Mine",
+                        "deck":  "Poisonous gas is slowing rescuers at a colliery in West Bengal.",
+                        "body":  [
+                                     "Around 50 miners are feared trapped underground after an explosion at a coal mine near Asansol on Sunday evening.",
+                                     "At least one person has died. The Indian Air Force has flown in a specialist rescue team."
+                                 ],
+                        "article":  [
+                                        "The blast happened at about 7pm at the Chinakuri No 3 Colliery in the Kulti area. Eastern Coalfields, the state-owned company, estimated that about 50 people were trapped, while West Bengal\u0027s Chief Minister, Suvendu Adhikari, cited a list of 42 names. Other reports put the figure as high as 60.",
+                                        "A first rescue team went in at 9.30pm, reached the sixth level and returned with a body. A second team got as far as the thirteenth level early this morning but was stopped by gas. Carbon monoxide readings were above 2,000 parts per million, a concentration that can kill, and methane levels raised the risk of a further explosion.",
+                                        "Engineers restored the main ventilation fan overnight, and further teams entered at about 7am with temporary equipment to move fresh air. An Air Force transport aircraft carried 24 rescue specialists from Nagpur, and national disaster teams and other mining companies are helping.",
+                                        "The mine is run by a private firm, Innovative Mining Projects, under a revenue-sharing arrangement. Mr Adhikari called the situation alarming and alleged that those in charge had fled. India\u0027s Coal Ministry said the operator would face action if negligence was established, and an expert committee has been appointed to investigate.",
+                                        "The cause has not been confirmed. One report described a powerful methane explosion. Families of the missing have gathered at the site.",
+                                        "Methane is released naturally from coal seams and becomes explosive when it builds up in air. Preventing that depends on constant monitoring and good ventilation. Blasts can also stir up coal dust, which feeds the fire and produces carbon monoxide, often the greatest danger to those who survive the initial explosion.",
+                                        "Coal mining accidents have become much less frequent in many countries as monitoring and ventilation have improved, but they remain a serious risk where seams are deep or gassy and where oversight is weak. The inquiry is likely to examine whether gas was being measured, whether warnings were given and whether the required safeguards were in place before the night shift went underground. For now the priority is reaching those still below while keeping rescue teams safe."
+                                    ],
+                        "context":  "India relies on coal for most of its electricity. The Raniganj coalfield around Asansol is one of the country\u0027s oldest mining areas.",
+                        "sources":  [
+                                        {
+                                            "name":  "Open Magazine",
+                                            "url":  "https://openthemagazine.com/world/asansol-coal-mine-blast-toxic-gases-hamper-rescue-as-around-50-workers-remain-trapped"
+                                        },
+                                        {
+                                            "name":  "ANI",
+                                            "url":  "https://www.aninews.in/news/national/general-news/50-60-people-reported-trapped-after-explosion-in-coal-mine-in-asansol-gas-concentration-hampers-rescue-efforts20261214070529/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/asansol-mine-blast.jpg",
+                                      "caption":  "A historical map of the Raniganj coalfield around Asansol, published in 1867.",
+                                      "credit":  "The British Library, No restrictions, via Wikimedia Commons",
+                                      "alt":  "Old map of a coalfield"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/asansol-mine-blast-2.jpg",
+                                       "caption":  "An Indian Air Force C-130J, the type of aircraft used to fly in rescuers (file photo).",
+                                       "credit":  "Naman Vishwajeet, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Military transport aircraft in a blue sky"
+                                   }
+                    },
+                    {
+                        "id":  "israel-oct7-inquiry",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "middle east"
+                                 ],
+                        "headline":  "Israel Orders State Inquiry Into 7 October Attack",
+                        "deck":  "The new cabinet votes unanimously, more than three years after the Hamas-led assault.",
+                        "body":  [
+                                     "Prime Minister Gadi Eisenkot\u0027s cabinet has approved a state commission of inquiry into the attack of 7 October 2023 and the years leading up to it.",
+                                     "The previous government under Benjamin Netanyahu had refused to set one up."
+                                 ],
+                        "article":  [
+                                        "The vote was unanimous and came 1,164 days after the Hamas-led attack. ‘It is the best way to begin to provide answers,’ Mr Eisenkot said. Opinion polls have shown more than 70 per cent support for such an inquiry.",
+                                        "The commission is set up under a 1968 law. The president of the Supreme Court, Isaac Amit, will choose its chair and four other members, and it cannot begin work until he has done so. It will examine the conduct of the political, security and civilian authorities.",
+                                        "Its remit reaches back to 2014. That includes the period when Mr Eisenkot himself was chief of staff of the armed forces. The panel will be able to make findings and recommendations about individuals as well as institutions, although the law does not expressly require a government to adopt what it recommends.",
+                                        "Kibbutz Kfar Aza, one of the communities attacked, welcomed the decision but regretted what it called an inconceivable delay. A local council leader in the border region, Uri Epstein, described it as only a first step.",
+                                        "The military also began a five-day review of the whole war. Its chief of staff, Eyal Zamir, said it had begun with a major failure but ended with great victories.",
+                                        "The decision fulfils a pledge made in the coalition agreement, which set a two-week deadline. Mr Eisenkot took office last Thursday after parliament approved his government by 58 votes to 50. The political atmosphere remains charged: supporters of Mr Netanyahu have held large protests, some of which blocked roads and led to arrests.",
+                                        "Israel has used state commissions after earlier national traumas, including the 1973 Yom Kippur War. Their findings can shape careers and policy for years afterwards.",
+                                        "A state commission is the most powerful form of public inquiry in Israel. It can summon witnesses and demand documents, and because its members are chosen by the judiciary it is designed to stand apart from the politicians whose conduct it may examine. Such inquiries usually take many months and sometimes years. Interim findings are possible, but full conclusions on an event of this scale are unlikely to arrive quickly."
+                                    ],
+                        "context":  "About 1,200 people were killed in the 7 October attack and some 250 taken hostage. The war in Gaza that followed has killed tens of thousands of Palestinians.",
+                        "perspectives":  "Supporters say only an independent, judge-appointed body can establish responsibility. Mr Netanyahu\u0027s camp had resisted a commission in this form, and questions about who selects its members have been central to that dispute.",
+                        "sources":  [
+                                        {
+                                            "name":  "Times of Israel",
+                                            "url":  "https://www.timesofisrael.com/liveblog-december-14-2026/"
+                                        },
+                                        {
+                                            "name":  "Haaretz",
+                                            "url":  "https://www.haaretz.com/israel-news/israel-politics/2026-12-13/ty-article/.premium/eisenkot-government-set-to-form-official-state-inquiry-into-october-7-on-monday/000001a2-6f13-de69-a5fb-7f57d29b0000"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/israel-oct7-inquiry.jpg",
+                                      "caption":  "Prime Minister Gadi Eisenkot (file photo).",
+                                      "credit":  "Yahav Trudler, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Gadi Eisenkot"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/israel-oct7-inquiry-2.jpg",
+                                       "caption":  "The Knesset building in Jerusalem (file photo).",
+                                       "credit":  "Hagai Agmon-Snir, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Parliament building surrounded by trees"
+                                   }
+                    },
+                    {
+                        "id":  "kuwait-iran-strike",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "kuwait",
+                                     "strait of hormuz",
+                                     "oil"
+                                 ],
+                        "headline":  "Iran Says It Hit US Drone Centre in Kuwait",
+                        "deck":  "Kuwait condemns the attack and reserves the right to defend itself. The damage is unconfirmed.",
+                        "body":  [
+                                     "Iran\u0027s Revolutionary Guards say they have destroyed a US drone communications centre at Kuwait\u0027s Ali Al Salem air base. Neither the US nor Kuwait has confirmed any damage to it.",
+                                     "Washington also disputes Iranian claims that ships have struck mines near the Strait of Hormuz."
+                                 ],
+                        "article":  [
+                                        "The Guards said the centre had been used to guide drones supporting what they called oil smuggling through the strait, and that the strike answered an attempted US attack on a telecommunications tower on Iran\u0027s Hengam Island late on Sunday, which they said had failed.",
+                                        "Kuwait\u0027s army said its air defences were dealing with hostile drone attacks. The foreign ministry condemned what it called repeated, criminal Iranian attacks, described them as a dangerous escalation and said Kuwait reserved the right to self-defence. It is the first such strike on the country since a deadly one last month that was blamed on Iran and killed two Italians. Tehran denied that attack.",
+                                        "At sea, Iran said several vessels had hit mines, though the number given varied between accounts. US Central Command denied it, saying no ships had ever struck mines while using the recognised shipping lanes. The British maritime agency UKMTO separately reported a tanker hit by a projectile off Oman.",
+                                        "President Trump, speaking as the G20 opened in Florida, said the United States ‘may go offensive and just finish it all off’. He said he would veto any defence bill that restricted operations against Iran, after the House of Representatives voted last week to curb the war.",
+                                        "Claims from either side are difficult to verify independently, particularly in the first hours.",
+                                        "The war began on 28 February with US and Israeli attacks on Iran. It has repeatedly drawn in Gulf states that host American forces, and disrupted traffic through Hormuz, a narrow channel that normally carries a large share of the world\u0027s oil and gas. Markets remain sensitive to any sign that the route is becoming more dangerous.",
+                                        "Ali Al Salem, west of Kuwait City, has hosted American and allied air forces since the years after the 1991 Gulf War. Drones flown in the region are used for surveillance and for strikes, and they depend on ground links that make communications sites a target. What happens next is likely to depend on whether Washington confirms any damage or casualties, and on whether Kuwait takes its complaint further through diplomacy."
+                                    ],
+                        "context":  "Kuwait hosts thousands of US personnel. Iran has previously targeted Gulf states that it says assist American operations.",
+                        "perspectives":  "Iran presents the strike as retaliation for US action. Kuwait calls it an unlawful attack on its territory. The US rejects Iran\u0027s account of events in the strait.",
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+                                        },
+                                        {
+                                            "name":  "Arab News",
+                                            "url":  "https://arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381"
+                                        },
+                                        {
+                                            "name":  "Anadolu",
+                                            "url":  "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/kuwait-iran-strike.jpg",
+                                      "caption":  "A US MQ-9 Reaper drone of the kind operated by American forces (file photo).",
+                                      "credit":  "U.S. Air Force photo/Staff Sgt. Brian Ferguson, Public domain, via Wikimedia Commons",
+                                      "alt":  "Grey military drone in flight"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/kuwait-iran-strike-2.jpg",
+                                       "caption":  "The Strait of Hormuz seen from space in 2018.",
+                                       "credit":  "MODIS Land Rapid Response Team, NASA GSFC, Public domain, via Wikimedia Commons",
+                                       "alt":  "Satellite image of a narrow sea passage"
+                                   }
+                    },
+                    {
+                        "id":  "lisnard-surge",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "france",
+                                     "europe",
+                                     "elections"
+                                 ],
+                        "headline":  "Cannes Mayor Shakes Up the Race for French President",
+                        "deck":  "David Lisnard has surged in the polls four months before the election.",
+                        "body":  [
+                                     "David Lisnard, the mayor of Cannes, has risen rapidly in polling for next April\u0027s presidential election, with one survey putting him narrowly ahead of Marine Le Pen in a head-to-head contest.",
+                                     "Analysts caution that it is early and that his support may be soft."
+                                 ],
+                        "article":  [
+                                        "Before the summer Mr Lisnard, who has run Cannes since 2014, registered around 2 per cent. Some recent polls place him third, and one gave him joint second with the hard-left leader Jean-Luc Mélenchon on 18 per cent. Marine Le Pen of the National Rally still leads many first-round surveys, at around 30 per cent.",
+                                        "An Elabe poll had Mr Lisnard beating her by 50.5 per cent to 49.5 in a run-off, a gap well within any margin of error. He reached the second round in only one of the four scenarios that pollster tested.",
+                                        "His programme is one of sharp economies and market reform: cutting 450,000 public sector jobs, temporarily limiting inflation increases for pensions above €2,200 a month, tightening immigration and simplifying labour law. He backs support for Ukraine without sending combat troops.",
+                                        "Financial markets have noticed. French government borrowing costs fell last week, helped partly by his rise and partly by progress on the budget.",
+                                        "Mujtaba Rahman of the consultancy Eurasia Group said his advance made a run-off between the far left and far right more likely, by splitting the centre ground. Another analyst, Julien Hoez, described his support as incredibly soft and said deep cuts would be hard to pass without a parliamentary majority. Sébastien Maillard of the Jacques Delors Institute said it was still too soon to call.",
+                                        "The backdrop is a government under strain. Prime Minister Sébastien Lecornu pushed part of next year\u0027s social security budget through without a vote, exposing himself to motions of no confidence.",
+                                        "President Emmanuel Macron cannot stand again, so the field is unusually open.",
+                                        "France has a history of late movement in presidential races, and of early favourites fading. Candidates must first gather 500 signatures from elected officials to get onto the ballot, something a long-serving mayor with a network among local representatives is well placed to do. The first round, in April, rewards a strong and loyal base, while the run-off rewards a candidate who can attract voters from rival camps who may be choosing the option they dislike least."
+                                    ],
+                        "context":  "French presidential elections are decided in two rounds, with the top two candidates from the first meeting in a run-off.",
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
+                                        },
+                                        {
+                                            "name":  "Bloomberg",
+                                            "url":  "https://www.bloomberg.com/news/articles/2026-12-13/france-s-lisnard-could-beat-le-pen-in-second-round-poll-shows"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/lisnard-surge.jpg",
+                                      "caption":  "David Lisnard, the mayor of Cannes (file photo).",
+                                      "credit":  "Grégor Sauvagère, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of David Lisnard"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/lisnard-surge-2.jpg",
+                                       "caption":  "The National Assembly in Paris (file photo).",
+                                       "credit":  "Jebulon, CC0, via Wikimedia Commons",
+                                       "alt":  "Columned parliament building beside the Seine"
+                                   }
+                    },
+                    {
+                        "id":  "azure-outage-indigo",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "technology",
+                                     "microsoft",
+                                     "aviation",
+                                     "cloud"
+                                 ],
+                        "headline":  "Cloud Fault Grounds Hundreds of Flights in India",
+                        "deck":  "A Microsoft storage problem caused cancellations at IndiGo, hours after Meta\u0027s apps also stumbled.",
+                        "body":  [
+                                     "India\u0027s largest airline, IndiGo, cancelled more than 250 flights today after a fault in Microsoft\u0027s Azure cloud service disrupted its systems.",
+                                     "Separately, Facebook, Instagram and WhatsApp were recovering from an outage late on Sunday."
+                                 ],
+                        "article":  [
+                                        "India\u0027s aviation ministry said about 12 per cent of IndiGo\u0027s scheduled flights had been cancelled and that its systems were back online with services stabilising. Some counts put the number of cancellations above 280. The airline said passengers could take a full refund or move to another flight on the same route at no charge.",
+                                        "The trouble with Azure began at about 5.30pm UK time on Sunday and affected several regions. Microsoft traced it to a fault in software that manages its storage servers, which was failing and leaving those servers unable to handle requests. A range of services that depend on storage were hit, from virtual computers to databases. The company has said there is no evidence of a cyber attack.",
+                                        "The Meta disruption affected tens of thousands of users, along with business tools used to send messages to customers and manage advertising. Meta said it had resolved the problems affecting businesses. It had not explained the cause, and there was no suggestion the two incidents were connected.",
+                                        "Both episodes show how much everyday life now rests on a small number of technology providers. When a shared service fails, airlines, shops and public bodies that rent computing power from it can all be affected at once, even though their own equipment is working.",
+                                        "Companies can reduce the risk by spreading systems across several regions or suppliers, and by keeping manual fallbacks for essential tasks such as checking in passengers. Those measures cost money and add complexity, and outages keep testing how many firms have them in place.",
+                                        "Microsoft suffered a separate major disruption to its email and office tools in November.",
+                                        "IndiGo carries more passengers than any other Indian airline, so problems with its systems quickly ripple across the country\u0027s airports. Flights are tightly scheduled, with aircraft and crews expected to complete several journeys a day, and a few hours without check-in can leave planes and staff in the wrong places. Even after computers are restored, it can take some time for timetables to return to normal and for stranded passengers to be rebooked."
+                                    ],
+                        "context":  "Cloud computing lets firms rent computing power and storage rather than running their own data centres. A few very large providers dominate the market.",
+                        "sources":  [
+                                        {
+                                            "name":  "The South First",
+                                            "url":  "https://thesouthfirst.com/business-tech/manic-monday-microsoft-azure-global-outage-forces-indigo-cancel-flights/"
+                                        },
+                                        {
+                                            "name":  "Anadolu",
+                                            "url":  "https://www.aa.com.tr/en/science-technology/meta-platforms-recover-after-outage-affects-tens-of-thousands-worldwide/4158126"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/azure-outage-indigo.jpg",
+                                      "caption":  "An IndiGo Airbus A320neo (file photo).",
+                                      "credit":  "BriYYZ from Toronto, Canada, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Airliner in IndiGo colours"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/azure-outage-indigo-2.jpg",
+                                       "caption":  "Server racks in a data centre; not a Microsoft site (file photo).",
+                                       "credit":  "BalticServers.com, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Rows of computer servers lit blue"
+                                   }
+                    },
+                    {
+                        "id":  "font-ai-cannot-read",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "ai",
+                                     "language",
+                                     "words",
+                                     "inventions",
+                                     "copyright"
+                                 ],
+                        "headline":  "A Font People Can Read but AI Scrapers Cannot",
+                        "deck":  "Australian researchers have designed a typeface that turns copied text into nonsense.",
+                        "body":  [
+                                     "A university in Melbourne has released a typeface called Sans AI. On screen it looks like ordinary writing, but anything that copies or scrapes the text receives gibberish.",
+                                     "Its makers hope it will help writers keep their work out of AI training data. It has clear limits."
+                                 ],
+                        "article":  [
+                                        "The trick lies underneath the letters. Computers store text as codes, one for each character, and a font tells the screen which shape to draw for each code. Sans AI swaps every character for a random hidden code that only that document\u0027s own copy of the font can translate back. A reader sees normal words; a program collecting the underlying codes gets a jumble.",
+                                        "RMIT University, which created it, says text copied or scraped in this way ‘comes out as nonsense’. It is offered as a free extension for the Chrome browser, and text can be converted before it is published on a web page or in a PDF. The intended users include authors, journalists, screenwriters, poets and playwrights.",
+                                        "Lisa Waller, associate dean of the university\u0027s school of media and communication, called it a new line of defence that helps writers opt out of having their work used to train AI without permission. She said she hoped it would widen the debate about consent and ownership.",
+                                        "It is not a complete shield. The university concedes that it targets mass automatic collection, and that someone who takes a screenshot and feeds the picture to an AI system can get around it. No independent testing of its effectiveness has been reported.",
+                                        "There are likely to be side effects too. Scrambled codes could also confuse screen readers used by blind people, stop search engines from indexing a page and prevent ordinary copying and pasting.",
+                                        "The invention arrives amid a long legal fight over training data. The New York Times sued OpenAI and Microsoft in 2023 over the use of its articles, and the companies argue that such use is allowed under the American doctrine of fair use.",
+                                        "Writers and publishers already have other defences, such as asking crawlers to stay away through a file on their websites, placing articles behind paywalls or signing licensing deals with AI firms. Each has weaknesses, since some crawlers ignore requests and not everyone can negotiate payment. A typeface is unlikely to settle the argument, but it shows how the dispute is prompting people to look for technical answers while courts and lawmakers catch up."
+                                    ],
+                        "context":  "AI language models learn from very large quantities of text, much of it gathered automatically from the web. Whether that requires permission is one of the central questions in copyright law today.",
+                        "sources":  [
+                                        {
+                                            "name":  "Tech Xplore (AFP)",
+                                            "url":  "https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/font-ai-cannot-read.jpg",
+                                      "caption":  "RMIT University in Melbourne, where the typeface was developed (file photo).",
+                                      "credit":  "Donaldytong, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Victorian stone university building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/font-ai-cannot-read-2.jpg",
+                                       "caption":  "Traditional metal type, an earlier way of turning characters into print (file photo).",
+                                       "credit":  "Willi Heidelbach, CC BY 2.5, via Wikimedia Commons",
+                                       "alt":  "Trays of small metal letters"
+                                   }
+                    },
+                    {
+                        "id":  "goat-grave",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient history",
+                                     "iran",
+                                     "animals"
+                                 ],
+                        "headline":  "A Young Goat Was Buried Like a Person 4,000 Years Ago",
+                        "deck":  "The animal was laid to rest in Iran with jewellery, pottery and what may be a sceptre.",
+                        "body":  [
+                                     "Archaeologists have described a remarkable Bronze Age grave in north-eastern Iran in which a kid goat was given the funeral of a human being.",
+                                     "It wore bronze bracelets and a bead necklace, and was surrounded by 28 offerings."
+                                 ],
+                        "article":  [
+                                        "The grave was found in 2014 at Tepe Chalow, in North Khorasan province, during excavations by an Iranian and Italian team. A detailed study of it has now been published in the journal Anthropozoologica.",
+                                        "The goat was between two and 12 months old. It had been placed on its right side facing south-west, the same arrangement used for people in the local cemetery. Around it were 28 objects, 19 of them pottery vessels, some holding food.",
+                                        "It was also dressed for the occasion, with two bronze bracelets and a necklace of black and white stone beads. A small bronze fitting shaped like a tulip, with traces of wood, is thought to have topped a short sceptre. There was also an inlaid stone container for cosmetics holding a black substance, provisionally identified as a mineral of manganese.",
+                                        "Why would anyone bury a goat like this? The researchers suggest it may have stood in for a human, perhaps someone important whose body could not be buried, or that the burial commemorated an absent person. They stress that this is a proposal and they cannot say what prompted it. A bronze blade may have been driven into the animal\u0027s abdomen.",
+                                        "The cemetery has other curious pairings. One grave held a man in his forties embracing a young goat, along with 33 objects, and another combined parts of a donkey with human remains. Similar practices are known from sites in Turkmenistan and Uzbekistan, and Chalow is the westernmost example so far documented.",
+                                        "The community belonged to what archaeologists call the Oxus civilisation, which flourished from about 2300 to 1700 BC. The goat\u0027s grave has not been directly dated; its age of roughly 2000 to 1700 BC is inferred from neighbouring burials.",
+                                        "Animals appear in burials across the ancient world, as food for the dead, as sacrifices or as companions. Finding one treated in the same manner as a person is far rarer, and invites caution as much as wonder. Later analysis of the bones, including ancient DNA and chemical studies, could show the animal\u0027s sex, diet and relationship to other herds, though the researchers\u0027 central question, what it meant to those who buried it, may never be fully answered."
+                                    ],
+                        "context":  "The Oxus civilisation built walled towns and traded widely across Central Asia, yet left no writing that can be read. Its graves are among the best clues to its beliefs.",
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/4000-year-old-goat-grave-discovered-with-a-scepter-jewelry-and-elaborate-human-style-grave-goods/"
+                                        },
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/category/archaeology-news"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/goat-grave.jpg",
+                                      "caption":  "A young domestic goat, photographed recently (file photo).",
+                                      "credit":  "fir0002 flagstaffotos, GFDL 1.2, via Wikimedia Commons",
+                                      "alt":  "White kid goat in a field of yellow flowers"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/goat-grave-2.jpg",
+                                       "caption":  "A carved stone vessel from the Bronze Age Oxus civilisation, not from this grave.",
+                                       "credit":  "Los Angeles County Museum of Art, Public domain, via Wikimedia Commons",
+                                       "alt":  "Small decorated grey stone container"
+                                   }
+                    },
+                    {
+                        "id":  "dusan-fake-coins",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "archaeology",
+                                     "medieval history",
+                                     "money",
+                                     "serbia"
+                                 ],
+                        "headline":  "Medieval Grave in Serbia Held Mostly Fake Coins",
+                        "deck":  "Eight of ten pieces showing King Stefan Dusan turned out to be silver-plated copper.",
+                        "body":  [
+                                     "Someone buried in central Serbia in the 14th century was accompanied by ten coins bearing the image of a powerful king. Only two of them are silver.",
+                                     "The other eight are copper or copper alloy with a silver coating: medieval forgeries."
+                                 ],
+                        "article":  [
+                                        "The grave lies at a site called Manastirine, in the village of Dići near Ljig. Rescue excavations there in June and July, led by Radivoje Arsić for the Valjevo institute that protects cultural monuments, found 11 burials. This was the only one containing any objects.",
+                                        "All ten coins show Christ enthroned on one side and King Stefan Dusan, seated with a sword across his lap, on the other. Their design places them in the years when he ruled as king, from 1331 to 1346.",
+                                        "Dusan went on to proclaim himself emperor and ruled over much of the Balkans. Provisions added to his legal code in 1354 restricted minting to authorised workshops and set harsh penalties, including death by burning, for those who broke the rule. Those laws came after these coins were struck, so it would be wrong to say their makers broke that particular statute.",
+                                        "Who made the forgeries, and why they were placed with the dead, is unknown. No laboratory analysis of the metals has been reported. The person who buried them may not have known they were false, or may have thought a plated coin would serve perfectly well for a journey into the next world, though both ideas are speculation.",
+                                        "The grave is part of a large cemetery around a church built in the early 1300s by a nobleman named Vlgdrag, who died in 1327. More than 280 graves are known and 170 skeletons have been excavated. Part of the church sits on a far older burial mound from the Late Bronze Age, more than 3,000 years old.",
+                                        "Counterfeiting is nearly as old as coinage itself, and plating a cheap core was among the commonest methods.",
+                                        "Coins are among the most useful finds for archaeologists, because the ruler named on them helps to date whatever lies around them. Forgeries add another layer: they show what people trusted, what was worth copying and how closely anyone checked. In the Middle Ages the value of a coin was closely tied to the metal in it, so a plated copy could pass for many times what it was worth until it was cut, weighed or worn through."
+                                    ],
+                        "context":  "Stefan Dusan presided over the high point of medieval Serbian power. His coins circulated widely, which made them worth copying.",
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/700-year-old-grave-yields-counterfeit-coins-of-a-ruler-who-punished-illegal-minting-with-death/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/dusan-fake-coins.jpg",
+                                      "caption":  "King Stefan Dusan in a fresco at Lesnovo monastery.",
+                                      "credit":  "Unknown author, Public domain, via Wikimedia Commons",
+                                      "alt":  "Painted medieval ruler wearing a crown"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/dusan-fake-coins-2.jpg",
+                                       "caption":  "A medieval fresco of Dusan with his family at Decani monastery.",
+                                       "credit":  "Original uploader was Kalahorn at sr.wikipedia, Public domain, via Wikimedia Commons",
+                                       "alt":  "Fresco of a royal couple and child"
+                                   }
+                    },
+                    {
+                        "id":  "myeloma-short-immunotherapy",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "medical research",
+                                     "immunotherapy"
+                                 ],
+                        "headline":  "Short Drug Course Clears Hidden Blood Cancer in Trial",
+                        "deck":  "In a small study, 92 per cent of myeloma patients had no detectable disease afterwards.",
+                        "body":  [
+                                     "A few months of an antibody drug removed all traces that tests could find of multiple myeloma in most patients who still had some after standard treatment, researchers report.",
+                                     "The results are promising but early, from a small trial with short follow-up."
+                                 ],
+                        "article":  [
+                                        "The findings were presented on Saturday at the annual meeting of the American Society of Hematology by a team at the Sylvester Comprehensive Cancer Center in Miami.",
+                                        "The patients had already responded well to a combination of treatments but still had what doctors call measurable residual disease: cancer cells too few to cause symptoms but detectable with sensitive tests. They were given linvoseltamab, an antibody designed to hold one of the body\u0027s immune T cells against a myeloma cell so that it can attack.",
+                                        "Of 37 patients who completed four monthly cycles, 86.5 per cent tested negative using a method that can find about one cancer cell in a million. With up to two more cycles the figure reached 92 per cent. Most of those followed for six months remained negative, as did all ten who had reached a year.",
+                                        "No deaths linked to treatment were recorded, and the trial reported none of the severe immune or nervous system reactions that can accompany this kind of therapy. Side effects included low white blood cell and platelet counts, chest infections, rash and diarrhoea. One patient\u0027s disease progressed.",
+                                        "‘We are beginning to see durability after a short, fixed duration of treatment,’ said the senior author, C. Ola Landgren, who called the study practice-changing.",
+                                        "There are good reasons for caution. The typical follow-up was just over seven months. Patients also continued their usual maintenance drugs, and there was no comparison group, for instance people having a stem cell transplant. Having no detectable disease is not the same as being cured, and it will take years to know whether these patients live longer.",
+                                        "Antibodies of this kind, known as bispecifics, are a fast-growing class of cancer treatment. Unlike therapies that require a patient\u0027s own immune cells to be removed and re-engineered in a laboratory, they can be given off the shelf. They have mostly been used when other treatments have stopped working; studies such as this one test whether using them earlier, when very little disease remains, can produce deeper and longer-lasting responses."
+                                    ],
+                        "context":  "Multiple myeloma is a cancer of plasma cells in the bone marrow. Treatments have improved greatly, but it is still generally considered incurable.",
+                        "sources":  [
+                                        {
+                                            "name":  "Medical Xpress",
+                                            "url":  "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/myeloma-short-immunotherapy.jpg",
+                                      "caption":  "Myeloma cells seen under a microscope (file image).",
+                                      "credit":  "KGH, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Purple-stained cells on a slide"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/myeloma-short-immunotherapy-2.png",
+                                       "caption":  "An illustration of how multiple myeloma can damage bone in the spine.",
+                                       "credit":  "Blausen Medical Communications, Inc., CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Diagram of a damaged vertebra"
+                                   }
+                    },
+                    {
+                        "id":  "weight-loss-drug-diet",
+                        "topic":  "Health",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "weight loss drugs",
+                                     "nutrition",
+                                     "nhs"
+                                 ],
+                        "headline":  "Some on Weight-Loss Jabs Eat Far Too Little, Study Warns",
+                        "deck":  "A small English study found shortfalls in fibre, iron and vitamin D among users.",
+                        "body":  [
+                                     "People taking appetite-suppressing drugs may be missing out on important nutrients, according to researchers who tracked patients at a GP practice in England.",
+                                     "The study involved only 14 people, and its authors say it raises questions rather than answering them."
+                                 ],
+                        "article":  [
+                                        "Participants recorded what they ate and drank over two days, and 28 nutrients were compared with UK recommended intakes. The results were published in BMJ Nutrition, Prevention and Health.",
+                                        "On average they consumed 1,231 calories a day, about 59 per cent of their estimated requirement, and three reported fewer than 800. Ten fell below two-thirds of recommended levels across the nutrients assessed. More than three-quarters were that far short on fibre and vitamin D, and half on iron. None reached the target of 400 grams of fruit and vegetables a day.",
+                                        "Not everything was lacking. Protein intake averaged more than one and a half times the recommendation. Highly processed food supplied about a third of calories.",
+                                        "Interviews suggested that follow-up care was limited. Some described dizziness and low blood pressure, adjusting their own doses and relying on online groups for advice, and two were shocked when they saw how little they had been eating. ‘No drug-specific nutritional monitoring framework exists,’ the researchers wrote.",
+                                        "The findings need careful reading. Intake was reported by the participants themselves over a very short period, at one practice in a fairly affluent area, and the study cannot show that the drugs caused the shortfalls. It measured diet, not whether anyone had become clinically malnourished. Ten patients paid privately and four were treated by the NHS.",
+                                        "Drugs such as Wegovy and Mounjaro work partly by reducing appetite, which is why they are effective. Anyone taking them who feels faint or unwell, or finds they can barely eat, should speak to a doctor or pharmacist, and a dietitian can help make smaller meals more nourishing.",
+                                        "When people eat much less, the quality of what they do eat matters more. Losing weight quickly can mean losing muscle as well as fat, which is why advice often stresses protein and some strength exercise, alongside fruit, vegetables, wholegrains and enough to drink. The authors argue that prescribers, including private and online services, should build regular checks on diet and symptoms into treatment, and they call for larger studies to establish how common shortfalls are."
+                                    ],
+                        "context":  "Use of weight-loss injections has grown very quickly in the UK, with many people buying them privately, sometimes with little medical supervision.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (BMJ Group)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/weight-loss-drug-diet.jpg",
+                                      "caption":  "An Ozempic injection pen, one of the family of appetite-suppressing drugs (file photo).",
+                                      "credit":  "Dennis Sylvester Hurd, CC0, via Wikimedia Commons",
+                                      "alt":  "Blue injection pen on a mat"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/weight-loss-drug-diet-2.jpg",
+                                       "caption":  "A vegetable stall at Brigg market in Lincolnshire (file photo).",
+                                       "credit":  "David Wright, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Market stall of fresh vegetables"
+                                   }
+                    },
+                    {
+                        "id":  "ageing-bone-compound",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "ageing",
+                                     "medical research",
+                                     "osteoporosis"
+                                 ],
+                        "headline":  "Compound Helps Old Mice Rebuild Lost Bone",
+                        "deck":  "Scientists say it appeared to restore tired bone-building cells rather than simply slowing loss.",
+                        "body":  [
+                                     "An experimental compound has rebuilt and strengthened bone in elderly mice, according to researchers at the University of California, San Diego.",
+                                     "It has not been tested in people, but it points to a possible new approach to osteoporosis."
+                                 ],
+                        "article":  [
+                                        "The compound, nitrosyl-cobinamide, releases nitric oxide, a gas the body uses to send signals between cells. The team gave it to mice aged 22 months, roughly equivalent to people of about 70.",
+                                        "After three months, treated males had more than 50 per cent more spongy bone, the honeycomb-like tissue inside the thigh bone, than untreated animals. The dense outer shell improved as well. The treatment both encouraged new bone and reduced breakdown, leaving the structure mechanically stronger.",
+                                        "What caught the researchers\u0027 attention was the effect on ageing cells. Bone-building cells that have reached a state called senescence stop working properly, and this has usually been regarded as a one-way street, which is why some experimental treatments aim to remove them. In this study they appeared partly to recover. In the laboratory, three to five days of exposure reduced DNA damage and markers of ageing in old cells.",
+                                        "Most current osteoporosis medicines mainly slow the loss of bone. Relatively few build new bone, and those have significant limitations, so a drug that could do both would be valuable.",
+                                        "The work, led by Professor Renate Pilz, was published in the journal Bone Research. The obvious next step is to test whether medicines that act on the same chemical pathway help older adults with weak bones; several are already approved for other conditions, which could shorten the route to trials.",
+                                        "A great deal can go wrong between mice and patients, and neither safety nor effectiveness in humans is known. For now, the established advice stands: weight-bearing exercise, enough calcium and vitamin D, not smoking, and speaking to a doctor about your own risk.",
+                                        "Bone is living tissue, constantly broken down and rebuilt by specialised cells. In youth building outpaces breakdown, and most people reach their peak bone mass by around the age of 30. After that the balance slowly tips the other way, and it does so faster for women after the menopause. Because the loss causes no pain, many people first learn that their bones have weakened when a minor fall results in a fracture."
+                                    ],
+                        "context":  "Osteoporosis makes bones fragile and is a major cause of broken hips and wrists in later life, particularly among women after the menopause.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (UC San Diego)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/ageing-bone-compound.jpg",
+                                      "caption":  "How human bone mass rises and then falls with age.",
+                                      "credit":  "OpenStax College, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Chart of bone mass across a lifetime"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/ageing-bone-compound-2.jpg",
+                                       "caption":  "A laboratory mouse (file photo).",
+                                       "credit":  "Rama, CC BY-SA 2.0 fr, via Wikimedia Commons",
+                                       "alt":  "Brown mouse peering from a tube"
+                                   }
+                    },
+                    {
+                        "id":  "lake-sturgeon-comeback",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "conservation",
+                                     "fish"
+                                 ],
+                        "headline":  "A 130-Million-Year Lineage of Fish Fights Its Way Back",
+                        "deck":  "Patient work in Michigan has more than doubled a lake sturgeon population since its low point.",
+                        "body":  [
+                                     "Lake sturgeon, giant fish whose ancestors swam alongside the dinosaurs, are recovering in northern Michigan after 25 years of hatchery rearing, protection and volunteer guard duty.",
+                                     "This autumn about 600 young fish were released into a lake where the programme had never stocked them before."
+                                 ],
+                        "article":  [
+                                        "The youngsters, about four months old and 13 centimetres long, were put into Hubbard Lake one September morning. It was the latest step in a project that began when surveys in the 1990s showed trouble at nearby Black Lake, where the adult population had fallen by about 66 per cent over two decades. Illegal fishing and too few young fish surviving were among the causes.",
+                                        "The response was both strict and patient. In 2000, a rule allowing one sturgeon per licensed angler was replaced with a tight limit for the whole lake. State wildlife officials and Central Michigan University began a restoration programme, joined in 2003 by Michigan State University, whose hatchery has now been running for 25 years. Staff net newly hatched larvae as they drift downriver and raise them until they are big enough to have a better chance of survival. Volunteers stand watch over fish while they spawn.",
+                                        "Patience is essential because sturgeon mature very slowly: males at about 15 and females at about 25. Hatchery-reared males began returning to the Black River to breed in 2018, and now typically 10 to 20 come back each year. Last year came the landmark the team had waited for, when the first hatchery-raised female, about 24 years old, returned.",
+                                        "One of the researchers, Scott Colborne, said her arrival meant that fish from the hatchery could now breed with each other. Another, Doug Larson, summed up the effort simply: ‘It took time and it took effort.’",
+                                        "Adult numbers are now more than double their late 1990s low. The programme also supplies other lakes and river systems in the state.",
+                                        "Sturgeon have changed little in appearance over their long history, with rows of bony plates along the body and whisker-like barbels that help them find food on the bottom. Lake sturgeon can live for many decades and grow longer than a person. Their return is good news beyond the species itself: a river and lake that can support a fish with such demanding needs is usually in reasonable health for much else that lives there."
+                                    ],
+                        "context":  "Sturgeon around the world are among the most threatened groups of fish, hit by dams, pollution and demand for caviar. Their slow breeding makes recovery a matter of decades.",
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/lake-sturgeon-comeback.jpg",
+                                      "caption":  "A juvenile lake sturgeon.",
+                                      "credit":  "USFWS Mountain Prairie, Public domain, via Wikimedia Commons",
+                                      "alt":  "Young sturgeon against a black background"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/lake-sturgeon-comeback-2.jpg",
+                                       "caption":  "Lake sturgeon gathered in shallow water (file photo).",
+                                       "credit":  "Engbretson, Eric, Public domain, via Wikimedia Commons",
+                                       "alt":  "Large fish close to a rocky shore"
+                                   }
+                    },
+                    {
+                        "id":  "dog-faced-bat",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "bats",
+                                     "brazil",
+                                     "wildlife"
+                                 ],
+                        "headline":  "Little Dog-Faced Bat Finally Gets Its Own Name",
+                        "deck":  "DNA and skull measurements show an Atlantic Forest animal is a species in its own right.",
+                        "body":  [
+                                     "Scientists have recognised a new species of dog-faced bat living in the Atlantic Forest of Brazil and north-eastern Argentina.",
+                                     "It had been lumped together with an Amazonian cousin, and was first suggested as something distinct in 1987."
+                                 ],
+                        "article":  [
+                                        "The bat has been named Molossops olrogi in honour of Claes Christian Olrog, a Swedish-Argentine zoologist. It is described in the journal Zoosystematics and Evolution.",
+                                        "Until now it was treated as part of another species, Molossops neglectus. To settle the question, researchers compared 54 specimens held in collections in four countries, looking at mitochondrial DNA as well as body size, fur, skull shape and teeth. The southern animals proved generally smaller, with lighter, cinnamon-brown fur. Its Amazonian relative keeps the old name.",
+                                        "The finding raises the number of known species in its group, which is found only in South America, from three to four.",
+                                        "Recognising a species is more than a matter of filing. An animal thought to be part of a widespread population may appear secure, while the separate species turns out to occupy a much smaller area. This one has a more restricted range, in one of the most cleared and fragmented habitats in Brazil. Its conservation status has not yet been determined.",
+                                        "Much about its life remains a mystery, including where it roosts, how it breeds and how far it travels.",
+                                        "Dog-faced bats, also known as free-tailed bats, take their common name from their blunt muzzles. Like many small bats they eat insects, which they catch on the wing, and so play a part in keeping insect numbers in check.",
+                                        "Many new species emerge not from expeditions to unexplored places but from a closer look at specimens that have sat in museum drawers for years, using genetic tools that earlier naturalists did not have. This month another team identified a new Mexican garter snake in just that way.",
+                                        "Naming a species formally gives conservationists, governments and researchers something specific to assess and protect. It becomes possible to map where it lives, ask whether its numbers are falling and consider it for official lists of threatened animals. The researchers say that fieldwork is now needed to find out where the bat roosts and how well it copes in landscapes broken up by farming and towns, before anyone can say how secure its future is."
+                                    ],
+                        "context":  "The Atlantic Forest once stretched along much of Brazil\u0027s coast. Only a fraction remains, yet it still holds a great number of species found nowhere else.",
+                        "sources":  [
+                                        {
+                                            "name":  "Pensoft",
+                                            "url":  "https://blog.pensoft.net/2026/12/03/study-reveals-new-species-of-dog-faced-bat-in-the-atlantic-forest/"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-dog-subspecies-species-status.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/dog-faced-bat.jpg",
+                                      "caption":  "A female Molossops olrogi, the newly recognised species.",
+                                      "credit":  "Guilherme Garbino, CC0, via Wikimedia Commons",
+                                      "alt":  "Close-up of a small brown bat"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/dog-faced-bat-2.jpg",
+                                       "caption":  "A related species, Molossops temminckii, photographed in Uruguay.",
+                                       "credit":  "Enrique González, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Small bat held in a hand"
+                                   }
+                    },
+                    {
+                        "id":  "eu-carbon-market",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "climate",
+                                     "europe",
+                                     "energy",
+                                     "industry"
+                                 ],
+                        "headline":  "EU Ministers Deadlock Over the Price of Carbon",
+                        "deck":  "Governments could not agree how much relief to give heavy industry.",
+                        "body":  [
+                                     "European Union environment ministers have failed to agree on changes to the bloc\u0027s emissions trading system, its main tool for cutting greenhouse gases.",
+                                     "Talks broke up in the early hours of Saturday, leaving the Irish presidency without a mandate to negotiate with the European Parliament."
+                                 ],
+                        "article":  [
+                                        "The system makes power stations, factories and other large emitters hold a permit for each tonne of carbon dioxide they release, with the total number of permits shrinking over time. The idea is that a price on pollution pushes companies to clean up where it is cheapest to do so.",
+                                        "The argument now is about how fast that squeeze should be, and who should be shielded from it. Italy, Poland, the Czech Republic, Slovakia, Hungary, Greece and Romania pushed for the greatest possible concessions to heavy industry. Nordic countries and Spain argued for protecting the integrity of the system.",
+                                        "Among the questions was how steeply the cap should fall in the years after 2030. One diplomat described keeping the European Commission\u0027s proposed rates as a compromise. Before the meeting, ministers had also been expected to reject a proposed extension of the scheme\u0027s reach over aviation.",
+                                        "Darragh O\u0027Brien, the Irish minister chairing the talks, said his government had done significant work to move the reform forward. No new date for agreement has been reported.",
+                                        "The debate comes at a difficult moment. Industry has been hit by high energy costs, sharpened this year by the war involving Iran, and some governments fear that a rising carbon price will drive production and jobs abroad. Others argue that weakening the signal now would delay investment in cleaner technology and leave Europe more exposed to volatile fossil fuel prices.",
+                                        "Britain left the EU system when it left the bloc and runs its own emissions trading scheme, so the outcome does not apply directly here, although carbon prices on either side of the Channel matter to firms that trade across it.",
+                                        "The presidency of the Council rotates every six months, so if Ireland cannot secure agreement before the end of December the task passes to its successor. Any position reached by governments must then be negotiated with the European Parliament before it becomes law. Businesses that depend on long-term investment, from steelmakers to power companies, will be watching for clarity, since decisions on new plant are made with carbon costs many years ahead in mind."
+                                    ],
+                        "context":  "Launched in 2005, the EU system was the world\u0027s first large carbon market. Emissions from the sectors it covers have fallen substantially since.",
+                        "perspectives":  "Countries seeking concessions stress industrial competitiveness and jobs. Those resisting say a reliable and rising carbon price is essential to meet climate targets.",
+                        "sources":  [
+                                        {
+                                            "name":  "Council of the EU",
+                                            "url":  "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+                                        },
+                                        {
+                                            "name":  "Reuters via WHTC",
+                                            "url":  "https://whtc.com/2026/12/11/eu-ministers-meet-to-negotiate-carbon-market-review/"
+                                        },
+                                        {
+                                            "name":  "Archynewsy",
+                                            "url":  "https://www.archynewsy.com/eu-environment-ministers-fail-to-reach-agreement-on-emissions-trading-system-reform/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/eu-carbon-market.jpg",
+                                      "caption":  "The Europa building in Brussels, where EU ministers meet (file photo).",
+                                      "credit":  "Fred Romero from Paris, France, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Modern council building with a lattice front"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/eu-carbon-market-2.jpg",
+                                       "caption":  "A steelworks at Dillingen in Germany, the sort of industry covered by the system (file photo).",
+                                       "credit":  "Flocci Nivis, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Distant chimney releasing steam beyond fields"
+                                   }
+                    },
+                    {
+                        "id":  "higgs-muons",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "physics",
+                                     "cern",
+                                     "higgs boson"
+                                 ],
+                        "headline":  "CERN Closes In on a Rare Trick of the Higgs Boson",
+                        "deck":  "The strongest evidence yet shows the famous particle decaying into muons.",
+                        "body":  [
+                                     "Physicists at CERN\u0027s ATLAS experiment have their best measurement so far of the Higgs boson breaking apart into two muons, something expected only about once in every 5,000 times.",
+                                     "It is strong evidence, though not yet enough to count as a formal discovery."
+                                 ],
+                        "article":  [
+                                        "The Higgs boson, found in 2012, is linked to the field that gives fundamental particles their mass. The heavier a particle, the more strongly it should interact with the Higgs. That relationship has been checked to about 10 per cent for the heaviest family of matter particles. Muons, heavier cousins of the electron, belong to a lighter family, where it is much harder to test.",
+                                        "Because the Higgs exists for only a tiny fraction of a second, scientists identify it by what it leaves behind. Pairs of muons are also produced in other ways roughly 1,000 times more often than by the Higgs, so the signal is a small bump on a very large background.",
+                                        "To tease it out, the team sorted collisions into 23 categories using machine learning and tested its models of the background against nine billion simulated events. It used data collected between 2022 and 2026, analysed within five months of that run ending, together with data from 2015 to 2018.",
+                                        "The newer data alone gave a statistical significance of 3.8 standard deviations, and the combination 4.3, above what had been expected. Physicists normally require five before claiming an observation. The measured rate was somewhat higher than the standard theory of particle physics predicts, but consistent with it within the uncertainty.",
+                                        "If the pattern had broken, it would have hinted at physics beyond current theory. So far the Higgs is behaving much as expected, which is itself informative.",
+                                        "Settling the matter is likely to fall to the upgraded High-Luminosity Large Hadron Collider, which should deliver several times more collisions than have been collected so far.",
+                                        "ATLAS is one of two large general-purpose detectors at the collider. The other, CMS, is run by a separate team using a different design, which allows each to check the other\u0027s findings. That was how the Higgs itself was confirmed in 2012, when both announced it together. The work draws on thousands of physicists and engineers from many countries, including a substantial group at British universities and laboratories."
+                                    ],
+                        "context":  "CERN, near Geneva, operates the Large Hadron Collider, a ring 27 kilometres long. The UK is one of its member states.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (ATLAS)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/higgs-muons.jpg",
+                                      "caption":  "The ATLAS detector during installation at CERN (file photo).",
+                                      "credit":  "Maximilien Brice, CERN, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Huge circular detector inside a cavern"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/higgs-muons-2.jpg",
+                                       "caption":  "The cavern that houses ATLAS, seen during construction (file photo).",
+                                       "credit":  "Nikolai Schwerg, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Scaffolding and machinery in a large underground hall"
+                                   }
+                    },
+                    {
+                        "id":  "roman-magellanic",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "astronomy",
+                                     "telescopes",
+                                     "nasa"
+                                 ],
+                        "headline":  "New Telescope Captures Ten Million Stars Next Door",
+                        "deck":  "NASA\u0027s Roman observatory has imaged the heart of our largest satellite galaxy.",
+                        "body":  [
+                                     "NASA\u0027s Roman Space Telescope has photographed more than 10 million stars in the Large Magellanic Cloud, a small galaxy that orbits our own Milky Way.",
+                                     "Astronomers say they have never had such a wide, connected view of it in such detail."
+                                 ],
+                        "article":  [
+                                        "The picture covers the central bar of the Cloud, a dense, elongated crowd of stars that sits slightly off-centre. It was taken while engineers were still testing the telescope, which launched on 30 August. Full science work is expected to begin by 1 January.",
+                                        "‘We\u0027ve never had such a large, fully connected view of the LMC at this resolution,’ said Rachael Beaton of the Space Telescope Science Institute in Baltimore.",
+                                        "The repeated observations also catch stars whose brightness changes. Among them are pairs of stars that eclipse one another and two kinds of pulsating star, known as Cepheids and RR Lyrae, although the run was not long enough to follow the full cycle of the Cepheids.",
+                                        "Those pulsating stars matter enormously. The rate at which they brighten and fade reveals how luminous they really are, so comparing that with how bright they appear gives their distance. Because the Large Magellanic Cloud is so close, it serves as a calibration point, what Dr Beaton called a major anchor for the distances measured across the universe. Roman sees in near-infrared light, which could sharpen measurements that have mostly relied on visible light.",
+                                        "The technique has a distinguished history. Henrietta Leavitt discovered the key relationship for Cepheids by studying stars in the Magellanic Clouds, and Williamina Fleming helped characterise RR Lyrae stars in the late 19th century.",
+                                        "The Cloud is about a tenth the size of the Milky Way. Gravity from our galaxy and from its smaller neighbour has distorted its shape and dragged out a long stream of gas. It also offers a nearby example of the sort of star formation that took place in young galaxies long ago.",
+                                        "The Large Magellanic Cloud is visible to the naked eye from the southern hemisphere as a faint hazy patch, though not from Britain. Roman\u0027s main advantage is the size of its view: it can record in a single pointing an area that would take Hubble many separate pictures to cover. Astronomers plan to use that to survey huge numbers of galaxies, search for planets around other stars and investigate the unknown dark energy that is speeding up the expansion of the universe."
+                                    ],
+                        "context":  "Named after Nancy Grace Roman, NASA\u0027s first chief of astronomy, the telescope can capture a far wider area of sky in one view than Hubble.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (NASA)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-14-morning/roman-magellanic.jpg",
+                                      "caption":  "Part of the Large Magellanic Cloud as imaged by the Roman Space Telescope.",
+                                      "credit":  "NASA, STScI, Caltech/IPAC, Public domain, via Wikimedia Commons",
+                                      "alt":  "Purple gas arcs amid thousands of stars"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-14-morning/roman-magellanic-2.jpg",
+                                       "caption":  "The launch of the Roman Space Telescope on 30 August.",
+                                       "credit":  "SpaceX, CC0, via Wikimedia Commons",
+                                       "alt":  "Rocket lifting off with a bright flame"
+                                   }
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Health",
+                       "tone":  "neutral",
+                       "headline":  "Casey Care Report Due This Week",
+                       "text":  "The first part of Baroness Casey\u0027s review of adult social care in England is expected within days. Her final recommendations are due in summer 2027.",
+                       "source":  {
+                                      "name":  "Healthcare Management",
+                                      "url":  "https://healthcare-management.uk/dhsc/pm-to-hold-cross-party-social-care-talks-as-first-casey-report-expected-next-week/"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "negative",
+                       "headline":  "Flu Keeps Hospitals Under Strain",
+                       "text":  "An average of 5,793 flu patients a day were in hospital beds in England in the week to 6 December, up 51 per cent on the week before. The NHS is urging those eligible to get vaccinated.",
+                       "source":  {
+                                      "name":  "NHS England",
+                                      "url":  "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Bereavement Service Still Offline After Cyber Attack",
+                       "text":  "The DWP\u0027s Tell Us Once service for reporting deaths remains unavailable following a cyber attack in late November, affecting hundreds of bereaved families in Scotland. Regular pension and benefit payments have continued.",
+                       "source":  {
+                                      "name":  "The Scotsman",
+                                      "url":  "https://www.scotsman.com/news/politics/hundreds-of-bereaved-scots-affected-as-cyberhacked-dwp-service-still-offline-9503084"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Former Canadian PM Paul Martin Dies at 88",
+                       "text":  "Martin, prime minister from 2003 to 2006 and a former finance minister, is credited with helping to create the G20. Prime Minister Mark Carney paid tribute to him as a great Canadian.",
+                       "source":  {
+                                      "name":  "KioskNews",
+                                      "url":  "https://kiosknews.app/story/0b3783b5c5be17d2"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Serbia Mourns Factory Blast Victims",
+                       "text":  "Three days of mourning have begun after explosions at a munitions factory near Belgrade. Reported death tolls range from 11 to 14, with more than 1,700 injured.",
+                       "source":  {
+                                      "name":  "Wikipedia current events",
+                                      "url":  "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Xi Urges Europe Towards Partnership",
+                       "text":  "China\u0027s President Xi Jinping met EU leaders Ursula von der Leyen and Antonio Costa, and separately Germany\u0027s Chancellor Friedrich Merz, urging partnership rather than de-risking.",
+                       "source":  {
+                                      "name":  "Newsquawk",
+                                      "url":  "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Japan Passes Food Tax Cut",
+                       "text":  "Japan\u0027s upper house has approved cutting the sales tax on food from 8 per cent to 1 per cent for two years from April 2027.",
+                       "source":  {
+                                      "name":  "Newsquawk",
+                                      "url":  "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Pound and Shares Start Week Quietly",
+                       "text":  "The FTSE 100 opened slightly lower, about 0.1 per cent down, with sterling near 1.29 dollars ahead of inflation figures and Thursday\u0027s Bank of England decision.",
+                       "source":  {
+                                      "name":  "Share Talk",
+                                      "url":  "https://share-talk.com/ftse-100-retreats-as-miners-fall-and-bp-agrees-north-sea-sale"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Italy Win Their First Under-17 World Cup",
+                       "text":  "Italy beat Spain 3-1 in the final to take the men\u0027s under-17 title for the first time.",
+                       "source":  {
+                                      "name":  "Anadolu",
+                                      "url":  "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Scottish Open Snooker Begins in Edinburgh",
+                       "text":  "First-round matches get under way today at the Meadowbank Sports Centre, with the tournament running until 20 December.",
+                       "source":  {
+                                      "name":  "World Snooker Tour",
+                                      "url":  "https://www.worldsnooker.com/tournaments/scottish-open/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Gamma-Ray Burst Blurs an Old Divide",
+                       "text":  "A burst detected in October by a student-led satellite lasted long enough to suggest a collapsing star, yet flickered like a merger of dense objects. Its origin is unconfirmed.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Elon Musk\u0027s SpaceX Rival Raises Billions",
+                       "text":  "Jeff Bezos\u0027s space company Blue Origin has raised more than 10 billion dollars in its first outside funding round, valuing it at over 140 billion dollars.",
+                       "source":  {
+                                      "name":  "Starlust",
+                                      "url":  "https://starlust.org/space-weekly-recap-december-5-december-11-2026-key-stories-you-may-have-missed/"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "neutral",
+                       "headline":  "Fossil Emissions Projected to Dip Slightly",
+                       "text":  "The Global Carbon Budget projects fossil carbon dioxide emissions falling 0.4 per cent in 2026, though total emissions including land use still rise. Scientists warn one year\u0027s fall is not yet a peak.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261208005303.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Ancient Helmet With a Bronze Beard",
+                       "text":  "A 2,300-year-old Thracian helmet with curled bronze whiskers, found by canal diggers in Bulgaria in 1972, is drawing fresh attention. It is held by the museum in Smolyan.",
+                       "source":  {
+                                      "name":  "Arkeonews",
+                                      "url":  "https://arkeonews.net/the-2300-year-old-bearded-thracian-helmet-bearing-traces-of-alexander-the-greats-army/"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Aston Martin F1 Drops Drone Maker",
+                       "text":  "The Formula One team has ended its partnership with Ondas, a company that builds Israeli attack drones.",
+                       "source":  {
+                                      "name":  "Sky News",
+                                      "url":  "https://news.sky.com/story/aston-martin-f1-team-ends-relationship-with-ondas-inc-company-making-israeli-attack-drone-13623581"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "Military Chief to Warn on Russia",
+                       "text":  "Sir Richard Knighton is due to say tonight that Russia will probably step up activity below the threshold of war against NATO states, while almost certainly not wanting war with the alliance.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+                                  }
+                   }
+               ]
+}
