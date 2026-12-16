@@ -1,0 +1,1772 @@
+{
+    "label":  "Midday Edition",
+    "number":  15,
+    "publishedAt":  "2026-12-16T17:10:16+00:00",
+    "stories":  [
+                    {
+                        "id":  "colorado-shrew",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "mammals",
+                                     "nature",
+                                     "wildlife"
+                                 ],
+                        "headline":  "A Tiny Shrew Is America\u0027s First New Land Mammal in Decades",
+                        "deck":  "Weighing about two grams, it had been hiding in the mountains of Colorado and in a university collection.",
+                        "body":  [
+                                     "Scientists at the University of Colorado Boulder have named a new species of shrew, the first new land mammal species recognised in the United States in more than 80 years.",
+                                     "The animal weighs about two grams and is known from only a small patch of the San Juan Mountains. Just nine individuals have been found so far."
+                                 ],
+                        "article":  [
+                                        "A mammal small enough to sit on a fingertip has been formally named as a new species in the United States. Researchers at the University of Colorado Boulder described it in the Journal of Mammalogy on Tuesday, and called it Sorex miipuvuchi, or the Miipʉvʉchi shrew.",
+                                        "The name comes from the Ute word for tiny, and honours the Indigenous people with ancestral ties to the region. It is well chosen. The shrew measures between 69 and 87 millimetres and weighs about two grams on average.",
+                                        "The story began in 2012, when Christy McCain\u0027s team came across a shrew it could not place while studying wildlife in Colorado\u0027s mountains. Its unusually small skull and distinctive teeth caught her attention. The researchers combed through their specimen collection, went back to the mountains in 2024 and caught two more.",
+                                        "Genetic testing and detailed scans of the skull then confirmed that the animal was a species nobody had described before.",
+                                        "So far it is known only from a small area of the San Juan Mountains in south-western Colorado, between about 7,600 and 8,500 feet above sea level. Only nine individuals have been found. Dr McCain said this suggests the shrew could be rare, and it probably has the smallest range of any mammal in the state.",
+                                        "New mammals are still being named around the world, but very seldom in a country as closely studied as the United States. Accounts differ on the exact gap: some put it at nearly 90 years, and one report dates the previous discovery of a land mammal to a pocket mouse in Texas in 1938.",
+                                        "The find is also a reminder of the value of museum and university collections, where specimens gathered for one purpose can answer a question years later. The next task is to learn how many of the shrews there are, where else they might live and how secure their mountain home is.",
+                                        "Shrews are easy to overlook. They are not rodents, although they are often mistaken for mice, and belong to the same broad group as moles and hedgehogs. Their tiny bodies lose heat quickly, so many species must eat very often, hunting insects, worms and other small creatures through leaf litter and grass. Most live short, hidden lives, which is one reason why even well-studied countries can still hold surprises among them. Telling one species from another often comes down to the shape of the teeth and skull, or to their DNA."
+                                    ],
+                        "context":  "Shrews are among the smallest and least studied mammals, and many species look almost identical. Modern genetic methods and three-dimensional skull scans are now separating animals that the eye cannot.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/colorado-shrew.jpg",
+                                      "caption":  "A cinereus shrew in Ontario, a relative of the new species (file photo; not Sorex miipuvuchi).",
+                                      "credit":  "Original: rpoort; this edit: MPF, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "A small brown shrew on a log"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/colorado-shrew-2.jpg",
+                                       "caption":  "Uncompahgre Peak in Colorado\u0027s San Juan Mountains, the range where the new shrew lives (file photo).",
+                                       "credit":  "Gregstoner88 (talk · contribs), CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A peak in the San Juan Mountains"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Axios Boulder",
+                                            "url":  "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"
+                                        },
+                                        {
+                                            "name":  "KKTV",
+                                            "url":  "https://www.kktv.com/news/local-news/scientists-at-cu-discover-new-species-of-shrew-first-new-us-land-mammal-discovery-in-more-than-80-years"
+                                        },
+                                        {
+                                            "name":  "New Atlas",
+                                            "url":  "https://newatlas.com/biology/first-us-land-mammal/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bbc-levy",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bbc",
+                                     "licence fee",
+                                     "uk politics",
+                                     "cost of living"
+                                 ],
+                        "headline":  "BBC Licence Fee to Become £150 Levy on Every Home",
+                        "deck":  "The charge will be £30 cheaper from 2028, but every household will pay it whether or not it uses the BBC.",
+                        "body":  [
+                                     "Culture Secretary Lisa Nandy told MPs on Wednesday that the £180 TV licence will be replaced in 2028 by a £150 National Media Licence paid by all households.",
+                                     "She said the BBC would \"die\" without a new funding model. Critics say the plan amounts to a new tax, and question how it will be enforced."
+                                 ],
+                        "article":  [
+                                        "The television licence is to be replaced by a charge on every home in the country, the biggest change to the way the BBC is paid for in decades.",
+                                        "Culture Secretary Lisa Nandy told the Commons on Wednesday that the £180 licence will become a £150 National Media Licence from 2028. All households will be liable, whether or not they watch or listen to the BBC. She said the change would cut bills for 23 million households, and that the £5 rise due next April, to £185, has been scrapped.",
+                                        "There will also be a £100 concessionary rate for those who need it most and a hardship fund, with the details to be consulted on in the new year. Existing concessions will remain. TV Licensing will continue to collect the money.",
+                                        "The plan comes with conditions. The BBC must move its headquarters out of London within ten years, along with more of its commissioning power, and set up regional boards. It is expected to invest more in technology and the iPlayer, double the number of local news reporters and do more against misinformation. Political appointments to its board will end from 2028, apart from the chair.",
+                                        "Ms Nandy said the institution would \"die\" without reform. Prime Minister Andy Burnham defended the plan, arguing that it was not fair or sustainable that about 80 per cent of households pay while an estimated 95 per cent use BBC services.",
+                                        "Opponents disagree. Reform UK leader Nigel Farage called the charge \"extortion\" and has pledged to abolish the licence fee. Dame Caroline Dinenage, who chairs the Commons culture committee, said the government had settled on a half-baked proposal without a clear idea of how the levy would be collected or enforced. Reports say the Conservatives have likened it to a poll tax and would reverse it.",
+                                        "The new system needs Parliament\u0027s approval. BBC Director-General Matt Brittin is due to say more in the new year about how the corporation will be held to account.",
+                                        "The idea of a household charge is not new. Germany replaced its device-based licence with a fee paid by each household in 2013, and several other European countries have moved away from a traditional television licence, some towards general taxation or levies. In Britain the argument has centred on how to keep the BBC independent of ministers while paying for it fairly, and on the cost and controversy of prosecuting people who do not pay. The corporation operates under a Royal Charter, the current version of which runs to the end of 2027, so the funding decision forms part of a wider settlement about its future."
+                                    ],
+                        "context":  "The licence fee has paid for the BBC since its earliest days, but the number of households paying has fallen as viewers move to streaming services.",
+                        "perspectives":  "The government says a charge on every home is fairer, cheaper for most payers and needed to secure the BBC\u0027s future. Critics say people who do not use the BBC should not be made to pay for it, and that enforcement has not been worked out.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/bbc-levy.jpg",
+                                      "caption":  "BBC Broadcasting House in central London (file photo).",
+                                      "credit":  "Les Hull, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Broadcasting House"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/bbc-levy-2.jpg",
+                                       "caption":  "Culture Secretary Lisa Nandy (file photo).",
+                                       "credit":  "Lauren Hurley / No 10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Lisa Nandy"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News UK / Evening Standard",
+                                            "url":  "https://uk.news.yahoo.com/bbc-move-hq-london-two-134316354.html"
+                                        },
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news/2026-12-16/burnham-defends-plans-to-replace-bbc-licence-fee-with-150-household-levy"
+                                        },
+                                        {
+                                            "name":  "Irish News",
+                                            "url":  "https://www.irishnews.com/news/uk/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-150-annual-levy-CHMPRQ75EBJ2LDNRK6J7XCJFDM/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "turner-memo",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "us politics",
+                                     "trump",
+                                     "diplomacy"
+                                 ],
+                        "headline":  "Inquiry Ordered as Ambassador\u0027s Frank Memo on Trump Leaks",
+                        "deck":  "Sir Christian Turner told the Prime Minister the President would be more angry bird than lame duck.",
+                        "body":  [
+                                     "Downing Street has opened a leak inquiry after The Times published parts of a briefing from Britain\u0027s ambassador in Washington to Andy Burnham.",
+                                     "Sir Christian Turner wrote that Donald Trump\u0027s \"friendship\" with Vladimir Putin was blocking progress on Ukraine. Mr Trump replied that the relationship was \"a positive, not a negative\"."
+                                 ],
+                        "article":  [
+                                        "A confidential assessment of Donald Trump written for the Prime Minister has become public, setting off an inquiry in Whitehall and an awkward moment in relations with Washington.",
+                                        "The note from Sir Christian Turner, Britain\u0027s ambassador to the United States, was prepared before the G20 summit in Florida. Parts of it were published by The Times. In it, Sir Christian said the President\u0027s team would take a combative line after heavy Republican losses in the midterm elections, and that Mr Trump would be \"more angry bird than lame duck\".",
+                                        "Downing Street said the phrase was borrowed from a headline in The Economist in November. The ambassador also wrote that Mr Trump\u0027s hostility towards Iran and his \"friendship\" with President Putin of Russia were standing in the way of progress, leaving him facing stalemates on both Iran and Ukraine. He said the appointment of Stephen Miller as White House chief of staff signalled a doubling down.",
+                                        "Mr Burnham told Sky News the memo should never have been leaked and that anyone found responsible would face serious consequences. He called the leak regrettable. Downing Street did not dispute what the memo said, stressed the special relationship and would not say whether the Prime Minister shares the ambassador\u0027s view.",
+                                        "Asked about it, Mr Trump defended his links with the Russian leader and said he liked Mr Burnham.",
+                                        "Ambassadors are expected to send home blunt judgments precisely because they are not meant to be read by the host government. When they are, the damage can be serious. In 2019, during Mr Trump\u0027s first term, Sir Kim Darroch resigned after leaked cables in which he had called the administration inept, and the President said he would no longer deal with him.",
+                                        "There is no indication so far that the White House will treat Sir Christian in the same way. The leak inquiry will look at who had access to the document and how it reached a newspaper.",
+                                        "Sir Christian is a career diplomat who previously served as High Commissioner to Kenya and to Pakistan, and as Britain\u0027s ambassador in Washington he holds one of the most sensitive posts in the diplomatic service. The job depends on access to the White House, so any sign that the President regards an envoy as hostile can limit what that person is able to do. Leaked telegrams and briefings are rare, partly because circulation is restricted. Investigations of this kind examine who received the document, and in the past they have not always identified the person responsible. The government\u0027s immediate task is to show that the relationship can carry on as normal."
+                                    ],
+                        "context":  "The leak comes as Britain tries to keep Washington engaged on Ukraine, and follows a G20 summit where US and European differences over Russia were on display.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/turner-memo.jpg",
+                                      "caption":  "Sir Christian Turner, British ambassador to the United States (official portrait).",
+                                      "credit":  "Foreign office, OGL v1.0, via Wikimedia Commons",
+                                      "alt":  "Sir Christian Turner"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/turner-memo-2.jpg",
+                                       "caption":  "The British Embassy in Washington (file photo).",
+                                       "credit":  "ajay_suresh, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "British Embassy building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769"
+                                        },
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/world/2026/12/16/uk-investigating-leak-ambassadors-angry-bird-trump-memo/"
+                                        },
+                                        {
+                                            "name":  "ABC News Australia",
+                                            "url":  "https://www.abc.net.au/news/2026-12-16/uk-ambassador-trump-memo-leak-andy-burnham/107504594"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "kyiv-swap",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "kyiv"
+                                 ],
+                        "headline":  "Missiles Hit Kyiv as Largest Prisoner Swap Begins",
+                        "deck":  "At least seven died in the capital hours before Russia and Ukraine each released 500 captives.",
+                        "body":  [
+                                     "Russian ballistic missiles killed at least seven people in Kyiv overnight and cut heating in parts of the city in below-freezing weather.",
+                                     "The strikes came as the biggest prisoner exchange of the war got under way in Belarus, with each side handing over 500 people."
+                                 ],
+                        "article":  [
+                                        "War and diplomacy collided on Wednesday, as families waited for prisoners to come home while rescuers worked in the Ukrainian capital.",
+                                        "Ballistic missiles struck Kyiv on Tuesday night, killing at least seven people. Reports of the number injured range from 12 to 20, and Ukrainian officials said children were among them. The city\u0027s mayor said critical infrastructure was damaged and heating was disrupted in several districts. One person was also killed in the city of Dnipro and two in the Kirovohrad region.",
+                                        "Hours later an exchange of prisoners began in Belarus. Russia\u0027s defence ministry said each side had handed over 500. Ukraine\u0027s coordination centre for prisoners of war described the agreed exchanges as the largest ever.",
+                                        "The swap was brokered in three-way talks involving the United States. American envoys Steve Witkoff and Jared Kushner oversaw it, and Mr Kushner said the aim was to free 3,400 people in total.",
+                                        "President Volodymyr Zelensky, speaking in Paris, accused Moscow of undermining the progress. \"Putin\u0027s goal is to break us this winter,\" he said, arguing that Russia had lost the initiative on the battlefield and was aiming more at civilians. He has also said the United States deliberately delayed supplies of air defence interceptors for months, and President Emmanuel Macron of France urged faster deliveries.",
+                                        "At the G20 earlier this week President Trump said Mr Zelensky did not want a deal and should hold elections.",
+                                        "Both sides have confirmed pauses in fighting over Christmas and the New Year. The wider peace talks remain deadlocked, including over territory.",
+                                        "Ukraine\u0027s winters have become a recurring front in the war. Since late 2022 Russia has repeatedly aimed missiles and drones at power stations, substations and heating networks, leaving households in the cold and forcing emergency repairs. Ukraine has in turn used long-range drones against oil refineries and other targets inside Russia. Interceptor missiles for systems such as the American-made Patriot are in short supply worldwide, and ballistic missiles are among the hardest weapons to stop, which is why Kyiv presses its allies so often for more. Prisoner exchanges, by contrast, have continued in stages throughout the fighting, with the Gulf states and others acting as go-betweens at various times. Many families still do not know whether missing relatives are alive."
+                                    ],
+                        "context":  "Prisoner exchanges have been one of the few areas where Russia and Ukraine have cooperated since the full-scale invasion of 2022.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/kyiv-swap.jpg",
+                                      "caption":  "Ukrainian President Volodymyr Zelensky (file photo).",
+                                      "credit":  "Press Service of the President of Ukraine, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Volodymyr Zelensky"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/kyiv-swap-2.jpg",
+                                       "caption":  "US envoy Steve Witkoff, who helped to oversee the exchange (file photo).",
+                                       "credit":  "U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Steve Witkoff"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ / AFP",
+                                            "url":  "https://www.rte.ie/news/2026/1216/1603064-russia-ukraine/"
+                                        },
+                                        {
+                                            "name":  "RFE/RL",
+                                            "url":  "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/16/at-least-seven-killed-as-russia-strikes-kyiv-despite-start-of-two-day-prisoner-swap"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "akhtar-sentence",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "courts",
+                                     "terrorism",
+                                     "national security"
+                                 ],
+                        "headline":  "Slough Man Jailed for 20 Years Over Terror Plot",
+                        "deck":  "Ilyas Akhtar had admitted arson, a hoax bomb and preparing terrorist acts.",
+                        "body":  [
+                                     "A 22-year-old from Slough has been sentenced at the Old Bailey to 20 years in prison, with a further 10 years on licence.",
+                                     "Ilyas Akhtar admitted preparing terrorist acts over 11 months, including three arson attacks and a bomb hoax at a supermarket."
+                                 ],
+                        "article":  [
+                                        "A young man who set fires around Slough and considered attacking a military barracks has been jailed for 20 years.",
+                                        "Ilyas Akhtar, 22, of Cress Road, was sentenced at the Old Bailey on Wednesday and will serve a further 10 years on licence. He had pleaded guilty to preparing terrorist acts, possessing terrorist information, making a bomb hoax and three counts of arson.",
+                                        "The court heard that between July 2024 and May 2025 he gathered al-Qaida material, researched knives, poison and explosives, and acquired parts for an explosive device. He was 19 and 20 at the time and had not previously come to the attention of police.",
+                                        "In February 2025 he went to Victoria Barracks in Windsor carrying knives, but later said he had lacked the confidence to attack. In April he started a small fire at St Peter\u0027s Church in Chalvey. In May he left a hoax bomb outside an Asda store, forcing an evacuation, set fire to Slough Ice Arena and then to Salt Hill Activity Centre, where his campaign ended with his arrest.",
+                                        "Asked whether he had been planning a terrorist attack, he replied: \"Pretty much, yeah.\" Prosecutors said he held an extreme Islamist outlook and acted alone, and the court heard he had spoken of wanting to kill the King and other members of the Royal Family.",
+                                        "The judge, Mrs Justice Cheema-Grubb, said he was no keyboard warrior, and there will be no early release.",
+                                        "Counter Terrorism Police called him a very dangerous individual who could have killed a very large number of people. The case is a reminder of the difficulty of spotting people who plan alone and are not already known to the authorities.",
+                                        "An extended sentence or extended licence period means that an offender remains under supervision for longer after release, and can be recalled to prison for breaking the conditions. Terrorism offences in England and Wales have carried tighter release rules since changes made after attacks in London in 2019 and 2020. Preparing acts of terrorism was made a specific offence by the Terrorism Act 2006, allowing police to step in while a plot is still being planned. Anyone worried that someone is being drawn towards extremism can contact the police, and the government runs a programme called Prevent that aims to intervene before a crime is committed."
+                                    ],
+                        "context":  "Security services have warned for several years that lone individuals radicalised online make up a significant share of the terrorist threat in the UK.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/akhtar-sentence.jpg",
+                                      "caption":  "The Central Criminal Court, known as the Old Bailey, where Akhtar was sentenced (file photo).",
+                                      "credit":  "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "The Old Bailey"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/akhtar-sentence-2.jpg",
+                                       "caption":  "Victoria Barracks in Windsor, which the court heard Akhtar visited with knives (file photo).",
+                                       "credit":  "Gordon Griffiths, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Victoria Barracks"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Rayo News",
+                                            "url":  "https://www.hellorayo.co.uk/magic-classical/uk/news/ilyas-akhtar-slough-sentenced"
+                                        },
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://ukpulse.co.uk/news/man-jailed-for-20-years-over-terror-attack-plots"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "robinson-sentenced",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "courts",
+                                     "tommy robinson",
+                                     "harassment"
+                                 ],
+                        "headline":  "Tommy Robinson Given Suspended Term for Harassing Journalists",
+                        "deck":  "The judge said he had intended to maximise the fear and distress of two reporters.",
+                        "body":  [
+                                     "Tommy Robinson has been given a 12-month prison sentence, suspended, for harassing two journalists in 2024.",
+                                     "Southwark Crown Court also imposed restraining orders and ordered him to pay £5,000 in prosecution costs. He denied wrongdoing."
+                                 ],
+                        "article":  [
+                                        "The activist Tommy Robinson will not go to prison immediately for harassing journalists, after a judge suspended his sentence.",
+                                        "Robinson, 44, whose legal name is Stephen Yaxley-Lennon, was sentenced at Southwark Crown Court on Wednesday to 12 months. Al Jazeera and AFP report that the term is suspended for two years, although some other accounts give a one-year suspension.",
+                                        "A jury had convicted him in October, by a majority of 10 to two, of harassing the freelance reporter Andrew Young and the Daily Mail editor Jacob Dirnhuber in 2024, through messages, calls and posts. The court heard he had used private investigators to find home addresses, including that of the Mail\u0027s editor-in-chief, Ted Verity.",
+                                        "Judge John Cavanagh said Robinson had behaved aggressively and thoroughly unpleasantly, and had intended to maximise the fear and distress caused. He also told him that he was not being sentenced for his political or social views.",
+                                        "The judge imposed restraining orders barring Robinson from contacting the two men or their families. Breaking them carries a maximum of five years in prison. He was also ordered to pay £5,000 towards prosecution costs.",
+                                        "Robinson argued that his own family\u0027s safety had been put at risk because an article revealed where they were staying on holiday. He was defiant outside court, saying he had been there \"because I\u0027m Tommy Robinson\", while supporters sang.",
+                                        "He has 14 previous convictions for 17 offences. He faces a further trial in 2027 over an allegation that he refused to give police the PIN for his phone under counter-terrorism law.",
+                                        "A suspended sentence is a prison term that is not served unless the offender commits another offence or breaks the conditions set by the court during the suspension period. If that happens, the judge can order some or all of it to be served. Robinson has been jailed before, including for contempt of court. Journalists\u0027 organisations have long warned that reporters face threats and harassment for covering public figures, including visits to their homes. His supporters, for their part, argue that he is treated more harshly than others. Courts in England are required to set sentences according to published guidelines, which weigh the harm caused, the level of intent and any previous convictions."
+                                    ],
+                        "context":  "Robinson founded the English Defence League in 2009 and remains a prominent and divisive figure, with a large online following.",
+                        "perspectives":  "The court found that Robinson\u0027s conduct was harassment that caused fear of violence. Robinson maintains he was protecting his family and has said he is targeted because of who he is.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/robinson-sentenced.jpg",
+                                      "caption":  "Southwark Crown Court in London, where the sentence was passed (file photo).",
+                                      "credit":  "Jorge Franganillo, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Southwark Crown Court"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/robinson-sentenced-2.jpg",
+                                       "caption":  "Outside Southwark Crown Court (file photo).",
+                                       "credit":  "Southbanksteve, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Court entrance"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term"
+                                        },
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "burnham-eu",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "burnham",
+                                     "brexit",
+                                     "europe"
+                                 ],
+                        "headline":  "Burnham No Longer Certain He Wants to Rejoin EU",
+                        "deck":  "The Prime Minister\u0027s doubts come a day before his ten-year plan sets out options on Europe.",
+                        "body":  [
+                                     "Andy Burnham has said he \"can\u0027t really say for certain\" whether he wants Britain to rejoin the European Union in his lifetime.",
+                                     "It marks a cooler tone than in October. He says he still wants closer ties, and pro-EU campaigners say they are disappointed."
+                                 ],
+                        "article":  [
+                                        "The Prime Minister has stepped back from his earlier enthusiasm for one day returning to the European Union.",
+                                        "Speaking to GB News at the G20 summit in Miami on Tuesday, Andy Burnham was asked whether he still hoped Britain would rejoin in his lifetime. \"I can\u0027t really say for certain, actually,\" he replied.",
+                                        "He pointed to a Europe that is changing, and to elections due in 2027, particularly in France. He said he still favoured a closer relationship with the country\u0027s nearest neighbours and largest market, and that the public would ultimately decide. In October he had repeated that he would like to see Britain rejoin.",
+                                        "The Independent reports that several senior ministers, including Chancellor John Healey, Home Secretary Shabana Mahmood and Health Secretary Yvette Cooper, had urged him not to reopen the Brexit argument.",
+                                        "Reaction divided along familiar lines. Mike Galsworthy of the European Movement UK called for a structured national conversation, including citizens\u0027 assemblies. A spokesman for Keep Britain Out said the shift showed that its side was winning, and an ally of Nigel Farage claimed credit for the Reform UK leader\u0027s campaign.",
+                                        "Attention now turns to Thursday, when Mr Burnham is due to publish his ten-year plan for Britain. It is expected to set out options for the relationship with Europe without endorsing any one of them.",
+                                        "In the meantime the government has fast-tracked a bill to put into effect a reset agreement with Brussels covering food checks, youth mobility and emissions trading.",
+                                        "Relations with the EU are governed mainly by the trade and cooperation agreement signed at the end of 2020, which allows goods to move without tariffs or quotas but not without checks and paperwork. Since then governments have sought smaller improvements rather than a return to the single market or customs union. Opinion polls in recent years have generally suggested that more people think leaving was a mistake than think it was right, but rejoining would require a new negotiation, the agreement of every member state and probably a referendum. New members are also expected to accept the bloc\u0027s rules, including in principle its single currency, which many voters would view warily."
+                                    ],
+                        "context":  "Britain voted to leave the EU in 2016 and left in 2020. Both main parties have since been wary of reopening the question of membership.",
+                        "perspectives":  "Supporters of rejoining argue that closer ties are an economic necessity and that the public should be consulted. Opponents say the 2016 result settled the matter and that the EU\u0027s direction is a further reason to stay out.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/burnham-eu.jpg",
+                                      "caption":  "Prime Minister Andy Burnham (official portrait).",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Andy Burnham"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/burnham-eu-2.jpg",
+                                       "caption":  "The Berlaymont building in Brussels, headquarters of the European Commission (file photo).",
+                                       "credit":  "EmDee, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Berlaymont building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/andy-burnham-now-suggests-uncertain-081400241.html"
+                                        },
+                                        {
+                                            "name":  "AOL",
+                                            "url":  "https://www.aol.co.uk/articles/burnham-unsure-uk-rejoin-eu-071246000.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "boe-decision",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cost of living",
+                                     "interest rates",
+                                     "bank of england",
+                                     "mortgages"
+                                 ],
+                        "headline":  "Bank of England Rate Decision Looks Too Close to Call",
+                        "deck":  "A rise to 4.25% is slightly the favourite at noon on Thursday, despite softer price data.",
+                        "body":  [
+                                     "The Bank of England announces its last interest rate decision of 2026 on Thursday. A slim majority of economists expect a rise from 4% to 4.25%.",
+                                     "Inflation held at 3.6% in November, below the Bank\u0027s own forecast, while business activity has weakened and the pound has fallen."
+                                 ],
+                        "article":  [
+                                        "Homeowners, savers and businesses will learn at noon on Thursday whether borrowing is about to become more expensive again.",
+                                        "The Bank of England\u0027s rate currently stands at 4 per cent, after a quarter-point rise in early November. A Reuters poll published on 11 December found 34 of 60 economists expecting a further increase to 4.25 per cent, a narrow majority that had only just formed. Market estimates of the chance of a rise vary considerably, from about 72 per cent to more than 90 per cent.",
+                                        "Goldman Sachs and Deutsche Bank both forecast a rise, but each calls it close. Goldman expects the nine-member committee to split five to four.",
+                                        "The evidence cuts both ways. Figures on Wednesday showed annual inflation unchanged at 3.6 per cent in November, lower than the 3.8 per cent the Bank had forecast, though still well above its 2 per cent target. Pay growth has slowed to its weakest since 2020 and unemployment is 4.7 per cent. An early survey of business activity for December slipped to a six-month low.",
+                                        "Sterling fell on the news, touching a 20-month low of about 1.27 dollars. Traders reasoned that softer data weakens the case for a long run of rate rises in Britain, at a time when the US Federal Reserve has just raised its own rate to a range of 4 to 4.25 per cent.",
+                                        "For households with tracker or variable-rate mortgages, a quarter-point rise would feed through quickly. Those on fixed deals would be unaffected until their term ends, although the price of new fixes tends to move ahead of the Bank\u0027s decisions.",
+                                        "The wording of the announcement and the split of the vote will matter as much as the decision itself, as economists are divided over where rates go in 2027.",
+                                        "Interest rates are set by the Monetary Policy Committee, made up of the Governor, the deputy governors, the chief economist and four external members appointed by the Chancellor. It meets eight times a year. Each member has one vote, and the Governor has a casting vote if the committee is tied. Its main task, given by the government, is to keep inflation at 2 per cent. Rate changes take time to work through the economy, often a year or more, so members have to judge where prices are likely to be heading rather than simply where they are today. That is why the committee often splits when the data point in different directions, as they do now."
+                                    ],
+                        "context":  "The Bank raises rates to cool demand and bring inflation down, but higher rates can also slow hiring and investment.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/boe-decision.jpg",
+                                      "caption":  "The Bank of England in the City of London (file photo).",
+                                      "credit":  "acediscovery, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Bank of England"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/boe-decision-2.jpg",
+                                       "caption":  "Bank of England Governor Andrew Bailey (file photo, cropped).",
+                                       "credit":  "Office of U.S. Ambassador to U.K., Public domain, via Wikimedia Commons",
+                                       "alt":  "Andrew Bailey"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters via Yahoo Finance",
+                                            "url":  "https://finance.yahoo.com/economy/policy/articles/boe-hike-rates-4-25-122946303.html"
+                                        },
+                                        {
+                                            "name":  "Investing.com",
+                                            "url":  "https://za.investing.com/news/economy-news/boe-preview-economists-expect-a-december-hike-but-split-on-2027-path-4626735"
+                                        },
+                                        {
+                                            "name":  "FXStreet",
+                                            "url":  "https://www.fxstreet.com/news/forex-today-british-pound-drops-to-20-month-low-on-soft-inflation-reading-focus-shifts-to-pmi-data-202612160735"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "food-supply",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "food",
+                                     "farming",
+                                     "cost of living",
+                                     "uk politics"
+                                 ],
+                        "headline":  "UK Food Supply Is Dangerously Exposed, MPs Warn",
+                        "deck":  "The Public Accounts Committee says there is no long-term strategy or full plan for a serious disruption.",
+                        "body":  [
+                                     "Britain is badly underprepared for a major shock to its food supply, a committee of MPs has warned.",
+                                     "It names climate change, global instability and cyber attacks as growing threats, and wants a full contingency plan by the end of 2027."
+                                 ],
+                        "article":  [
+                                        "A cross-party committee of MPs says the government could not be confident of keeping the country fed in a serious crisis.",
+                                        "In a report on the resilience of the food supply, the Commons Public Accounts Committee concludes that ministers have neither a long-term food security strategy nor a complete contingency plan for major disruption.",
+                                        "The committee points to three growing dangers: climate change, geopolitical instability and cyber attacks. Coverage of the report says MPs also linked recent poor harvests to extreme weather, and noted higher fertiliser prices since the war with Iran. One account says the committee described a \"perfect storm\".",
+                                        "The MPs are critical of the pace of government policy, and say engagement between the Department for Environment, Food and Rural Affairs and the food industry has been \"sporadic\", which has hampered efforts to make supply chains more robust.",
+                                        "They want a contingency plan covering the whole chain, from farm to shop, by the end of 2027. They also want food to be formally recognised as critical national infrastructure, and a comprehensive food strategy.",
+                                        "The department says the government has been clear that food security is national security. It has not committed to the committee\u0027s timetable, but says it hopes to meet it. Trade bodies described the report as a wake-up call.",
+                                        "Ministers are normally expected to reply formally to the committee\u0027s recommendations. The warning follows a separate report this week from MPs and peers on the country\u0027s wider readiness for conflict, and recent advice to households to keep some supplies at home.",
+                                        "Recent years have shown how quickly shelves can be affected. Shoppers saw gaps during the early weeks of the pandemic in 2020, again when a shortage of lorry drivers disrupted deliveries in 2021, and in early 2023 when supermarkets limited sales of some salad vegetables after poor weather abroad. Cyber attacks on British retailers in 2025 also disrupted stock systems. The country produces well over half of the food it eats, but depends on imports for much of its fruit and vegetables, along with animal feed and fertiliser. Farmers have argued that food production needs a more prominent place in government planning, alongside environmental goals."
+                                    ],
+                        "context":  "Britain imports a large share of its food, especially fresh fruit and vegetables, and relies on tightly timed deliveries with limited stocks.",
+                        "perspectives":  "The committee says planning is too slow and too thin. The government says it treats food security as a matter of national security.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/food-supply.jpg",
+                                      "caption":  "Wheat in an English field (file photo).",
+                                      "credit":  "Graham Robson, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Wheat field"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/food-supply-2.jpg",
+                                       "caption":  "A British supermarket (file photo).",
+                                       "credit":  "Chris Downer, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Supermarket"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Grocer",
+                                            "url":  "https://www.thegrocer.co.uk/news/uk-food-supply-dangerously-exposed-to-supply-chain-shocks-mps-warn/726968.article"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/uk-food-supply-alarmingly-exposed-000100262.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "flu-funding",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "flu",
+                                     "hospitals",
+                                     "social care"
+                                 ],
+                        "headline":  "£30m for Hospitals as Flu Beds Reach Record",
+                        "deck":  "Flu patients filled an average of 5,793 beds a day, up 51% in a week.",
+                        "body":  [
+                                     "The government is putting £30 million into short-term care to help the busiest hospitals discharge patients who are well enough to leave.",
+                                     "It comes as flu bed use in England hit a weekly high, although there are early signs the growth in cases may be slowing."
+                                 ],
+                        "article":  [
+                                        "Hospitals in England are under heavy pressure from an early flu season, and ministers have announced extra money aimed at freeing up beds.",
+                                        "An average of 5,793 beds a day were occupied by flu patients in the latest week, up 51 per cent on the week before and reported as the highest weekly average on record. More than three quarters of NHS trusts were above 92 per cent bed occupancy in the week to 6 December.",
+                                        "The new £30 million will pay for short-term support so that people can leave hospital: home assessments and adaptations, temporary live-in carers and rehabilitation. Some 13,831 beds are occupied by patients who no longer need to be there.",
+                                        "Health Secretary Yvette Cooper said no one should be waiting days or weeks in a hospital bed when they are ready to go home. Professor Ramani Moonesinghe of NHS England said reducing delayed discharges was essential to tackling corridor care.",
+                                        "The government wants corridor care ended at more than a third of trusts by March and at all of them within two years. The money will go to the worst-affected areas in the coming weeks.",
+                                        "The UK Health Security Agency\u0027s latest surveillance report describes flu as high and still rising, with some signs that growth is slowing. Its early estimates suggest this winter\u0027s vaccine cuts the risk of hospital admission by about 45 per cent in children, 35 per cent in adults under 65 and 25 per cent in older people.",
+                                        "More than 18 million flu jabs have been given so far, over 600,000 more than a year ago. The next weekly figures are due on Thursday.",
+                                        "Flu vaccination is free on the NHS for older people, pregnant women, young children and those with certain long-term conditions, among others, and remains worthwhile even late in the season. Health officials advise anyone with flu-like symptoms to rest, drink fluids and try to avoid contact with vulnerable people, and to ring NHS 111 if they are worried. Emergency departments should be used for serious illness. Washing hands often and covering coughs can slow the spread, particularly over the Christmas period when families from different generations gather together indoors."
+                                    ],
+                        "context":  "Winter pressure on the NHS is made worse when social care cannot take on patients who are ready to leave, a problem highlighted this week by Baroness Casey\u0027s review.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/flu-funding.jpg",
+                                      "caption":  "Ambulances outside Darent Valley Hospital in Kent (file photo).",
+                                      "credit":  "Elshad, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Ambulances outside a hospital"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/flu-funding-2.jpg",
+                                       "caption":  "Health Secretary Yvette Cooper (official portrait).",
+                                       "credit":  "Lauren Hurley / No 10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Yvette Cooper"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Your Harlow",
+                                            "url":  "https://www.yourharlow.com/2026/12/16/flu-hit-hospitals-to-get-30-million-boost/"
+                                        },
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-10-december-2026-week-50"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tube-strikes-off",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "transport",
+                                     "strikes",
+                                     "london",
+                                     "christmas"
+                                 ],
+                        "headline":  "Christmas Tube Strikes Called Off After Late Talks",
+                        "deck":  "The RMT has suspended four walkouts, including two that would have hit the run-up to Christmas.",
+                        "body":  [
+                                     "London Underground passengers have been spared pre-Christmas disruption after the RMT union suspended its planned strikes.",
+                                     "Four 24-hour walkouts, the first due on Thursday, are off after a third round of talks with Transport for London."
+                                 ],
+                        "article":  [
+                                        "Christmas shoppers and party-goers in London can travel as planned after the RMT called off its latest Tube strikes.",
+                                        "The union suspended four 24-hour walkouts, including those due on 17 and 19 December and dates in January, following a third round of talks at the conciliation service Acas on Tuesday night.",
+                                        "The dispute concerns Transport for London\u0027s plan for a voluntary four-day week for Tube drivers and the working conditions attached to it. The union said new proposals had been made on how duties are linked together, how changes are notified, staff cover and union representation.",
+                                        "The RMT general secretary, Eddie Dempsey, said the proposals could form the basis for constructive talks, but stressed that the union keeps its mandate to act if the issues are not settled.",
+                                        "London\u0027s Mayor, Sir Sadiq Khan, called it good news for Londoners, visitors and businesses. Transport for London described its offer as voluntary proposals. The drivers\u0027 union Aslef welcomed the changes, saying they gave its members the best conditions on the rail network.",
+                                        "The peace is not yet permanent. Reports say further strikes are still pencilled in for February.",
+                                        "Travel over the holidays is not entirely clear elsewhere. No trains run on Christmas Day, and strikes have been announced at some operators, including TransPennine Express and Chiltern Railways, on certain dates. Passengers are advised to check before setting off.",
+                                        "The London Underground carries millions of passenger journeys on a typical working day, and even a one-day stoppage can send commuters on to buses, bicycles and overground trains. Drivers are represented mainly by two unions, Aslef and the RMT, which have at times taken different views of the same proposals. A four-day week in this case means fitting working hours into fewer, longer shifts, which some staff welcome for the extra days off and others fear will be more tiring or less flexible. TfL has presented the change as optional. Further talks in the new year will show whether the two sides can settle the details. For businesses, the timing matters a great deal. Restaurants, pubs and theatres take a large share of their yearly income in December, and earlier strikes have left some reporting cancelled bookings. Visitors planning trips into the capital for shows, shopping or Christmas lights can now do so with more confidence."
+                                    ],
+                        "context":  "December is one of the busiest months for London\u0027s hospitality, retail and theatre businesses, which depend heavily on the Underground.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/tube-strikes-off.jpg",
+                                      "caption":  "A London Underground train (file photo).",
+                                      "credit":  "Tom Page from London, UK, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Tube train"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/tube-strikes-off-2.jpg",
+                                       "caption":  "The view from an Underground driver\u0027s cab (file photo).",
+                                       "credit":  "maggie jones., Public domain, via Wikimedia Commons",
+                                       "alt":  "View from a driver\u0027s cab"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Inside Croydon",
+                                            "url":  "https://insidecroydon.com/2026/12/16/rmt-suspends-its-proposed-pre-christmas-tube-strike-action"
+                                        },
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/christmas-tube-strikes-called-off-tfl-confirms-5HjdpXJ_2/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "states-sue-ai",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "courts",
+                                     "ai safety",
+                                     "us politics"
+                                 ],
+                        "headline":  "Four US States Sue AI Firms to Halt Riskiest Models",
+                        "deck":  "Nine companies, American and Chinese, are named in a bid to require independent safety checks.",
+                        "body":  [
+                                     "The attorneys general of four states have asked a federal court to stop AI developers training and releasing high-risk models until independent monitors judge them safe.",
+                                     "OpenAI, Anthropic, Google, Meta and SpaceX are among nine firms named. No court has yet ruled."
+                                 ],
+                        "article":  [
+                                        "A new front has opened in the argument over how to control artificial intelligence, with four American states going to court to slow the most advanced systems.",
+                                        "Rhode Island, Kentucky, New Mexico and New Hampshire filed their case on Wednesday in the federal court in Rhode Island. It names nine companies: OpenAI, Anthropic, Google, Meta and SpaceX from the United States, and Alibaba, DeepSeek, Moonshot AI and Z.ai from China.",
+                                        "The states want a preliminary injunction halting the training and release of what they call high-risk frontier models until independent monitors have verified that they are safe. They argue that the development is abnormally dangerous and a public nuisance, and also allege negligence and breaches of a federal law protecting children\u0027s privacy online.",
+                                        "Unusually, the filing does not ask for financial penalties, and says it is not aimed at the everyday commercial AI tools that many people already use.",
+                                        "One of the hardest questions will be where to draw the line. The definition of \"high-risk\" will decide which products and companies are covered, and the courts have little precedent to guide them.",
+                                        "Reports say the court is expected to set a fast timetable, requiring the American companies to respond within weeks. Most accounts list four states as plaintiffs, although one has reported a fifth.",
+                                        "The case adds to pressure from several directions. This week Australia\u0027s prime minister pressed AI company chiefs on keeping humans in control, President Trump said AI needed some rules but not too many, and the US and China agreed at the G20 to open a dialogue on the technology.",
+                                        "State attorneys general have often used the courts to tackle national issues before Congress has acted. Coalitions of states brought major cases against tobacco companies in the 1990s, and more recently against drug firms over opioids and against social media companies over harm to children. Public nuisance, one of the claims in the new case, was central to some of those actions, with mixed results. The AI companies are expected to contest whether a court can halt the development of a technology, and whether the harms described are concrete enough to decide. Any ruling could be appealed, so a final answer may take years even if an early decision comes quickly."
+                                    ],
+                        "context":  "There is no comprehensive federal law on advanced AI in the United States, so states have increasingly acted on their own.",
+                        "perspectives":  "The states argue that powerful systems should be proved safe before release. Industry and some politicians have warned that heavy restrictions could hold back innovation and hand an advantage to rivals abroad.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/states-sue-ai.jpg",
+                                      "caption":  "OpenAI chief executive Sam Altman, whose company is among those named (file photo).",
+                                      "credit":  "TechCrunch, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Sam Altman"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/states-sue-ai-2.jpg",
+                                       "caption":  "Anthropic chief executive Dario Amodei, whose company is also named (file photo).",
+                                       "credit":  "TechCrunch, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Dario Amodei"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Rhode Island Current",
+                                            "url":  "https://rhodeislandcurrent.com/2026/12/16/rhode-island-ag-joins-3-other-ags-to-sue-high-risk-ai-companies-seeking-safeguards/"
+                                        },
+                                        {
+                                            "name":  "Boston Globe",
+                                            "url":  "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
+                                        },
+                                        {
+                                            "name":  "AP via US News",
+                                            "url":  "https://www.usnews.com/news/business/articles/2026-12-16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pristine-galaxy",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "astronomy",
+                                     "galaxies",
+                                     "big bang"
+                                 ],
+                        "headline":  "Astronomers Find an Almost Untouched Galaxy From the Early Universe",
+                        "deck":  "Its gas is nearly pure hydrogen and helium left over from the Big Bang.",
+                        "body":  [
+                                     "A chance observation from a telescope in Chile has revealed the most chemically pristine galaxy yet seen, with barely any of the heavier elements made by stars.",
+                                     "Its light set out about 12.6 billion years ago, when the universe was young."
+                                 ],
+                        "article":  [
+                                        "Astronomers have found a galaxy that looks almost as if it has been preserved from the dawn of time.",
+                                        "The object, catalogued as UMP-DLA-1, contains gas made up almost entirely of hydrogen and helium, the elements forged in the Big Bang. Nearly everything heavier, including the carbon and oxygen on which life depends, is made inside stars and scattered when they die. In this galaxy there is remarkably little of it: carbon is some 11,000 times rarer than in our own Solar System.",
+                                        "We see the galaxy as it was about 1.1 billion years after the Big Bang. It is small, and the team estimates it probably holds fewer than 10,000 stars.",
+                                        "It turned up by accident. Researchers were using a spectrograph called GHOST on the Gemini South telescope in Chile for another programme when they noticed the galaxy absorbing some of the light of a bright, distant quasar behind it. Reading that absorption allowed them to measure what the gas is made of.",
+                                        "The mix holds a clue: there is more oxygen relative to carbon than usual, which the team thinks may be the fingerprint of the very first stars, or of the generation that followed them. No one has yet observed one of those first stars directly.",
+                                        "Sarah Bosman of Heidelberg University and the Max Planck Institute for Astronomy, an author of the study, said such a galaxy was not expected to exist at that stage of cosmic history. Martin Still of the US National Science Foundation said it offered one of the clearest views of the universe before stars had enriched it.",
+                                        "The findings are published in Nature. The team now wants to carry out sharper surveys to find more galaxies of this kind, and to test models of how the first stars formed and spread their elements.",
+                                        "In the first few minutes after the Big Bang the universe produced hydrogen, helium and a trace of lithium, and little else. The first stars are thought to have formed from that raw material and to have been far more massive than the Sun, burning out quickly and exploding. Astronomers have spent decades searching for gas or stars that preserve a record of that era. Using the light of distant quasars as a backlight is one of the most powerful methods, because even faint, otherwise invisible clouds leave fingerprints in the spectrum. Larger telescopes now under construction should make such measurements possible for many more objects."
+                                    ],
+                        "context":  "A galaxy\u0027s chemistry is a record of its history: the fewer heavy elements it has, the fewer generations of stars have lived and died within it.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/pristine-galaxy.jpg",
+                                      "caption":  "The Gemini South telescope in Chile, used to make the discovery (file photo).",
+                                      "credit":  "Denys (fr), CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Gemini South telescope"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/pristine-galaxy-2.jpg",
+                                       "caption":  "Sunset over Gemini South on Cerro Pachón (file photo).",
+                                       "credit":  "Astronomy additions, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Telescope domes at sunset"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Popular Science",
+                                            "url":  "https://www.popsci.com/science/new-pristine-galaxy-big-bang/"
+                                        },
+                                        {
+                                            "name":  "IFLScience",
+                                            "url":  "https://www.iflscience.com/most-pristine-galaxy-ever-discovered-puts-some-models-of-galaxy-and-star-formation-to-the-test-85465"
+                                        },
+                                        {
+                                            "name":  "NOIRLab",
+                                            "url":  "https://noirlab.edu/public/images/noirlab2632a/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "imperial-bid",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "takeovers",
+                                     "ftse",
+                                     "tobacco",
+                                     "markets"
+                                 ],
+                        "headline":  "Imperial Brands Rejects Takeover Approach From Two Rivals",
+                        "deck":  "Altria and Japan Tobacco are reportedly preparing a higher joint offer for the British company.",
+                        "body":  [
+                                     "The board of Imperial Brands has turned down an initial joint bid from the American group Altria and Japan Tobacco, according to the Financial Times.",
+                                     "The pair are said to be preparing a sweeter offer, with a deadline of 24 December to commit or walk away."
+                                 ],
+                        "article":  [
+                                        "One of Britain\u0027s biggest listed companies is at the centre of a takeover battle that could see it split in two.",
+                                        "Imperial Brands, the Bristol-based maker of tobacco and nicotine products, has rejected an opening joint offer from Altria of the United States and Japan Tobacco, the Financial Times reported. The approach was made at the weekend, and Imperial\u0027s board considered that it undervalued the business.",
+                                        "The would-be buyers are working on an improved bid. They had been discussing a price worth as much as 30 per cent more than Imperial\u0027s share price before news of their interest emerged.",
+                                        "Nikkei Asia has reported that the two have considered dividing Imperial by region, with Japan Tobacco taking the American business and Altria the European operations.",
+                                        "The accounts rest on people familiar with the talks, and neither side had publicly confirmed the details.",
+                                        "Under British takeover rules, the suitors are reported to have until 24 December to announce a firm intention to make an offer or to drop their interest, unless the deadline is extended.",
+                                        "Altria first said on 26 November that it was considering a possible all-cash offer. Imperial shares closed on Tuesday at £36.61, slightly down on the day but about 23 per cent higher over the past month, and they were among the leading gainers in London on Wednesday as investors bet on a higher price.",
+                                        "A sale would remove another large company from the London stock market, which has seen a steady run of takeovers. Any deal would need the approval of shareholders and probably of competition regulators in several countries. Imperial, formerly known as Imperial Tobacco, traces its history to 1901, when a group of British firms combined to resist competition from an American rival. Its brands include JPS, Davidoff cigarettes and the Rizla rolling paper range. Altria is the owner of Philip Morris USA, which sells Marlboro in the United States, while Japan Tobacco, partly owned by the Japanese government, sells brands including Winston and Camel outside America. A break-up would be one of the largest deals in the industry for years, and health campaigners are likely to watch how it affects the marketing of nicotine products."
+                                    ],
+                        "context":  "Tobacco companies face falling cigarette sales in many markets and are seeking scale as they invest in vapes and other nicotine products.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/imperial-bid.jpg",
+                                      "caption":  "Imperial Brands\u0027 offices in Bristol (file photo).",
+                                      "credit":  "Neil Owen, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Imperial Brands offices"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/imperial-bid-2.jpg",
+                                       "caption":  "The Altria Building in New York, the group\u0027s former headquarters (file photo).",
+                                       "credit":  "Eden, Janine and Jim from New York City, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Altria building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ / Reuters",
+                                            "url":  "https://www.rte.ie/news/business/2026/1216/1603067-imperial-brands-rejects-initial-altria-japan-tobacco-bid/"
+                                        },
+                                        {
+                                            "name":  "Tobacco Reporter",
+                                            "url":  "https://tobaccoreporter.com/2026/12/15/imperial-reportedly-rejects-initial-altria-jt-takeover-bid/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "welsh-budget",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "wales",
+                                     "budget",
+                                     "plaid cymru",
+                                     "councils"
+                                 ],
+                        "headline":  "Plaid Cymru and Labour Strike £200m Welsh Budget Deal",
+                        "deck":  "Labour will abstain to let the Welsh government\u0027s spending plans pass.",
+                        "body":  [
+                                     "The Plaid Cymru government in Wales has agreed extra spending worth about £200 million in return for Labour allowing its budget through the Senedd.",
+                                     "Councils, schools, colleges and small businesses are among those to benefit."
+                                 ],
+                        "article":  [
+                                        "Wales\u0027s new government has secured a way to pass its spending plans after reaching an agreement with its old governing rivals.",
+                                        "Plaid Cymru won 43 of the Senedd\u0027s 96 seats in May\u0027s election, leaving it short of a majority. Under the deal announced on Wednesday, Welsh Labour members are expected to abstain on the budget vote in the new year, which gives ministers the numbers they need.",
+                                        "In return, about £200 million has been added to the plans for 2027-28; one report puts the figure at £199 million. The money is spread across councils, schools, colleges and support for small businesses, including wider rates relief.",
+                                        "Local authorities are due an extra £75 million, and a council body says every council will now receive an increase of at least 3.7 per cent. Wrexham\u0027s council leader welcomed the improvement but warned that a significant funding gap remains.",
+                                        "For Labour, which led the Welsh government from the start of devolution until this year, Ken Skates said the party had not been able to reverse every cut in the original proposals.",
+                                        "Opposition parties were unimpressed. The Welsh Conservatives called the agreement a stitch-up, and Reform UK\u0027s Cai Parry-Jones said it would leave people in Wales frustrated.",
+                                        "The additional funding will be written into the final budget. The arrangement covers one year only, so ministers will have to negotiate again next year.",
+                                        "The May election was a turning point in Welsh politics. It was the first held under an enlarged Senedd of 96 members, chosen by a fully proportional system, and it ended more than a quarter of a century of Labour-led government. Plaid Cymru, which campaigns for Welsh independence in the longer term, formed the government without a majority. Most of the money it spends comes through a block grant from the UK Treasury, so choices in Cardiff are shaped by decisions taken in Westminster. Health and social care account for the largest share of the budget, leaving councils and schools competing for much of the rest. Residents are unlikely to notice the change at once. Councils set their own budgets and council tax levels in the early part of the year, and the extra money will help to determine how far bills rise and which local services can be protected."
+                                    ],
+                        "context":  "Welsh governments have rarely had a majority, so budgets usually depend on agreements with another party.",
+                        "perspectives":  "Supporters say the deal protects public services and gives certainty. The Conservatives and Reform UK say it is a political carve-up that leaves problems unsolved.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/welsh-budget.jpg",
+                                      "caption":  "The Senedd building in Cardiff Bay (file photo).",
+                                      "credit":  "The wub, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Senedd building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/welsh-budget-2.jpg",
+                                       "caption":  "First Minister Rhun ap Iorwerth (official portrait).",
+                                       "credit":  "Welsh Government, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Rhun ap Iorwerth"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ITV Wales",
+                                            "url":  "https://www.itv.com/news/wales/2026-12-16/plaid-cymru-agree-deal-with-labour-to-pass-welsh-budget"
+                                        },
+                                        {
+                                            "name":  "Nation.Cymru",
+                                            "url":  "https://nation.cymru/news/welsh-government-agrees-extra-ps200m-in-funding-after-budget-talks-with-labour"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "venezuela-pardons",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "venezuela",
+                                     "prisoners",
+                                     "human rights"
+                                 ],
+                        "headline":  "Venezuela Pardons Over 1,000 as Releases Begin",
+                        "deck":  "The acting president calls it the largest pardon in the country\u0027s history.",
+                        "body":  [
+                                     "Venezuela\u0027s acting president, Delcy Rodríguez, has signed a decree pardoning more than 1,000 people linked to political unrest.",
+                                     "Relatives and activists say political prisoners have begun to leave custody, but no list of names has been published."
+                                 ],
+                        "article":  [
+                                        "Hundreds of families in Venezuela are waiting to see whether relatives will be home for Christmas after a sweeping pardon.",
+                                        "Delcy Rodríguez, the acting president, signed the decree on Monday. It covers people charged with or convicted of acts of violence and political destabilisation, many of whom had joined opposition protests that security forces put down over past years.",
+                                        "The total is not settled. Some outlets report about 1,000 people and France 24 about 1,200. Of those, around 300 are said to have been in custody, with the rest subject to restrictions or other arrangements for serving sentences.",
+                                        "Ms Rodríguez called it the largest pardon in history and said it was needed for reconciliation. Within hours, activists and relatives confirmed that some political prisoners were being released.",
+                                        "The government did not publish the names, which makes it hard to check who is included. Military personnel are reported to be among them.",
+                                        "The camp of the opposition leader María Corina Machado welcomed the releases and said she remained committed to stability, economic recovery and a democratic transition.",
+                                        "The measure follows an amnesty announced in January, which covered cases going back to 1999 but excluded killings, serious human rights abuses and drug trafficking. It comes as the European Union\u0027s foreign policy chief, Kaja Kallas, has pressed the case for easing sanctions.",
+                                        "Venezuela has been through more than a decade of political and economic crisis, during which millions of people have left the country. Protests in 2014, 2017 and after the disputed presidential election of 2024 were met with mass arrests. Human rights organisations and United Nations investigators have documented abuses against detainees, including at El Helicoide, a building in Caracas that became notorious as a holding centre. Former prisoners have often been released with conditions such as regular court appearances or travel bans, so campaigners distinguish between being let out of jail and being fully free. They say the publication of a complete list would be an important test of the government\u0027s good faith. Governments abroad will be watching too. Releasing detainees has often featured in talks about sanctions, and further steps, including guarantees for opposition activists to return and campaign safely, are likely to shape how far relations improve in the coming year."
+                                    ],
+                        "context":  "Venezuela has been governed by Ms Rodríguez since early 2026, and rights groups have long campaigned for the release of people held for political reasons.",
+                        "perspectives":  "The government presents the pardon as a step towards national reconciliation. Critics and rights groups will judge it by who is actually freed and whether further arrests follow.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/venezuela-pardons.jpg",
+                                      "caption":  "Acting President Delcy Rodríguez (file photo).",
+                                      "credit":  "Presidency of Venezuela, Public domain, via Wikimedia Commons",
+                                      "alt":  "Delcy Rodríguez"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/venezuela-pardons-2.jpg",
+                                       "caption":  "El Helicoide in Caracas, long used as a detention centre (file photo).",
+                                       "credit":  "Damián D. Fossi Salas, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "El Helicoide building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "saudi-houthi",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "yemen",
+                                     "saudi arabia",
+                                     "houthis",
+                                     "middle east"
+                                 ],
+                        "headline":  "Saudi Arabia Downs Missile as Strikes Pound Yemen",
+                        "deck":  "A cruise missile was fired towards Riyadh and Houthi media report more air raids overnight.",
+                        "body":  [
+                                     "Saudi Arabia says it intercepted a Houthi cruise missile heading for its capital, Riyadh.",
+                                     "Houthi-run media reported a series of overnight air strikes across areas the group controls, which it blamed on the Saudis."
+                                 ],
+                        "article":  [
+                                        "The conflict between Saudi Arabia and Yemen\u0027s Houthi movement showed no sign of easing on Wednesday.",
+                                        "Saudi Arabia said it had intercepted a cruise missile fired towards Riyadh by the Houthis, who are backed by Iran. Separately, media run by the group reported air strikes overnight into Wednesday on several parts of the territory it holds. The Houthis blamed Saudi Arabia, which did not immediately comment.",
+                                        "The exchanges have grown steadily heavier since a truce that had lasted four years collapsed in July. Last week Yemen\u0027s internationally recognised government, which Saudi Arabia supports, said 133 air strikes had been carried out against Houthi targets in the capital, Sanaa, in 24 hours.",
+                                        "The Houthis have struck targets inside Saudi Arabia, including two skyscrapers, oil and gas installations and a military base.",
+                                        "Casualty figures on both sides come largely from the warring parties and are difficult to verify independently. There have been reports of dozens of people killed and injured in Yemen.",
+                                        "The fighting matters well beyond the two countries. Saudi Arabia is the world\u0027s leading oil exporter, and the region\u0027s shipping lanes are already under strain from the wider conflict with Iran, including an attack on a Qatari gas carrier in the Strait of Hormuz this week.",
+                                        "There is no sign of an imminent return to talks. Diplomats will be watching whether the strikes on Riyadh and Sanaa draw in outside powers more directly.",
+                                        "The Houthis, formally known as Ansar Allah, are a movement rooted in northern Yemen. A United Nations-brokered truce agreed in 2022 brought the longest pause of the war and raised hopes of a settlement, and its collapse this year reversed much of that progress. Yemen depends heavily on imported food and fuel, so attacks on ports and infrastructure quickly affect civilians. Aid agencies have repeatedly warned of hunger and disease. For Saudi Arabia, missile and drone attacks threaten both its cities and its plans to attract foreign investment and visitors, which gives it a strong interest in finding a way out. Shipping companies and oil traders follow events closely, because Yemen sits beside the Bab al-Mandab strait at the southern end of the Red Sea, a key route between Asia and Europe through the Suez Canal. Disruption there can raise costs far from the region."
+                                    ],
+                        "context":  "The Houthis seized Sanaa in 2014, and a Saudi-led coalition intervened the following year. The war has caused one of the world\u0027s worst humanitarian crises.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/saudi-houthi.jpg",
+                                      "caption":  "The old city of Sanaa (file photo).",
+                                      "credit":  "Dan from Brussels, Europe, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Buildings in Sanaa"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/saudi-houthi-2.jpg",
+                                       "caption":  "The skyline of Riyadh (file photo).",
+                                       "credit":  "B.alotaby, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Riyadh skyline"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "AP via Local10",
+                                            "url":  "https://www.local10.com/news/world/2026/12/16/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "sudan-strike",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "sudan",
+                                     "sudan war",
+                                     "africa"
+                                 ],
+                        "headline":  "Drone Strikes on Darfur Camp Kill at Least 160",
+                        "deck":  "Officials say Sudan\u0027s army hit a paramilitary training camp during a roll call.",
+                        "body":  [
+                                     "Sudanese army drone strikes on a paramilitary camp in Darfur killed at least 160 fighters and wounded about 200, officials said.",
+                                     "The attack near Nyala is one of the deadliest of a war now in its fourth year."
+                                 ],
+                        "article":  [
+                                        "One of the bloodiest single attacks of Sudan\u0027s civil war has been reported from the western region of Darfur.",
+                                        "Army drones struck a training camp of the paramilitary Rapid Support Forces outside Nyala, the capital of South Darfur, at the weekend. Officials said at least 160 people were killed and about 200 wounded.",
+                                        "A military official said fighters had gathered in the camp\u0027s courtyard for a roll call when the drones hit, which may explain the scale of the losses. An official of the Rapid Support Forces said some civilians near the camp were among the dead. The officials spoke without being named, and the figures have not been independently verified.",
+                                        "Violence continued elsewhere. A rights group said at least eight people were killed on Monday when army drones hit two sites, including a hospital, in the city of Al Nuhud in West Kordofan. The same day a woman was killed in the capital, Khartoum, by a drone that the army said the paramilitaries had launched from Ethiopian territory.",
+                                        "The war began in April 2023 as a struggle for power between the army, led by General Abdel Fattah al-Burhan, and the Rapid Support Forces under Mohamed Hamdan Dagalo, known as Hemedti.",
+                                        "Both sides now rely heavily on drones, which can reach far behind the front lines. Each has been accused of abuses against civilians.",
+                                        "Millions of people have been forced from their homes and parts of the country have faced famine. International efforts to arrange a lasting ceasefire have so far failed.",
+                                        "The conflict has roots in the 2019 overthrow of the long-time ruler Omar al-Bashir and the military takeover of 2021, after which the two commanders, once partners, turned on each other. The Rapid Support Forces grew out of militias accused of atrocities in Darfur in the early 2000s. The United States has said that the group committed genocide in the current war, which it denies, and has also accused the army of serious violations. Outside powers have been accused of supplying weapons to each side. Aid agencies describe the situation as one of the largest displacement and hunger crises in the world, and say access to those in need remains badly restricted."
+                                    ],
+                        "context":  "Darfur is largely held by the Rapid Support Forces, while the army controls the east and the capital region.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/sudan-strike.jpg",
+                                      "caption":  "Mohamed Hamdan Dagalo, known as Hemedti, leader of the Rapid Support Forces (file photo).",
+                                      "credit":  "Russian Government, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Mohamed Hamdan Dagalo"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/sudan-strike-2.jpg",
+                                       "caption":  "General Abdel Fattah al-Burhan, leader of Sudan\u0027s army (file photo).",
+                                       "credit":  "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Abdel Fattah al-Burhan"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Washington Post / AP",
+                                            "url":  "https://www.washingtonpost.com/world/2026/12/15/sudan-military-drone-strikes-paramilitary-camp-darfur/13e8d880-f887-11f1-bec4-04625276562d_story.html"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one"
+                                        },
+                                        {
+                                            "name":  "Sudan Tribune",
+                                            "url":  "https://sudantribune.com/article/322359"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "trade-trio",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "g20",
+                                     "trade",
+                                     "canada",
+                                     "mexico",
+                                     "brazil"
+                                 ],
+                        "headline":  "Canada, Mexico and Brazil Forge New Partnership",
+                        "deck":  "The three countries, all hit by US tariffs, agree to work more closely on trade and security.",
+                        "body":  [
+                                     "Leaders of Canada, Mexico and Brazil have agreed a new framework for cooperation, announced at the G20 summit in Florida.",
+                                     "It covers trade, critical minerals, food security, climate, organised crime and democracy, and is widely seen as a counterweight to Washington."
+                                 ],
+                        "article":  [
+                                        "Three of the largest economies in the Americas have decided to work together more closely, without the United States.",
+                                        "Canada\u0027s prime minister, Mark Carney, Mexico\u0027s president, Claudia Sheinbaum, and Brazil\u0027s president, Luiz Inácio Lula da Silva, met on the sidelines of the G20 summit in Doral and issued a joint declaration.",
+                                        "The framework covers trade, critical minerals, food security, climate, organised crime and democracy. The leaders agreed to draw up an action plan and to meet again in 2027.",
+                                        "Lula said the three wanted fair, predictable and transparent trade, with the World Trade Organization at its centre. Mr Carney said Canada was shifting from talks with the South American bloc Mercosur towards a deal with Brazil alone.",
+                                        "Reuters-based reporting describes the initiative as a counterweight to American influence. All three governments have faced President Trump\u0027s tariffs. Official statements are more cautious, speaking of a partnership to make supply chains in the region more secure, rather than a formal bloc.",
+                                        "The summit itself underlined the strains. Canada and Mexico left without the new trade deals with Washington that they had hoped for, although Mr Trump said an agreement with Canada would still come together. The closing G20 declaration was adopted without Brazil\u0027s endorsement, a break with the group\u0027s habit of acting by consensus.",
+                                        "How much the new partnership achieves will depend on the action plan. The United States remains by far the biggest market for both Canada and Mexico.",
+                                        "Trade between the three countries is modest compared with what each sells to the United States, so building new links will take time, investment and changes to rules. Mexico and Canada have been partners with Washington since the North American Free Trade Agreement of 1994, replaced in 2020 by the current agreement. Brazil is Latin America\u0027s largest economy and a member of the BRICS group alongside China, India and others. For all three, showing that they have other options may strengthen their hand in talks with Washington, although none has suggested turning away from the American market. Critical minerals are likely to be one early area of interest. All three countries have significant mining industries, and governments around the world are trying to secure supplies of materials used in batteries, electronics and defence equipment."
+                                    ],
+                        "context":  "Canada and Mexico are linked to the United States by a three-way trade agreement, while Brazil\u0027s main regional tie is through Mercosur.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/trade-trio.jpg",
+                                      "caption":  "Canadian Prime Minister Mark Carney (file photo).",
+                                      "credit":  "Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Mark Carney"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/trade-trio-2.jpg",
+                                       "caption":  "Mexican President Claudia Sheinbaum (file photo).",
+                                       "credit":  "Eneas, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Claudia Sheinbaum"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Government of Canada",
+                                            "url":  "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-mexico-claudia-sheinbaum-and"
+                                        },
+                                        {
+                                            "name":  "Mexico News Daily",
+                                            "url":  "https://mexiconewsdaily.com/politics/mexico-canada-brazil-partnership-g20/"
+                                        },
+                                        {
+                                            "name":  "BNN Bloomberg",
+                                            "url":  "https://www.bnnbloomberg.ca/business/politics/2026/12/15/carney-touts-trade-diversification-at-g20-reports-limited-progress-in-us-talks/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "short-armed-dinosaur",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "dinosaurs",
+                                     "fossils",
+                                     "evolution",
+                                     "mongolia"
+                                 ],
+                        "headline":  "A Short-Armed Predator Rewrites Part of Bird Evolution",
+                        "deck":  "The horse-sized hunter from Mongolia still carries the horny sheaths on its claws.",
+                        "body":  [
+                                     "Scientists have named a new bird-like dinosaur from Mongolia that had surprisingly short arms for its family.",
+                                     "The fossil, collected in 2002, is one of the most complete predatory dinosaur bodies known and may show that limbs evolved in more varied ways than thought."
+                                 ],
+                        "article":  [
+                                        "A dinosaur that lived in what is now Mongolia between about 100 and 85 million years ago is challenging a tidy picture of how birds got their wings.",
+                                        "Named Vividavenatrix pandonyx, it was a troodontid, one of the small-bodied predators that are among the closest extinct relatives of birds. This one was unusually large, about the size of a small horse, and its forelimbs were only around 36 per cent as long as its legs.",
+                                        "That was a surprise. Sergio Martínez Nebreda of Johns Hopkins University said the arms were not the in-between size that researchers would have expected in an animal so close to the origin of birds.",
+                                        "The specimen was collected in 2002 by an expedition of the American Museum of Natural History and the Mongolian Academy of Sciences. Although it lacks a skull, the rest of the skeleton is nearly complete. Matteo Fabbri, also of Johns Hopkins, called it one of the most complete such skeletons ever found for a predatory dinosaur.",
+                                        "The claws are especially striking. Their keratin coverings, the same tough material as fingernails, have survived, something rarely seen in Mongolian fossils, and they add about 30 per cent to the length of most of them.",
+                                        "The team compared limb measurements across 247 species of dinosaurs, including birds, and found no single rule linking limb size to body weight. Heavier troodontids tended to have relatively shorter arms. \"Evolution doesn\u0027t happen linearly,\" Dr Fabbri said.",
+                                        "The study appears in the Proceedings of the National Academy of Sciences. The fossil is returning to Mongolia, and a full digital copy has been made so that others can study it.",
+                                        "Troodontids were lightly built, probably feathered animals with long legs, large eyes and, in many species, an enlarged claw on the second toe. Mongolia\u0027s Gobi Desert is one of the richest places in the world for dinosaur remains, and expeditions there since the 1920s have recovered famous finds including Velociraptor and nests of eggs. Fossils collected on such trips can wait many years in museum stores before anyone has the time to prepare and study them fully, as happened in this case. Short arms are best known from Tyrannosaurus, but they appear in several separate branches of predatory dinosaurs, and scientists continue to debate why."
+                                    ],
+                        "context":  "Birds are living dinosaurs, and the changes in their ancestors\u0027 arms are central to understanding how flight arose.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/short-armed-dinosaur.jpg",
+                                      "caption":  "Troodontids, the family to which the new dinosaur belongs (illustrative file image).",
+                                      "credit":  "Bruce McAdam, Jonathan Chen, Xing Xu et al. and others, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Troodontid dinosaurs"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/short-armed-dinosaur-2.jpg",
+                                       "caption":  "The American Museum of Natural History in New York, which helped to collect the fossil (file photo).",
+                                       "credit":  "Ingfbruno, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Museum building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/paleontology/vividavenatrix-pandonyx-15264.html"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html"
+                                        },
+                                        {
+                                            "name":  "Popular Science",
+                                            "url":  "https://www.popsci.com/science/new-dinosaur-short-arms/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rubin-asteroids",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "asteroids",
+                                     "astronomy",
+                                     "planetary defence"
+                                 ],
+                        "headline":  "Software Uncovers Thousands of Hidden Asteroids in Telescope Data",
+                        "deck":  "A new method found about 6,200 candidates in a month of images from the Rubin Observatory.",
+                        "body":  [
+                                     "Researchers have used a clever algorithm to pick out thousands of previously unknown objects in observations from the Vera Rubin Observatory in Chile.",
+                                     "Nearly 5,000 have already been confirmed as new, including a 250-metre asteroid classed as potentially hazardous. It poses no foreseeable threat."
+                                 ],
+                        "article":  [
+                                        "Thousands of new neighbours in the Solar System have been found hiding in pictures that had already been taken.",
+                                        "The Asteroid Institute, part of the B612 Foundation, ran software called THOR over 11,500 images gathered by the Rubin Observatory on 24 observing nights in July 2025. The search turned up about 6,200 candidate asteroids and comets.",
+                                        "Finding asteroids usually depends on seeing the same object at least twice in one night, so that its movement can be traced. THOR does not need that. It links faint sightings from different nights and works out whether they fit a single path around the Sun.",
+                                        "The team sent more than 5,200 candidates to the Minor Planet Center, the international clearing house for such discoveries. So far 4,825 have been confirmed as new, 173 turned out to be already known and 235 are still being checked. A further 18 distant objects had been reported by colleagues on the Rubin team.",
+                                        "Among the finds is 2025 OD743, about 250 metres across, which can pass within 4.5 million kilometres of Earth\u0027s orbit. It is classed as potentially hazardous, but there is no danger of an impact in the foreseeable future.",
+                                        "The institute now plans to run the software continuously as fresh observations arrive. Its catalogue already holds more than 13.6 billion detections.",
+                                        "The result shows how much a new generation of survey telescopes may reveal when combined with better ways of sifting data. It also matters for planetary defence: the sooner a sizeable asteroid is found, the more time there is to act if one were ever on a collision course.",
+                                        "The observatory is named after Vera Rubin, the American astronomer whose measurements of spinning galaxies provided strong evidence for dark matter. It sits on Cerro Pachón in the Chilean Andes and carries the largest digital camera built for astronomy, about 3,200 megapixels. Its survey is expected to multiply the number of known asteroids several times over. Planetary defence has moved from theory to practice in recent years: in 2022 NASA\u0027s DART spacecraft deliberately struck a small asteroid moon and changed its orbit, and Europe\u0027s Hera probe is now studying the results at close range."
+                                    ],
+                        "context":  "The Rubin Observatory is designed to photograph the southern sky repeatedly for ten years, building a moving picture of everything that changes.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/rubin-asteroids.jpg",
+                                      "caption":  "The Vera C. Rubin Observatory in Chile under the night sky (file photo).",
+                                      "credit":  "Rubin Observatory/NOIRLab/NSF/AURA/B. Quint, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Rubin Observatory"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/rubin-asteroids-2.jpg",
+                                       "caption":  "The observatory\u0027s giant camera being lifted into place (file photo).",
+                                       "credit":  "LSST Camera Project/T. Lange, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Telescope camera"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html"
+                                        },
+                                        {
+                                            "name":  "Seattle Times",
+                                            "url":  "https://www.seattletimes.com/nation-world/more-than-6000-newfound-objects-are-cruising-through-the-solar-system/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "vasa-pieces",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "shipwreck",
+                                     "sweden",
+                                     "history"
+                                 ],
+                        "headline":  "Missing Piece of Sweden\u0027s Famous Warship Located on Seabed",
+                        "deck":  "Nearly four centuries after the Vasa sank, divers plan to raise more of her in spring.",
+                        "body":  [
+                                     "A survey of Stockholm harbour has pinpointed a timber from a mast platform of the Vasa, the warship that sank on her first voyage in 1628.",
+                                     "Other wood that may belong to the ship has also been found, with diving due in January."
+                                 ],
+                        "article":  [
+                                        "The most famous shipwreck in Sweden may not yet have given up all its parts.",
+                                        "The Vasa sank in Stockholm harbour on 10 August 1628, on her maiden voyage. The hull was raised in 1961 and is now the centrepiece of its own museum. But the ship that visitors see is about 98 per cent complete, and some pieces are still missing, including a cannon, the bowsprit and a sculpture two metres tall.",
+                                        "A new survey of the sinking site has now located a plank from one of the platforms, or tops, that sat high on a mast. Archaeologists had identified it last year but had not been able to fix its position. A second object may come from the same structure.",
+                                        "The team also found a group of timbers near the marks the ship left on the seabed, which marine archaeologists think may belong to her. That has not been confirmed.",
+                                        "The work is a collaboration between the Vasa Museum, the Museum of Wrecks, known as Vrak, and the Voice of the Ocean Foundation, which supplied a research vessel and technology. The researchers used detailed seabed mapping and three-dimensional photography, and raised nothing during the survey.",
+                                        "Divers are due to return in January to take a closer look. The hope is to lift the plank and perhaps other items in the spring of 2027 for conservation and study, provided Swedish authorities give permission.",
+                                        "The timing is apt. In 2028 it will be 400 years since the ship went down, and the museum hopes the research will feed into exhibitions for the anniversary.",
+                                        "The Vasa was built on the orders of King Gustavus Adolphus at a time when Sweden was at war and building up its navy. She carried two decks of heavy guns and was richly decorated, but proved dangerously unstable, heeling over in a gust of wind shortly after setting sail and sinking within sight of the crowds who had come to watch. An inquiry followed, though no one was punished. Her rediscovery in the 1950s is credited to Anders Franzén, an enthusiast who searched for her for years. The raised ship has since become one of the most visited museum attractions in Scandinavia."
+                                    ],
+                        "context":  "The Baltic\u0027s cold, brackish water lacks the shipworm that destroys wood elsewhere, which is why the Vasa survived so remarkably well.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/vasa-pieces.jpg",
+                                      "caption":  "The Vasa seen from the bow in her Stockholm museum (file photo).",
+                                      "credit":  "JavierKohen, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The Vasa warship"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/vasa-pieces-2.jpg",
+                                       "caption":  "The Vasa Museum on the Stockholm waterfront (file photo).",
+                                       "credit":  "Ad Meskens, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Vasa Museum"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Scuba News",
+                                            "url":  "https://www.thescubanews.com/2026/12/10/vasa-warship-discoveries-2027-diving-expedition/"
+                                        },
+                                        {
+                                            "name":  "Divernet",
+                                            "url":  "https://divernet.com/scuba-news/wrecks/divers-zero-in-on-vasa-warships-missing-2/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ssus-reef",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "oceans",
+                                     "shipwreck",
+                                     "marine conservation",
+                                     "wildlife"
+                                 ],
+                        "headline":  "Sunken Ocean Liner Is Already Teeming With Sea Life",
+                        "deck":  "A month after the SS United States went down off Florida, fish and shellfish are moving in.",
+                        "body":  [
+                                     "Scientists have made their first research dives on the SS United States, the great liner sunk last month to form the world\u0027s largest artificial reef.",
+                                     "Barnacles, oysters and large fish are already there, giving researchers a rare chance to watch a new reef grow."
+                                 ],
+                        "article":  [
+                                        "One of the grandest passenger ships of the twentieth century has begun a second life on the floor of the Gulf of Mexico.",
+                                        "The 990-foot SS United States was deliberately sunk on 11 November off Destin and Fort Walton Beach in Florida. She settled upright in about 180 feet of water, with her upper decks around 60 feet down, within reach of recreational divers.",
+                                        "Kirstin Meyer-Kaiser, a marine biologist at the Woods Hole Oceanographic Institution, has now made the first scientific dives to the wreck with a technical diver. She called the experience fantastic and likened being down there to visiting another planet.",
+                                        "Life has not waited. The lower hull already carries barnacles, tube worms and oysters, and amberjack, grouper and shoals of small silvery fish are around the ship.",
+                                        "Because some creatures were attached to the hull before she sank, the team can study how one community replaces another, not only how bare metal is colonised. Dr Meyer-Kaiser doubts that the shallow-water species she brought with her can survive at depth, and that is one of the things the researchers will check.",
+                                        "She tagged areas of the hull before the sinking so that they can be revisited, and hopes to learn from the site over the next decade. She has noted that the United Nations estimates there are some three million shipwrecks worldwide, and that this one is both cultural heritage and artificial reef.",
+                                        "The liner made history on her maiden voyage in 1952, when she set a record for the fastest crossing of the Atlantic by a passenger ship.",
+                                        "The liner spent her working life carrying passengers between New York and Europe before the rise of jet travel made such crossings uneconomic, and she was withdrawn from service in 1969. She then spent decades laid up, much of that time at a pier in Philadelphia, while preservation groups tried to find a new use for her. Her fate was eventually settled when Okaloosa County acquired the ship to create a reef and draw divers to the area. Before a vessel can be sunk for this purpose it has to be stripped and cleaned of materials that could pollute the water."
+                                    ],
+                        "context":  "Artificial reefs can give fish and invertebrates shelter and attract divers, though scientists continue to study how much new life they create rather than draw from elsewhere.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/ssus-reef.png",
+                                      "caption":  "The SS United States during her sinking off Florida in November 2026.",
+                                      "credit":  "Okaloosa County Tourist Development Department - Destin-Fort Walton Beach, Public domain, via Wikimedia Commons",
+                                      "alt":  "Liner sinking"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/ssus-reef-2.png",
+                                       "caption":  "The liner\u0027s wreck on the seabed, now an artificial reef.",
+                                       "credit":  "Okaloosa County Tourist Development Department - Destin-Fort Walton Beach, National Association of Underwater Instructors, Public domain, via Wikimedia Commons",
+                                       "alt":  "Wreck underwater"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Popular Science",
+                                            "url":  "https://www.popsci.com/science/first-dive-ss-united-states/"
+                                        },
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/11/11/nx-s1-6030853/ss-united-states-artificial-reef-sinking"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "yellow-bunting",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "conservation",
+                                     "birds",
+                                     "iucn",
+                                     "wildlife"
+                                 ],
+                        "headline":  "Hunted Songbird Steps Back From the Brink",
+                        "deck":  "The yellow-breasted bunting is no longer listed as critically endangered.",
+                        "body":  [
+                                     "A small songbird that crashed towards extinction has been moved down a level on the international Red List, from critically endangered to endangered.",
+                                     "Conservationists stress that its numbers are still falling, but much more slowly than before."
+                                 ],
+                        "article":  [
+                                        "There is encouraging news for a bird that was once among the most abundant in northern Europe and Asia.",
+                                        "BirdLife International says the yellow-breasted bunting has moved from critically endangered to endangered on the Red List kept by the International Union for Conservation of Nature.",
+                                        "The change reflects a slowing in the rate of decline. It does not yet mean that the population has recovered, and the organisation says an updated estimate of the global trend is still needed.",
+                                        "The collapse was extraordinary. One study estimated that numbers fell by between about 84 and 95 per cent from 1980 to 2013, and the species was placed in the most threatened category in 2017.",
+                                        "A major cause was trapping on a huge scale, particularly of birds gathering at roosts on migration and in their wintering grounds, where they were sold as food. Because buntings flock together, large numbers could be caught in a single night.",
+                                        "Efforts to curb the illegal trade, protect roosting sites and raise public awareness have been built up across several countries along the bird\u0027s migration route. BirdLife warns that illegal trade remains a serious threat to this and other species.",
+                                        "The bunting\u0027s story is often compared with that of the passenger pigeon of North America, a bird once counted in billions that was hunted to extinction by the early twentieth century. This time, there is still a chance to change the ending.",
+                                        "The bunting breeds across northern Asia, with its range once stretching west into Finland, and migrates to southern and south-eastern Asia for the winter. Males are striking, with a dark face, chestnut upper parts and a bright yellow breast. Because the bird crosses many borders, protecting it needs countries to work together: a ban in one place can be undermined by netting in another. Loss of wetlands and changes in farming, which reduce stubble fields and roosting sites such as reedbeds, are thought to add to the pressure. Researchers hope that continued monitoring will show whether the slower decline can be turned into a recovery. Its partial reprieve shows that attention and enforcement can make a difference, even for a species that travels thousands of miles each year."
+                                    ],
+                        "context":  "The Red List is the main international measure of extinction risk. Moving down a category is a sign of progress, not of safety.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/yellow-bunting.jpg",
+                                      "caption":  "A yellow-breasted bunting in Nepal (file photo).",
+                                      "credit":  "Manshanta Ghimire, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Yellow-breasted bunting"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/yellow-bunting-2.jpg",
+                                       "caption":  "Another view of the species, showing its bright underside (file photo).",
+                                       "credit":  "Mildeep, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Yellow-breasted bunting perched"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "BirdLife International",
+                                            "url":  "https://www.birdlife.org/news/2026/12/03/illegal-trade-of-birds-a-crucial-threat-to-species/"
+                                        },
+                                        {
+                                            "name":  "BirdLife DataZone",
+                                            "url":  "https://datazone.birdlife.org/species/factsheet/yellow-breasted-bunting-emberiza-aureola"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts-upsets",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship"
+                                 ],
+                        "headline":  "Roofer Knocks Out Fifth Seed as Teenager Shines",
+                        "deck":  "Joe Hunt stunned Jonny Clayton, and 17-year-old Archie Self won on his Ally Pally debut.",
+                        "body":  [
+                                     "The World Darts Championship produced its first big shock when debutant Joe Hunt beat fifth seed Jonny Clayton 3-2.",
+                                     "On the same night 17-year-old Archie Self won 3-1, and brushed off comparisons with Luke Littler."
+                                 ],
+                        "article":  [
+                                        "Alexandra Palace had two new names to celebrate on Tuesday night.",
+                                        "Joe Hunt, ranked 84th in the world, gave up roofing to chase a career in darts and has described himself as a pub player. He took the first two sets against Jonny Clayton, was pegged back to 2-2, and then won the decider to eliminate the fifth seed.",
+                                        "Archie Self, 17 and a former youth world champion, beat Cristo Reyes 3-1 in his first match on the big stage, hitting five maximum 180s and averaging 88.31. Comparisons with Luke Littler, who burst on to the same stage as a teenager, were inevitable. Self\u0027s answer was that he would rather be himself. Littler had named him before the tournament as the player he least wanted to meet in the first round.",
+                                        "The two newcomers now face each other in the second round on Sunday, guaranteeing that at least one will reach the last 32.",
+                                        "There was high drama elsewhere. Ryan Searle, the 14th seed, won the first eight legs against the debutant Tom Sykes, then lost the next eight, before surviving a sudden-death decider with an 81 checkout finished on the bull. Both players had missed darts to win the match.",
+                                        "Daryl Gurney beat Andras Borbely 3-0, his first win in straight sets at the championship since 2020. There were also victories for Charlie Manby, Damon Heta, Justin Hood and Alan Soutar.",
+                                        "The championship continues through the Christmas period, with the final in the new year.",
+                                        "The PDC World Championship is held every year at Alexandra Palace in north London and has become one of the fixtures of the British Christmas sporting calendar, with crowds in fancy dress and large television audiences. Matches are played in sets, each the best of five legs, and players start every leg on 501 points, finishing on a double or the bullseye. The longer format of later rounds usually favours the top seeds, but the short opening matches give newcomers a real chance. A single good run can change a player\u0027s career, bringing prize money and a route into bigger tournaments. For Hunt and Self, Sunday offers a rare opportunity: a place in the third round, a bigger pay packet and another evening in front of one of the loudest crowds in sport."
+                                    ],
+                        "context":  "Littler\u0027s run to the final as a 16-year-old transformed public interest in darts and encouraged a wave of young players.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/darts-upsets.jpg",
+                                      "caption":  "Jonny Clayton at a tournament earlier in 2026 (file photo).",
+                                      "credit":  "Sandro Halank, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Jonny Clayton"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/darts-upsets-2.jpg",
+                                       "caption":  "Alexandra Palace in north London, home of the championship (file photo).",
+                                       "credit":  "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Alexandra Palace"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ / PA",
+                                            "url":  "https://www.rte.ie/sport/darts/2026/1215/1603031-searle-edges-ally-pally-classic-gurney-marches-on/"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://africa.espn.com/darts/story/_/id/50793373/world-darts-championship-jonny-clayton-joe-hunt-archie-self"
+                                        },
+                                        {
+                                            "name":  "The42",
+                                            "url":  "https://www.the42.ie/archie-self-luke-littler-darts-7260127-Dec2026/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "johannesburg-test",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket",
+                                     "south africa"
+                                 ],
+                        "headline":  "Bavuma Returns as England Prepare for Johannesburg Test",
+                        "deck":  "South Africa have named their side for the series opener, which starts on Thursday morning.",
+                        "body":  [
+                                     "South Africa captain Temba Bavuma is fit again to lead his side against England at the Wanderers from Thursday.",
+                                     "Lhuan-dre Pretorius is recalled and Lungi Ngidi misses out through illness. Play is due to start at 8am UK time."
+                                 ],
+                        "article":  [
+                                        "England begin one of the hardest assignments in Test cricket on Thursday, against the side that holds the World Test Championship.",
+                                        "South Africa named their team a day ahead of the match. Temba Bavuma returns from injury to captain an eleven of Aiden Markram, Marques Ackerman, Zubayr Hamza, Bavuma, Lhuan-dre Pretorius, Ryan Rickelton, Wiaan Mulder, Marco Jansen, Simon Harmer, Kagiso Rabada and Anrich Nortje.",
+                                        "Pretorius comes back into the middle order. The fast bowler Lungi Ngidi has a viral illness and misses out, with Dane Paterson named as cover.",
+                                        "England had been more guarded about their side. Cricinfo reported that a four-man pace attack was widely expected, with Brydon Carse under consideration, but no final eleven had been confirmed in the reports available.",
+                                        "The tour is an early test for England\u0027s new head coach, Stephen Fleming, the former New Zealand captain, working alongside captain Joe Root.",
+                                        "The match is scheduled to run until 21 December at the Wanderers, a ground known for pace and bounce. Sources differ slightly on the start time, but Sky Sports lists the first ball at 8am in Britain.",
+                                        "It is a three-Test series, with the second match at Centurion starting on Boxing Day. South Africa also lead the standings in the current cycle of the World Test Championship.",
+                                        "South Africa won the World Test Championship final against Australia at Lord\u0027s in 2025, their first major global trophy in men\u0027s cricket for more than a quarter of a century, with Bavuma as captain and Markram scoring a century. England and South Africa have played each other in Tests since 1889. The Wanderers, nicknamed the Bullring, sits at high altitude, where the ball tends to travel further through the air, and its pitches often give fast bowlers help. Batsmen on both sides are likely to face a stern examination, particularly on the first morning, when the decision at the toss can matter a great deal. For Root, one of the most prolific run-scorers in Test history, and for a side in the early days of a new coaching set-up, a good start would count for a great deal. England\u0027s supporters traditionally travel to South Africa in large numbers over the festive period, adding to the atmosphere at Centurion and beyond. A draw or a win at the Wanderers would leave the series finely balanced as it heads towards the holiday fixtures."
+                                    ],
+                        "context":  "A series win in South Africa is a prized achievement for England, and the holiday Tests there are among the highlights of the winter.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/johannesburg-test.jpg",
+                                      "caption":  "England captain Joe Root at Headingley in 2019 (file photo).",
+                                      "credit":  "Ben Sutherland, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Joe Root"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/johannesburg-test-2.jpg",
+                                       "caption":  "The Wanderers Stadium in Johannesburg, venue for the first Test (file photo).",
+                                       "credit":  "TapticInfo, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Wanderers Stadium"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ICC",
+                                            "url":  "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-name-playing-xi-for-first-england-test"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/cricket/news/13624362/south-africa-vs-england-temba-bavuma-returns-from-injury-as-lhuan-dre-pretorius-is-brought-in-for-first-test"
+                                        },
+                                        {
+                                            "name":  "ESPNcricinfo",
+                                            "url":  "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cwg-2030",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "commonwealth games",
+                                     "badminton",
+                                     "india",
+                                     "sport"
+                                 ],
+                        "headline":  "Five Sports Return for the 2030 Commonwealth Games",
+                        "deck":  "Badminton, archery, shooting, squash and wrestling are confirmed for Amdavad\u0027s centenary Games.",
+                        "body":  [
+                                     "Organisers have confirmed five more sports for the 2030 Commonwealth Games in Amdavad, India, taking the total to 13.",
+                                     "All five were left out of this year\u0027s slimmed-down Games in Glasgow."
+                                 ],
+                        "article":  [
+                                        "Several popular sports squeezed out of the last Commonwealth Games will be back for the event\u0027s hundredth birthday.",
+                                        "Commonwealth Sport announced on Wednesday that archery, badminton, shooting, squash and wrestling will be part of the 2030 programme in the Indian city of Amdavad, also known as Ahmedabad.",
+                                        "They join athletics, swimming, table tennis, bowls, weightlifting, artistic gymnastics, netball and boxing, which had already been confirmed, along with their para-sport events.",
+                                        "The Glasgow Games held this year were deliberately cut back after financial problems left the event without a host, and none of the five returning sports featured.",
+                                        "The list is not yet complete. At least two of three large team sports, hockey, rugby sevens and Twenty20 cricket, must be included, and there are hopes for track cycling too. Commonwealth Sport had previously indicated a programme of between 15 and 17 sports.",
+                                        "The full line-up, the dates of the Games and the para-sport programme are due to be confirmed in 2027.",
+                                        "The news will be welcome to British competitors, particularly in badminton and squash, where England, Scotland and Wales have traditionally sent strong teams and where the Commonwealth Games is one of the biggest stages available.",
+                                        "The 2030 Games will mark a century since the first edition and will be the second held in India, after Delhi staged them in 2010. Ahmedabad is the largest city in Gujarat and home to one of the biggest cricket stadiums in the world. India has also expressed interest in hosting the 2036 Olympics, and a successful Commonwealth Games would help to support that ambition. For Commonwealth Sport, a fuller programme is a sign of confidence after a difficult few years in which the Australian state of Victoria withdrew as host of the 2026 event, forcing organisers to find a cheaper alternative in Glasgow. Shooting and archery are particular strengths for India, which lobbied hard for them to be kept after they were dropped from earlier editions, and wrestling has long brought the country a rich haul of medals. Home crowds are likely to be large. Athletes in the five sports now have a clear target to plan towards, with three full seasons in which to prepare and to compete for selection. Funding bodies in several countries also weigh Commonwealth inclusion when deciding how to support individual sports."
+                                    ],
+                        "context":  "The first British Empire Games, the forerunner of the Commonwealth Games, were held in Hamilton, Canada, in 1930.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/cwg-2030.jpg",
+                                      "caption":  "The Narendra Modi Stadium in Ahmedabad (file photo).",
+                                      "credit":  "A Cricket Premi, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Stadium in Ahmedabad"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/cwg-2030-2.jpg",
+                                       "caption":  "A badminton mixed doubles final at the London 2012 Olympics (file photo).",
+                                       "credit":  "Peter, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Badminton match"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ANI",
+                                            "url":  "https://www.aninews.in/news/sports/others/five-more-sports-added-to-commonwealth-games-2030-ahmedabad-programme20261216194716/"
+                                        },
+                                        {
+                                            "name":  "The Bridge",
+                                            "url":  "https://thebridge.in/commonwealth-games/ahmedabad-2030-five-sports-added-58711"
+                                        },
+                                        {
+                                            "name":  "Yahoo Sports",
+                                            "url":  "https://sports.yahoo.com/olympics/articles/five-sports-added-ahmedabad-commonwealth-150557878.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "christmas-number-one",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "music",
+                                     "christmas",
+                                     "charts"
+                                 ],
+                        "headline":  "Elton and CMAT Chase the 75th Christmas Number One",
+                        "deck":  "Their new take on Step Into Christmas is up against Wham! and Mariah Carey.",
+                        "body":  [
+                                     "The race for the Christmas number one is shaping up as a contest between old favourites and a new version of one of them.",
+                                     "Counting starts on Friday, and the winner of the 75th festive crown is revealed on Christmas Day."
+                                 ],
+                        "article":  [
+                                        "A song first released 53 years ago could be heading to the top of the charts, with a little help from an Irish singer.",
+                                        "Elton John has joined forces with CMAT on a new recording of Step Into Christmas, made for Amazon Music. The Official Charts Company reported this week that it was stepping towards number one.",
+                                        "The competition is fierce. Wham!\u0027s Last Christmas and Mariah Carey\u0027s All I Want For Christmas Is You remain close behind, or ahead, depending on which midweek update you read. On 7 December, Music Week had Last Christmas in front with 17,112 sales, ahead of Carey on 14,270 and Step Into Christmas on 13,510.",
+                                        "The contest that counts has not yet started. Sales and streams from Friday 18 December to midnight on Christmas Eve will decide the Christmas number one, which is announced on Christmas Day. This will be the 75th.",
+                                        "Bookmakers have favoured Wham!, though their odds were set before the new release had made its mark. Other contenders mentioned in recent weeks include a collaboration between Sam Fender and Olivia Dean.",
+                                        "Streaming has changed the race. Older Christmas songs now return every December as households add them to seasonal playlists, which makes it harder for brand-new releases to break through.",
+                                        "Past winners range from enduring classics to novelty records and charity singles. The Beatles topped the Christmas chart four times, and the Spice Girls managed three in a row in the 1990s. LadBaby later set a record with five in succession, raising money for food banks. Wham!\u0027s Last Christmas, first released in 1984, famously missed out at the time to Band Aid and only reached the Christmas top spot decades later. CMAT, the stage name of Ciara Mary-Alice Thompson, has built a large following in Britain and Ireland with sharp, country-tinged pop, and a number one would be a notable step for her. Listeners who want to influence the result can do so by streaming, downloading or buying their favourite during the counting week. The Official Charts Company combines all three, so a loyal fan base that buys downloads and physical copies can still overturn a lead built on streams. Midweek updates during the race will show how it is shaping up."
+                                    ],
+                        "context":  "The Christmas number one has been a British pop tradition since the singles chart began in 1952.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/christmas-number-one.jpg",
+                                      "caption":  "Sir Elton John (file photo).",
+                                      "credit":  "Raph_PH, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Elton John"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/christmas-number-one-2.jpg",
+                                       "caption":  "The Irish singer CMAT in 2025 (file photo).",
+                                       "credit":  "Raph_PH, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "CMAT"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Official Charts",
+                                            "url":  "https://www.officialcharts.com/chart-news/elton-john-cmat-step-into-christmas-number-1-midweek/"
+                                        },
+                                        {
+                                            "name":  "Music Week",
+                                            "url":  "https://www.musicweek.com/talent/read/wham-lead-christmas-chart-takeover-as-festive-hits-climb-midweeks/095677"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "oscar-shortlists",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "film",
+                                     "oscars",
+                                     "awards"
+                                 ],
+                        "headline":  "The Odyssey Leads Oscar Shortlists as UK Entry Advances",
+                        "deck":  "Britain\u0027s contender, a film about Iran, moves a step closer to a nomination.",
+                        "body":  [
+                                     "The Odyssey appears on seven Oscar shortlists, more than any other film, the Academy has announced.",
+                                     "Rehearsals for a Revolution, the UK\u0027s entry for best international feature, has also made the cut. Nominations follow on 21 January."
+                                 ],
+                        "article":  [
+                                        "The first real sorting of this awards season has taken place in Los Angeles.",
+                                        "The Academy of Motion Picture Arts and Sciences published shortlists in 12 categories on Tuesday, narrowing the field before voters choose the final nominees. The Odyssey leads with seven mentions.",
+                                        "Britain\u0027s hopes include Rehearsals for a Revolution, directed by Pegah Ahangarani, which was chosen as the UK\u0027s entry for best international feature by a committee drawn from Bafta\u0027s film members. The documentary about Iran had its premiere at Cannes, where it won the L\u0027Oeil d\u0027or prize for best documentary. It is due to open in the United States in January.",
+                                        "Ten films remain in the running for best sound, including Dune: Part Three, Michael, The Odyssey, Project Hail Mary and Spider-Man: Brand New Day. The visual effects list includes Dune: Part Three, The Odyssey, Project Hail Mary and Star Wars: The Mandalorian and Grogu.",
+                                        "Taylor Swift also advances, while the blockbuster Avengers: Doomsday missed out, according to coverage of the announcement.",
+                                        "A place on a shortlist is no guarantee of a nomination. Two years ago the British entry Santosh reached the same stage but went no further.",
+                                        "The nominations are due on 21 January, when the field for the main categories, including best picture, will also become clear.",
+                                        "The Odyssey is Christopher Nolan\u0027s adaptation of the ancient Greek epic, following their success with Oppenheimer, which won seven Academy Awards including best picture. Its strength across the craft categories suggests it will be prominent when nominations arrive, although shortlists do not include acting, directing or writing. In the international category, each country may submit one film, and the shortlist of contenders is later reduced to five nominees. Selection alone brings valuable attention to smaller documentaries, which often struggle to find audiences and distributors. The ceremony itself takes place in Los Angeles early next year. British technicians and studios are also heavily involved in many of the large productions on the visual effects and sound lists, since much blockbuster filming and post-production takes place in the UK. That means British talent may share in awards even for films made with American money. Voting members will now watch the shortlisted titles before casting ballots for the nominations."
+                                    ],
+                        "context":  "Shortlists are used in specialist categories, such as sound, effects, music and international film, where large numbers of titles qualify.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/oscar-shortlists.jpg",
+                                      "caption":  "Director Pegah Ahangarani (file photo).",
+                                      "credit":  "Hamed Malekpour, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Pegah Ahangarani"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/oscar-shortlists-2.jpg",
+                                       "caption":  "The Dolby Theatre in Hollywood, home of the Oscars ceremony (file photo).",
+                                       "credit":  "Busition, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Dolby Theatre"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Oscars",
+                                            "url":  "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+                                        },
+                                        {
+                                            "name":  "AwardsDaily",
+                                            "url":  "https://www.awardsdaily.com/2026/12/15/99th-oscars-shortlists-announced/"
+                                        },
+                                        {
+                                            "name":  "Screen Daily",
+                                            "url":  "https://www.screendaily.com/news/uk-selects-best-international-feature-oscar-entry/5221301.article"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "palace-lunch",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "royal family",
+                                     "king charles",
+                                     "christmas"
+                                 ],
+                        "headline":  "King Gathers Royal Family for Pre-Christmas Palace Lunch",
+                        "deck":  "The Prince and Princess of Wales attended, but the Sussexes and Andrew were absent.",
+                        "body":  [
+                                     "King Charles hosted relatives at Buckingham Palace for his annual lunch before Christmas.",
+                                     "Prince William and Catherine were among the guests. Prince Harry, Meghan and Andrew Mountbatten-Windsor were not there."
+                                 ],
+                        "article":  [
+                                        "The Royal Family began its Christmas season with the traditional gathering at Buckingham Palace.",
+                                        "The King and Queen Camilla were joined on Wednesday by members of the wider family, including the Prince and Princess of Wales, who were seen being driven through the gates. Princess Anne, Prince Edward, Princess Beatrice and Princess Eugenie were also among those reported to attend.",
+                                        "The lunch gives the King a chance to see relatives who will not be with him at Sandringham over Christmas itself.",
+                                        "There were notable absences. The Duke and Duchess of Sussex and their children were not there, and reports say they have not been invited to Sandringham this year. The Times has reported that the King is open to meeting his younger son privately over the holidays.",
+                                        "Andrew Mountbatten-Windsor, who is under investigation, was also absent.",
+                                        "The King\u0027s health has been a subject of speculation as the year ends. A clip posted by the Royal Family showing him at a silent disco event was widely seen as a reassurance.",
+                                        "He and the Queen are expected to spend Christmas at Sandringham in Norfolk, where the family traditionally walks to church on Christmas morning, and the King\u0027s broadcast will be shown that afternoon.",
+                                        "The Christmas broadcast, a tradition begun on radio by George V in 1932 and first televised under Elizabeth II in 1957, remains one of the most watched moments of the day for many households. At Sandringham the family usually opens presents on Christmas Eve, following a custom with German roots, and attends the service at St Mary Magdalene Church the next morning, where members of the public gather to greet them. Harry and Meghan moved away from royal duties in 2020 and live in California. Andrew stepped back from public life in 2019 and was later stripped of his titles. Royal households have long used the December lunch as an informal moment away from official duties. It comes at the end of a busy period for the King, whose diary typically includes receptions and charity events in the run-up to the holiday. Crowds often gather near the palace gates to watch the cars arrive, and photographs of the guests have become a seasonal fixture of British newspapers."
+                                    ],
+                        "context":  "The pre-Christmas lunch was a regular fixture under Queen Elizabeth II and has been continued by her son.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/palace-lunch.jpg",
+                                      "caption":  "King Charles III (file photo).",
+                                      "credit":  "White House, Public domain, via Wikimedia Commons",
+                                      "alt":  "King Charles III"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/palace-lunch-2.jpg",
+                                       "caption":  "Buckingham Palace (file photo).",
+                                       "credit":  "Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Buckingham Palace"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Hello!",
+                                            "url":  "https://hellomagazine.com/royalty/941239/prince-william-kate-middleton-king-charles-pre-christmas-lunch-2026"
+                                        },
+                                        {
+                                            "name":  "Yahoo Life UK",
+                                            "url":  "https://uk.style.yahoo.com/king-charles-hosts-royal-family-161230022.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "infertility-health",
+                        "topic":  "Health",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "medical research",
+                                     "men\u0027s health",
+                                     "cancer",
+                                     "diabetes"
+                                 ],
+                        "headline":  "Male Infertility May Be a Warning of Later Illness",
+                        "deck":  "A large review links it to higher risks of some cancers, diabetes and earlier death.",
+                        "body":  [
+                                     "Men with infertility are more likely to develop testicular and prostate cancer and diabetes, according to a major review of past research.",
+                                     "Its authors stress that infertility does not cause these illnesses, and that the two may share underlying roots."
+                                 ],
+                        "article":  [
+                                        "Difficulty fathering a child may be an early signal that a man\u0027s wider health deserves attention.",
+                                        "Researchers drew together 34 earlier reviews and 35 individual studies covering 96 health outcomes, and published the results in the journal Human Reproduction Update.",
+                                        "Compared with men without fertility problems, infertile men had about twice the risk of testicular cancer. Their risk of prostate cancer was 71 per cent higher, of diabetes 33 per cent higher and of premature death 35 per cent higher.",
+                                        "These are relative figures. Testicular cancer is uncommon, so even a doubled risk still means that most men with fertility problems will never have it.",
+                                        "The authors are clear that the study shows an association, not cause and effect. One said infertility itself does not cause cancer or heart disease. Instead, both may arise from shared factors, such as genetic changes, hormone problems, exposure to chemicals in the environment, smoking or excess weight.",
+                                        "The practical point is that a visit to a fertility clinic could be a useful moment to check on a man\u0027s health more broadly, especially since many younger men rarely see a doctor otherwise.",
+                                        "Anyone worried about fertility or a lump or change in the testicles should speak to a GP. Testicular cancer is one of the most treatable cancers when it is found early.",
+                                        "Infertility is usually defined as not conceiving after a year of regular unprotected sex, and it affects roughly one couple in seven in the UK. A semen analysis, which looks at the number, movement and shape of sperm, is one of the first tests offered to men. Lifestyle changes such as stopping smoking, cutting down on alcohol, keeping to a healthy weight and avoiding anabolic steroids can help both fertility and general health. Reviews that pool many studies are useful for spotting patterns, but their strength depends on the quality of the research included, and further work is needed to show whether closer monitoring of these men would prevent illness. Researchers have increasingly argued that male fertility should be treated as part of general health, much as doctors already use pregnancy complications as a clue to a woman\u0027s later risk of heart disease."
+                                    ],
+                        "context":  "Male factors play a part in around half of cases of infertility among couples, but men\u0027s reproductive health has often received less research.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-midday/infertility-health.jpg",
+                                      "caption":  "Stained sperm cells under a microscope, as examined in fertility tests (file image).",
+                                      "credit":  "Bobjgalindo, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Sperm under a microscope"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-midday/infertility-health-2.jpg",
+                                       "caption":  "Sperm around an egg cell (file image).",
+                                       "credit":  "Unknown author, Public domain, via Wikimedia Commons",
+                                       "alt":  "Sperm and egg"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Everett Post / ABC",
+                                            "url":  "https://www.everettpost.com/health/male-infertility-linked-to-increased-risk-of-cancer-diabetes-and-early-death-study-finds/"
+                                        },
+                                        {
+                                            "name":  "Deltaplex News",
+                                            "url":  "https://www.deltaplexnews.com/health-news/male-infertility-linked-to-increased-risk-of-cancer-diabetes-and-early-death-study-finds/"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Manchester City Reach League Cup Semi-Finals",
+                       "text":  "City beat 10-man Bradford City 5-0 on Tuesday.",
+                       "source":  {
+                                      "name":  "News24",
+                                      "url":  "https://www.news24.com/sport/soccer/english-premier-league/live-efl-cup-quarter-final-manchester-city-v-bradford-city-20261215/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Roman Panther Ornament Goes on Show in Essex",
+                       "text":  "A copper-alloy carriage fitting of a panther with its paw on a severed head, found by a metal detectorist in 2024, is on display at Epping Forest District Museum. It dates from about AD 43 or later.",
+                       "source":  {
+                                      "name":  "Your Harlow",
+                                      "url":  "https://www.yourharlow.com/2026/12/16/rare-roman-find-in-harlow-goes-on-display/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Roman Shoeprint Found in Suffolk Bathhouse",
+                       "text":  "Volunteers digging a villa at Alpheton uncovered the print of a hobnailed shoe, probably left by a builder nearly 2,000 years ago.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/2000-year-old-footprint-found-at-roman-villa-in-suffolk/160259"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Beijing Finds Its First Sui Dynasty Great Wall",
+                       "text":  "Archaeologists have identified the city\u0027s first known stretch of wall from the Sui era, and recovered three wooden boats about 1,800 years old at another site.",
+                       "source":  {
+                                      "name":  "China Daily",
+                                      "url":  "https://www.chinadaily.com.cn/a/202611/02/WS6ae7630fe4b06d4aa056651d.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Europe\u0027s Asteroid Probe Prepares for Closer Passes",
+                       "text":  "The Hera spacecraft is due to fly within about 13 kilometres of the asteroids Didymos and Dimorphos to take sharper pictures and help to weigh the smaller one.",
+                       "source":  {
+                                      "name":  "CNN",
+                                      "url":  "https://www.cnn.com/2026/11/25/science/hera-mission-dimorphos-asteroid-arrival-images"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Skull Sheds Light on Early Giant Plant-Eaters",
+                       "text":  "A South African fossil skull, unusually well preserved for the Late Triassic, has been named as a new dinosaur, Nyana rooiwalensis.",
+                       "source":  {
+                                      "name":  "Wits University",
+                                      "url":  "https://www.wits.ac.za/news/latest-news/opinion/2026/2026-12/south-african-fossil-sheds-light-on-giant-plant-eating-dinosaur-evolution.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Outback Station to Become Wildlife Sanctuary",
+                       "text":  "A gift from a UK-based family foundation has let the Australian Wildlife Conservancy buy the 128,900-hectare Wooleen Station in Western Australia.",
+                       "source":  {
+                                      "name":  "Australian Wildlife Conservancy",
+                                      "url":  "https://www.australianwildlife.org/news-and-resources/press-release/uk-based-philanthropist-backs-expansion-of-australian-wildlife"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Blood Test Rolled Out for Mystery Cancers",
+                       "text":  "NHS England is offering eligible patients a genomic blood test to help treat cancers whose starting point is unknown.",
+                       "source":  {
+                                      "name":  "NHS England",
+                                      "url":  "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Diabetes Drugs May Calm Heart Inflammation",
+                       "text":  "A small human trial found that SGLT2 inhibitors reduced clusters of immune cells and platelets linked to heart disease within two weeks.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Some Christmas Rail Strikes Remain",
+                       "text":  "TransPennine Express and Chiltern Railways face walkouts on certain dates over the holidays, so passengers are advised to check before travelling.",
+                       "source":  {
+                                      "name":  "Nacionale",
+                                      "url":  "https://www.nacionale.com/en/articles/are-trains-running-christmas-day-boxing-day-2026-uk-tube-buses-bank-holiday-28-december"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Klarna to Pay $16m to Settle US Complaint",
+                       "text":  "The buy now, pay later firm settled Federal Trade Commission claims that it misled customers about purchase protection and refunds.",
+                       "source":  {
+                                      "name":  "Just Security",
+                                      "url":  "https://justsecurity.org/179053/early-edition-december-16-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Nvidia Reportedly Halts Some Chip Shipments to China",
+                       "text":  "The pause is said to cover several AI chips that meet US export rules.",
+                       "source":  {
+                                      "name":  "AI News",
+                                      "url":  "https://aienews.org/digest/2026-12-16/"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "European Parliament Penalises French MEP",
+                       "text":  "Rima Hassan has been barred from representing the Parliament for two months and docked allowances over an incident at an exhibition marking the 7 October attacks. She denies part of the account.",
+                       "source":  {
+                                      "name":  "Times of Israel",
+                                      "url":  "https://www.timesofisrael.com/eu-parliament-sanctions-french-lawmaker-who-threw-israeli-flag-on-floor-at-oct-7-event"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Macron Says New Missile Shield Test Due Early 2027",
+                       "text":  "The French president said the first trial of the Freyja anti-ballistic system is expected early next year.",
+                       "source":  {
+                                      "name":  "RTÉ",
+                                      "url":  "https://www.rte.ie/news/2026/1216/1603064-russia-ukraine/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "India Win Cricket Matches Home and Away",
+                       "text":  "India\u0027s men beat Sri Lanka by 96 runs in the second one-day international, and India\u0027s women beat South Africa by 80 runs in Paarl.",
+                       "source":  {
+                                      "name":  "ESPNcricinfo",
+                                      "url":  "https://www.cricinfo.com/live-cricket-score"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Legal and General Confirms Job Cuts",
+                       "text":  "The insurer and investment group said last week that it will lose more than 300 staff.",
+                       "source":  {
+                                      "name":  "HL",
+                                      "url":  "https://www.hl.co.uk/shares/stock-market-news/market-reports/archive/london-close-ftse-ends-flat-after-lacklustre-session-ipf-surges-on-takeover"
+                                  }
+                   }
+               ]
+}
