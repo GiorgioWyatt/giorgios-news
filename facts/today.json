@@ -1,907 +1,867 @@
 {
-    "date":  "2026-12-15",
+    "date":  "2026-12-16",
     "facts":  [
                   {
-                      "id":  "moon-footprints-last-millions",
-                      "category":  "Space",
-                      "title":  "Apollo astronauts\u0027 footprints on the Moon could last millions of years",
-                      "fact":  "With no wind or rain on the Moon, the boot prints left by Apollo crews are expected to survive for an extraordinarily long time, slowly eroded only by tiny meteorite impacts.",
+                      "id":  "australia-wider-moon",
+                      "category":  "Geography",
+                      "title":  "Australia is wider than the Moon",
+                      "fact":  "Australia stretches roughly 4,000 km from east to west, while the Moon measures only about 3,475 km across.",
                       "sections":  [
                                        {
-                                           "heading":  "Why nothing disturbs them",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "On Earth, footprints vanish in days. Wind, rain, plants and animals all smooth them away. The Moon has none of these. It has no atmosphere to move dust around and no liquid water, so the fine, sticky lunar soil, called regolith, simply stays where it was pressed. The prints left between 1969 and 1972 by the twelve Apollo moonwalkers still sit on the surface, and photographs from NASA\u0027s Lunar Reconnaissance Orbiter have even shown the trails of their footpaths from orbit."
+                                                              "The comparison is between two straight-ish measurements: the width of the Australian mainland and the diameter of the Moon. Estimates of Australia\u0027s width vary a little depending on which points you measure between, but even the lower figures come out ahead of the Moon. The margin is real but not enormous, a few hundred kilometres, or roughly the length of a long day\u0027s drive."
                                                           ]
                                        },
                                        {
-                                           "heading":  "What eventually wears them down",
+                                           "heading":  "The catch",
                                            "paragraphs":  [
-                                                              "Nothing lasts for ever, though. The Moon is constantly peppered by micrometeorites, tiny grains of rock that gently churn the top layer of soil in a process geologists call impact gardening. Cosmic rays and the Sun\u0027s charged particles also slowly alter the surface. Estimates for how long the prints will last run from thousands to millions of years, depending on the assumptions. Whatever the exact figure, they will outlast every building on Earth, which is a striking thought for the next human visitors."
+                                                              "Wider does not mean bigger. The Moon is a ball, so its surface wraps all the way round: about 38 million square kilometres, nearly five times Australia\u0027s land area of around 7.7 million. The fact is surprising because flat maps and a small bright disc in the sky give us a poor feel for scale. The Moon is a sizeable world, and Australia is a very large country. Next time you see a full Moon, try picturing Australia laid across its face: it would reach from one edge to the other, with a little to spare at either side."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NASA: Lunar Reconnaissance Orbiter images of Apollo landing sites",
-                                          "url":  "https://www.nasa.gov/image-article/lro-images-apollo-landing-sites/"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Apollo program",
-                                          "url":  "https://en.wikipedia.org/wiki/Apollo_program"
+                                          "name":  "Snopes: Is Australia wider than the Moon?",
+                                          "url":  "https://www.snopes.com/fact-check/australia-wider-than-earths-moon/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "hundred-years-war-116-years",
+                      "id":  "pepys-buried-cheese",
                       "category":  "History",
-                      "title":  "The Hundred Years\u0027 War actually lasted 116 years",
-                      "fact":  "The conflict between England and France is conventionally dated from 1337 to 1453, which makes it 116 years, though the fighting was far from continuous.",
+                      "title":  "As London burned, Samuel Pepys buried his Parmesan",
+                      "fact":  "On 4 September 1666, with the Great Fire closing in, the diarist dug a pit in his garden to save his wine and his Parmesan cheese.",
                       "sections":  [
                                        {
-                                           "heading":  "Why the name is misleading",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "The name \u0027Hundred Years\u0027 War\u0027 was applied by later historians, not by the people who lived through it. It is a label for a long series of conflicts between the English and French crowns, usually dated from Philip VI of France confiscating the duchy of Guyenne in 1337 to the French victory at Castillon in 1453. Subtract the gaps and the true total of active campaigning is much lower, because there were long truces and spells of uneasy peace."
+                                                              "Pepys lived beside the Navy Office in Seething Lane, near the Tower of London. As the fire approached, people carted away what they could and hid the rest. Pepys recorded that he and his colleague Sir William Penn dug a hole for Penn\u0027s wine, and that he put his own Parmesan in too, along with wine and other things. We know because he wrote it all down in the diary he kept in shorthand."
                                                           ]
                                        },
                                        {
-                                           "heading":  "What was at stake",
+                                           "heading":  "Why cheese?",
                                            "paragraphs":  [
-                                                              "At its heart were disputes over land held by English kings in France, and then over who had the better claim to the French throne itself. The war produced famous English victories at Crécy, Poitiers and Agincourt, and the rise of Joan of Arc, who helped turn the tide for France. It also reshaped both nations. England largely lost its continental territories and refocused on being an island power, while France emerged with a stronger sense of national identity and a more powerful monarchy."
+                                                              "Imported Parmesan was a costly luxury in seventeenth-century England, well worth protecting, and a pit of earth is a sensible shield against heat. In the event, the fire stopped short of Pepys\u0027s house. What happened to the cheese is less certain: accounts disagree over whether he dug it up, and his diary does not clearly say. Either way, it remains one of the most human details to survive from a catastrophe. His diary, which runs from 1660 to 1669, is one of the richest eyewitness accounts we have of the fire, partly because he noticed small domestic things like this alongside the great events."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Hundred Years\u0027 War",
-                                          "url":  "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+                                          "name":  "Museum of London Archaeology: Chalk and cheese",
+                                          "url":  "https://www.mola.org.uk/discoveries/news/chalk-and-cheese-samuel-pepys-ten-trinity-square"
                                       },
                                       {
-                                          "name":  "World History Encyclopedia: Hundred Years\u0027 War",
-                                          "url":  "https://www.worldhistory.org/Hundred_Years\u0027_War/"
+                                          "name":  "British Food History: Samuel Pepys buries his Parmesan",
+                                          "url":  "https://britishfoodhistory.com/2021/10/22/samuel-pepyss-parmesan/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "dolphins-sleep-half-brain",
+                      "id":  "swifts-ten-months",
                       "category":  "Nature",
-                      "title":  "Dolphins sleep with half of their brain awake",
-                      "fact":  "Dolphins rest one hemisphere of the brain at a time, a pattern called unihemispheric slow-wave sleep, so they can keep surfacing to breathe.",
+                      "title":  "Common swifts can stay airborne for ten months",
+                      "fact":  "Tracking showed that swifts spend more than 99% of their ten months away from breeding grounds in the air, and some never land at all.",
                       "sections":  [
                                        {
-                                           "heading":  "Why they can\u0027t switch off completely",
+                                           "heading":  "How we know",
                                            "paragraphs":  [
-                                                              "Unlike us, dolphins do not breathe automatically. Each breath is a conscious act, and they must surface to take it. If a dolphin fell into deep sleep like a human, it could drown. Evolution\u0027s solution is to put only half the brain to sleep at once. While one hemisphere shows the slow brain waves of sleep, the other stays alert, keeping the animal swimming, breathing and watching for danger."
+                                                              "Researchers at Lund University fitted swifts with tiny data loggers that recorded movement and location, then recovered them when the birds returned. The results, published in 2016, confirmed an idea naturalists had suspected for decades. Some individuals never settled during the whole non-breeding season. Others did rest occasionally, often for brief spells at night, but the total time spent not flying was under 1%."
                                                           ]
                                        },
                                        {
-                                           "heading":  "What researchers have found",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Scientists have recorded this in bottlenose dolphins by measuring electrical activity in each hemisphere. The sleeping half alternates, so both sides get rest over time. One eye usually stays open, the one connected to the awake hemisphere. Some other animals, including certain seals and birds, can do something similar. For mother dolphins and their calves it appears especially important: studies have suggested newborns and their mothers stay active for weeks after birth, watching for predators and keeping close to each other."
+                                                              "Swifts are built for the air: long, narrow wings, a streamlined body and a diet of flying insects they catch on the move. Their feet are so small that they are used mainly for clinging to walls and nest sites. The swifts you see screaming over British rooftops in summer are heading for Africa by late summer, and may not touch anything again until they return to nest the following spring. They feed and drink on the wing too, snatching insects from the air and skimming water from ponds and rivers without stopping."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Unihemispheric slow-wave sleep",
-                                          "url":  "https://en.wikipedia.org/wiki/Unihemispheric_slow-wave_sleep"
+                                          "name":  "Lund University: ten months in the air without landing",
+                                          "url":  "https://www.lunduniversity.lu.se/article/watch-bird-can-stay-ten-months-air-without-landing"
                                       },
                                       {
-                                          "name":  "Wikipedia: Bottlenose dolphin",
-                                          "url":  "https://en.wikipedia.org/wiki/Bottlenose_dolphin"
+                                          "name":  "Current Biology: annual 10-month aerial life phase in the common swift",
+                                          "url":  "https://lup.lub.lu.se/search/publication/223d24a5-e6c8-4ee1-b7ae-2d449e8d25ab"
                                       }
                                   ]
                   },
                   {
-                      "id":  "lightning-five-times-hotter-than-sun-sur",
+                      "id":  "chainsaw-surgery",
                       "category":  "Science",
-                      "title":  "A lightning bolt is about five times hotter than the Sun\u0027s surface",
-                      "fact":  "The air along a lightning channel briefly reaches around 30,000 degrees Celsius, while the surface of the Sun is roughly 5,500 degrees.",
+                      "title":  "The chain saw began life as a surgical instrument",
+                      "fact":  "In the 1780s two Scottish doctors, John Aitken and James Jeffray, developed a small hand-cranked chain saw for cutting bone, including during difficult births.",
                       "sections":  [
                                        {
-                                           "heading":  "How it gets so hot",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "A lightning strike is a huge surge of electric current, often tens of thousands of amps, rushing through a narrow channel of air in a fraction of a second. The air resists the current, and that resistance heats it dramatically. In a flash of a few microseconds, the channel reaches about 30,000 degrees Celsius, according to NOAA and NASA, which is roughly five times hotter than the Sun\u0027s visible surface."
+                                                              "Before anaesthetics, speed and precision mattered enormously in surgery. A flexible saw with a linked chain could be passed around a bone and cut it with less damage to the surrounding flesh than a knife or rigid saw. Aitken described one for symphysiotomy, an operation that widened the pelvis when a baby was stuck. Jeffray wanted it for removing diseased bone and joints, and had his version made around 1790."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Where thunder comes from",
+                                           "heading":  "What happened next",
                                            "paragraphs":  [
-                                                              "That sudden heating makes the air expand explosively faster than the speed of sound, creating a shock wave that we hear as thunder. This is why the sound is a sharp crack close by and a long rumble further away: sound from different parts of the long, jagged channel reaches you at different times. The heat is so brief that the bolt does not warm a whole region, but it can fuse sand into glassy tubes called fulgurites, a permanent record of a strike."
+                                                              "The tool looked nothing like the roaring machine in a woodshed. It was a fine chain with handles, worked by hand. Symphysiotomy had too many complications to be popular, but surgeons found Jeffray\u0027s idea useful for bone operations, especially once anaesthesia arrived. Later in the nineteenth century a simpler twisted wire saw largely replaced it. The powered chain saws used for timber came much later, borrowing the same principle of cutting teeth on a moving loop. It is a good reminder that a familiar object can have a very different family history from the one we would guess, and that surgery before painkillers was a grim business."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NOAA National Weather Service: Lightning Safety",
-                                          "url":  "https://www.weather.gov/safety/lightning"
+                                          "name":  "PubMed: The chain saw, a Scottish invention",
+                                          "url":  "https://pubmed.ncbi.nlm.nih.gov/15209147/"
                                       },
                                       {
-                                          "name":  "Wikipedia: Lightning",
-                                          "url":  "https://en.wikipedia.org/wiki/Lightning"
+                                          "name":  "BBC Science Focus: Why were chainsaws invented?",
+                                          "url":  "https://www.sciencefocus.com/science/why-was-the-chainsaw-invented"
                                       }
                                   ]
                   },
                   {
-                      "id":  "honeybee-waggle-dance",
-                      "category":  "Nature",
-                      "title":  "Honeybees give each other directions by dancing",
-                      "fact":  "A bee that finds good flowers returns to the hive and performs a \u0027waggle dance\u0027 whose angle and length tell others the direction and distance to the food.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How the dance works",
-                                           "paragraphs":  [
-                                                              "On the vertical surface of the honeycomb, a forager waggles her abdomen while walking in a straight line, then loops back and repeats. The angle of the waggle run relative to straight up matches the angle between the Sun and the food source. The longer she waggles, the further away the flowers are. Other bees follow in the dark, feeling her movements, and then fly out to find the patch."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The discovery",
-                                           "paragraphs":  [
-                                                              "The Austrian scientist Karl von Frisch decoded the dance through decades of careful experiments, and in 1973 he shared a Nobel Prize in Physiology or Medicine for it. His claim was once controversial because it implied insects could communicate abstract information. Later work, including experiments with robotic bees, supported it. It remains one of the best-known examples of symbolic communication in animals other than humans."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Waggle dance",
-                                          "url":  "https://en.wikipedia.org/wiki/Waggle_dance"
-                                      },
-                                      {
-                                          "name":  "NobelPrize.org: Karl von Frisch facts",
-                                          "url":  "https://www.nobelprize.org/prizes/medicine/1973/frisch/facts/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "big-ben-is-the-bell",
+                      "id":  "austen-nameless",
                       "category":  "Culture",
-                      "title":  "\u0027Big Ben\u0027 is not the tower or the clock: it is the bell",
-                      "fact":  "The name Big Ben properly belongs to the Great Bell inside the Elizabeth Tower at Westminster, which strikes the hour.",
+                      "title":  "Jane Austen never saw her name on her novels",
+                      "fact":  "Austen, born 251 years ago today, published her novels anonymously: her first was credited simply to \u0027A Lady\u0027.",
                       "sections":  [
                                        {
-                                           "heading":  "Three different names",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "The famous clock is the Great Clock of Westminster. The tower that holds it was called the Clock Tower until 2012, when it was renamed the Elizabeth Tower to mark Queen Elizabeth II\u0027s Diamond Jubilee. And Big Ben is the nickname of the Great Bell, the heaviest of the five bells in the tower, which sounds the hours. UK Parliament itself makes this distinction, even though almost everyone uses the name for the whole landmark."
+                                                              "Sense and Sensibility appeared in 1811 with \u0027By a Lady\u0027 on the title page, a common formula for women writers who wished to keep their privacy. Pride and Prejudice followed in 1813, billed as by the author of Sense and Sensibility, and later books were credited in much the same way. Readers could follow the trail from one novel to the next without being told who had written any of them."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Where the nickname came from",
+                                           "heading":  "How the secret came out",
                                            "paragraphs":  [
-                                                              "Nobody is entirely certain how the bell became Big Ben. One popular theory credits Sir Benjamin Hall, the Commissioner of Works whose name is said to be inscribed on the bell and who oversaw its installation. Another links the name to Ben Caunt, a heavyweight boxing champion of the day. The first bell cracked during testing and was recast at the Whitechapel Bell Foundry. The replacement, which began striking in 1859, soon developed a crack of its own but has kept ringing ever since."
+                                                              "Austen died in Winchester in July 1817, aged 41. Five months later Northanger Abbey and Persuasion were published together with a biographical notice by her brother Henry, which named her as the author. Her reputation then grew slowly into the enormous popularity she enjoys today. The girl born in a Hampshire rectory on 16 December 1775 now appears on Bank of England ten pound notes. Six completed novels were enough to make Austen one of the most widely read writers in English, and they have been adapted for stage and screen many times since."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "UK Parliament: Big Ben",
-                                          "url":  "https://www.parliament.uk/bigben"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Big Ben",
-                                          "url":  "https://en.wikipedia.org/wiki/Big_Ben"
+                                          "name":  "University of Oxford, Writers Inspire: The anonymous Jane Austen",
+                                          "url":  "https://writersinspire.org/content/anonymous-jane-austen"
                                       }
                                   ]
                   },
                   {
-                      "id":  "test-smoke-alarms-weekly-co-alarm",
-                      "category":  "Life Pro Tip",
-                      "title":  "Test your smoke alarm every week, and don\u0027t forget a carbon monoxide alarm",
-                      "fact":  "UK fire services advise pressing the test button on each smoke alarm weekly, and a smoke alarm will not detect carbon monoxide, so you need a separate CO alarm.",
+                      "id":  "seahorse-fathers",
+                      "category":  "Nature",
+                      "title":  "Male seahorses are the ones who get pregnant",
+                      "fact":  "A female seahorse lays her eggs in the male\u0027s pouch, and he carries them for between 9 and 45 days before giving birth to miniature seahorses.",
                       "sections":  [
                                        {
-                                           "heading":  "Why weekly testing matters",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "A working alarm gives you vital extra minutes to escape a fire. But alarms can fail silently: batteries die, dust builds up, or someone removes one after a burnt-toast scare. A weekly press of the test button is quick and confirms the battery, the sensor circuit and the sounder are all working. Many fire services advise doing it on the same day each week, and replacing the unit completely after about ten years, as sensors age. Many sealed units have long-life batteries, but they still need testing."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Carbon monoxide is different",
-                                           "paragraphs":  [
-                                                              "Carbon monoxide is a colourless, odourless gas produced by faulty boilers, gas fires and wood burners. Smoke alarms do not detect it. A dedicated CO alarm, ideally one in each room with a fuel-burning appliance, can warn you before symptoms such as headaches and dizziness set in. Caveat: an alarm is no substitute for having appliances serviced each year by a registered engineer. If it sounds, open windows, leave the building and call the gas emergency number or 999."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "West Yorkshire Fire and Rescue Service: Smoke alarms",
-                                          "url":  "https://www.westyorksfire.gov.uk/safety/smoke-alarms"
-                                      },
-                                      {
-                                          "name":  "Bedfordshire Fire and Rescue: Smoke alarms",
-                                          "url":  "https://www.bedsfire.gov.uk/safety/smoke-alarms"
-                                      },
-                                      {
-                                          "name":  "NHS: Carbon monoxide poisoning",
-                                          "url":  "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "brain-twenty-percent-energy",
-                      "category":  "Body",
-                      "title":  "Your brain is 2% of your body weight but burns about 20% of your energy",
-                      "fact":  "The adult brain weighs around 1.4 kg yet uses roughly a fifth of the body\u0027s resting energy.",
-                      "sections":  [
-                                       {
-                                           "heading":  "An expensive organ",
-                                           "paragraphs":  [
-                                                              "Keeping billions of neurons ready to fire is costly. Most of the brain\u0027s energy goes on restoring the electrical balance of nerve cells after they signal, and on communication across synapses. Studies of resting metabolism put the brain at about 20% of the body\u0027s energy use, around 20 watts, which is similar to a dim light bulb. That is remarkably efficient compared with a computer doing anything comparable."
+                                                              "The pouch on the male\u0027s front is far more than a carrying bag. After the eggs go in, he fertilises them, and the pouch lining supplies the developing young with oxygen and regulates their surroundings, doing jobs that resemble those of a uterus and placenta. How long this lasts depends on the species and conditions. When the time comes, he bends and jerks his body to push the young out, sometimes for hours."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "This high demand shapes biology. The brain depends on a steady supply of glucose and oxygen, which is why a drop in blood sugar can quickly cause confusion and why a few minutes without oxygen is so dangerous. It also helps explain why concentrating hard feels tiring, although hard thinking uses only a small extra amount of energy beyond the brain\u0027s constant baseline. Some researchers think the cost of big brains shaped human evolution, including our diet and our use of cooked food."
+                                                              "A large brood can run into the hundreds or even a couple of thousand babies, each fully formed but tiny and left to fend for itself, so very few reach adulthood. Seahorses and their relatives, the pipefishes and seadragons, are the best-known animals in which males carry the pregnancy. That makes them valuable to scientists studying how pregnancy can evolve, since nature has arrived at it here by a completely separate route from mammals. Many species also perform daily greeting dances with a partner, linking tails and changing colour, and some pairs stay together for a whole breeding season."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Brain",
-                                          "url":  "https://en.wikipedia.org/wiki/Brain#Metabolism"
+                                          "name":  "Natural History Museum: Are seahorses the quirkiest fish?",
+                                          "url":  "https://www.nhm.ac.uk/discover/are-seahorses-the-quirkiest-fish.html"
                                       },
                                       {
-                                          "name":  "Wikipedia: Human brain",
-                                          "url":  "https://en.wikipedia.org/wiki/Human_brain"
+                                          "name":  "Phys.org: Male pregnancy, a deep dive with seahorses",
+                                          "url":  "https://phys.org/news/2025-11-male-pregnancy-deep-seahorses.html"
                                       }
                                   ]
                   },
                   {
-                      "id":  "lake-baikal-fifth-of-fresh-water",
+                      "id":  "tax-free-flight-delay",
+                      "category":  "Life Pro Tip",
+                      "title":  "A flight over three hours late could be worth up to £520",
+                      "fact":  "If the airline is at fault and you arrive more than three hours late, UK rules can give you £220 to £520 per person, whatever the ticket cost.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The Civil Aviation Authority sets out the amounts by distance: £220 for flights under 1,500 km, £350 for 1,500 to 3,500 km, and £520 for longer ones, reduced to £260 if the long-haul delay is between three and four hours. The rules cover flights leaving the UK, and flights into the UK on UK or EU airlines. Claim from the airline first; a claims company will take a cut."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The caveats",
+                                           "paragraphs":  [
+                                                              "Airlines need not pay for \u0027extraordinary circumstances\u0027 such as dangerous weather or air traffic control strikes, but ordinary technical faults do not count as extraordinary. It is the arrival time that matters, not departure. You may be able to claim for old flights too: up to six years in England, Wales and Northern Ireland, and five in Scotland. Keep your booking reference and note when the aircraft doors actually opened. Separately, airlines should offer food and drink during long waits, so keep receipts if you have to buy your own and ask for them to be reimbursed."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Civil Aviation Authority: Delays",
+                                          "url":  "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/"
+                                      },
+                                      {
+                                          "name":  "Which?: Flight delay and cancellation compensation",
+                                          "url":  "https://www.which.co.uk/consumer-rights/advice/i-had-a-flight-delay-or-cancellation-can-i-get-compensation-a366S8c1zHl2"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "baarle-enclaves",
                       "category":  "Geography",
-                      "title":  "One Siberian lake holds about a fifth of the world\u0027s unfrozen fresh water",
-                      "fact":  "Lake Baikal in Russia is the deepest lake on Earth, at about 1,640 metres, and contains roughly 20% of the planet\u0027s unfrozen surface fresh water.",
+                      "title":  "In one town, your front door decides your country",
+                      "fact":  "Baarle contains 22 patches of Belgium inside the Netherlands, some with bits of the Netherlands inside them, and a house\u0027s nationality follows its front door.",
                       "sections":  [
                                        {
-                                           "heading":  "A lake that is really a young ocean in the making",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Baikal sits in a rift valley where the continental crust is slowly pulling apart. That tectonic stretching has created a basin so deep that its bottom lies well below sea level. At around 25 million years old, it is also generally regarded as the oldest lake in the world. UNESCO, which made it a World Heritage Site in 1996, describes it as holding about 20% of the world\u0027s unfrozen freshwater reserve."
+                                                              "The jigsaw dates back to medieval times, when local lords divided up parcels of land through deals and loans. Those scraps of ownership later hardened into national borders. Today Baarle-Hertog is Belgian and Baarle-Nassau is Dutch, but they function as one town. Lines and markers on the pavement show where one country stops and the other begins, sometimes running straight through shops, cafés and homes."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Life found nowhere else",
+                                           "heading":  "Living with it",
                                            "paragraphs":  [
-                                                              "Baikal\u0027s age and isolation have produced extraordinary wildlife. Many of its animals, over half of its recorded species by some counts, live nowhere else, including the Baikal seal or nerpa, one of very few freshwater seals in the world. Its water is unusually clear and oxygen-rich even at great depth. Pollution and climate change are concerns, but it remains a living laboratory for studying how species evolve in isolation."
+                                                              "The \u0027front door rule\u0027 settles which country a building belongs to. Move the door and, in principle, you move your address across the border. One doorway sits squarely on the line and carries two house numbers, one Belgian and one Dutch. Differences between the two countries\u0027 rules on things such as opening hours and taxes have long made the town a curiosity, and it now draws visitors who come simply to hop between nations. It is an everyday, practical example of two countries choosing to live with an awkward border rather than redraw it, with shared services where that makes life easier."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "UNESCO World Heritage Centre: Lake Baikal",
-                                          "url":  "https://whc.unesco.org/en/list/754/"
+                                          "name":  "Wikipedia: Baarle",
+                                          "url":  "https://en.wikipedia.org/wiki/Baarle"
                                       },
                                       {
-                                          "name":  "Wikipedia: Lake Baikal",
-                                          "url":  "https://en.wikipedia.org/wiki/Lake_Baikal"
+                                          "name":  "Wikipedia: Baarle-Nassau",
+                                          "url":  "https://en.wikipedia.org/wiki/Baarle-Nassau"
                                       }
                                   ]
                   },
                   {
-                      "id":  "mary-rose-sank-in-sight-of-henry",
+                      "id":  "sweden-switches-sides",
                       "category":  "History",
-                      "title":  "Henry VIII\u0027s flagship Mary Rose sank within sight of the king, then rose again after 437 years",
-                      "fact":  "The warship sank in the Solent on 19 July 1545 and was raised from the seabed in October 1982, and is now displayed in Portsmouth.",
+                      "title":  "Sweden swapped to driving on the right overnight",
+                      "fact":  "On Sunday 3 September 1967 Sweden moved all road traffic from the left to the right, even though 83% of voters had earlier opposed the change.",
                       "sections":  [
                                        {
-                                           "heading":  "The sinking",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "The Mary Rose had served the Tudor navy for about 34 years when she sailed out to meet a French invasion fleet in 1545. During the battle she heeled over and took on water through open gunports, and sank quickly. Most of her crew, several hundred men, were lost. Exactly why she capsized is still debated; theories include overloading, poor handling, and the effects of her heavy guns."
+                                                              "Sweden\u0027s neighbours drove on the right, and many Swedish cars had left-hand drive, which made overtaking awkward. A 1955 referendum rejected switching by a huge margin, but it was only advisory, and in 1963 parliament voted to go ahead anyway. The changeover day became known as Dagen H, after högertrafik, meaning right-hand traffic. It took years of planning, publicity, new signs and repainted roads."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The rescue",
+                                           "heading":  "What happened next",
                                            "paragraphs":  [
-                                                              "The wreck was rediscovered in 1971, and a huge archaeological project followed. On 11 October 1982, her hull was lifted from the seabed in front of an enormous live television audience. The Tudor mud had preserved timber, weapons, clothing, musical instruments, and even a barber-surgeon\u0027s chest. Today the hull is displayed in a purpose-built museum in Portsmouth Historic Dockyard, giving an unusually detailed snapshot of everyday life aboard a Tudor warship."
+                                                              "Non-essential traffic was stopped for a few hours early on the Sunday while vehicles carefully moved across to the other side and then crept off. Accidents dipped at first, as drivers took unusual care, though the effect wore off with time. Not everything changed: Swedish railways still largely run on the left, a leftover you can spot today from a station platform. The planners even ran a public information campaign with a special logo, so that nobody could claim to have missed the news that the side of the road was about to change."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Mary Rose",
-                                          "url":  "https://en.wikipedia.org/wiki/Mary_Rose"
+                                          "name":  "Wikipedia: Dagen H",
+                                          "url":  "https://en.wikipedia.org/wiki/Dagen_H"
                                       },
                                       {
-                                          "name":  "Royal Museums Greenwich: Mary Rose",
-                                          "url":  "https://www.rmg.co.uk/stories/maritime-history/mary-rose"
+                                          "name":  "Wikipedia: 1955 Swedish driving side referendum",
+                                          "url":  "https://en.wikipedia.org/wiki/1955_Swedish_driving_side_referendum"
                                       }
                                   ]
                   },
                   {
-                      "id":  "bedlam-from-bethlem-hospital",
-                      "category":  "Language",
-                      "title":  "\u0027Bedlam\u0027 is a shortened name for a London hospital",
-                      "fact":  "The word \u0027bedlam\u0027 comes from Bethlem, the nickname of the Bethlem Royal Hospital, a London institution that treated people with mental illness.",
-                      "sections":  [
-                                       {
-                                           "heading":  "From priory to hospital",
-                                           "paragraphs":  [
-                                                              "The Bethlem Royal Hospital began in 1247 as the Priory of the New Order of Our Lady of Bethlehem in London. By the 1400s it was caring for the mentally ill, and the name was worn down in everyday speech to Bethlem and then Bedlam. By the 1600s the word was being used for any scene of uproar and confusion, rather than only the hospital itself."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "A troubled reputation",
-                                           "paragraphs":  [
-                                                              "Conditions at the old hospital were often poor, and in the 1700s it became notorious partly because the public could pay to visit and look at patients, as if at a zoo. This contributed to the word\u0027s meaning of chaos. The hospital itself survives today as a modern NHS mental health facility in south-east London, part of the South London and Maudsley NHS Foundation Trust, and it houses a museum and archive."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Bethlem Royal Hospital",
-                                          "url":  "https://en.wikipedia.org/wiki/Bethlem_Royal_Hospital"
-                                      },
-                                      {
-                                          "name":  "Wiktionary: bedlam",
-                                          "url":  "https://en.wiktionary.org/wiki/bedlam"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "ikea-flat-pack-started-with-a-table",
-                      "category":  "Business",
-                      "title":  "IKEA\u0027s flat-pack furniture began when an employee took the legs off a table",
-                      "fact":  "According to the company, designer Gillis Lundgren removed the legs from a table so that it would fit in a car, and the flat-pack idea took off.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The origin story",
-                                           "paragraphs":  [
-                                                              "In the 1950s, IKEA was a young Swedish company run by Ingvar Kamprad. According to the company\u0027s own account, Gillis Lundgren, an early employee, was trying to fit a table into a car for a photo shoot and removed the legs to make it fit. The idea clicked: if the furniture could be shipped flat, it would be cheaper to transport, store and display."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it mattered",
-                                           "paragraphs":  [
-                                                              "Flat packing cut damage in transit and shrank shipping costs, which allowed IKEA to sell stylish furniture at lower prices. It also shifted part of the work to the customer, who assembles the item at home, a trade-off that became central to the brand. The approach helped IKEA grow into the world\u0027s largest furniture retailer. Some details of the story are told in slightly different ways in different accounts, so treat the exact date as approximate."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: IKEA",
-                                          "url":  "https://en.wikipedia.org/wiki/IKEA"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Gillis Lundgren",
-                                          "url":  "https://en.wikipedia.org/wiki/Gillis_Lundgren"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "fortune-cookies-not-chinese",
-                      "category":  "Food",
-                      "title":  "Fortune cookies are not really Chinese",
-                      "fact":  "The modern fortune cookie probably developed in California in the early 1900s, with roots in Japanese-American bakeries, and it is unknown in China.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A Japanese-American treat",
-                                           "paragraphs":  [
-                                                              "Researchers have traced similar cookies to Japanese bakers, who made a sesame-flavoured cracker called tsujiura senbei, sold at temples near Kyoto and with fortune slips tucked inside. Japanese immigrants in San Francisco and Los Angeles were making and selling a version by the early 1900s. A 1983 mock hearing in San Francisco even weighed the rival Japanese and Chinese claims, and sided with the Japanese-American origin."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How Chinese restaurants adopted them",
-                                           "paragraphs":  [
-                                                              "The cookies spread to Chinese restaurants in the US around the time of the Second World War, when Japanese-Americans were forcibly interned and Chinese-American bakers filled the gap. From there they became so closely associated with Chinese takeaways that many people assumed they came from China. A fun detail: many visitors to China are surprised to find them absent. The exact origin remains debated, with more than one place claiming first use."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Fortune cookie",
-                                          "url":  "https://en.wikipedia.org/wiki/Fortune_cookie"
-                                      },
-                                      {
-                                          "name":  "Smithsonian Magazine: The Fortune Cookie",
-                                          "url":  "https://www.smithsonianmag.com/arts-culture/the-fortune-cookies-hidden-history-180958263/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "peak-end-rule-memory",
-                      "category":  "Mind",
-                      "title":  "We judge experiences mostly by their peak and their ending",
-                      "fact":  "Psychologists have found that people remember an experience largely by its most intense moment and how it ended, not by its total length.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The cold water experiment",
-                                           "paragraphs":  [
-                                                              "In a famous study led by Daniel Kahneman, volunteers put a hand in painfully cold water twice. One trial was 60 seconds. The other was 90 seconds, with the last 30 seconds slightly less cold. When asked which to repeat, most chose the longer one, because it ended less painfully, even though it involved more total pain. The peak and the ending shaped memory, and duration was largely ignored."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Putting it to use",
-                                           "paragraphs":  [
-                                                              "The \u0027peak-end rule\u0027 has since been explored in medicine, such as colonoscopy studies where a gentler ending made patients rate the procedure as less unpleasant, and in customer service, holidays and public events. It suggests ending things well matters more than we think. It is a tendency, not a law, and results vary between studies, but it is a handy reminder to finish a meeting, meal or holiday on a high."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Peak-end rule",
-                                          "url":  "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule"
-                                      },
-                                      {
-                                          "name":  "Nobel Prize: Daniel Kahneman",
-                                          "url":  "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "honey-and-lemon-for-coughs",
-                      "category":  "Life Pro Tip",
-                      "title":  "A spoonful of honey is a decent cough remedy for over-ones",
-                      "fact":  "Honey, often in a warm lemon drink, can ease a cough and is recommended by NHS bodies for people aged one and over, but never for babies.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it may help",
-                                           "paragraphs":  [
-                                                              "Honey is thick and coats the throat, which can soothe irritation. Trials suggest it may also reduce coughing more than no treatment. A Cochrane review found that honey probably relieves cough symptoms more than no treatment, though the effect is modest and did not clearly last beyond a few days. A common recipe is one to two teaspoons of honey and a squeeze of lemon in a mug of warm (not boiling) water."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The important caveats",
-                                           "paragraphs":  [
-                                                              "Never give honey to babies under 12 months, as it can contain spores of bacteria that cause infant botulism, a rare but serious illness. See a doctor if a cough lasts more than three weeks, or if there is blood, chest pain, shortness of breath or a high temperature. A cough that comes with these signs needs proper assessment, not a home remedy."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "NHS: Cough",
-                                          "url":  "https://www.nhs.uk/conditions/cough/"
-                                      },
-                                      {
-                                          "name":  "Cochrane: Honey for acute cough in children",
-                                          "url":  "https://www.cochrane.org/CD007094/ARI_honey-acute-cough-children"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "freeze-bread-toast-from-frozen",
-                      "category":  "Life Pro Tip",
-                      "title":  "Freeze your sliced bread and toast it straight from the freezer",
-                      "fact":  "Bread freezes well for up to three months, and slices can go straight into the toaster with no thawing, which cuts food waste.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How to do it",
-                                           "paragraphs":  [
-                                                              "Bread goes stale mainly because its starch recrystallises, which happens quickly in the fridge and slowly at room temperature. Freezing stops the process almost entirely. Slice the loaf first, or freeze it in portions, put it in a sealed bag, and remove only what you need. Love Food Hate Waste, the UK campaign, recommends toasting slices straight from frozen, which takes only slightly longer than normal."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters and the caveats",
-                                           "paragraphs":  [
-                                                              "Bread is one of the most commonly wasted foods in UK homes, so freezing before it turns stale saves money as well as waste. Eating it fresh is best for sandwiches, which can be made with lightly thawed slices. Do not refreeze bread once defrosted, and for quality eat it within about three months. Also, put the date on the bag, because it is easy to forget what is in the freezer."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Love Food Hate Waste (UK): Bread",
-                                          "url":  "https://www.lovefoodhatewaste.com/foods-and-recipes/bread"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Staling",
-                                          "url":  "https://en.wikipedia.org/wiki/Staling"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "sidereal-day-23-56",
+                      "id":  "gallium-melts-hand",
                       "category":  "Science",
-                      "title":  "Earth spins once in 23 hours 56 minutes, not 24",
-                      "fact":  "One full rotation relative to the distant stars takes about 23 hours, 56 minutes and 4 seconds; the extra four minutes in our 24-hour day come from Earth\u0027s orbit around the Sun.",
+                      "title":  "There is a metal that melts in your hand",
+                      "fact":  "Gallium is solid on a cool shelf but melts at about 29.8°C, so the warmth of your palm turns it into a silvery liquid.",
                       "sections":  [
                                        {
-                                           "heading":  "Two kinds of day",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "A sidereal day is the time Earth takes to rotate once relative to the stars: about 23 hours 56 minutes 4 seconds. A solar day is the time from one noon to the next, which averages 24 hours. The difference arises because Earth also moves about one degree along its orbit each day, so it has to turn a little further to bring the Sun back to the same position in the sky."
+                                                              "Dmitri Mendeleev predicted this element before anyone had seen it. In 1871, using gaps in his periodic table, he described a missing metal he called eka-aluminium, including its density and low melting point. In 1875 the French chemist Paul-Émile Lecoq de Boisbaudran isolated gallium, and its properties matched strikingly well. It was one of the great early triumphs for the periodic table as a tool for prediction."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why astronomers care",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The difference explains why the stars rise about four minutes earlier each night, and why the constellations we see shift through the seasons across the year. Observatories and satellite operators track sidereal time to know where to point telescopes. Over a full year, the extra daily four minutes add up to one extra rotation relative to the stars, so there are about 366 sidereal days in a 365-day year."
+                                                              "Gallium stays liquid over an enormous range, not boiling until well above 2,000°C. Its real importance today is in electronics: compounds such as gallium arsenide and gallium nitride are used in LEDs, phone radio chips and compact fast chargers. So the metal that can puddle in your hand as a party trick is also quietly working inside many of the gadgets you use every day. Unusually, it also behaves a little like water: it expands as it freezes, so it should not be stored in a rigid glass container that could crack."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Sidereal time",
-                                          "url":  "https://en.wikipedia.org/wiki/Sidereal_time"
+                                          "name":  "Los Alamos National Laboratory: Gallium",
+                                          "url":  "https://www.lanl.gov/science-engineering/periodic-table/element/gallium"
                                       },
                                       {
-                                          "name":  "Wikipedia: Earth\u0027s rotation",
-                                          "url":  "https://en.wikipedia.org/wiki/Earth%27s_rotation"
+                                          "name":  "Wikipedia: Gallium",
+                                          "url":  "https://en.wikipedia.org/wiki/Gallium"
                                       }
                                   ]
                   },
                   {
-                      "id":  "neptune-one-orbit-since-discovery",
-                      "category":  "Space",
-                      "title":  "Neptune completed its first orbit since its discovery only in 2011",
-                      "fact":  "Neptune was found in 1846 and takes about 165 Earth years to circle the Sun, so it returned to its discovery position in July 2011.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A planet found by mathematics",
-                                           "paragraphs":  [
-                                                              "Neptune was discovered in 1846 after astronomers noticed oddities in Uranus\u0027s orbit and predicted that another planet was pulling on it. Urbain Le Verrier in France and John Couch Adams in England calculated where to look, and Johann Galle in Berlin found it within a degree of Le Verrier\u0027s prediction. It was a triumph for Newton\u0027s theory of gravity."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "A very long year",
-                                           "paragraphs":  [
-                                                              "Neptune is about 30 times further from the Sun than Earth, and moves slowly. One Neptunian year lasts around 165 Earth years, so it completed its first full orbit since discovery in July 2011. Seasons last over 40 years each. Neptune is also the only planet in the solar system not visible to the naked eye, so humans lived alongside it for all of recorded history without noticing."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Neptune",
-                                          "url":  "https://en.wikipedia.org/wiki/Neptune"
-                                      },
-                                      {
-                                          "name":  "NASA: Neptune facts",
-                                          "url":  "https://science.nasa.gov/neptune/facts/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "axolotl-regrows-limbs-and-organs",
-                      "category":  "Nature",
-                      "title":  "An axolotl can regrow whole limbs, and even parts of its heart and brain",
-                      "fact":  "This Mexican salamander can regenerate lost limbs, tail, spinal cord and parts of its organs without forming scar tissue.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Regeneration without scars",
-                                           "paragraphs":  [
-                                                              "When a mammal is badly wounded, the body seals the damage with scar tissue. An axolotl instead forms a clump of cells called a blastema at the wound, which rebuilds the missing structure with correct bones, muscles and nerves. It can regrow limbs repeatedly, and has been shown to regenerate parts of its heart, spinal cord and even regions of its brain."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why scientists study it",
-                                           "paragraphs":  [
-                                                              "Researchers hope that understanding how axolotls do this might one day help human medicine, for example in repairing spinal injuries or damaged hearts. The animal\u0027s genome is enormous, about ten times larger than ours, which made it hard to sequence until 2018. Sadly, wild axolotls are critically endangered, confined to the canals of Xochimilco near Mexico City, though they are common in laboratories and as pets."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Axolotl",
-                                          "url":  "https://en.wikipedia.org/wiki/Axolotl"
-                                      },
-                                      {
-                                          "name":  "IUCN Red List: Ambystoma mexicanum",
-                                          "url":  "https://www.iucnredlist.org/species/1095/53947343"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "rosetta-stone-three-scripts",
+                      "id":  "dancing-plague",
                       "category":  "History",
-                      "title":  "The Rosetta Stone was found by French soldiers but ended up in the British Museum",
-                      "fact":  "Found in 1799 and surrendered to Britain in 1801, the stone carries the same decree in three scripts, which allowed Egyptian hieroglyphs to be deciphered.",
+                      "title":  "In 1518 Strasbourg was gripped by a dancing plague",
+                      "fact":  "After one woman began dancing in the street in July 1518 and could not stop, many others joined her over the following weeks.",
                       "sections":  [
                                        {
-                                           "heading":  "The discovery",
+                                           "heading":  "What happened",
                                            "paragraphs":  [
-                                                              "The granodiorite slab was found in July 1799 by French soldiers repairing a fort near Rashid (Rosetta) in Egypt during Napoleon\u0027s campaign. When the British defeated the French, the Treaty of Alexandria in 1801 handed the stone to Britain. It reached the British Museum in 1802, where it has been on public display ever since, and is one of its most visited objects."
+                                                              "Chronicles name the first dancer as Frau Troffea. Within weeks, accounts describe dozens and perhaps as many as 400 people caught up in it, some dancing to the point of collapse. The city authorities at first decided the cure was more dancing, providing space and musicians, which seems only to have made matters worse. Later sources say some people died, but how many is uncertain."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The key to a lost language",
+                                           "heading":  "Why it happened",
                                            "paragraphs":  [
-                                                              "The stone carries a decree from 196 BC written three times: in hieroglyphs, in Demotic script, and in ancient Greek. Scholars could read the Greek, and by comparing the texts they began to decode the others. The French scholar Jean-François Champollion announced his breakthrough in 1822, building on earlier work by Thomas Young. Egypt has long requested the stone\u0027s return."
+                                                              "The most widely cited explanation comes from the historian John Waller: a mass psychogenic illness. The region had suffered famine and disease, and many believed that Saint Vitus could curse people with uncontrollable dancing. Extreme stress plus a shared belief may have tipped people into trance-like states. An older theory blamed mouldy rye containing ergot, but critics point out that ergot poisoning is unlikely to produce days of rhythmic dancing. Strasbourg eventually changed tack, banning public dancing and music for a time and sending sufferers to a shrine of Saint Vitus, after which the outbreak faded."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "British Museum: The Rosetta Stone",
-                                          "url":  "https://www.britishmuseum.org/collection/object/Y_EA24"
+                                          "name":  "Wikipedia: Dancing plague of 1518",
+                                          "url":  "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
                                       },
                                       {
-                                          "name":  "Wikipedia: Rosetta Stone",
-                                          "url":  "https://en.wikipedia.org/wiki/Rosetta_Stone"
+                                          "name":  "History.com: What was the dancing plague of 1518?",
+                                          "url":  "https://www.history.com/articles/what-was-the-dancing-plague-of-1518"
                                       }
                                   ]
                   },
                   {
-                      "id":  "sinister-means-left",
-                      "category":  "Language",
-                      "title":  "\u0027Sinister\u0027 originally meant \u0027left-hand\u0027",
-                      "fact":  "The word comes from the Latin \u0027sinister\u0027, meaning left or on the left side, and its unlucky meaning grew out of old suspicion of left-handedness and of omens.",
-                      "sections":  [
-                                       {
-                                           "heading":  "From left to bad",
-                                           "paragraphs":  [
-                                                              "In Latin, \u0027sinister\u0027 simply meant \u0027left\u0027. Its sinister sense developed because many cultures treated the right side as the lucky or proper one. Roman omens were read both ways, so the story is not tidy, but the English word took on the bad meaning."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Traces in other words",
-                                           "paragraphs":  [
-                                                              "The pattern is common. The French word \u0027gauche\u0027 means left and also \u0027awkward\u0027, while \u0027dexterity\u0027 comes from the Latin \u0027dexter\u0027, meaning right. In heraldry, the \u0027sinister\u0027 side of a shield is the bearer\u0027s left. Language reflects how left-handers, a minority of roughly one in ten people, were treated in the past, sometimes forced to write with their right hands. Such attitudes have mostly faded."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Online Etymology Dictionary: sinister",
-                                          "url":  "https://www.etymonline.com/word/sinister"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Left-handedness",
-                                          "url":  "https://en.wikipedia.org/wiki/Handedness"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "fingerprints-form-in-womb",
+                      "id":  "hyoid-floating-bone",
                       "category":  "Body",
-                      "title":  "Even identical twins have different fingerprints",
-                      "fact":  "Fingerprints form in the womb during roughly weeks 10 to 16 of pregnancy and are shaped partly by chance, so identical twins do not share them.",
+                      "title":  "One bone in your body touches no other bone",
+                      "fact":  "The hyoid, a small U-shaped bone in your throat, does not form a joint with any other bone: muscles and ligaments hold it in place.",
                       "sections":  [
                                        {
-                                           "heading":  "How a print forms",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "The ridge patterns on your fingertips develop before birth. Genes set the broad pattern type, such as loops or whorls, but the fine detail depends on conditions inside the womb: the pressure of the amniotic fluid, the position of the fingers, and tiny differences in growth. Even identical twins, who share almost all of their DNA, experience slightly different conditions, so their prints differ."
+                                                              "The hyoid sits at the front of your neck, just above the larynx and below your jaw. It acts as an anchor for muscles of the tongue, mouth floor and throat, rather like a suspended platform. When you swallow, it moves up and forward, helping to guide food away from your airway. You can sometimes feel it shift if you gently rest your fingers high on your neck and swallow."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why that\u0027s useful",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Prints stay the same throughout life, apart from damage, which is why they have been used in identification for over a century. Scotland Yard began using them in 1901. Fingerprint patterns have also been linked to some medical conditions, and the ridges are thought to improve grip and touch sensitivity. Modern forensic work has shown that matches are not infallible, so examiners are trained and checked."
+                                                              "Its mobility helps with swallowing, breathing and speech. Because it is well protected by the jaw, it is rarely broken, so a fracture attracts attention from forensic pathologists, as it can point to pressure on the neck. One small technicality: sesamoid bones, such as the kneecap, are a special category that form inside tendons, but the hyoid is the classic example of a bone floating free of the rest of the skeleton. Animals have hyoid structures too, often more elaborate than ours. In woodpeckers, for instance, a very long hyoid apparatus helps the bird shoot its tongue deep into holes after insects."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Fingerprint",
-                                          "url":  "https://en.wikipedia.org/wiki/Fingerprint"
+                                          "name":  "Kenhub: Hyoid bone",
+                                          "url":  "https://www.kenhub.com/en/library/anatomy/hyoid-bone"
                                       },
                                       {
-                                          "name":  "Wikipedia: Twin",
-                                          "url":  "https://en.wikipedia.org/wiki/Twin"
+                                          "name":  "Radiopaedia: Hyoid bone",
+                                          "url":  "https://radiopaedia.org/articles/hyoid-bone?lang=us"
                                       }
                                   ]
                   },
                   {
-                      "id":  "peanuts-are-legumes",
-                      "category":  "Food",
-                      "title":  "Peanuts are not nuts: they grow underground and belong with peas and beans",
-                      "fact":  "The peanut is a legume, in the same plant family as peas and lentils, and its pods ripen below the soil.",
+                      "id":  "saturn-would-float",
+                      "category":  "Space",
+                      "title":  "Saturn is less dense than water",
+                      "fact":  "Saturn is about 760 times the volume of Earth, yet its average density is lower than water\u0027s, the only planet in our solar system for which that is true.",
                       "sections":  [
                                        {
-                                           "heading":  "A flower that buries its fruit",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "After the plant\u0027s yellow flowers are pollinated, a stalk-like structure called a peg grows downward and pushes the developing pod into the soil, where it ripens. This behaviour is called geocarpy and is unusual. The edible seeds are inside the pod, just like peas in a pea pod, which explains why they are botanically legumes."
+                                                              "Saturn is made mostly of hydrogen and helium, the two lightest elements. Although there is an enormous amount of it, much of that material is spread thinly through a vast outer envelope. Averaged over the whole planet, the density is about 0.7 grams per cubic centimetre, compared with about 1 for water and 5.5 for Earth, which is largely rock and iron."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters for allergies",
+                                           "heading":  "Would it really float?",
                                            "paragraphs":  [
-                                                              "Peanuts originated in South America and are now a major crop worldwide. Although they are not true tree nuts, peanut allergy is among the most common and serious food allergies, and some people with a peanut allergy also react to tree nuts. This is why food labels in the UK must highlight peanuts and nuts separately. The legume family also makes peanuts good for soil, as they host bacteria that capture nitrogen from the air."
+                                                              "People often say Saturn would float in a big enough bathtub. Treat that as a picture of its density rather than a real experiment. No such bathtub could exist, a body of water that large would collapse under its own gravity, and Saturn has no solid surface to bob on. Its interior is also much denser than water. The average, though, really is lighter, which shows how different gas giants are from rocky worlds. Saturn also spins very fast, with a day of under 11 hours, which makes this lightweight giant visibly squashed at the poles and bulging at the equator."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Peanut",
-                                          "url":  "https://en.wikipedia.org/wiki/Peanut"
+                                          "name":  "NASA Science: Saturn facts",
+                                          "url":  "https://science.nasa.gov/saturn/facts/"
                                       },
                                       {
-                                          "name":  "Food Standards Agency: Allergen labelling",
-                                          "url":  "https://www.food.gov.uk/business-guidance/allergen-labelling-for-food-manufacturers"
+                                          "name":  "BBC Sky at Night: Saturn could float on water",
+                                          "url":  "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water"
                                       }
                                   ]
                   },
                   {
-                      "id":  "wash-hands-twenty-seconds",
-                      "category":  "Life Pro Tip",
-                      "title":  "Wash your hands for 20 seconds, and don\u0027t skip the thumbs",
-                      "fact":  "The NHS advises washing hands with soap and water for at least 20 seconds, covering all surfaces including thumbs, fingertips and between fingers.",
+                      "id":  "boycott-a-person",
+                      "category":  "Language",
+                      "title":  "\u0027Boycott\u0027 was a man before it was a verb",
+                      "fact":  "The word comes from Captain Charles Boycott, an English land agent in County Mayo whom his Irish neighbours shunned in 1880.",
                       "sections":  [
                                        {
-                                           "heading":  "Why the technique counts",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Soap works by lifting grease and germs from the skin so that running water can rinse them away. It needs a little time and friction to do that properly. The NHS recommends at least 20 seconds, about as long as singing \u0027Happy Birthday\u0027 twice. Studies show people commonly miss the thumbs, fingertips and the backs of the hands, so work the lather into all of them, then rinse and dry thoroughly."
+                                                              "Boycott managed estates for Lord Erne, an absentee landlord. During a campaign by the Irish Land League for fairer rents, he tried to evict tenants. The community answered without violence: they refused to work for him. Labourers left his harvest, servants walked out and shops would not serve him. Volunteers eventually brought in the crops under heavy military protection, at a cost far greater than the harvest was worth."
                                                           ]
                                        },
                                        {
-                                           "heading":  "When it matters most",
+                                           "heading":  "Why it stuck",
                                            "paragraphs":  [
-                                                              "The key moments are after using the toilet, before preparing or eating food, after coughing, sneezing or touching raw meat, and after being outside or on public transport. Hand washing cuts the spread of many infections, including diarrhoea and respiratory illness. Alcohol gel is a reasonable alternative when there is no sink, but it is less effective on visibly dirty hands and does not work well against some bugs such as norovirus."
+                                                              "The tactic needed a name, and his was to hand. By November 1880 The Times was using \u0027boycott\u0027 for this kind of organised shunning, and it soon spread well beyond Ireland, into other European languages too. Boycott himself left for England. It is a rare case of an eponym honouring not the person who did something, but the person it was done to. Organised refusal to deal with a person, company or country had happened long before 1880, of course; what County Mayo supplied was a short, punchy word that made the idea easy to talk about."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NHS: How to wash your hands",
-                                          "url":  "https://www.nhs.uk/live-well/healthy-body/best-way-to-wash-your-hands/"
+                                          "name":  "Word Histories: the emergence of \u0027boycott\u0027 in 1880",
+                                          "url":  "https://wordhistories.net/2017/08/06/boycott-contemporary-account/"
                                       },
                                       {
-                                          "name":  "Wikipedia: Hand washing",
-                                          "url":  "https://en.wikipedia.org/wiki/Hand_washing"
+                                          "name":  "Wikipedia: Boycott",
+                                          "url":  "https://en.wikipedia.org/wiki/Boycott"
                                       }
                                   ]
                   },
                   {
-                      "id":  "sunscreen-spf30-four-star",
-                      "category":  "Life Pro Tip",
-                      "title":  "For sunscreen, look for SPF 30 or more plus a four- or five-star UVA rating",
-                      "fact":  "The NHS recommends a sunscreen with at least SPF 30 and a UVA rating of four or five stars, applied generously and often.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What the labels mean",
-                                           "paragraphs":  [
-                                                              "The SPF number measures protection against UVB rays, which cause sunburn. The star rating, up to five, measures protection against UVA rays, which penetrate deeper, age the skin and also contribute to skin cancer. A good sunscreen covers both. The NHS suggests that people apply about two teaspoons to the head, arms and neck, and around two tablespoons for the whole body if wearing a swimsuit."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Common mistakes",
-                                           "paragraphs":  [
-                                                              "Most people apply far less than the amount used in the lab tests, so real-world protection is lower than the label suggests. Reapply every two hours, and after swimming or sweating. Sunscreen should not be the only defence: shade, clothing and a hat matter too. The UV index can be high enough to burn even on a cloudy day, and sun protection is needed in the UK from about March to October."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "NHS: Sunscreen and sun safety",
-                                          "url":  "https://www.nhs.uk/live-well/healthy-body/sunscreen-and-sun-safety/"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Sunscreen",
-                                          "url":  "https://en.wikipedia.org/wiki/Sunscreen"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "check-fca-register",
-                      "category":  "Life Pro Tip",
-                      "title":  "Before you invest or borrow, check the firm on the FCA Register",
-                      "fact":  "Financial firms in the UK must be authorised by the Financial Conduct Authority, and its free online Register shows whether they are, plus any warnings about scams.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A two-minute check",
-                                           "paragraphs":  [
-                                                              "Search the firm\u0027s name on the FCA\u0027s Financial Services Register, and make sure the contact details match what you have been given. Scammers sometimes clone real firms\u0027 names and use fake details, so use the phone number on the register, not the one in the email or advert. The FCA also keeps a warning list of unauthorised firms and known clones."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it helps, and the limits",
-                                           "paragraphs":  [
-                                                              "Using an authorised firm usually gives you access to the Financial Ombudsman Service and, for many products, the Financial Services Compensation Scheme if the firm fails. Being on the register is not a guarantee of good advice or returns, and some legitimate activities, such as certain crypto promotions, have different rules. A promise of high, guaranteed returns or pressure to act quickly are classic red flags, whatever the register says."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "FCA: Financial Services Register",
-                                          "url":  "https://register.fca.org.uk/"
-                                      },
-                                      {
-                                          "name":  "FCA: ScamSmart",
-                                          "url":  "https://www.fca.org.uk/scamsmart"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "penguin-books-sixpence-paperbacks",
-                      "category":  "Culture",
-                      "title":  "Penguin Books began because a publisher couldn\u0027t find anything good to read at a station",
-                      "fact":  "Allen Lane founded Penguin in 1935 after struggling to find decent books at a railway station, launching cheap paperbacks priced at sixpence.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The Exeter station story",
-                                           "paragraphs":  [
-                                                              "According to the company\u0027s history, Allen Lane, a managing director at the Bodley Head publishers, was returning from a weekend in Devon in 1934 and looked for something to read at Exeter station. He found only magazines and cheap, low-quality novels. He realised there was a market for good books at low prices, and the following year launched Penguin Books with ten paperback titles, including works by Agatha Christie and Ernest Hemingway."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "A cultural shift",
-                                           "paragraphs":  [
-                                                              "The books cost sixpence, the price of a packet of cigarettes. Many booksellers were doubtful, but Woolworths placed a large order and it took off. Penguin made quality reading cheap and widely available, helping to spread literacy and education. The distinctive design with its three-band cover, and the colour coding by genre, became iconic. The company also pioneered the Pelican non-fiction series and later the Penguin Classics."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Penguin Books",
-                                          "url":  "https://en.wikipedia.org/wiki/Penguin_Books"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Allen Lane (publisher)",
-                                          "url":  "https://en.wikipedia.org/wiki/Allen_Lane"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "toyota-began-with-looms",
+                      "id":  "microwave-chocolate",
                       "category":  "Business",
-                      "title":  "Toyota started out making automatic looms, not cars",
-                      "fact":  "The company\u0027s roots are in Sakichi Toyoda\u0027s weaving-machine business; Toyota Motor Corporation was founded by his son Kiichiro in 1937.",
+                      "title":  "The microwave oven began with a melted snack",
+                      "fact":  "In 1945 the engineer Percy Spencer, working on radar equipment, is said to have noticed that a snack bar in his pocket had melted.",
                       "sections":  [
                                        {
-                                           "heading":  "From textiles to motors",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Sakichi Toyoda was a Japanese inventor who developed automatic looms in the early 1900s. His Type G loom was a major breakthrough. A feature that stopped the machine automatically when a thread broke inspired the later idea of \u0027jidoka\u0027, or automation with a human touch, which still shapes Toyota\u0027s manufacturing philosophy."
+                                                              "Spencer worked for Raytheon, which made magnetrons, the devices that generate microwaves for radar. The story goes that after noticing the melted bar, he tried popcorn kernels, which popped, and then an egg, which burst. The exact snack is uncertain and the tale has been polished in retelling, but Raytheon certainly filed a patent application for a microwave cooking oven in October 1945."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The car business",
+                                           "heading":  "From radar to kitchen",
                                            "paragraphs":  [
-                                                              "Sakichi\u0027s son Kiichiro studied cars and persuaded the family firm to go into motor manufacturing, partly funded by selling the patent rights for the loom to a British company, Platt Brothers, according to common accounts. Toyota Motor Corporation was established in 1937. The change of the name from \u0027Toyoda\u0027 to \u0027Toyota\u0027 is often explained as making it easier to say and lucky, since the new spelling takes eight strokes in Japanese writing, a number considered fortunate."
+                                                              "The first commercial model, the Radarange of 1947, was big, expensive and aimed at businesses. A practical countertop version from Amana, a Raytheon company, arrived in 1967, and the appliance gradually became ordinary. Microwaves heat food mainly by making water molecules jostle, which is why dry foods warm poorly and why standing time helps: heat needs a moment to spread from hot spots to the rest of the dish. Spencer had left school very young and was largely self-taught, yet became a senior engineer and collected a great many patents over his career."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Toyota",
-                                          "url":  "https://en.wikipedia.org/wiki/Toyota"
+                                          "name":  "MIT Technology Review: Melted chocolate to microwave",
+                                          "url":  "https://www.technologyreview.com/1999/01/01/236818/melted-chocolate-to-microwave/"
                                       },
                                       {
-                                          "name":  "Wikipedia: Sakichi Toyoda",
-                                          "url":  "https://en.wikipedia.org/wiki/Sakichi_Toyoda"
+                                          "name":  "Wikipedia: Percy Spencer",
+                                          "url":  "https://en.wikipedia.org/wiki/Percy_Spencer"
                                       }
                                   ]
                   },
                   {
-                      "id":  "canada-longest-coastline",
-                      "category":  "Geography",
-                      "title":  "Canada has the longest coastline in the world, by a huge margin",
-                      "fact":  "At roughly 243,000 kilometres, Canada has the longest coastline of any country, mostly thanks to its thousands of Arctic islands.",
+                      "id":  "tyre-20p-test",
+                      "category":  "Life Pro Tip",
+                      "title":  "A 20p coin can check whether your tyres are legal",
+                      "fact":  "Push a 20p into the main tread grooves: if you can see the outer band of the coin, your tread may be below the 1.6 mm legal minimum.",
                       "sections":  [
                                        {
-                                           "heading":  "Counting a coastline",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Canada\u0027s total of around 243,000 km, according to the Canadian government, is far ahead of the next countries, Norway and Indonesia. Most of it lies around the vast Arctic Archipelago and the island-strewn coasts of the Atlantic and Pacific. The figure is so large that it would stretch around the Earth\u0027s equator roughly six times."
+                                                              "The raised rim of a 20p is a handy depth gauge. UK law requires at least 1.6 mm of tread across the central three quarters of a car tyre, all the way round. Check several places on every tyre, because wear is often uneven. If the band disappears into the groove, you are above the line. If it shows, get the tyre measured properly without delay."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why the numbers vary",
+                                           "heading":  "The caveats",
                                            "paragraphs":  [
-                                                              "Coastline length depends on how closely you measure. The \u0027coastline paradox\u0027, described by mathematicians such as Lewis Fry Richardson and Benoit Mandelbrot, shows that the finer your ruler, the longer a ragged coast becomes. Different countries measure at different scales, so international comparisons are approximate. Even so, Canada comes out first under almost any method, and it is also the country with the most lakes."
+                                                              "This is a rough check, and legal does not mean ideal. Tyre safety experts commonly advise replacement at around 3 mm, and TyreSafe reports that braking distances in the wet can be up to 44% longer at 1.6 mm than at 3 mm. That matters in a British December. While you are crouching down, look for cuts and bulges, and check the pressures against your car\u0027s handbook or door sticker. Make it a monthly habit, and always before a long journey. A damaged or worn tyre can mean a fine and penalty points as well as a much greater risk of skidding."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: List of countries by length of coastline",
-                                          "url":  "https://en.wikipedia.org/wiki/List_of_countries_by_length_of_coastline"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Coastline paradox",
-                                          "url":  "https://en.wikipedia.org/wiki/Coastline_paradox"
+                                          "name":  "TyreSafe: the 20p test",
+                                          "url":  "https://www.tyresafe.org/the-checks/tread-depth/20p-test/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "forgetting-curve-ebbinghaus",
+                      "id":  "tea-party-name",
+                      "category":  "History",
+                      "title":  "Nobody at the Boston Tea Party called it that",
+                      "fact":  "On 16 December 1773 protesters tipped 342 chests of tea into Boston Harbor; the cheerful name \u0027Tea Party\u0027 only caught on decades later.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The protest was about taxation without representation. Parliament had kept a duty on tea and given the East India Company special terms for selling it in America. That night, dozens of men, many thinly disguised, boarded three ships and destroyed the cargo while crowds watched. Britain\u0027s harsh response, closing the port and curbing self-government in Massachusetts, pushed the colonies closer to revolution."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How the name arrived",
+                                           "paragraphs":  [
+                                                              "At the time people spoke soberly of \u0027the destruction of the tea\u0027. Taking part was a serious crime, so many participants kept quiet for years. The phrase \u0027Boston Tea Party\u0027 gained popularity in the early nineteenth century, when the surviving veterans were old and Americans were keen to celebrate the Revolution. A memorable name helped turn an act that even some patriots had disliked into a founding legend. The protesters targeted the tea itself rather than the ships or crews, a restraint that organisers were keen to stress. Tea drinking also became a political choice for many colonists."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "US National Park Service: Boston Tea Party in real time",
+                                          "url":  "https://www.nps.gov/articles/000/boston-tea-party-in-real-time.htm"
+                                      },
+                                      {
+                                          "name":  "Massachusetts Historical Society: Boston Tea Party",
+                                          "url":  "https://www.masshist.org/revolution/teaparty.php"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "iss-sixteen-sunrises",
+                      "category":  "Space",
+                      "title":  "Space station crews see 16 sunrises a day",
+                      "fact":  "The International Space Station circles Earth about every 90 minutes, so those on board see roughly 16 sunrises and 16 sunsets every 24 hours.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The station travels at about 28,000 km an hour, fast enough to keep falling around the planet without coming down. On each lap it passes from daylight into Earth\u0027s shadow and out again, so dawn comes round every hour and a half. Each sunrise is brief, lasting only seconds, as the light sweeps through the thin layer of atmosphere in bands of colour."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Keeping time",
+                                           "paragraphs":  [
+                                                              "A human body clock cannot run on a 90-minute day. The crew live by Coordinated Universal Time, effectively the same as British winter time, with fixed hours for work, meals, exercise and sleep. Lighting inside the station is managed to mimic a normal day and night. It is a useful reminder for those of us on the ground that light strongly shapes when we feel awake. Astronauts often say the sight from the windows is one of the great privileges of the job, and you can sometimes spot the station from Britain as a bright, steady light crossing the evening sky."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NASA Earth Observatory: Sunset from the International Space Station",
+                                          "url":  "https://science.nasa.gov/earth/earth-observatory/sunset-from-the-international-space-station-44267/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "phantom-vibrations",
                       "category":  "Mind",
-                      "title":  "We forget most of what we learn within days, unless we revisit it",
-                      "fact":  "In 1885, Hermann Ebbinghaus showed that memory fades quickly at first and then more slowly, a pattern called the forgetting curve that a 2015 replication confirmed.",
+                      "title":  "Most people have felt a phone buzz that never happened",
+                      "fact":  "In a study of 290 students, 89% had felt \u0027phantom vibrations\u0027, on average about once a fortnight.",
                       "sections":  [
                                        {
-                                           "heading":  "The experiment",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Ebbinghaus tested himself on lists of meaningless syllables, such as \u0027WID\u0027 and \u0027ZOF\u0027, measuring how much he could recall after different delays. He found that forgetting was steepest soon after learning and then levelled off. This was a landmark in psychology, because it made memory something that could be measured."
+                                                              "Your brain is constantly deciding which faint signals matter. If you are primed for a message, a twitch of muscle, the rub of clothing or a passing rumble can be read as your phone. It is a false alarm from a system tuned not to miss things. Researchers have linked it to how much people rely on their phones and, in some studies, to stress."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Beating the curve",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "A 2015 study by Jaap Murre and Joeri Dros repeated the experiment and found a very similar curve. The practical lesson is that spaced repetition, reviewing material at increasing intervals, flattens the curve, as does testing yourself rather than rereading. Caveat: the exact rate of forgetting depends heavily on the material, how meaningful it is, and the learner, so the curve is a pattern rather than a precise law."
+                                                              "The name \u0027phantom vibration syndrome\u0027 sounds alarming, but it is not a recognised medical disorder, and most people in surveys are not much bothered. The figures come from self-reports in particular groups, so they are a guide rather than a measure of everyone. One study of hospital interns found it became more common during their stressful first months. If it irritates you, try moving your phone to another pocket or turning vibration off. Similar false alarms happen with sound, such as a new parent hearing a baby cry, because an alert brain would rather be wrong occasionally than miss something important."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Forgetting curve",
-                                          "url":  "https://en.wikipedia.org/wiki/Forgetting_curve"
+                                          "name":  "ScienceDirect: Phantom vibrations among undergraduates",
+                                          "url":  "https://www.sciencedirect.com/science/article/abs/pii/S0747563212000799"
                                       },
                                       {
-                                          "name":  "PLOS ONE: Replication and analysis of Ebbinghaus\u0027 forgetting curve",
-                                          "url":  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644"
+                                          "name":  "PLOS One: Phantom vibration and ringing syndromes in medical interns",
+                                          "url":  "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0065152"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "emergency-prescription",
+                      "category":  "Life Pro Tip",
+                      "title":  "Running out of medicine over Christmas? Ring 111",
+                      "fact":  "Order repeat prescriptions now, and if you still run out while the surgery is shut, NHS 111 can advise on getting an emergency supply.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why act this week",
+                                           "paragraphs":  [
+                                                              "In England, GP practices and many pharmacies will be closed on 25 and 28 December and 1 January. Pharmacies can need several working days to prepare a repeat, and everyone orders at once. Count your tablets today and allow at least a week\u0027s margin. You can usually order through the NHS App or your surgery. Remember inhalers, creams and anything for a pet or relative you look after."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "If you are caught short",
+                                           "paragraphs":  [
+                                                              "Ring 111 or use 111 online rather than simply going without, particularly for medicines where a missed dose matters, such as insulin, epilepsy drugs or blood thinners. They can direct you to a pharmacy or service that can help. Take your empty packaging or a repeat slip if you have it. An emergency supply is not guaranteed for every medicine. In a life-threatening emergency, call 999. Pharmacists can also advise on many minor illnesses, so it is worth knowing which local one is open over the holiday before you need it."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS Greater Manchester: Christmas and New Year NHS help",
+                                          "url":  "https://gmintegratedcare.org.uk/news/christmas-and-new-year-how-to-get-nhs-help-in-greater-manchester/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "flamingo-pink",
+                      "category":  "Nature",
+                      "title":  "Flamingos are born grey and eat their way to pink",
+                      "fact":  "Flamingo chicks hatch with whitish-grey down, and their pink comes from carotenoid pigments in food such as algae and brine shrimp.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Carotenoids are the same family of pigments that make carrots orange. Microscopic algae produce them, brine shrimp eat the algae, and flamingos eat both. Enzymes in the bird\u0027s liver process the pigments, which are then laid down in feathers, legs and beak. It takes a few years for a youngster to reach full colour, and zoos add pigments to feed so their birds do not fade."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A colourful family habit",
+                                           "paragraphs":  [
+                                                              "Parents feed their chicks a rich \u0027crop milk\u0027 produced in the upper digestive tract, which carries some of the same pigments. As they pour colour into their young, the adults can themselves look paler. Colour is also thought to signal condition: a brightly coloured bird has evidently been feeding well, which matters when flamingos gather in big groups to choose partners. The same principle affects other creatures: salmon get their pink flesh from similar pigments in their diet, and farmed fish have it added to their feed for that reason."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Smithsonian\u0027s National Zoo: Why are flamingos pink?",
+                                          "url":  "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "oscars-plaster",
+                      "category":  "Culture",
+                      "title":  "For three years, Oscar winners got painted plaster",
+                      "fact":  "During the Second World War, metal shortages meant Academy Award statuettes were made of painted plaster for three years.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The familiar Oscar is a metal figure plated in gold. With metals needed for the war effort, the Academy of Motion Picture Arts and Sciences switched to plaster, finished to resemble the real thing. Hollywood was keen to show it was doing its bit, with stars selling war bonds and studios making training and morale films, so a less glittering trophy suited the mood."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What happened next",
+                                           "paragraphs":  [
+                                                              "After the war, recipients were able to hand in their plaster statuettes and receive gold-plated metal ones in exchange. That makes surviving plaster Oscars unusual objects: one is held by the National Museum of the Marine Corps in the United States. It is a neat illustration of how wartime rationing reached even the most glamorous corners of life, not just food and clothing. The statuette itself, a knight holding a sword and standing on a reel of film, has changed remarkably little since the first awards ceremony in 1929, whatever it has been made from."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Academy of Motion Picture Arts and Sciences: A brief history of the Oscar",
+                                          "url":  "https://press-files.oscars.org/sites/default/files/2026-01/A%20BRIEF%20HISTORY%20OF%20THE%20OSCAR.pdf"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "cranberry-bounce",
+                      "category":  "Food",
+                      "title":  "A good fresh cranberry will bounce",
+                      "fact":  "Cranberries have four small air pockets inside, which help ripe, firm berries bounce and let them float at harvest.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Cut a cranberry in half across the middle and you will see four little hollow chambers around the seeds. That trapped air makes the fruit buoyant, so growers can flood a field, knock the berries from their low vines and gather the floating red mass. In nature, floating also helps to carry seeds away from the parent plant. A soft or bruised berry loses its spring."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "In the kitchen",
+                                           "paragraphs":  [
+                                                              "The often-told story is that a New Jersey grower, John \u0027Peg Leg\u0027 Webb, noticed in the nineteenth century that his sound berries bounced down the stairs while the soft ones stayed put, inspiring bouncing machines for sorting. You can try a gentler version before making Christmas sauce: drop a few onto a board and discard any that land with a dull thud, especially if they look shrivelled. Cranberries are native to North America and grow on trailing vines, not underwater, as harvest photographs might suggest. The flooding happens only when it is time to gather them or to protect the plants."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "University of Wisconsin Extension: Cranberries activity guide",
+                                          "url":  "https://healthyliving.extension.wisc.edu/files/2021/08/508-Cranberries_Activity-Guide_HOM_English.pdf"
+                                      },
+                                      {
+                                          "name":  "Rutgers University: Cranberry connection",
+                                          "url":  "https://sites.rutgers.edu/speaking-of-stem/rutgers-cranberry-connection/"
+                                      },
+                                      {
+                                          "name":  "Farm Collector: At work in the cranberry bog",
+                                          "url":  "https://www.farmcollector.com/farm-life/at-work-cranberry-bog/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "mercury-ice",
+                      "category":  "Space",
+                      "title":  "The planet nearest the Sun has ice on it",
+                      "fact":  "Craters near Mercury\u0027s poles never see sunlight, and NASA\u0027s MESSENGER spacecraft found strong evidence that they hold water ice.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Mercury\u0027s daytime side gets hot enough to melt lead, but it has no thick atmosphere to spread the heat around. It also stands almost upright, with a tilt of less than one degree. So the floors of some polar craters stay in permanent shadow, where temperatures always remain far below freezing and ice can survive for immense spans of time."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How we know",
+                                           "paragraphs":  [
+                                                              "Radar from Earth first picked up strangely bright patches near the poles. In 2012 the MESSENGER team showed that these lie in shadowed areas, and measurements of hydrogen matched what nearly pure water ice would produce. In most places the ice is hidden under a thin, dark layer that insulates it. Comets and water-rich asteroids are leading candidates for delivering it, making these craters a kind of archive of the early solar system. The Moon has permanently shadowed craters near its poles too, and evidence of ice there is one reason space agencies are so interested in the lunar south pole."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NASA JPL: New Mercury water ice evidence",
+                                          "url":  "https://www.jpl.nasa.gov/news/nasa-spacecraft-finds-new-mercury-water-ice-evidence/"
+                                      },
+                                      {
+                                          "name":  "LASP: MESSENGER finds polar ice on Mercury",
+                                          "url":  "https://lasp.colorado.edu/2012/11/29/messenger-finds-polar-ice-on-mercury/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "chargeback",
+                      "category":  "Life Pro Tip",
+                      "title":  "Debit card purchase gone wrong? Ask for a chargeback",
+                      "fact":  "If goods never arrive or are faulty and the seller will not refund you, your bank may be able to claw the money back through \u0027chargeback\u0027.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Chargeback is a process run under card network rules: your bank asks the seller\u0027s bank to return the payment. Contact your card provider, say you want to raise a chargeback, and send evidence such as the order, your messages to the seller and proof of what went wrong. The usual time limit is 120 days, though when the clock starts depends on the problem, so do not delay."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The caveats",
+                                           "paragraphs":  [
+                                                              "It is not a legal right, so the claim can be refused, and the seller can contest it. It is separate from Section 75 protection, which is law and applies to many credit card purchases over £100. Chargeback is useful precisely where Section 75 does not reach, such as cheaper items and debit cards. If you think your bank handled it unfairly, you can complain and then go to the Financial Ombudsman Service. Keep a note of the date of every call, and if a retailer has gone bust, say so: chargeback is often one of the few routes left for money paid by debit card."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "MoneySavingExpert: Chargeback",
+                                          "url":  "https://www.moneysavingexpert.com/reclaim/visa-mastercard-chargeback/"
+                                      },
+                                      {
+                                          "name":  "MoneyHelper: How to sort a problem with a payment",
+                                          "url":  "https://www.moneyhelper.org.uk/en/everyday-money/banking/how-to-sort-a-problem-with-a-payment"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "nepal-flag",
+                      "category":  "Geography",
+                      "title":  "Only one national flag is not a rectangle or square",
+                      "fact":  "Nepal\u0027s flag is two stacked triangular pennants, and its constitution includes step-by-step geometric instructions for drawing it.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Triangular pennants have long been flown in the Himalayan region, on temples and by ruling families. Nepal\u0027s flag joins two of them, in crimson with a blue border. The upper one carries a white moon and the lower a white sun. A common reading is that they express the hope that the nation will last as long as those two bodies, among other meanings."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Drawing it",
+                                           "paragraphs":  [
+                                                              "Most flags can be described with a simple ratio, such as two to three. Nepal\u0027s cannot be summed up so neatly. Instead, the constitution sets out a sequence of lines and measurements to construct it, rather like a school geometry exercise. The result is also unusual in being taller than it is wide. That makes it an instant giveaway in quizzes and in rows of flags at international events. The crimson is closely associated with Nepal and is the colour of the rhododendron, its national flower, while the blue border is often said to stand for peace."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Flag of Nepal",
+                                          "url":  "https://en.wikipedia.org/wiki/Flag_of_Nepal"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "shampoo-massage",
+                      "category":  "Language",
+                      "title":  "\u0027Shampoo\u0027 first meant a head massage",
+                      "fact":  "The word comes from the Hindi \u0027champo\u0027, to press or massage, and only later came to mean the soapy liquid.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "English speakers in India met the practice of head and body massage, often with fragrant oils, and borrowed the word in the eighteenth century. In Britain, its great champion was Sake Dean Mahomed, born in India in 1759. After opening one of London\u0027s first Indian restaurants, he set up vapour baths in Brighton in the 1810s offering \u0027shampooing\u0027, a form of therapeutic massage."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How the meaning slid",
+                                           "paragraphs":  [
+                                                              "Mahomed\u0027s treatment became fashionable, and he was appointed shampooing surgeon to George IV and later William IV. Over the nineteenth century \u0027shampoo\u0027 narrowed to rubbing and washing the scalp, and then shifted again to the product used to do it. So a word that began with touch now mostly lives on a bottle, and more recently on carpet cleaners too. English has borrowed plenty of other everyday words from Indian languages, including \u0027bungalow\u0027, \u0027pyjamas\u0027, \u0027jungle\u0027 and \u0027loot\u0027, many of them picked up during the long and unequal period of British involvement there."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Scroll.in: How Sake Dean Mahomet took shampooing to England",
+                                          "url":  "https://scroll.in/article/768015/how-an-indian-took-shampooing-to-england"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Shampoo (massage)",
+                                          "url":  "https://en.wikipedia.org/wiki/Shampoo_(massage)"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "three-random-words",
+                      "category":  "Life Pro Tip",
+                      "title":  "Three random words make a strong, memorable password",
+                      "fact":  "The UK\u0027s National Cyber Security Centre recommends joining three random words rather than relying on fiddly symbols and substitutions.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Length counts for a great deal. Three words make a long password that is far easier to remember than a jumble such as swapping letters for numbers, tricks that attackers already know to try. The words should be unconnected and not drawn from your life: avoid pets, children, teams and birthdays, which can often be found on social media. Something you can picture will stick better."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The caveats",
+                                           "paragraphs":  [
+                                                              "Use a different password for every important account, especially email, since whoever controls your inbox can reset the others. A password manager can create and remember strong ones for you. Then switch on two-step verification, so a stolen password alone is not enough. Never reuse an example you have seen printed, including any in guidance, because attackers read it too. If you are worried about remembering them, saving passwords in your browser or a reputable manager is generally far safer than reusing one password everywhere."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "National Cyber Security Centre: Three random words",
+                                          "url":  "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "disaster-bad-star",
+                      "category":  "Language",
+                      "title":  "A \u0027disaster\u0027 is literally a bad star",
+                      "fact":  "The word reached English in the 1590s from the Italian \u0027disastro\u0027, meaning ill-starred, a calamity blamed on the planets.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The Italian word combines the negative prefix \u0027dis-\u0027 with \u0027astro\u0027, from the Latin for star. It then passed through French as \u0027désastre\u0027. In an age when astrology was taken seriously by scholars and rulers alike, a misfortune could naturally be put down to an unlucky alignment overhead. Shakespeare\u0027s generation used the word with that sense still close to the surface."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Words still under the stars",
+                                           "paragraphs":  [
+                                                              "Astrology left other traces in everyday speech. \u0027Influenza\u0027 comes from the Italian for influence, once linked to the influence of the heavens, and \u0027consider\u0027 may derive from a Latin word connected with observing the stars, though that one is debated. Today many emergency experts point out that hazards like floods are natural, but whether they become disasters depends heavily on human choices, not on the sky. The image survives when we talk about something being \u0027ill-starred\u0027, or thank our lucky stars after a near miss, even though few of us now think the planets had anything to do with it."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Online Etymology Dictionary: disaster",
+                                          "url":  "https://www.etymonline.com/word/disaster"
+                                      },
+                                      {
+                                          "name":  "Merriam-Webster: disaster",
+                                          "url":  "https://www.merriam-webster.com/dictionary/disaster"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "report-phishing",
+                      "category":  "Life Pro Tip",
+                      "title":  "Forward dodgy emails to report@phishing.gov.uk",
+                      "fact":  "Sending a suspicious email to this free government address can get scam websites and senders taken down or blocked.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The address feeds the National Cyber Security Centre\u0027s Suspicious Email Reporting Service. Reports are analysed, including the websites linked in the message, and malicious ones may be removed. It takes a few seconds: hit forward, send, then delete the original. You will not usually get a personal verdict, so do not wait for one before deciding whether to trust the email. When in doubt, don\u0027t click."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The caveats",
+                                           "paragraphs":  [
+                                                              "Reporting is not the same as getting help. If you have already lost money or given away bank details, ring your bank at once on a number you trust, and report the crime to Report Fraud, or to the police in Scotland. Christmas is a busy season for fake parcel and refund messages, so check orders by going to the retailer\u0027s site yourself. Scam texts go to 7726. Warning signs include pressure to act immediately, unexpected attachments, requests for passwords or payment, and a sender address that does not quite match the organisation."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "GOV.UK: Avoid and report internet scams and phishing",
+                                          "url":  "https://www.gov.uk/report-suspicious-emails-websites-phishing"
                                       }
                                   ]
                   }
