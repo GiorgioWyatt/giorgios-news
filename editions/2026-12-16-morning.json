@@ -1,0 +1,1761 @@
+{
+    "label":  "Morning Edition",
+    "number":  14,
+    "publishedAt":  "2026-12-16T08:21:14+00:00",
+    "stories":  [
+                    {
+                        "id":  "esa-crew-launch",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "esa",
+                                     "europe",
+                                     "astronauts"
+                                 ],
+                        "headline":  "Europe Takes Its First Step Towards Flying Its Own Astronauts",
+                        "deck":  "Ministers meeting in Rome set aside 100 million euros to start work on crew transport, aiming for launches from European soil by 2036.",
+                        "body":  [
+                                     "Ministers from the European Space Agency\u0027s (ESA) member states agreed in Rome yesterday to start developing a way for Europe to fly astronauts to orbit and back, setting aside €100m to begin. At present, Europe has no crew-ready rocket anywhere on its territory.",
+                                     "The decision on building and test-flying a vehicle waits until 2028. The 2036 date for an operational capability is a target, not a commitment."
+                                 ],
+                        "article":  [
+                                        "Europe has sent astronauts to orbit for decades, but always as passengers on other nations\u0027 vehicles: Russian Soyuz capsules, the American Space Shuttle and, more recently, SpaceX\u0027s Crew Dragon. Yesterday, ministers from ESA\u0027s member states met at La Nuvola convention centre in Rome for an interim ministerial meeting, known as IMM26, and agreed to begin changing that.",
+                                        "Ministers agreed to start developing European crew transport, setting aside €100m, and shifted about €260m of existing money to begin work on crew transport, Moon missions and more. ESA\u0027s goal is an operational capability to launch European astronauts from Europe by 2036. Ahead of the meeting the agency said it was not asking for large new sums. Daniel Neuenschwander, ESA\u0027s director of human and robotic exploration, has said: \u0027It is a political boost. It is not about funding.\u0027 He has also put the argument for acting bluntly: \u0027If you don\u0027t, you\u0027re on the menu, as simple as that.\u0027",
+                                        "The proposals put to ministers involved redirecting about €260m from existing exploration budgets. Reports said that would cover roughly €100m for crew transport studies, €60m for the European Service Modules that supply Nasa\u0027s Orion spacecraft, and €100m for a rapid robotic mission to the Moon. Other outlets quote different figures for the first phase, and the overall programme has been put at somewhere around €9bn to €10bn, and no spacecraft, launch vehicle, launch site, crew or total price has been confirmed.",
+                                        "The Ariane 6 rocket is the reference vehicle for early studies of how a crew could be launched, though a final launcher choice is not expected before the 2031 ministerial meeting at the earliest. The really large funding decisions are expected at the next full ministerial council in 2028.",
+                                        "Ministers also asked for the Argonaut lunar landers to be accelerated and set the aim of enabling ESA astronauts to work on the Moon\u0027s surface in the next decade. These include the Argonaut uncrewed cargo lander, targeted for its first mission in 2030, and the Rosalind Franklin Mars rover, planned for launch in 2028 with American help on a launch vehicle and some components. Some of the money is reported to come from funds freed up after the United States paused the Gateway lunar station and cancelled Mars Sample Return.",
+                                        "Supporters say the case for the change rests on independence. Europe\u0027s reliance on partners for crewed access to orbit means its astronauts fly when, and where, others allow. Supporters of the plan say a domestic option would give Europe a say in the future of human spaceflight; critics of crewed programmes in general argue the money could buy more science from robotic missions. The much larger commitments are due at the 2028 ministerial council."
+                                    ],
+                        "context":  "Europe has no crewed launch system of its own and has relied on Russian, American and now commercial vehicles. A call to boost European exploration was endorsed by heads of state and ministers at a space summit in Paris in September.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/esa-crew-launch.jpg",
+                                      "caption":  "A European satellite being fitted to an Ariane 6 adaptor (file photo).",
+                                      "credit":  "European Space Agency, CC BY-SA 3.0 igo, via Wikimedia Commons",
+                                      "alt":  "Technicians lowering a satellite onto a rocket adaptor"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/esa-crew-launch-2.jpg",
+                                       "caption":  "An Ariane 6 upper stage on a test stand in Germany (file photo).",
+                                       "credit":  "DLR, CC BY 3.0 de, via Wikimedia Commons",
+                                       "alt":  "A rocket stage held in a large test rig"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/08/rockets-moon-mars-europe-sets-out-its-space-exploration-priorities"
+                                        },
+                                        {
+                                            "name":  "Space and Sky",
+                                            "url":  "https://spaceandsky.com/esa-european-crew-transport-100-million-imm26/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "aus-ai-cyber",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ai",
+                                     "cyber security",
+                                     "australia"
+                                 ],
+                        "headline":  "Australia\u0027s Leader Presses AI Chiefs for Human Control as Hacks Mount",
+                        "deck":  "Anthony Albanese met the heads of OpenAI, Anthropic and Google at the G20 while a run of data breaches hit Australian companies; none has been tied to AI.",
+                        "body":  [
+                                     "Australia\u0027s Prime Minister, Anthony Albanese, has told AI company chiefs at the G20 that humans must stay in control of the technology, after a week in which a string of major Australian organisations disclosed cyber attacks.",
+                                     "He met Sam Altman, Dario Amodei and Sundar Pichai and asked for closer work with Australian security agencies. Reports have not shown that AI caused the attacks, and OpenAI says it found no link."
+                                 ],
+                        "article":  [
+                                        "Mr Albanese used the sidelines of the G20 summit in Florida to meet the heads of three of the biggest AI developers: OpenAI\u0027s Sam Altman, Anthropic\u0027s Dario Amodei and Alphabet\u0027s Sundar Pichai. He told them humans must remain in control of AI, proposed closer cooperation between the companies and Australia\u0027s intelligence and cyber agencies, and said he had \u0027very explicitly\u0027 raised Australia\u0027s need for access to the most advanced models.",
+                                        "The talks follow a bad week for Australian cyber security. Australia Post said hackers had accessed personal information on about 5 million customers and 335,000 current and former employees; the company says the incident was identified on 4 December, has been contained, and did not expose banking details, card information or identity documents.",
+                                        "Bunnings said an attacker reached contact details for about 70,000 customers and suppliers in Australia and New Zealand. Other organisations reported to have been hit include Woolworths, National Australia Bank, which faced a denial-of-service attack, David Jones, healthcare firms and the Queensland government. One outlet counted 18 businesses with customer records affected in a single week.",
+                                        "The attacks have prompted a debate about whether AI is making them easier. The reporting does not establish that AI caused them, and none of the companies\u0027 disclosures, as reported, tie the incidents to AI tools. OpenAI said it found no link between its models and the attacks. The government and security experts have nonetheless raised concerns about AI\u0027s potential role.",
+                                        "Johanna Weaver, a former Australian cyber negotiator who co-founded the Tech Policy Design Institute, argued that Mr Albanese should use the G20 to push for an international agreement to slow the release of the most advanced AI models, giving defenders more time to prepare. The opposition says millions of people\u0027s data has been exposed.",
+                                        "The effects are being felt by shoppers: some Woolworths stores in Australia have had empty shelves after cyber attacks exposed customer data and disrupted logistics. AI was also on the G20 agenda in Miami, in a session on \u0027secure and trustworthy\u0027 AI, and the British prime minister, Andy Burnham, arrived with a proposal for global guardrails on the technology."
+                                    ],
+                        "context":  "Australia has recorded a run of large data breaches in recent years, and governments in several countries are weighing how far to regulate advanced AI models. This week\u0027s cluster is described by Australian media as unusually concentrated.",
+                        "perspectives":  "Mr Albanese and some security specialists argue for human oversight and slower release of the most capable models. AI developers say their tools can also help defenders; OpenAI says it found no link between its models and the Australian attacks. No public evidence has yet tied the incidents to AI.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/aus-ai-cyber.jpg",
+                                      "caption":  "Australia\u0027s Prime Minister Anthony Albanese (official portrait).",
+                                      "credit":  "Australian Government, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Anthony Albanese seated at a desk"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/aus-ai-cyber-2.jpg",
+                                       "caption":  "An Australia Post truck; the company is among those hacked (file photo).",
+                                       "credit":  "Daniel Ziegler, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A delivery truck with a Post logo"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News (Australia)",
+                                            "url":  "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210"
+                                        },
+                                        {
+                                            "name":  "US News (Reuters)",
+                                            "url":  "https://www.usnews.com/news/world/articles/2026-12-13/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks"
+                                        },
+                                        {
+                                            "name":  "SmartCompany",
+                                            "url":  "https://smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "goodburn-award",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "brain cancer",
+                                     "sport",
+                                     "swimming",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Swimmer Whose Plea Moved the Prime Minister Wins Helen Rollason Award",
+                        "deck":  "Archie Goodburn, 25, who has three inoperable brain tumours, was honoured at Sports Personality of the Year after his appeal led to a national brain cancer clinical lead.",
+                        "body":  [
+                                     "Scottish breaststroke swimmer Archie Goodburn received the Helen Rollason Award at BBC Sports Personality of the Year, presented by Sir David Beckham. The award recognises achievement in the face of adversity.",
+                                     "He was diagnosed with three inoperable brain tumours in 2024. After July\u0027s Commonwealth Games he appealed to the Prime Minister on live television, which led to a new national clinical lead for brain cancer."
+                                 ],
+                        "article":  [
+                                        "Archie Goodburn, a 25-year-old breaststroke swimmer from Scotland, was given the Helen Rollason Award at Sunday night\u0027s BBC Sports Personality of the Year ceremony in Salford, with Sir David Beckham presenting. The award is named after the BBC presenter Helen Rollason, who died of cancer in 1999 aged 43, and recognises outstanding achievement in the face of adversity.",
+                                        "Mr Goodburn was diagnosed in 2024 with three inoperable brain tumours, later identified by biopsy as low-grade oligodendrogliomas. He competed for Team Scotland at the Commonwealth Games in Glasgow in July. Afterwards, speaking to BBC Breakfast, he appealed to the Prime Minister, Andy Burnham, to \u0027give us a chance to fight for our lives\u0027.",
+                                        "Mr Burnham met him and announced a new national clinical lead for brain cancer, along with a review of progress and a promise of action on faster treatment. No dates have been given beyond the promised review.",
+                                        "On receiving the award, Mr Goodburn said: \u0027I was told I had incurable brain cancer. I was 22.\u0027 He added: \u0027Sport gave me hope when I had none.\u0027",
+                                        "The ceremony\u0027s main prize went to Harry Kane, with the sprinter Amy Hunt as runner-up. Other awards included Young Sports Personality of the Year for Erin Boothman, Coach of the Year for Danny Mackey, who coaches Josh Kerr, and Team of the Year for Europe\u0027s Solheim Cup side, according to one published list of winners.",
+                                        "Brain tumours are among the cancers where survival has improved least in recent decades, and campaigners have long argued that research on them receives a small share of cancer funding. The government has not yet said what the national clinical lead will be funded to do.",
+                                        "The Helen Rollason Award has been part of the Sports Personality programme since 1999. It is chosen by BBC Sport and not by public vote, and it often goes to people whose influence reaches well beyond their results. Mr Goodburn\u0027s case is unusual in that his appeal produced a government response within months, while he was still competing at the top level of his sport."
+                                    ],
+                        "context":  "Brain tumours are less common than some cancers but kill more people under 40 than any other, according to charities. The clinical lead role is intended to speed up diagnosis and access to trials.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/goodburn-award.jpg",
+                                      "caption":  "A breaststroke swimmer after a race; not Archie Goodburn (file photo).",
+                                      "credit":  "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A swimmer resting on a lane rope"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/goodburn-award-2.jpg",
+                                       "caption":  "BBC buildings at MediaCityUK in Salford, where the awards were held (file photo).",
+                                       "credit":  "Chris Morgan, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Office towers beside a canal"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Swimming World",
+                                            "url":  "https://www.swimmingworldmagazine.com/news/archie-goodburn-recognised-for-brain-cancer-advocacy-at-bbc-sports-personality-of-the-year/"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/won-bbcs-sports-personality-2026-184426419.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "skin-memory",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "eczema",
+                                     "psoriasis",
+                                     "skin",
+                                     "medical research"
+                                 ],
+                        "headline":  "Hidden Pockets in Skin May Explain Why Eczema Keeps Coming Back",
+                        "deck":  "A map of 3.7 million skin cells has found \u0027niches\u0027 near oil glands that hold immune memory cells and survived a leading eczema treatment.",
+                        "body":  [
+                                     "Scientists at the Wellcome Sanger Institute, with Cambridge and Newcastle universities, have mapped 3.7 million skin cells and found hidden niches where immune cells may keep a memory of past flare-ups.",
+                                     "The work, in Nature Medicine, suggests why eczema and psoriasis tend to return to the same patches of skin. It is early research and no treatment has yet been tested."
+                                 ],
+                        "article":  [
+                                        "Eczema and psoriasis affect millions of people in Britain and share a frustrating feature: flare-ups often return to exactly the same patches of skin. A study published in Nature Medicine on 10 December offers an explanation.",
+                                        "Researchers led by Lloyd Steele at the Wellcome Sanger Institute used single-cell and spatial techniques, with artificial intelligence, to map about 3.7 million skin cells. They identified 20 distinct niches, meaning local neighbourhoods of cells, in healthy skin. Adding skin from people with active eczema or psoriasis, and from patients after treatment, brought the total to 26.",
+                                        "One previously unseen niche sits around the skin\u0027s oil, or sebaceous, glands and contains a high concentration of resident memory T cells, immune cells that stay in the tissue. The authors suggest the niche may shelter those cells from treatment. Two hidden niches persisted 12 weeks after patients were treated with dupilumab, a drug used for eczema.",
+                                        "Genes linked to eczema and psoriasis risk in large genetic studies were concentrated in these niches, especially the oil gland niche, which supports the idea that they play a causal role.",
+                                        "There are limits. The findings are strongest for eczema, and the relapse experiment was run only in eczema patients. The authors say the next step is functional testing to show whether removing the memory cells prevents the disease returning to its old patches.",
+                                        "If that works, it could eventually lead to treatments that target the memory in the skin rather than only calming each flare-up as it appears.",
+                                        "The research sits within the Human Cell Atlas effort, a long-running international project to describe every type of cell in the body and where it sits. Mapping position as well as type matters, because cells behave differently depending on their neighbours. The authors argue that looking at these neighbourhoods, and not just at single cell types, is what revealed the hidden niches. For people living with eczema or psoriasis, nothing changes yet: current treatments remain the right ones, and any question about them is best put to a GP or dermatologist."
+                                    ],
+                        "context":  "Eczema and psoriasis are long-term inflammatory skin conditions. Current treatments, including steroid creams and biologic drugs, control symptoms but rarely stop the diseases coming back.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/skin-memory.jpg",
+                                      "caption":  "The Wellcome Sanger Institute\u0027s campus at Hinxton, near Cambridge (file photo).",
+                                      "credit":  "Magnus Manske, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Buildings beside a pond in autumn"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/skin-memory-2.jpg",
+                                       "caption":  "Eczema on the backs of a person\u0027s knees (file photo).",
+                                       "credit":  "NIAID, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Dry patches of skin behind the knees"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "News-Medical",
+                                            "url":  "https://www.news-medical.net/news/20261210/Scientists-discover-hidden-skin-structures-causing-recurring-eczema-flare-ups.aspx"
+                                        },
+                                        {
+                                            "name":  "EurekAlert",
+                                            "url":  "https://www.eurekalert.org/news-releases/1155010"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pain-switch",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "chronic pain",
+                                     "arthritis",
+                                     "medical research"
+                                 ],
+                        "headline":  "A Heat-Sensing Protein Turns Out to Be a Switch for Arthritis Pain",
+                        "deck":  "Warwick researchers found that blocking TRPM2 in mice reversed arthritis pain for two days, without reducing inflammation; human tests are still to come.",
+                        "body":  [
+                                     "Researchers at the University of Warwick say a protein known for sensing harmless warmth also converts inflammatory signals into pain. In mice, a single joint injection of a blocking drug fully reversed arthritis pain for two days.",
+                                     "The study is in animals, and safety and effectiveness in people are untested."
+                                 ],
+                        "article":  [
+                                        "The protein, called TRPM2, sits on sensory nerves and is known to detect gentle warmth. A team led by Dr Xuming Zhang at the University of Warwick, reporting in the journal PNAS under the title \u0027TRPM2 is a direct pain transducer\u0027, found that it also directly generates pain signals.",
+                                        "TRPM2 is activated by prostaglandin E2, a chemical released during inflammation, and by autoantibodies, the misdirected immune proteins seen in conditions such as rheumatoid arthritis. When the researchers removed the protein from sensory nerves in mice, pain from both triggers was blocked, and arthritis and nerve-injury pain were substantially reduced.",
+                                        "A single injection of a blocking drug into an affected joint completely reversed arthritis pain in mice for two days. Importantly, the underlying inflammation was largely unchanged, which suggests the approach treats pain rather than the disease itself. Dr Zhang said: \u0027We found that TRPM2 works like a convergent pain switch.\u0027",
+                                        "Chronic pain affects more than a third of UK adults, according to the university\u0027s release. The team suspects different groups of nerve cells handle warmth sensing and pain generation, which could allow a drug to silence pain without dulling the ability to feel temperature. That idea is untested.",
+                                        "Many results in mice fail to carry across to people, and the researchers say safety and efficacy in humans have not been assessed. One citation detail suggests the paper may have appeared in print before this month\u0027s announcement, so the news reflects the university\u0027s release rather than a brand-new publication.",
+                                        "Arthritis affects millions of people in the United Kingdom, and pain is usually the symptom that most limits daily life. Existing painkillers range from anti-inflammatory drugs to opioids, each with side effects that limit long-term use. That is why a drug acting only on the nerves that carry pain, while leaving normal sensation alone, would be attractive if it proved safe. Turning a result in mice into a licensed medicine typically takes many years of further testing, and many candidates fail along the way."
+                                    ],
+                        "context":  "Chronic pain is hard to treat: many painkillers have side effects or become less effective. Researchers have been searching for targets on pain-sensing nerves that could be blocked more precisely.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/pain-switch.jpg",
+                                      "caption":  "A hand with osteoarthritis in one finger joint (file photo).",
+                                      "credit":  "Whoisjohngalt, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A hand with a swollen finger joint circled"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/pain-switch-2.jpg",
+                                       "caption":  "The University of Warwick campus (file photo).",
+                                       "credit":  "E Gammie, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Modern university buildings"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209060255.htm"
+                                        },
+                                        {
+                                            "name":  "Newsminimalist",
+                                            "url":  "https://www.newsminimalist.com/articles/arthritis-pain-switch-found-in-warmth-sensing-protein-233f967f"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "casey-report",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "social care",
+                                     "nhs",
+                                     "casey review",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Casey Review Finds England Has No Coherent Adult Social Care System",
+                        "deck":  "The first report from Baroness Casey\u0027s commission says about 409,000 people are waiting for assessments or support and that the system forces some through 14 assessments.",
+                        "body":  [
+                                     "Baroness Louise Casey\u0027s Independent Commission on Adult Social Care has published its first report, saying England \u0027does not have a coherent adult social care system\u0027. It says about 409,000 people are waiting for an assessment, for support to start or for a review.",
+                                     "The report describes people with lifelong conditions facing as many as 14 assessment systems. A government spokesperson said radical reform is needed, and the final report is due by summer 2027."
+                                 ],
+                        "article":  [
+                                        "The first report from the commission, which the Prime Minister brought forward and which will inform his proposed National Care Service, was published yesterday. Its central finding is blunt: England \u0027does not have a coherent adult social care system\u0027. Baroness Casey said the stories she had heard were \u0027enough to make your blood boil\u0027.",
+                                        "The commission says about 409,000 people are waiting for an assessment, for support to start or for a care review. Some people with lifelong conditions, it says, have to pass through as many as 14 separate assessment systems as the care, health and benefits arrangements overlap.",
+                                        "Among the most striking findings, reported by LBC, is that terminally ill people have had care funding withdrawn \u0027because they haven\u0027t died as quickly as expected\u0027. Baroness Casey also said people with dementia are \u0027left to get on with it\u0027.",
+                                        "On money, the report highlights that the means-test threshold of £23,250, above which people must fund their own care, has been frozen since 2010 and creates a \u0027stark financial cliff edge\u0027. The share of over-65s who receive council-funded long-term care has more than halved in 20 years. A Nuffield Trust comparison cited in the coverage found no other country studied has universally free care, though none excludes people from help on means alone.",
+                                        "Reaction was mixed. The Liberal Democrat leader, Sir Ed Davey, said the report was \u0027welcome, but it will be meaningless unless it brings change\u0027. Age UK and the disability charity Sense welcomed it. The Conservatives said they wanted clarity on how reform would be delivered and paid for. A government spokesperson said radical reform was needed.",
+                                        "Mr Burnham has committed to a National Care Service and held cross-party talks last week, which he described as \u0027quite profound and consequential\u0027. Reports say he plans to adjust the pensions triple lock to raise about £15bn a year by the late 2030s, though that has not been confirmed in the report itself.",
+                                        "The commission\u0027s final report is due by summer 2027 and will be accompanied by a public consultation, a \u0027Big Conversation on Care\u0027. Early reporting had suggested the first report might argue that making care free would not on its own fix the system; the full report is the document to check for what it actually recommends."
+                                    ],
+                        "context":  "Adult social care covers help with washing, dressing, eating and other daily tasks for older and disabled people. It is mostly funded by councils and users in England, and successive governments have promised but not delivered reform.",
+                        "perspectives":  "The government says radical reform is needed and points to the National Care Service plan. The Liberal Democrats say the report is meaningless without change, charities welcome it, and the Conservatives want clarity on delivery and funding.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/casey-report.jpg",
+                                      "caption":  "Baroness Louise Casey, who leads the commission (file photo).",
+                                      "credit":  "UK Government, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Louise Casey smiling"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/casey-report-2.jpg",
+                                       "caption":  "A care home in Cambridgeshire (file photo).",
+                                       "credit":  "Geographer, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "The entrance to a care home"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/dying-patients-denied-care-because-they-live-too-long-5HjdpT8_2/"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/politics/policymaking/care-failings-stories-make-your-blood-boil-review-leader-says.html"
+                                        },
+                                        {
+                                            "name":  "The Guardian (via AOL)",
+                                            "url":  "https://www.aol.co.uk/articles/scathing-casey-report-adult-social-200047000.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "putin-g20",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "g20",
+                                     "ukraine war",
+                                     "russia",
+                                     "putin"
+                                 ],
+                        "headline":  "Putin Tells G20 the War in Ukraine Is Not an Invasion; Europeans Rebuke Him",
+                        "deck":  "In a short video address to the Miami summit, the Russian leader said Russia is open to peace and criticised sanctions; Burnham, Merz and Macron condemned the war.",
+                        "body":  [
+                                     "Vladimir Putin addressed the G20 summit in Miami by video and said Russia\u0027s war in Ukraine was not an invasion. He criticised European sanctions and set out conditions for peace, including that Ukraine must \u0027confirm its legitimacy\u0027.",
+                                     "The leaders of Britain, France and Germany condemned the war as illegal. Ukraine\u0027s president, who was not invited, asked on X: \u0027Who is the boss, Trump or Putin?\u0027"
+                                 ],
+                        "article":  [
+                                        "Mr Putin declined Donald Trump\u0027s invitation to attend the G20 in person and instead spoke to the opening session by video link from Valdai. His address was brief. He said Russia\u0027s nearly five-year-long war against Ukraine was not an invasion, criticised the European Union\u0027s severing of ties with Russia and its sanctions, particularly on energy, and welcomed Mr Trump\u0027s efforts to help negotiate a settlement.",
+                                        "He set out conditions for peace, including that Ukraine must \u0027confirm its legitimacy\u0027. NPR reported that he said Russia was open to peace with Ukraine.",
+                                        "Prime Minister Andy Burnham, who had said he would stay in the room and \u0027call out Russia\u0027s illegal invasion of Ukraine\u0027, was the first leader to condemn the war as illegal, according to The Hill. The French and German leaders also called on Mr Putin to end the war, and Italy\u0027s prime minister, Giorgia Meloni, rejected his remarks on economic growth and peace. Reports said Mr Trump called on Mr Putin to deliver his address after Mr Burnham had spoken.",
+                                        "Mr Trump had told reporters he expected leaders to be \u0027respectful\u0027. Asked later about not inviting Ukraine\u0027s president, Volodymyr Zelensky, he said he \u0027never even thought of\u0027 it, noting that Ukraine, unlike Russia, is not a G20 member. Mr Zelensky asked on X: \u0027Who is the boss, Trump or Putin?\u0027 He later thanked \u0027all the leaders at the G20 who were honest, pushed back on Putin, and supported Ukraine.\u0027",
+                                        "The Kremlin spokesman, Dmitry Peskov, dismissed concerns that attempts to disrupt Mr Putin\u0027s address could undermine the summit, saying the G20 is \u0027about economics, not politics\u0027.",
+                                        "Later on Tuesday Mr Trump hosted China\u0027s President Xi Jinping for dinner, their fourth meeting this year. Reports earlier this week said Ukraine and Russia had agreed three short holiday ceasefires, but fighting continues and no wider peace deal has been announced."
+                                    ],
+                        "context":  "Russia is a G20 member and Ukraine is not, which is why Mr Putin was invited and Mr Zelensky was not. The UK takes over the G20 presidency from the United States for 2027, with a summit planned in Manchester.",
+                        "perspectives":  "Russia says its action is not an invasion and that sanctions are damaging; Ukraine and its European allies call it an illegal war of aggression. The US president has focused on peace efforts and on the group\u0027s rules on membership.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/putin-g20.jpg",
+                                      "caption":  "Russian President Vladimir Putin (file photo).",
+                                      "credit":  "Press Service of the President of Russia, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Vladimir Putin"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/putin-g20-2.jpg",
+                                       "caption":  "Sergei Lavrov, who leads Russia\u0027s delegation in Miami (file photo).",
+                                       "credit":  "Вячеслав Прокофьев / Пресс-служба Президента РФ / ТАСС, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Sergei Lavrov"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+                                        },
+                                        {
+                                            "name":  "CBC News",
+                                            "url":  "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020"
+                                        },
+                                        {
+                                            "name":  "RTÉ",
+                                            "url":  "https://www.rte.ie/news/us/2026/1214/1602789-g20-summit-miami/"
+                                        },
+                                        {
+                                            "name":  "Time",
+                                            "url":  "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ons-labour",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "economy",
+                                     "jobs",
+                                     "wages",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Pay Growth Slows to Its Weakest Since 2020 as Unemployment Holds at 4.7%",
+                        "deck":  "Official figures show total pay up 3.3%, vacancies at 704,000 and a payroll data problem that may have understated earnings growth by 0.2 points this year.",
+                        "body":  [
+                                     "Unemployment in the UK was 4.7% in the three months to October, according to the Office for National Statistics. Total pay growth slowed to 3.3%, the lowest since 2020, and regular pay growth to 3.4%.",
+                                     "The ONS flagged a data problem at HMRC that may have understated pay growth by about 0.2 percentage points through 2026. Real regular pay fell 0.2% when measured against CPIH inflation."
+                                 ],
+                        "article":  [
+                                        "The labour market figures, published yesterday, show an unemployment rate of 4.7% for August to October, with about 1.69 million people unemployed. Outlets differ over whether this was a rise or a fall: some compare it with 4.6% in July to September, while one measure compares it with the previous rolling quarter. The ONS release itself is the reference.",
+                                        "Total pay growth including bonuses slowed to 3.3% from 3.6%, and regular pay growth to 3.4%. Public sector pay rose 4.7% and private sector pay 3.0%. After inflation, regular pay fell 0.2% on the CPIH measure. Ben Harrison of the Work Foundation said inflation had \u0027more than wiped out a year of pay rises\u0027.",
+                                        "There were 704,000 job vacancies in September to November. The number of people on payrolls was almost unchanged at about 30.3 million. The employment rate was 75.3% and the inactivity rate 20.9%. Regionally, London had the highest unemployment rate at 6.2% and Northern Ireland the lowest at 2.0%.",
+                                        "The ONS also flagged a problem with HMRC\u0027s payroll data feed that it says may have understated annual earnings growth by about 0.2 percentage points throughout 2026. HMRC\u0027s real-time data, which is not affected, shows median pay up 4.4%. The ONS says November figures are provisional and likely to be revised next month.",
+                                        "The figures arrived two days before the Bank of England\u0027s interest rate decision on Thursday. Previews suggest markets expect a quarter-point rise, and slowing pay growth is one of the factors the Bank\u0027s Monetary Policy Committee watches closely. Inflation figures published this morning showed the rate unchanged at 3.6%.",
+                                        "The FTSE 100 fell about 0.5% to around 10,705 after the data on Tuesday and sterling slipped below $1.29.",
+                                        "Why it matters to households is straightforward. When prices rise at about the same pace as pay, or faster, the average worker can buy no more, or less, than a year earlier. The figures also feed into decisions on the state pension, benefits and public-sector pay. Because averages hide wide variation, some workers will have had much larger rises and others none at all."
+                                    ],
+                        "context":  "The Bank of England looks at pay growth as a guide to whether inflation will persist. The ONS has had trouble with the reliability of some labour market surveys in recent years and has relied more heavily on payroll data.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/ons-labour.jpg",
+                                      "caption":  "Inside a Jobcentre Plus in Cardiff (file photo).",
+                                      "credit":  "Sleepytimecat, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Desks in a jobcentre office"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/ons-labour-2.jpg",
+                                       "caption":  "A Jobcentre Plus building in Staines (file photo).",
+                                       "credit":  "DanielMichaelPerry, CC0, via Wikimedia Commons",
+                                       "alt":  "A brick office building with a jobcentre sign"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "FE News",
+                                            "url":  "https://www.fenews.co.uk/fe-voices/ons-labour-market-december-2026-pay-growth-slows-to-3-4-as-ons-flags-earnings-data-issue/"
+                                        },
+                                        {
+                                            "name":  "Office for National Statistics",
+                                            "url":  "https://www.ons.gov.uk/releases/labourmarketstatisticstimeseriesdecember2026"
+                                        },
+                                        {
+                                            "name":  "FinScans",
+                                            "url":  "https://finscans.com/news/2026/12/15/uk-wage-growth-hits-33-low-as-ons-flags-data-understatement"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "govolta-eurostar",
+                        "topic":  "Business",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "rail",
+                                     "travel",
+                                     "eurostar",
+                                     "europe"
+                                 ],
+                        "headline":  "A €19 Train Ends Eurostar\u0027s Monopoly Between Amsterdam and Paris",
+                        "deck":  "Dutch start-up GoVolta\u0027s daily service takes just over seven hours, against three hours 20 minutes on Eurostar, with fares from €19 against €35.",
+                        "body":  [
+                                     "Dutch start-up GoVolta began a daily Amsterdam to Paris train on Monday, ending Eurostar\u0027s monopoly on the route. Fares start at €19, against a Eurostar minimum of €35.",
+                                     "The journey takes just over seven hours on conventional lines, against about three hours 20 minutes on the high-speed service."
+                                 ],
+                        "article":  [
+                                        "GoVolta launched one daily return service between Amsterdam and Paris, stopping at The Hague, Rotterdam, Antwerp and Ghent and bypassing Brussels. It uses conventional tracks and carriages leased from Belgium\u0027s national railway, SNCB, to keep costs down.",
+                                        "Fares start at €19 for a one-way ticket, compared with a minimum of €35 on Eurostar\u0027s high-speed trains, according to Euronews. Launch-day fares reported elsewhere were higher, and tickets sold for later dates varied. The trade-off is time: just over seven hours against 3 hours 20 minutes.",
+                                        "The route restores a direct The Hague to Paris link that was lost in 2009. GoVolta\u0027s co-founder, Hessel Winkelman, described the offer as \u0027a guaranteed seat, a fair price and no changes\u0027.",
+                                        "The company launched an Amsterdam to Berlin route in March and says it carried more than 90,000 passengers in its first three months. It has raised nearly €2.2m from 546 investors against a €2.5m bond target, with a 10% annual interest rate, and plans to double its fleet from 11 to 22 carriages. It has notified Dutch regulators of routes for 2028, including The Hague to Cologne and Strasbourg via Luxembourg.",
+                                        "The launch does not affect Eurostar\u0027s Channel Tunnel services to London, where its monopoly is unlikely to end before 2030. Virgin Trains has received approval to run up to 20 daily return services from October 2030.",
+                                        "Some reports from earlier in the year described Eurostar itself selling cheap Paris to Amsterdam fares from €19, and coverage of the new operator does not resolve that discrepancy; the €35 minimum comes from Euronews\u0027 report this week.",
+                                        "Open-access operators run trains without a public service contract, carrying the commercial risk themselves. They have grown in several European countries, including Italy and Spain, where competition on high-speed lines has been linked to lower fares. A slower, cheaper service is unlikely to take business travellers from Eurostar, but it may appeal to students, families and others for whom price matters more than speed."
+                                    ],
+                        "context":  "European governments have encouraged competition on international rail routes, and several open-access operators are testing cheaper, slower services as alternatives to flying.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/govolta-eurostar.jpg",
+                                      "caption":  "Trains leaving Amsterdam Centraal station (file photo).",
+                                      "credit":  "S Sepp, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "A train on the tracks by an arched station roof"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/govolta-eurostar-2.jpg",
+                                       "caption":  "Amsterdam Centraal in a colour print from around 1900.",
+                                       "credit":  "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+                                       "alt":  "An old view of the station building beside water"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/14/eurostar-loses-amsterdam-paris-monopoly-as-19-rival-launches"
+                                        },
+                                        {
+                                            "name":  "tafs.uz",
+                                            "url":  "https://tafs.uz/en/2026/12/14/govolta-launches-amsterdam-paris-train-for-19-ending-eurostars-monopoly"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ecb-banknotes",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "euro",
+                                     "banknotes",
+                                     "design",
+                                     "wildlife"
+                                 ],
+                        "headline":  "Rivers and Birds Chosen for the Next Euro Banknotes",
+                        "deck":  "Nearly 10 million people voted; each note will show a different bird and a stage of a river\u0027s journey to the sea, with EU buildings on the back.",
+                        "body":  [
+                                     "The European Central Bank has chosen a \u0027Rivers and birds\u0027 design for the next series of euro banknotes. Nearly 10 million people took part in a public vote, and two-thirds of responses came from people under 35.",
+                                     "The notes will show a different bird on each denomination and are expected around 2030 or 2031. Existing euro notes stay valid."
+                                 ],
+                        "article":  [
+                                        "The ECB\u0027s governing council picked design H, titled \u0027Rivers and birds: resilience in diversity\u0027, created by Gisela Goppel and Florian Toperngpong, a couple based in Regensburg, Germany. A jury of 21 chose a shortlist of 10 from 1,241 entries, and the shortlist was put to the public in an online survey with nearly 10 million responses, alongside a representative survey of 21,000 people.",
+                                        "Each of the six denominations follows a stage of a river\u0027s journey, from a spring on the €5 note to the sea on the €200. Each note carries a different bird: the wallcreeper, kingfisher, bee-eaters, white stork, avocet and gannet, according to Euronews. The reverse sides show EU institutions, including the European Parliament and the Commission. The design avoids the human faces that appear on some currencies.",
+                                        "The new notes replace the bridges, doorways and windows of the current series. The ECB\u0027s president, Christine Lagarde, called it an \u0027overwhelming choice\u0027 and said: \u0027Hopefully, by 2030, we will be able to use those banknotes.\u0027 She added that if it was not 2030, it would be 2031. Ms Lagarde steps down on 7 February and is succeeded by Pablo Hernández de Cos.",
+                                        "The design still needs further development before production begins, and the notes are expected to have improved security features and to be more environmentally sustainable. More than 31 billion euro notes are in circulation, worth over €1.6 trillion, and notes from earlier series will keep their value.",
+                                        "The announcement came as the EU also agreed the legal framework for a digital euro last week. The ECB wants it available in 2029.",
+                                        "Euro cash was introduced in 2002, and the first series showed stylised windows, doorways and bridges from different architectural periods, deliberately picturing no real place so that no country was favoured. Birds and rivers follow the same logic: they cross national borders. The euro is used by more than 300 million people, and banknotes remain legal tender even as card and phone payments grow."
+                                    ],
+                        "context":  "The euro notes now in circulation were designed in the 2010s. The ECB reviews its notes periodically to keep ahead of counterfeiting.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/ecb-banknotes.png",
+                                      "caption":  "The euro banknotes that the new series will replace.",
+                                      "credit":  "Bericht, CC0, via Wikimedia Commons",
+                                      "alt":  "Fans of euro banknotes of different values"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/ecb-banknotes-2.jpg",
+                                       "caption":  "Bundles of 20 and 50 euro notes (file photo).",
+                                       "credit":  "BrayLockBoy, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Stacks of banknotes in paper bands"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+                                        },
+                                        {
+                                            "name":  "European Central Bank",
+                                            "url":  "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+                                        },
+                                        {
+                                            "name":  "NL Times",
+                                            "url":  "https://nltimes.nl/2026/12/14/new-euro-banknotes-unveiled-featuring-birds-european-buildings-10-million-votes"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "comey-dismissed",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "comey",
+                                     "justice department"
+                                 ],
+                        "headline":  "Judge Throws Out the Classified-Leak Case Against James Comey",
+                        "deck":  "The ruling turned on the ten-year time limit and how the charge was brought, and leaves open a possible new indictment.",
+                        "body":  [
+                                     "A US judge has dismissed the criminal case accusing former FBI director James Comey of authorising a leak of classified information to a reporter in 2016. Judge Trevor McFadden ruled that prosecutors missed the ten-year time limit.",
+                                     "The ruling does not decide whether the allegations are true. The Justice Department said it turned on timing, not the strength of the case."
+                                 ],
+                        "article":  [
+                                        "Judge Trevor McFadden, a Trump appointee, dismissed the case on Monday. It alleged that Mr Comey authorised a disclosure of classified information to a New York Times reporter in October 2016. The ten-year statute of limitations had expired by the time the case was brought.",
+                                        "Prosecutors had used a \u0027waiverless criminal information\u0027 in October, a charging document that does not need a grand jury, rather than an indictment. The judge said an indictment and an information are distinct and that Mr Comey \u0027has the better of the argument\u0027. He called the information \u0027a legal nullity\u0027.",
+                                        "The ruling does not stop a grand jury investigating Mr Comey or a timely indictment, and the judge did not reach the merits. Mr Comey\u0027s lawyer, Patrick Fitzgerald, called the prosecution \u0027frivolous\u0027 and \u0027vindictive\u0027. The Justice Department said the ruling turned on the timing of the charges, not the strength of the case, and said \u0027onward\u0027.",
+                                        "President Trump, speaking at the G20 in Miami, said \u0027we do not get equal justice in Washington\u0027, and reports said he suggested the department would refile elsewhere. That claim could not be confirmed from the reporting available.",
+                                        "This is the second prosecution of Mr Comey to be dismissed. A 2025 case, over alleged false statements to Congress, was thrown out because of an illegally appointed prosecutor. A separate indictment, alleging he threatened Mr Trump with a social media post showing seashells arranged as \u002786 47\u0027, is still pending. Earlier prosecutors had declined to bring charges over the 2016 leak, and John Durham\u0027s 2018 memo recommended none.",
+                                        "A statute of limitations sets a deadline for bringing charges, so that people are not prosecuted over events too old to be fairly tested. Federal felony charges normally have to be approved by a grand jury, a panel of citizens, unless the defendant waives that right. That distinction is why the form of the document filed in October became the decisive point in this case."
+                                    ],
+                        "context":  "Mr Comey was fired as FBI director by Mr Trump in 2017. He has been a frequent target of the president\u0027s criticism, and critics of the prosecutions say they are politically motivated, while the Justice Department says it follows the evidence.",
+                        "perspectives":  "Mr Comey\u0027s lawyers call the prosecution vindictive. The president says there is no equal justice in Washington. The Justice Department says the ruling was procedural.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/comey-dismissed.jpg",
+                                      "caption":  "James Comey\u0027s official portrait as FBI director.",
+                                      "credit":  "Federal Bureau of Investigation, Public domain, via Wikimedia Commons",
+                                      "alt":  "James Comey before an American flag"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/comey-dismissed-2.jpg",
+                                       "caption":  "The federal courthouse in Washington (file photo).",
+                                       "credit":  "Tony Webster, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "A stone courthouse entrance"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PBS NewsHour (AP)",
+                                            "url":  "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+                                        },
+                                        {
+                                            "name":  "ABC News (Australia)",
+                                            "url":  "https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "qatar-lng-hormuz",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran war",
+                                     "strait of hormuz",
+                                     "shipping",
+                                     "energy"
+                                 ],
+                        "headline":  "Qatari Gas Carrier Is Hit in the Strait of Hormuz",
+                        "deck":  "Nakilat says the Al Kharsaah was struck by an \u0027unidentified object\u0027; no crew were hurt, and it is the third Qatari gas carrier incident in recent weeks.",
+                        "body":  [
+                                     "Qatar Gas Transport Company (Nakilat) says its liquefied natural gas carrier Al Kharsaah was hit by an \u0027unidentified object\u0027 while crossing the Strait of Hormuz on Monday. No crew were injured.",
+                                     "The company has not said who was responsible. It is the third incident involving a Qatari gas carrier in the Gulf region in recent weeks."
+                                 ],
+                        "article":  [
+                                        "Nakilat said it was in contact with the vessel\u0027s manager and was assessing any pollution or environmental impact. It did not identify the object or assign responsibility. Al Jazeera reported that the Umm Salal, another Qatari gas carrier, was struck the previous Monday, and that Qatar\u0027s foreign ministry called that attack a \u0027flagrant violation of international law\u0027.",
+                                        "Qatar is one of the world\u0027s largest exporters of LNG, and most of its cargoes pass through the Strait of Hormuz. The strait is at the centre of the war between the United States, Israel and Iran, in which Iran has imposed a shipping ban and says it has laid naval mines.",
+                                        "Iran\u0027s Revolutionary Guard and its navy have claimed in recent days that several tankers caught fire after hitting mines, with the number reported ranging from three to five. The US military\u0027s Central Command has denied that five vessels hit mines and says shipping lanes are safe. The UK Maritime Trade Operations centre also reported a tanker hit by a projectile north-east of Limah in Oman.",
+                                        "President Trump said in recent days that the US might go on the \u0027offensive\u0027 against Iran \u0027to finish it all up\u0027 and that the blockade of Iran is in full force, while also saying \u0027we don\u0027t think we need an agreement any longer\u0027, according to reports. Iran\u0027s foreign minister, Abbas Araghchi, said Iran would not yield to sanctions or blockade and that dialogue was the way forward. Iranian officials have also said Washington signalled interest in a proposal to reopen the strait, though this was reported more than a week ago.",
+                                        "Oil prices edged lower on Tuesday on expectations of a global supply surplus, which outweighed sharp production cuts by Saudi Arabia, after Brent had fallen about 6% on Friday to below $85. European gas storage is at about 58%, against a five-year average near 78%, which is keeping European gas prices high."
+                                    ],
+                        "context":  "The war has disrupted shipping through the Strait of Hormuz, through which about a fifth of the world\u0027s oil and a large share of its LNG normally pass. Both sides blame each other for escalating attacks.",
+                        "perspectives":  "Iran says it is enforcing a closure and that mine strikes have hit non-compliant ships; the US military disputes some of those claims and says the lanes are safe. Qatar has condemned earlier attacks on its carriers; the cause of this one is not stated.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/qatar-lng-hormuz.jpg",
+                                      "caption":  "A Nakilat LNG carrier, the Mozah; not the ship that was hit (file photo).",
+                                      "credit":  "Nakilat, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A large gas tanker with a tug alongside"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/qatar-lng-hormuz-2.jpg",
+                                       "caption":  "The Strait of Hormuz seen from space by a NASA crew (file photo).",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                       "alt":  "Satellite view of a narrow sea passage"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+                                        },
+                                        {
+                                            "name":  "MarketScreener",
+                                            "url":  "https://marketscreener.com/news/nakilat-says-its-lng-carrier-al-kharsaah-was-hit-by-an-unidentified-object-in-the-strait-of-hormuz-o-ce7850dedf8dfe20"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "manta-nursery",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "manta rays",
+                                     "maldives",
+                                     "marine conservation"
+                                 ],
+                        "headline":  "Maldives Lagoon Confirmed as a Nursery for Manta Rays",
+                        "deck":  "Four years of surveys identified 354 reef mantas at Maamunagau Lagoon, including 42 in their first year; it is the sixth confirmed manta nursery in the world.",
+                        "body":  [
+                                     "Scientists have formally confirmed Maamunagau Lagoon in the Maldives\u0027 Raa Atoll as a manta ray nursery, the first in the country and the sixth recognised anywhere in the world.",
+                                     "The study identified 354 individual reef manta rays, of which 42 were in their first year of life. The researchers want the lagoon protected as a marine protected area."
+                                 ],
+                        "article":  [
+                                        "The study, led by the Manta Trust\u0027s Maldives Manta Conservation Programme with the University of Exeter and others, used data from 2019 to 2022. It drew on 366 underwater video surveys and 2,786 sightings, and was published in the Journal of Fish Biology.",
+                                        "The team identified 354 individual reef manta rays by their unique belly markings: 42 in their first year, 146 juveniles and 166 adults. The smallest ray measured had a wingspan of 1.6 metres. Among rays under a year old in the inner lagoon, 88.1% were seen more than once, which the authors take as evidence that the animals stay in and return to the area.",
+                                        "The lead author, Jessica Haines, a PhD candidate at Exeter and research officer at the Manta Trust, said: \u0027It\u0027s really exciting to be able to formally demonstrate that Maamunagau is a nursery.\u0027 She added: \u0027We had to show that they were using the area, staying there and returning across multiple years.\u0027 The lagoon met all three internationally recognised criteria for a shark and ray nursery, and appears to function as both a primary and secondary nursery, with use that follows a seasonal pattern.",
+                                        "The lagoon has been an Important Shark and Ray Area since 2023, but that is an identification rather than legal protection. The Maldives holds the world\u0027s largest known population of reef manta rays, and tourism built around diving with them is a major earner.",
+                                        "The researchers hope the finding will lead to marine protected area status and a management plan. Possible measures include boat speed limits, caps on vessels and smaller snorkelling groups. They also want to assess other lagoons in the Maldives for similar nursery use. Protection measures remain proposals at present.",
+                                        "Reef manta rays are listed as vulnerable to extinction, and nursery habitats are important because young rays are most at risk from fishing gear, boat strikes and disturbance."
+                                    ],
+                        "context":  "Manta rays reproduce slowly, with females giving birth to a single pup every few years, so protecting places where young animals grow up is considered important for the survival of populations.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/manta-nursery.jpg",
+                                      "caption":  "A manta ray feeding (file photo).",
+                                      "credit":  "Arturo de Frias Marques, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A manta ray swimming with its mouth open"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/manta-nursery-2.jpg",
+                                       "caption":  "A manta ray seen from below off Bali (file photo).",
+                                       "credit":  "7oanna, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The silhouette of a manta ray against the surface"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Anadolu Agency",
+                                            "url":  "https://aa.com.tr/en/world/new-study-confirms-first-manta-ray-nursery-in-the-maldives/4146965"
+                                        },
+                                        {
+                                            "name":  "Karmactive",
+                                            "url":  "https://www.karmactive.com/maldives-manta-ray-nursery-maamunagau-lagoon-confirmed/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "sei-oryx",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "conservation",
+                                     "iucn",
+                                     "whales",
+                                     "wildlife"
+                                 ],
+                        "headline":  "Sei Whale and Arabian Oryx Move Further From Extinction on the Red List",
+                        "deck":  "The IUCN says sei whales have roughly tripled since the 1970s to about 45,000, and the oryx, once extinct in the wild, now numbers over 1,200 mature animals.",
+                        "body":  [
+                                     "The International Union for Conservation of Nature has moved the sei whale from Endangered to Vulnerable and the Arabian oryx from Vulnerable to Near Threatened in its latest Red List update.",
+                                     "The IUCN estimates mature sei whales have risen from about 15,000 in the mid-1970s to around 45,000. The oryx, declared extinct in the wild in the 1970s, now numbers more than 1,200 mature animals in the wild."
+                                 ],
+                        "article":  [
+                                        "The update, released on 3 December, covers 180,090 assessed species, of which 50,633 are threatened with extinction. The two improvements are presented by the IUCN as evidence that conservation can work.",
+                                        "For the sei whale, surveys indicate that populations in the North Pacific have probably grown since international protection began in 1975. The global population is estimated to have risen from about 15,000 mature individuals in the mid-1970s to around 45,000 today, though that remains 50 to 70% below levels in 1956. The species still faces ship strikes, entanglement in fishing gear and ingestion of plastic.",
+                                        "The Arabian oryx was declared extinct in the wild in the 1970s after widespread hunting. The IUCN credits decades of captive breeding and reintroduction. More than 1,200 mature animals now live in the wild across Saudi Arabia, Oman, the United Arab Emirates and Israel. Remaining threats include development, overgrazing and drought.",
+                                        "The IUCN\u0027s director general, Dr Grethel Aguilar, said: \u0027These successes must become the norm, not the exception.\u0027",
+                                        "The same update contained bad news. A first global assessment of freshwater molluscs found that 44% of species could face extinction, the highest share of any freshwater animal group, according to Mary Seddon of the IUCN\u0027s mollusc specialist group. Four Indonesian wild pig species moved closer to extinction because of African swine fever.",
+                                        "Commentary on the update notes that a change of category does not mean a species is safe, and that the improvements depend on the protections that produced them being maintained.",
+                                        "Sei whales are among the fastest of the great whales and were heavily hunted in the twentieth century once stocks of larger species had been depleted. Commercial whaling was halted by an international moratorium that took effect in the 1980s. The oryx\u0027s recovery began with a small number of animals gathered into captive herds, including in the United States, before their descendants were returned to the Arabian desert."
+                                    ],
+                        "context":  "The Red List is the main global inventory of species\u0027 extinction risk. Moving down a category is rare and usually reflects a sustained recovery in numbers rather than a single year\u0027s change.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/sei-oryx.jpg",
+                                      "caption":  "A sei whale off the Falkland Islands in 2023.",
+                                      "credit":  "Carina Gsottbauer, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A whale\u0027s fin and back breaking the waves"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/sei-oryx-2.jpg",
+                                       "caption":  "A herd of Arabian oryx in a desert reserve in the UAE (file photo).",
+                                       "credit":  "Erfan firouzi, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Oryx standing behind a wire fence"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back"
+                                        },
+                                        {
+                                            "name":  "IUCN",
+                                            "url":  "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=fr"
+                                        },
+                                        {
+                                            "name":  "Down To Earth",
+                                            "url":  "https://www.downtoearth.org.in/wildlife-biodiversity/sei-whale-rebounds-once-extinct-in-the-wild-arabian-oryx-edges-towards-recovery-iucn"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bogong-moths",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "animal navigation",
+                                     "moths",
+                                     "australia",
+                                     "nature"
+                                 ],
+                        "headline":  "A Moth That Navigates by Starlight Also Carries a Magnetic Compass",
+                        "deck":  "Bogong moths, which fly hundreds of miles to alpine caves, have two internal compasses, a Nature study reports, one of them light-dependent.",
+                        "body":  [
+                                     "Australia\u0027s bogong moths, which migrate hundreds of miles each spring to cool alpine caves, steer by two compasses: one using starlight and another sensing the angle of Earth\u0027s magnetic field. The finding comes from a study in the journal Nature led by Hui Chen at Lund University.",
+                                     "Removing violet-blue light from the lab setting, or adding weak radio-frequency interference, stopped the moths orienting by the magnetic field. The receptors have not been found."
+                                 ],
+                        "article":  [
+                                        "Each spring, a new generation of bogong moths that has never made the journey flies about 600 miles to caves in the Australian Alps, where they spend the summer in cool dormancy before returning. A 2025 Nature study from the same research effort showed the moths use the stars as a compass. The new paper, titled \u0027Bogong moths navigate with a light-dependent geomagnetic inclination compass\u0027, shows they also use the magnetic field.",
+                                        "The inclination compass senses the angle at which Earth\u0027s magnetic field lines dip, rather than which way is north. In tests, tethered moths oriented by the field only when violet-blue light was present, and weak broadband radio-frequency fields disrupted the orientation. That points to a light-dependent chemical mechanism of the kind proposed in some night-migrating songbirds, possibly involving a protein called cryptochrome, although National Geographic reported that this is not confirmed.",
+                                        "Eric Warrant of Lund University said: \u0027It\u0027s good to have more than one compass in case one fails.\u0027 Kate Umbers of Western Sydney University, who was not involved, called the moths \u0027very sophisticated little critters.\u0027",
+                                        "The species matters beyond curiosity. It was declared endangered in 2021, and its population fell by about 99.5% over two years from 2017, linked to drought and other pressures. Dr Umbers\u0027s group says it needs more data to confirm a rebound in 2026.",
+                                        "Dr Warrant\u0027s group plans to look for the magnetic receptors, which have not yet been located in the moth\u0027s body. The study was published in November and has been widely discussed since.",
+                                        "The moths have long been important to Aboriginal peoples of the region, who gathered them in the mountains as a rich seasonal food. They are also a food source for alpine animals, including the endangered mountain pygmy possum, which relies on them when it wakes from hibernation. A collapse in moth numbers therefore ripples through the wider mountain ecosystem."
+                                    ],
+                        "context":  "Many animals, including birds and sea turtles, are known to sense Earth\u0027s magnetic field, but exactly how is still debated. Bogong moths are among the few insects known to use both a magnetic and a stellar compass.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/bogong-moths.jpg",
+                                      "caption":  "A bogong moth (file photo).",
+                                      "credit":  "Entomology, CSIRO, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "A brown moth resting on bark"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/bogong-moths-2.jpg",
+                                       "caption":  "The main range of the Australian Alps, where the moths spend summer (file photo).",
+                                       "credit":  "Artefotograf, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Snowy mountains at dusk"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Nature",
+                                            "url":  "https://www.nature.com/articles/s41586-026-11322-9"
+                                        },
+                                        {
+                                            "name":  "National Geographic",
+                                            "url":  "https://www.nationalgeographic.com/animals/article/moths-compass-navigation"
+                                        },
+                                        {
+                                            "name":  "Lund University",
+                                            "url":  "https://www.lunduniversity.lu.se/article/moths-use-stars-and-earths-magnetic-field-compass"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "gaia-exoplanets",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "exoplanets",
+                                     "gaia",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Gaia\u0027s Final Catalogue Lists 9,600 Possible Planets Around Other Stars",
+                        "deck":  "ESA\u0027s latest data release raises the mission\u0027s planet candidates from 297 to about 9,600, about 550 of them rated as good as confirmed.",
+                        "body":  [
+                                     "The European Space Agency\u0027s Gaia mission has published a catalogue of about 9,600 exoplanet candidates, up from 297 in its previous release. Most were found by detecting the tiny wobble a planet causes in its star\u0027s position.",
+                                     "The candidates are not confirmed planets. Around 550 are rated as \u0027as good as confirmed\u0027, and astronomers will now follow them up."
+                                 ],
+                        "article":  [
+                                        "Gaia\u0027s fourth data release, announced by ESA on 2 December, maps about 2.8 billion stars and other objects. The planet-candidate catalogue contains most of its entries from astrometry, which measures the small movements of a star as an orbiting planet tugs on it. It also lists 1,007 candidates from the dimming of a star as a planet crosses in front of it, and 40 from radial velocity measurements.",
+                                        "Gaia\u0027s data span 5.5 years of observations. NASA\u0027s Astronomy Picture of the Day highlighted a video of the candidates across the Milky Way and the Magellanic Clouds on 9 December.",
+                                        "The numbers are candidates, not confirmed discoveries. Some will turn out to be other objects, such as brown dwarfs or stars with companions, and each needs follow-up with other telescopes. About 550 are rated as \u0027as good as confirmed\u0027. Sources differ on how many exoplanets were confirmed before the release, quoting figures of roughly 6,000 to 6,500.",
+                                        "Gaia\u0027s astrometric method is best at finding massive planets on wide orbits, a population that transit surveys such as Kepler and TESS find difficult to detect. Combined with other catalogues, it should help build a more complete picture of how common giant planets are and how they are arranged around different kinds of star.",
+                                        "The release also included 23 dormant black holes, reported earlier this month. ESA plans a final update to the Gaia data by the end of 2030, after which the mission\u0027s complete catalogue will be available for researchers.",
+                                        "Astrometry is an old idea that has only recently become powerful enough to find planets in large numbers. The wobble a planet causes is tiny, often smaller than the width of a coin seen from thousands of miles away, and can only be picked out by measuring a star again and again over years. Gaia did exactly that for enormous numbers of stars, which is why its later data releases are so much richer than its early ones."
+                                    ],
+                        "context":  "Gaia was launched in 2013 to measure the positions and motions of stars with extreme precision. Its catalogue is a foundation for astronomy, used to map the Milky Way\u0027s structure and history.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/gaia-exoplanets.jpg",
+                                      "caption":  "An ESA illustration of Gaia in front of its map of the Milky Way.",
+                                      "credit":  "European Space Agency, CC BY-SA 3.0 igo, via Wikimedia Commons",
+                                      "alt":  "A spacecraft against the band of the Milky Way"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/gaia-exoplanets-2.jpg",
+                                       "caption":  "A model of the Gaia spacecraft at the 2013 Paris Air Show.",
+                                       "credit":  "Pline, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A foil-covered spacecraft model"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ESA Cosmos",
+                                            "url":  "https://www.cosmos.esa.int/web/gaia/dr4-exoplanets"
+                                        },
+                                        {
+                                            "name":  "NASA APOD",
+                                            "url":  "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+                                        },
+                                        {
+                                            "name":  "Space Live",
+                                            "url":  "https://www.spacelive.in/2026/12/esas-gaia-mission-reveals-9600.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "gribshunden-mail",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "medieval",
+                                     "shipwreck",
+                                     "denmark"
+                                 ],
+                        "headline":  "Chain Mail Found on a Danish King\u0027s Exploded Flagship",
+                        "deck":  "Divers have recovered fragments of armour beside a wooden chest on the wreck of the Gribshunden, which sank off Sweden in 1495.",
+                        "body":  [
+                                     "Underwater archaeologists have found fragments of riveted chain mail on the wreck of the Gribshunden, the flagship of the Danish king Hans, which sank in the Baltic in 1495. The pieces were beside a wooden chest and probably stored beneath the forecastle.",
+                                     "Researchers think the armour may have belonged to German mercenaries known as Landsknechts. Chemical analysis is under way."
+                                 ],
+                        "article":  [
+                                        "The Gribshunden, described as a \u0027floating castle\u0027, caught fire and sank at anchor off Ronneby in southern Sweden in 1495 while on its way to a meeting with the Swedish nobility. The fire is attributed to mishandling of gunpowder. The wreck lies in shallow water and is exceptionally well preserved, which has allowed repeated excavations by teams from Southampton and Lund universities.",
+                                        "The fragments of copper-alloy chain mail were recovered in early October 2026 beside a wooden chest, according to a statement from the University of Southampton. The Smithsonian magazine reported the find this month. The mail was probably stored beneath the forecastle, the raised deck at the front of the ship.",
+                                        "Researchers say German-speaking mercenaries, known as Landsknechts, were aboard when the ship sank, and think the chest may have belonged to a company of them. Rolf Fabricius Warming, who leads the work, said the presence of the mail does not necessarily indicate a high-status owner. The mail is of exceptionally high quality, he said, but nothing links it to the king\u0027s own wardrobe.",
+                                        "The ship has already produced a chest of weapons and tools for making ammunition, studied by Stockholm University, which scientists say sheds light on the \u0027military revolution at sea\u0027, the shift towards guns as ship weapons in the late 15th century.",
+                                        "Researchers are now conducting chemical analyses on the armour and on samples from the munitions chest to find where the metal came from and what the chest held. Findings are expected in later publications.",
+                                        "The wreck has been known to divers since the 1970s but only later identified as the king\u0027s ship. The cold, low-salt water of the Baltic helps preserve timber, because the shipworm that destroys wrecks in warmer seas struggles to survive there. That is why the Gribshunden offers a rare view of a late medieval warship, built at about the time Columbus was crossing the Atlantic."
+                                    ],
+                        "context":  "King Hans of Denmark and Norway built a navy to press claims to Sweden. The Gribshunden is one of the best-preserved ships of its period, and its loss was a setback to his plans.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/gribshunden-mail.jpg",
+                                      "caption":  "A diver at the stern of the Gribshunden wreck.",
+                                      "credit":  "Ishkabibble, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A diver beside wooden timbers in green water"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/gribshunden-mail-2.jpg",
+                                       "caption":  "Wooden gun beds recovered from the Gribshunden.",
+                                       "credit":  "Ishkabibble, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Long carved timbers laid out in a museum store"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Smithsonian Magazine",
+                                            "url":  "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeology.org/news/2026/11/30/chain-mail-discovered-on-baltic-shipwreck/"
+                                        },
+                                        {
+                                            "name":  "PopSci",
+                                            "url":  "https://www.popsci.com/science/medieval-chainmail-danish-shipwreck/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rajah-settlement",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "egypt",
+                                     "prehistory",
+                                     "sahara"
+                                 ],
+                        "headline":  "A Lasting Village of 8,500 Years Ago Emerges on an Egyptian Desert Plateau",
+                        "deck":  "An Egyptian-Italian team has mapped a settlement with stone structures and hearths on a plateau in the Farafra area that had never been surveyed.",
+                        "body":  [
+                                     "An Egyptian-Italian team has uncovered a large prehistoric settlement on the Rajah plateau in Egypt\u0027s Western Desert, dated by comparison to about 8,500 years ago. It includes stone structures, hearths and many stone tools.",
+                                     "Researchers read the layout as a lasting settlement rather than a camp. The dating is preliminary and based on comparison with other sites."
+                                 ],
+                        "article":  [
+                                        "The site lies on the eastern edge of the Farafra Depression. It was found by the Farafra Oasis Prehistoric Project, led by Giulio Lucarini, working with Egypt\u0027s Supreme Council of Antiquities. Fieldwork began in 2023 on a plateau that had not previously been studied.",
+                                        "The main area, labelled Site 1, has about 200 archaeological features, according to one report, among them stone structures, hearths and large concentrations of stone tools. Hisham El-Leithy of the Supreme Council said the structures and hearths were probably used for everyday activities. Researchers say the arrangement points to regular domestic life.",
+                                        "The dating, to around 8,500 years ago in the middle Holocene, comes from comparison with finds at Wadi el-Obeiyid in Farafra and at the Dakhla and Kharga oases rather than from direct dating of the site, and is described as preliminary.",
+                                        "The Sahara was far wetter at this time. Earlier work in the nearby Rajah plains and Bir Murr found sites linked to ancient lakes, and the team examined shallow depressions and sediments on the plateau that record former wet phases. They also assessed the sources of stone for toolmaking.",
+                                        "Archaeologists say the site should help explain how communities settled the Sahara, and how they adapted as the climate dried. The count of features varies between reports, and the team\u0027s own peer-reviewed publication has not yet appeared.",
+                                        "Settlements from this period matter because they show how people lived shortly before farming took hold along the Nile. Desert communities of the time hunted, gathered and, in places, kept cattle, and moved in response to the rains. Stone hearths and structures suggest places returned to or lived in over long periods. Further excavation and direct dating of material from the hearths could show how long the Rajah site was occupied."
+                                    ],
+                        "context":  "Between roughly 11,000 and 5,000 years ago, the Sahara received monsoon rains and supported grassland, lakes and herding peoples. As it dried, people moved towards the Nile.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/rajah-settlement.jpg",
+                                      "caption":  "The White Desert in the Farafra area; not the excavation site (file photo).",
+                                      "credit":  "Fmaoi7, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A pale rocky hill in the desert with a person"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/rajah-settlement-2.jpg",
+                                       "caption":  "Badr\u0027s Heritage Museum in the Farafra oasis (file photo).",
+                                       "credit":  "Ahmed Yousry Mahfouz, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A mud-walled building decorated with reliefs"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeology.org/news/2026/12/01/prehistoric-settlement-uncovered-in-egypts-western-desert/"
+                                        },
+                                        {
+                                            "name":  "Gulf News",
+                                            "url":  "https://gulfnews.com/world/mena/8500-year-old-settlement-discovered-in-egypts-western-desert-1.500765060"
+                                        },
+                                        {
+                                            "name":  "Greek Reporter",
+                                            "url":  "https://greekreporter.com/2026/12/01/large-prehistoric-settlement-egyptian-sahara/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts-anderson-smith",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "luke littler"
+                                 ],
+                        "headline":  "Two Former Champions Await Each Other After Straight-Sets Wins at Ally Pally",
+                        "deck":  "Gary Anderson and Michael Smith both won 3-0 and meet in round two, while Cor Dekker\u0027s win over 16th seed Chris Dobey remains the biggest shock so far.",
+                        "body":  [
+                                     "Michael Smith, the 2023 world champion, beat Australia\u0027s Brody Klinge 3-0 at Alexandra Palace, and will now play two-time champion Gary Anderson, who won 3-0 against Jurjen van der Velde.",
+                                     "Second seed Gian van Veen also won without dropping a leg. The biggest shock so far was Cor Dekker\u0027s win over 16th seed Chris Dobey."
+                                 ],
+                        "article":  [
+                                        "Smith opened his match with six perfect darts and hit a 167 checkout, averaging nearly 122 in the third set. He said: \u0027I\u0027ve had a horrendous three years, but the last six to eight weeks, I\u0027ve felt really good.\u0027 He dedicated a \u00276/7\u0027 celebration to his son Kasper.",
+                                        "Anderson won nine straight legs against Van der Velde with an average of 93.94 and five 180s. \u0027Not bad for an old boy was it!\u0027 he told Sky Sports. He also took a swipe at pundits, saying \u0027they know nothing about anything.\u0027 The second-round tie with Smith sets two former champions against each other early.",
+                                        "Gian van Veen, the second seed and last year\u0027s runner-up, beat Fred Krueger 3-0 without dropping a leg, averaging 100.95. Rob Cross beat debutant Derek Coulson 3-0 with a 116 average in the first set, and Ross Smith beat Rusty-Jake Rodriguez 3-1. Haruki Muramatsu won his first match at the Worlds at the sixth attempt.",
+                                        "The biggest upset so far came on Saturday, when Cor Dekker beat 16th seed Chris Dobey 3-2 in a final-set decider. Dekker next plays Ian White. Beau Greaves, who beat eighth seed James Wade 3-0, is the second woman to win a match at the event, and plays Gabriel Clemens in round two.",
+                                        "Defending champion Luke Littler beat Christian Kist 3-0 in round one and plays Maik Kuivenhoven in round two. Round-one matches on Tuesday included Ryan Searle against Tom Sykes and Jonny Clayton against Joe Hunt, and Luke Humphries plays Owen Bates today.",
+                                        "The tournament has a £5m prize fund, with £1m to the winner, and runs to 3 January. Round two is scheduled from 20 December.",
+                                        "Both men have held the sport\u0027s biggest prize. Anderson, a Scot, won back-to-back titles in 2015 and 2016, while Smith, from St Helens, won in 2023 with a final that included a celebrated nine-dart leg. The championship is played in sets, each the best of five legs, so a strong start can quickly become a decisive lead."
+                                    ],
+                        "context":  "Littler won the title in 2025 and 2026 and is bidding for a third in a row. The championship is the most-watched event in darts.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/darts-anderson-smith.jpg",
+                                      "caption":  "Michael Smith throwing at a tournament in 2019 (file photo).",
+                                      "credit":  "Sven Mandel, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A darts player taking aim"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/darts-anderson-smith-2.jpg",
+                                       "caption":  "Alexandra Palace in north London, home of the championship (file photo).",
+                                       "credit":  "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A large Victorian building above trees"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13623473/world-darts-championship-gian-van-veen-and-gary-anderson-breeze-through-with-statement-wins-at-alexandra-palace"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.com/darts/story/_/id/50783829/world-darts-championship-michael-smith"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "england-south-africa",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket",
+                                     "south africa"
+                                 ],
+                        "headline":  "England Open a Test Series Against South Africa on Thursday",
+                        "deck":  "Joe Root leads England at the Wanderers, with Stokes calling the Proteas probably the best team in the world.",
+                        "body":  [
+                                     "England begin a three-Test series in South Africa at the Wanderers in Johannesburg on 17 December. Joe Root captains England, with Fleming as red-ball head coach.",
+                                     "Ben Stokes has called South Africa \u0027probably the best team in the world\u0027, citing their 2-1 series win over Australia."
+                                 ],
+                        "article":  [
+                                        "The first Test starts on 17 December at the Wanderers in Johannesburg. The second is at SuperSport Park in Centurion from 26 December, and the third at Newlands in Cape Town from 3 January.",
+                                        "Reports say Joe Root is England\u0027s Test captain for the tour and that Fleming is head coach of the red-ball side, with Ben Stokes no longer captain and commenting as a former skipper. Sources differ on the squad, and England had not published a final line-up in the coverage found. Recent reports list players including Jofra Archer, Gus Atkinson, Harry Brook, Ben Duckett, Jamie Smith and Josh Tongue.",
+                                        "Stokes said South Africa \u0027at the moment are probably the best team in the world\u0027, pointing to their recent 2-1 series win over Australia, and backed the Root and Fleming era. South Africa are captained by Temba Bavuma, with Lungi Ngidi returning to the Test squad.",
+                                        "The South Africa series follows a warm-up match that England won comfortably.",
+                                        "The Wanderers is at altitude and has historically offered pace and bounce, which will test England\u0027s batters against South Africa\u0027s fast bowlers.",
+                                        "Some details, such as the final squad, may change before the first ball.",
+                                        "South Africa have built their strength on a deep group of fast bowlers, and home conditions usually suit them. England, for their part, have spent the past few years trying to bat more aggressively, an approach that has brought spectacular wins and some heavy defeats. A new leadership pairing means this series will be watched for signs of how that style changes. Test cricket is played over up to five days, so weather in Johannesburg, where summer afternoons often bring thunderstorms, can affect the result. A three-match series also leaves little room to recover from a poor start."
+                                    ],
+                        "context":  "England last played a Test series in South Africa in 2019-20. South Africa won the World Test Championship final in 2025.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/england-south-africa.jpg",
+                                      "caption":  "England captain Joe Root at Headingley in 2019 (file photo).",
+                                      "credit":  "Ben Sutherland, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Joe Root standing at the crease"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/england-south-africa-2.jpg",
+                                       "caption":  "The Wanderers Stadium in Johannesburg, venue for the first Test (file photo).",
+                                       "credit":  "TapticInfo, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "A cricket ground full of spectators"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Cricinfo",
+                                            "url":  "https://www.espncricinfo.com/team/england-1/match-schedule-fixtures-and-results"
+                                        },
+                                        {
+                                            "name":  "Crictracker",
+                                            "url":  "https://www.crictracker.com/cricket-news/stokes-calls-south-africa-best-team-in-the-world-ahead-of-england-series-2069/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "burnham-plan-thursday",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "burnham",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Burnham\u0027s Ten-Year Plan Is Due on Thursday, Reportedly 40,000 Words Long",
+                        "deck":  "The Prime Minister says every line is costed, with funding to be settled at the 2027 spending review, and has promised weekly \u0027everyday fixes\u0027 to ease living costs.",
+                        "body":  [
+                                     "Prime Minister Andy Burnham will publish his ten-year \u0027Plan for Britain\u0027 to the Commons on Thursday, the last day before the Christmas recess. Reports say it will run to about 130 pages and 40,000 words.",
+                                     "It includes a promise that every postcode in England will have a youth club, a library and green space by 2036, according to reports. Critics have pointed to reports of last-minute rewrites."
+                                 ],
+                        "article":  [
+                                        "Mr Burnham says the plan is fully costed, with dedicated funding to be set at the 2027 spending review. He has said it aims to reverse what he calls the \u0027social vandalism\u0027 of austerity and revitalise communities and high streets.",
+                                        "One of the most specific commitments, as reported, is a guarantee that families in every postcode in England will have access to a youth club, a library and good green space by 2036; other reports put an earlier date, 2030, for the most deprived areas. The plan\u0027s full text has not been published, so the details may differ from the reports.",
+                                        "Downing Street has also promised a programme of weekly \u0027everyday fixes\u0027 to give households quick relief on the cost of living. Several outlets have reported that early drafts were judged \u0027thin\u0027 and \u0027cliché-ridden\u0027, prompting last-minute rewrites. Mr Burnham defended the plan against those reports.",
+                                        "The plan will be presented against a backdrop of weak growth: the economy stalled in October, and pay growth has slowed to its weakest since 2020, according to official figures yesterday. The Bank of England is also expected to raise interest rates on Thursday.",
+                                        "Opposition parties have not yet set out detailed responses. Social care is a major test: Baroness Casey\u0027s first report, published yesterday, says England has no coherent adult care system, and the plan is expected to say more about the National Care Service.",
+                                        "Mr Burnham has been at the G20 summit in Miami and is due to make the statement to the Commons on Thursday.",
+                                        "Long-term plans have a mixed record in British politics, often losing momentum when budgets tighten or governments change. Their value usually depends on whether the commitments are specific enough to be checked and whether money follows. Readers will be able to judge both on Thursday, when the document is published and MPs have their first chance to question the Prime Minister on it."
+                                    ],
+                        "context":  "Ten-year plans are used by governments to set long-term direction. The 2027 spending review will determine the departmental budgets that pay for them.",
+                        "perspectives":  "The government says the plan is costed and will deliver visible changes in people\u0027s neighbourhoods. Critics say reports of rewrites suggest it was rushed and that funding is not yet settled.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/burnham-plan-thursday.jpg",
+                                      "caption":  "Andy Burnham in 2024, before he became Prime Minister (file photo).",
+                                      "credit":  "Scottish Government, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Andy Burnham smiling"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/burnham-plan-thursday-2.jpg",
+                                       "caption":  "Mr Burnham speaking at Labour\u0027s 2016 conference (file photo).",
+                                       "credit":  "Rwendland, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Andy Burnham speaking before a red backdrop"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Particle",
+                                            "url":  "https://particle.news/story/burnham-to-publish-10-year-plan-for-britain-to-show-he-will-take-tough-decisions"
+                                        },
+                                        {
+                                            "name":  "STV News",
+                                            "url":  "https://news.stv.tv/world/every-line-of-my-ten-year-plan-to-fix-britain-will-be-fully-funded-says-burnham"
+                                        },
+                                        {
+                                            "name":  "Archyde",
+                                            "url":  "https://www.archyde.com/prime-minister-andy-burnham-to-publish-10-year-plan-to-reverse-austerity-damage/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "robinson-sentencing",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "courts",
+                                     "tommy robinson",
+                                     "harassment"
+                                 ],
+                        "headline":  "Tommy Robinson Due to Be Sentenced Today for Harassing Journalists",
+                        "deck":  "A jury found Stephen Yaxley-Lennon guilty of two counts of harassment causing fear of violence; the maximum penalty is up to ten years, according to reports.",
+                        "body":  [
+                                     "Tommy Robinson, whose real name is Stephen Yaxley-Lennon, is due to be sentenced at Southwark Crown Court today after a jury found him guilty in October of harassing two journalists.",
+                                     "He has applied to the Court of Appeal to challenge the conviction. He did not attend a Christmas rally in Whitehall on Saturday."
+                                 ],
+                        "article":  [
+                                        "The jury found Mr Yaxley-Lennon guilty of two counts of harassment causing fear of violence. The journalists were freelance reporter Andrew Young and Jacob Dirnhuber, a Daily Mail journalist. The offences were committed in August 2024.",
+                                        "Prosecutors described a series of intimidating messages and a menacing phone call. The trial heard that during a call on 5 August 2024 Mr Yaxley-Lennon told Mr Young: \u0027I\u0027m coming to get you.\u0027 He denied wrongdoing. After the verdict he posted angrily on X.",
+                                        "One report says the maximum sentence for the offence is up to ten years, though sentencing guidelines and the circumstances will determine the actual figure. The court has not given any indication of its likely approach.",
+                                        "Court staff have confirmed that Mr Yaxley-Lennon has applied to the Court of Appeal to overturn the conviction. He was also due at Westminster Magistrates\u0027 Court on Monday on a separate charge of failing to give police the PIN for his phone.",
+                                        "He had said he would attend the Unite the Kingdom Christmas rally in Whitehall on 12 December, but did not. The host told the crowd that he could not attend because of what the state was \u0027putting him through\u0027, PA reported.",
+                                        "The sentence is due to be given at Southwark Crown Court today, Wednesday 16 December. No outcome had been reported when this edition went to press.",
+                                        "Harassment causing fear of violence is a more serious offence than simple harassment and can be tried in the Crown Court. In deciding sentence, judges weigh the seriousness of the conduct, the harm caused to victims, any previous convictions and any mitigation. The court can also impose a restraining order limiting contact with victims. Reporters\u0027 organisations have said that threats against journalists can deter reporting; Mr Yaxley-Lennon\u0027s supporters describe him as a journalist himself."
+                                    ],
+                        "context":  "Mr Yaxley-Lennon has previously been jailed for contempt of court and for other offences. His supporters say he is being treated harshly for his views; prosecutors say the case concerned harassment of individual reporters.",
+                        "perspectives":  "Prosecutors and the journalists say the case was about threats and intimidation. Mr Yaxley-Lennon\u0027s supporters say the prosecution is political and he has applied to appeal.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/robinson-sentencing.jpg",
+                                      "caption":  "Southwark Crown Court in London, where the sentence is due (file photo).",
+                                      "credit":  "Jorge Franganillo, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "The entrance to a brick court building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/robinson-sentencing-2.jpg",
+                                       "caption":  "Outside Southwark Crown Court (file photo).",
+                                       "credit":  "Southbanksteve, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A person in court dress outside the court"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GB News",
+                                            "url":  "https://www.gbnews.com/news/tommy-robinson-launches-appeal-harassment-conviction"
+                                        },
+                                        {
+                                            "name":  "IBTimes UK",
+                                            "url":  "https://www.ibtimes.co.uk/tommy-robinson-guilty-harassing-daily-mail-journalists-1828661"
+                                        },
+                                        {
+                                            "name":  "London Crime News",
+                                            "url":  "https://londoncrimenews.co.uk/community-safety/tommy-robinson-faces-sentencing-after-harassment-conviction"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "royal-mail-deadlines",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "christmas",
+                                     "royal mail",
+                                     "parcels",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Last Posting Dates for Christmas, After Royal Mail\u0027s Record 8.7 Million Parcels in a Day",
+                        "deck":  "Second class post must go by Friday, first class by Monday 21 December, and loose lithium batteries and power banks are banned from the post.",
+                        "body":  [
+                                     "Royal Mail says 2nd Class and Signed For post should be sent by Friday 18 December, Tracked 48 by Saturday 19 December, and 1st Class and Tracked 24 by Monday 21 December. Special Delivery should go by Wednesday 23 December.",
+                                     "The company handled a record 8.7 million parcels in a single day last week, up from a previous record of 8.3 million."
+                                 ],
+                        "article":  [
+                                        "The deadlines are given in guidance published by Royal Mail and reported by Yahoo News UK. Other couriers have different cut-offs: Evri courier collections should be booked by 18 December and ParcelShop or locker drop-offs by 19 December, while DPD\u0027s Next Day service must be sent by 21 December and Parcelforce\u0027s express48 by 21 December. Some international deadlines, including for several European countries, passed on 15 December.",
+                                        "Royal Mail expects to deliver on 24 December, with no deliveries or collections on 25, 26 or 28 December. Remote areas may need earlier posting, and the dates are subject to change.",
+                                        "Royal Mail\u0027s chief operating officer, Jamie Stephenson, said: \u0027We\u0027ve been planning for Christmas since January and this is now paying off.\u0027 The company delivered 8.7 million parcels and 25 million letters on Wednesday, against a daily average of about 4.1 million parcels. It has taken on 22,000 seasonal workers, 7,500 extra vans and five seasonal sorting centres.",
+                                        "Loose lithium-ion batteries and power banks are banned from Royal Mail and Parcelforce Worldwide services, both at home and abroad, and senders are advised to check rules on aerosols, nail varnish and perfumes.",
+                                        "The figures come from reports that cite Royal Mail\u0027s own statements; the company\u0027s website has the definitive guidance, and there is no sign of strike action affecting this year\u0027s deliveries.",
+                                        "A few simple steps reduce the risk of late or lost parcels: use a full postcode, add a return address, and keep proof of posting. Signed For and Tracked services give a record of delivery, which helps with any claim. Anyone sending gifts abroad should check customs requirements, which can require a declaration and may lead to charges for the recipient."
+                                    ],
+                        "context":  "Parcel volumes have grown with online shopping, and the peak weeks before Christmas are the busiest of the year for postal operators.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/royal-mail-deadlines.jpg",
+                                      "caption":  "The royal cypher on a Royal Mail postbox (file photo).",
+                                      "credit":  "Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A gold crown and the letters GR on a red postbox"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/royal-mail-deadlines-2.jpg",
+                                       "caption":  "A Royal Mail delivery office in Sandwich, Kent (file photo).",
+                                       "credit":  "Chris Downer, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A brick delivery office with a postbox outside"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/last-christmas-posting-dates-revealed-104230545.html"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/business/transport/royal-mail-christmas-posting-deadlines-revealed-after-record-day.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "iran-taxi-spy",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "national security",
+                                     "courts",
+                                     "foreign office"
+                                 ],
+                        "headline":  "Taxi Driver Charged With Spying on Foreign Office Staff for Iran Is Due at the Old Bailey",
+                        "deck":  "Siavash Rastinifard, 45, denies conduct likely to assist a foreign intelligence service; prosecutors say he surveilled homes of diplomats working on Iran.",
+                        "body":  [
+                                     "A 45-year-old taxi driver from Borehamwood is charged under the National Security Act with conduct likely to assist a foreign intelligence service. He is due at the Old Bailey on 18 December.",
+                                     "Prosecutors say he was directed by a contact in Iran to watch addresses linked to Foreign Office staff. He denies the charge."
+                                 ],
+                        "article":  [
+                                        "Siavash Rastinifard, a British citizen since 2018, appeared at Westminster Magistrates\u0027 Court last week. He is charged with engaging in conduct likely to assist a foreign intelligence service between 1 May 2025 and 31 March 2026. He denied the charge and was remanded in custody.",
+                                        "Prosecutor Louise Gray told the court that Mr Rastinifard had been told to carry out surveillance at several locations, including residential addresses associated with staff of the Foreign, Commonwealth and Development Office who worked on Iran and regional issues. He was allegedly directed by a contact in Iran, thought to be a former military colleague. Prosecutors say he kept logs with dashcam photographs and used code words for locations.",
+                                        "It is alleged that CCTV images supplied to him were \u0027not obtained through normal means\u0027 and must have come through Iranian state systems. These are the prosecution\u0027s claims, which have not been tested at trial.",
+                                        "Foreign Secretary Ed Miliband said he was \u0027appalled by the allegations\u0027 and summoned Iran\u0027s ambassador. Deputy Assistant Commissioner Vicki Evans of Counter Terrorism Policing said there had been a sustained rise in Iran-related investigations since 2022. The Metropolitan Police said there was no threat to the public and no link to the RAF Fairford investigation.",
+                                        "The case comes amid wider concern over Iranian activity in Britain. Ministers have also blamed Iran for a hack on British systems earlier this month. Iran\u0027s response to the allegations was not reported in the coverage found.",
+                                        "Mr Rastinifard\u0027s next appearance, at the Old Bailey on 18 December, will be a preliminary hearing.",
+                                        "The security services have said several times in recent years that they have disrupted plots linked to Iran, including threats against dissidents and journalists based in Britain. Iran has consistently denied such allegations. Because this case is before the courts, reporting is restricted to what has been said in open hearings, and the defendant is presumed innocent unless a jury finds otherwise."
+                                    ],
+                        "context":  "The National Security Act 2023 created new offences of assisting a foreign intelligence service. Counter-terrorism police say the number of investigations linked to Iran has risen sharply.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/iran-taxi-spy.jpg",
+                                      "caption":  "A London black cab; not the defendant\u0027s vehicle (file photo).",
+                                      "credit":  "Oleg Yunakov, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A parked black taxi"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/iran-taxi-spy-2.jpg",
+                                       "caption":  "A courtyard of the Foreign Office in King Charles Street (file photo).",
+                                       "credit":  "Christine Matthews, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A grand glazed courtyard"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ (PA)",
+                                            "url":  "https://rte.ie/news/uk/2026/1209/1602252-uk-iran-court"
+                                        },
+                                        {
+                                            "name":  "Civil Service World",
+                                            "url":  "https://www.civilserviceworld.com/news/article/man-charged-with-spying-on-fcdo-staff-appears-in-court"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/taxi-driver-spied-foreign-office-163209783.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "war-readiness",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "defence",
+                                     "uk security",
+                                     "russia",
+                                     "armed forces"
+                                 ],
+                        "headline":  "MPs and Peers Warn the UK Will Not Be Ready for War in 1,000 Days",
+                        "deck":  "A cross-party group says munitions stocks are too low and about half of the RAF\u0027s fighters are ready to fly.",
+                        "body":  [
+                                     "A cross-party group of MPs and peers has warned that the UK would not be ready for war within 1,000 days on its present course. The All-Party Parliamentary Group on Rearmament says munitions stocks are too low and only about half of the RAF\u0027s fighter jets are ready to fly.",
+                                     "The report follows a speech by the Chief of the Defence Staff, who set out a declassified intelligence view of Russia\u0027s intentions for 2027."
+                                 ],
+                        "article":  [
+                                        "The report, titled \u0027War in 1,000 days? We will not be ready\u0027, was published at the weekend. It follows an earlier warning from Defence Secretary Wes Streeting that Britain must be ready for war within 1,000 days.",
+                                        "The group\u0027s findings include that munitions stocks are too low, that only around half of the RAF\u0027s fighters are ready to fly, that the UK could not quickly deploy an armoured battlegroup of 1,000 troops, and that it could not hold air superiority over the North Sea for more than a few weeks. It also says the UK lacks the factories and skilled workers to replace losses, and it urges planning for factories to switch to making munitions and spare parts.",
+                                        "It recommends prioritising the Navy, then the RAF, then the Army, given the UK\u0027s reliance on the sea. The report is the view of a parliamentary group, not the government.",
+                                        "Separately, Air Chief Marshal Sir Richard Knighton, the Chief of the Defence Staff, gave a lecture in London on Monday based on a declassified Joint Intelligence Committee assessment. According to excerpts released beforehand and reported by Reuters, it said Russia is highly likely to intensify attacks on Ukraine and covert action against NATO countries in 2027, while almost certainly not wanting a direct war with the alliance. It cited a 42% rise in short-range ballistic missile attacks on Ukraine this year and 120 Zircon hypersonic missiles fired, against barely double figures last year. Reports said he warned that \u0027the price of peace is rising\u0027.",
+                                        "The government says it is increasing defence spending and that last week it announced more Storm Shadow missiles for Ukraine. Russia denies sabotage allegations and has said it has no intention of attacking Britain.",
+                                        "The government has not formally responded to the parliamentary group\u0027s report in the coverage found."
+                                    ],
+                        "context":  "The government has committed to the largest increase in defence spending since 2014. Defence chiefs say the threat from Russia includes sabotage, cyber attacks and disinformation as well as conventional war.",
+                        "perspectives":  "The parliamentary group says current plans fall short. The government says it is investing more and that readiness is improving; Russia says it has no plans to attack Britain.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/war-readiness.jpg",
+                                      "caption":  "An RAF Typhoon fighter in flight (file photo).",
+                                      "credit":  "Sqn Ldr Dylan Eklund, OGL 2, via Wikimedia Commons",
+                                      "alt":  "A fighter jet head on"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/war-readiness-2.jpg",
+                                       "caption":  "A British Challenger 2 tank in Iraq (file photo).",
+                                       "credit":  "Graeme Main, OGL v1.0, via Wikimedia Commons",
+                                       "alt":  "A tank in the desert"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "LBC",
+                                            "url":  "https://www.lbc.co.uk/article/wes-streeting-war-britain-russia-fail-1000-days-mp-5HjdpNK_2/"
+                                        },
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news/2026-12-13/uk-will-not-be-ready-for-war-in-1000-days-parliamentary-group-warns"
+                                        },
+                                        {
+                                            "name":  "UNITED24 Media",
+                                            "url":  "https://united24media.com/world/russia-likely-to-intensify-ukraine-attacks-and-hybrid-war-on-europe-in-2027-uk-warns-25192"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cpi-inflation",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cost of living",
+                                     "inflation",
+                                     "bank of england",
+                                     "interest rates"
+                                 ],
+                        "headline":  "Inflation Holds at 3.6% as Cheaper Fuel Offsets Dearer Food",
+                        "deck":  "The rate came in below the 3.7% markets expected, a day before the Bank of England decides whether to raise interest rates again.",
+                        "body":  [
+                                     "UK consumer price inflation was 3.6% in the year to November, the same as October and below the 3.7% that markets expected, the Office for National Statistics said this morning.",
+                                     "Falling petrol prices offset rises in food and clothing. The Bank of England announces its interest rate decision tomorrow."
+                                 ],
+                        "article":  [
+                                        "The Consumer Prices Index rose 3.6% in the year to November. Prices fell 0.3% on the month, against a forecast fall of 0.1%, the official figures show. Core inflation, which strips out energy, food, alcohol and tobacco, held at 2.8%, also below the 2.9% forecast.",
+                                        "Services inflation was unchanged at 3.7%, while goods inflation eased from 3.5% to 3.4%. Falling motor fuel prices were the main downward pressure, offsetting higher food and clothing costs.",
+                                        "The figures come a day before the Bank of England\u0027s decision on Bank Rate. Previews before the data put the chance of a quarter-point increase to 4.25% at roughly 80%, and one economist noted that the moderation in price pressures was not large enough to rule out a rise. The softer numbers may affect how many of the nine members of the Monetary Policy Committee vote for one.",
+                                        "Inflation remains well above the Bank\u0027s 2% target. Yesterday\u0027s labour market figures showed regular pay growth slowing to 3.4% and total pay growth to 3.3%, the lowest since 2020, so for many households prices are rising faster than, or about as fast as, earnings.",
+                                        "Sterling traded near $1.29 ahead of the data, close to its weakest level for more than a year. A weak pound makes imported goods, including fuel and food, more expensive.",
+                                        "For borrowers, a Bank Rate rise would typically feed through to tracker and variable-rate mortgages within weeks. Fixed-rate deals move mainly in anticipation of decisions. Savers would usually see higher rates on easy-access accounts.",
+                                        "The decision will be announced at midday on Thursday, along with the committee\u0027s vote and minutes.",
+                                        "The Consumer Prices Index measures the cost of a basket of goods and services that a typical household buys, updated each year to reflect spending habits. A steady rate does not mean prices have stopped rising: at 3.6%, something that cost £100 a year ago now costs about £103.60 on average, though individual items vary widely."
+                                    ],
+                        "context":  "Inflation peaked far higher in 2022 and 2023 before falling back; it has risen again this year, partly because of energy costs linked to the war involving Iran and the disruption of shipping through the Strait of Hormuz.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/cpi-inflation.jpg",
+                                      "caption":  "The Bank of England on Threadneedle Street (file photo).",
+                                      "credit":  "Diliff, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The Bank of England building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/cpi-inflation-2.jpg",
+                                       "caption":  "A 1983 one-pound coin (file photo).",
+                                       "credit":  "Abxbay, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A pound coin showing Queen Elizabeth II"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "FXStreet",
+                                            "url":  "https://www.fxstreet.com/news/breaking-united-kingdom-cpi-inflation-stays-unchanged-at-36-yoy-in-november-misses-estimates-202612160701"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/business/economy/uk-inflation-holds-at-36-as-fuel-prices-ease.html"
+                                        },
+                                        {
+                                            "name":  "GB News",
+                                            "url":  "https://gbnews.com/money/inflation-cpi-uk-cost-of-living-christmas"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fca-car-finance",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "car finance",
+                                     "fca",
+                                     "consumers",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Regulator Scraps £9.1bn Car Finance Compensation Scheme",
+                        "deck":  "The Financial Conduct Authority found more data errors and will no longer defend the scheme in court; lenders must now deal with complaints individually.",
+                        "body":  [
+                                     "The Financial Conduct Authority has abandoned its roughly £9.1bn motor finance compensation scheme after finding further errors in the data behind it. It will not defend the scheme at a tribunal hearing due in February.",
+                                     "The regulator says a new industry-wide scheme is \u0027very unlikely\u0027. Drivers who may be owed money will need to pursue complaints with lenders, who are still expected to contact affected customers."
+                                 ],
+                        "article":  [
+                                        "The FCA said it had identified a \u0027further data categorisation inconsistency\u0027 while preparing its response to legal challenges against the scheme. It said it did not believe the combined errors would have a significant effect, if any, on the average compensation consumers would have received, but it will no longer defend the scheme at the Upper Tribunal.",
+                                        "The scheme had been challenged by the finance arms of carmakers, including Volkswagen Financial Services and Mercedes-Benz. Volkswagen Financial Services said it welcomed the regulator\u0027s acceptance that the schemes in their present form should be quashed.",
+                                        "Instead of a single scheme, lenders will be expected to deal with complaints individually, or to agree their own compensation arrangements with the FCA. The regulator said it will keep its existing caps, with the highest payouts equal to 100% of the commission paid, and added: \u0027We will still expect all firms to contact consumers who may be due compensation but have not yet complained.\u0027",
+                                        "The scheme had projected an average payout of about £830 across 12.1 million qualifying agreements, according to reports. Lenders have set aside more than £7.5bn to cover liabilities. One report said the FCA has asked the court to pause the litigation until 16 February 2027, which has not been confirmed elsewhere.",
+                                        "The case concerns commissions paid to car dealers by lenders, which in many agreements gave dealers an incentive to raise the interest rate charged to customers without clearly disclosing it. Courts and the regulator have been dealing with the fallout for several years.",
+                                        "Anyone who thinks they were affected should check with their lender and can complain directly; the FCA\u0027s own statement is the best guide to the next steps. There is no need to pay a claims company to do this."
+                                    ],
+                        "context":  "Millions of car purchases in the UK are financed through dealers. The FCA banned discretionary commission arrangements in 2021, and earlier court rulings opened the way to widespread claims.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/fca-car-finance.jpg",
+                                      "caption":  "Endeavour Square in Stratford, home of the Financial Conduct Authority (file photo).",
+                                      "credit":  "Yirba, CC0, via Wikimedia Commons",
+                                      "alt":  "Tall glass office buildings"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/fca-car-finance-2.jpg",
+                                       "caption":  "A car dealership forecourt in Bury (file photo).",
+                                       "credit":  "Anthony Parkes, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Cars parked outside a showroom"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "City AM",
+                                            "url":  "https://www.cityam.com/no-longer-in-the-public-interest-fca-axes-motor-finance-compensation-scheme-after-admitting-more-errors/"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/fca-scraps-9-1bn-motor-080713715.html"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/business/finance/fca-scraps-car-finance-compensation-scheme-after-data-error.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "us-stocks-fall",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "stock markets",
+                                     "ai",
+                                     "nvidia",
+                                     "federal reserve"
+                                 ],
+                        "headline":  "Wall Street Sinks as the Dow Loses Nearly 800 Points",
+                        "deck":  "Nvidia led a slide driven by doubts over AI spending and a hotter inflation reading, wiping out the Dow\u0027s gains for 2026.",
+                        "body":  [
+                                     "The Dow Jones Industrial Average fell about 786 points, or 1.6%, on Tuesday to 47,713, wiping out its gains for the year. The S\u0026P 500 fell about 1.3% and the Nasdaq about 0.9%.",
+                                     "Reports blamed worries over the return on heavy AI investment, a hotter core producer price figure and expectations of further US rate rises."
+                                 ],
+                        "article":  [
+                                        "The Dow closed at 47,713.51, turning negative for 2026 for the first time since late November. The S\u0026P 500 lost about 1.3% and the Nasdaq Composite 0.9%.",
+                                        "Nvidia was the main drag on the Dow, falling more than 3% to a new low for the year. Investors are questioning whether very large spending on AI infrastructure will produce enough return. Goldman Sachs, the Dow\u0027s most heavily weighted stock, has fallen more than 15% over the past month, according to the reports.",
+                                        "A producer price index reading added to the pressure. Core producer prices, which exclude food and energy, rose 0.4% on the month, double the 0.2% expected, raising fears that the Federal Reserve will keep raising rates. The Fed increased rates last week and signalled more rises in 2027.",
+                                        "The move follows a period of record highs. Last week global shares fell as doubts about AI and worries over rates took hold. London opened the week weaker too, with the FTSE 100 near two-week lows ahead of the Bank of England\u0027s decision.",
+                                        "Higher interest rates make shares look less attractive compared with bonds, and weigh especially on fast-growing technology companies whose value rests on profits expected far in the future. Pension funds and tracker investments held by many British savers have significant exposure to the big US technology firms, so large falls can affect them.",
+                                        "Markets will now watch the Bank of England, the European Central Bank and the Bank of Japan, all expected to act this week. This is a description of market moves, not advice.",
+                                        "The Dow tracks 30 large American companies and is weighted by share price, so a big fall in one expensive stock moves it more than the same percentage drop in a cheaper one. The S\u0026P 500, which covers about 500 companies weighted by market value, is generally considered a broader measure of the market. A single day\u0027s fall, even a sharp one, does not by itself show a lasting trend."
+                                    ],
+                        "context":  "Technology companies, led by chipmakers, have driven much of the US market\u0027s gains over recent years on enthusiasm for artificial intelligence, which leaves indices sensitive to any change in expectations.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/us-stocks-fall.jpg",
+                                      "caption":  "The floor of the New York Stock Exchange (file photo).",
+                                      "credit":  "Carol M. Highsmith, Public domain, via Wikimedia Commons",
+                                      "alt":  "Traders and screens on a stock exchange floor"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/us-stocks-fall-2.jpg",
+                                       "caption":  "Nvidia\u0027s headquarters in Santa Clara, California (file photo).",
+                                       "credit":  "Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A modern company headquarters"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "UPI",
+                                            "url":  "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "trump-xi-dinner",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "g20",
+                                     "china",
+                                     "trade",
+                                     "trump"
+                                 ],
+                        "headline":  "Trump and Xi Dine at Doral but Announce No Truce Extension",
+                        "deck":  "The two leaders spent about two and a half hours together as the G20 closed; the tariff truce between their countries expires on 10 January.",
+                        "body":  [
+                                     "President Trump hosted China\u0027s President Xi Jinping for a private dinner in Miami on Tuesday night, closing the G20 summit. No extension of the US-China tariff truce and no new trade or AI agreement was announced.",
+                                     "The current truce is due to expire on 10 January."
+                                 ],
+                        "article":  [
+                                        "The dinner at Trump National Doral lasted about two and a half hours and was the two leaders\u0027 fourth meeting of 2026. Trade and Taiwan remain unresolved, according to reports.",
+                                        "No tariff truce extension was announced. The current truce dates from October 2025, when the two men met in South Korea and paused a tariff fight, though one report refers to a more recent 20% arrangement. It expires on 10 January.",
+                                        "The White House had played down expectations beforehand. The US trade representative, Jamieson Greer, described the meeting as \u0027really about stock-taking with that and assessing progress\u0027, and officials said they were looking at a short extension. Mr Trump had predicted an extension would follow.",
+                                        "On artificial intelligence, Mr Trump told the summit that some regulation is necessary but that he rejects excessive regulation, and said talks on safety measures would be held with Mr Xi. One report said Mr Xi reiterated China\u0027s willingness to cooperate on advanced AI but that no agreement was announced.",
+                                        "On Ukraine, Mr Trump said at the summit that he believes President Putin wants a deal and that President Zelensky is less willing. Ukraine and its European allies dispute that framing: Mr Zelensky has thanked G20 leaders who pushed back on Mr Putin.",
+                                        "The dinner brought to an end a two-day summit at which European leaders openly challenged Mr Putin and the United States signed or lined up trade agreements with India and Vietnam. Britain now takes over the G20 presidency, with a summit due in Manchester in 2027.",
+                                        "Tariffs are taxes on imports, usually paid by the importing company and often passed on in prices. The two countries raised them sharply against each other in 2025 before stepping back. China also controls much of the supply of the rare earth minerals used in electronics, cars and weapons, which has given Beijing leverage in the talks. Businesses on both sides have asked for longer-lasting certainty than short truces provide."
+                                    ],
+                        "context":  "The United States and China are the world\u0027s two largest economies. Their tariff disputes affect prices and supply chains around the world, including in the UK.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/trump-xi-dinner.jpg",
+                                      "caption":  "China\u0027s President Xi Jinping (file photo).",
+                                      "credit":  "The White House, Public domain, via Wikimedia Commons",
+                                      "alt":  "Xi Jinping"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/trump-xi-dinner-2.jpg",
+                                       "caption":  "President Donald Trump (file photo).",
+                                       "credit":  "Daniel Torok, Public domain, via Wikimedia Commons",
+                                       "alt":  "Donald Trump"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "US News America",
+                                            "url":  "https://usnewsamerica.com/trump-dines-privately-with-xi-in-doral-as-g20-closes-with-no-tariff-truce-extension-or-ai-agreement-announced/"
+                                        },
+                                        {
+                                            "name":  "Yahoo Finance",
+                                            "url":  "https://finance.yahoo.com/news/trump-xi-centre-stage-g20-070528771.html"
+                                        },
+                                        {
+                                            "name":  "Investing.com (Reuters)",
+                                            "url":  "https://www.investing.com/news/commodities-news/us-trade-chief-eyes-shortterm-china-truce-extension-ahead-of-trumpxi-dinner-5088340"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tesla-eu-vote",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "tesla",
+                                     "self-driving",
+                                     "cars",
+                                     "europe"
+                                 ],
+                        "headline":  "EU Countries Back Tesla\u0027s Assisted-Driving System",
+                        "deck":  "Member states voted to approve the renamed system across all 27 countries, with a 10% speed cap; drivers must still supervise it.",
+                        "body":  [
+                                     "EU member states have voted to approve Tesla\u0027s supervised driving system across all 27 countries, after the company agreed to rename it Tesla Assisted Driving and to accept a 10% speed cap.",
+                                     "The European Commission is due to adopt a decision in January. The car is not driverless: the person at the wheel remains responsible."
+                                 ],
+                        "article":  [
+                                        "The vote was held on Tuesday at the European Commission\u0027s Technical Committee on Motor Vehicles. It approved Tesla Assisted Driving, the system previously marketed as Full Self-Driving, for all 27 member states.",
+                                        "The next step is a Commission decision in January authorising the Netherlands, whose vehicle authority, the RDW, leads the approval, to grant an EU type-approval. Tesla says the rollout will begin only after the Commission publishes it, and has not given a date.",
+                                        "A qualified majority requires at least 15 of the 27 states representing at least 65% of the EU\u0027s population. One report said a no vote would have cancelled national approvals already granted in 12 countries.",
+                                        "There are limits. The Dutch approval covers only cars with the HW4 (also called AI4) computer and newer, so owners of older HW3 vehicles are left out. The system is supervised, meaning the driver must pay attention and stay responsible, and current EU rules allow hands-free operation only on motorways. Tesla\u0027s Cybercab robotaxi needs separate approval to operate without a driver.",
+                                        "Critics of driver-assistance systems argue that names such as \u0027full self-driving\u0027 can lead drivers to expect more than the technology delivers; Tesla agreed to the new name as part of the approval. Supporters say the system can reduce driver workload and could improve safety if used as intended.",
+                                        "The decision affects the EU. It does not by itself authorise the system in the United Kingdom, which sets its own rules for self-driving vehicles.",
+                                        "Europe has taken a more cautious approach than the United States to driver-assistance features, requiring type approval before systems can be sold. Approval through one national authority can then be extended across the single market, which is the route used here. Other carmakers offer their own assistance systems, and the decision may shape how regulators treat them. Drivers in the EU should wait for the official rollout and check which features apply to their car. Road safety groups are likely to watch how drivers use the system once it is widely available, since inattention is the main risk with any feature that handles steering and speed for long stretches."
+                                    ],
+                        "context":  "Self-driving technology is graded by how much the driver must do. Tesla\u0027s current system is an assistance system: the driver is legally in charge at all times.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/tesla-eu-vote.jpg",
+                                      "caption":  "A Tesla Model Y (file photo).",
+                                      "credit":  "Bull-Doser, Public domain, via Wikimedia Commons",
+                                      "alt":  "A black electric car in a car park"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/tesla-eu-vote-2.jpg",
+                                       "caption":  "The European Commission\u0027s Berlaymont building in Brussels (file photo).",
+                                       "credit":  "Superbass, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "EU flags outside a large glass building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Electrek",
+                                            "url":  "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+                                        },
+                                        {
+                                            "name":  "EVXL",
+                                            "url":  "https://evxl.co/2026/12/15/eu-approves-tesla-assisted-driving-fsd-27-countries-january/"
+                                        },
+                                        {
+                                            "name":  "Gizmodo",
+                                            "url":  "https://gizmodo.com/tesla-just-jumped-a-major-self-driving-hurdle-in-the-eu-2000852775"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cuba-pardons",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cuba",
+                                     "vatican",
+                                     "prisoners"
+                                 ],
+                        "headline":  "Cuba to Pardon 709 Prisoners for Christmas After Pope\u0027s Appeal",
+                        "deck":  "Havana says the releases follow a request from Pope Leo XIV; it is not clear whether any political prisoners are included.",
+                        "body":  [
+                                     "Cuba has announced it will pardon 709 prisoners in time for Christmas, a decision it says followed a request from Pope Leo XIV. No release date was given.",
+                                     "It is unclear whether political prisoners are among them. Rights groups count more than a thousand political prisoners on the island."
+                                 ],
+                        "article":  [
+                                        "The government announced the pardons in a brief statement read during the main television news on Tuesday, and reported in the state newspaper Granma. It said the gesture came at the Pope\u0027s request and took into account the nature of the offences, time served and the prisoners\u0027 health, and that those pardoned had been convicted through due process.",
+                                        "Officials did not say when the releases would happen, or whether any people held for political reasons or regarded as prisoners of conscience are included. One rights group counts 1,360 political prisoners in Cuba. A non-government source said some of those being pardoned had been due for release soon in any case.",
+                                        "This is the third round of releases this year. About 50 prisoners were freed in March, and more than 2,000 in April, which the government described as a humanitarian gesture tied to Holy Week.",
+                                        "The announcement comes as Washington steps up pressure on Havana. President Trump announced a de facto oil embargo in January, and there have been recent reports of US plans regarding the island. Cuba\u0027s President, Miguel Díaz-Canel, has called the threat of aggression real and growing, while Mr Trump has said military action is not being considered yet.",
+                                        "The Vatican has a long record of mediating over Cuban prisoners. Some reports describe the measure as a concession under pressure; the government presents it as a humanitarian decision.",
+                                        "A pardon is different from an amnesty: it usually releases a person from serving the rest of a sentence without erasing the conviction. After protests across the island in July 2021, hundreds of demonstrators were jailed, and their treatment has been a continuing point of dispute with foreign governments and rights organisations. Families will be watching for published names. Independent monitoring of releases is difficult in Cuba, where the government restricts the work of rights groups and foreign media, so it may take some time to establish who has actually gone home."
+                                    ],
+                        "context":  "Cuba has been in a severe economic crisis, with shortages of fuel, food and medicine, and a sharp rise in emigration in recent years. The government has released prisoners at religious holidays before.",
+                        "perspectives":  "The Cuban government presents the pardons as a humanitarian gesture requested by the Pope. Rights groups want to know whether political prisoners will be freed. US officials have pressed for political concessions.",
+                        "image":  {
+                                      "url":  "images/2026-12-16-morning/cuba-pardons.jpg",
+                                      "caption":  "Cuban President Miguel Díaz-Canel (file photo, 2023).",
+                                      "credit":  "Casa Rosada, CC BY 2.5 ar, via Wikimedia Commons",
+                                      "alt":  "Miguel Díaz-Canel"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-16-morning/cuba-pardons-2.jpg",
+                                       "caption":  "The Capitol in Havana (file photo).",
+                                       "credit":  "Nigel Pacquette, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A domed government building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Jamaica Observer",
+                                            "url":  "https://www.jamaicaobserver.com/2026/12/15/cuba-announces-presidential-pardon-700-prisoners/"
+                                        },
+                                        {
+                                            "name":  "CP24",
+                                            "url":  "https://www.cp24.com/news/world/2026/12/16/cuba-to-pardon-more-than-700-people-unclear-if-people-imprisoned-for-political-reasons-included/"
+                                        },
+                                        {
+                                            "name":  "Bloomberg",
+                                            "url":  "https://www.bloomberg.com/news/articles/2026-12-16/cuba-pardons-more-than-700-political-prisoners-as-us-ramps-up-pressure"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Three Central Banks Expected to Raise Rates This Week",
+                       "text":  "Market previews expect the Bank of England, the European Central Bank and the Bank of Japan to raise rates by a quarter of a point, while Sweden and Norway are expected to hold.",
+                       "source":  {
+                                      "name":  "Newsquawk",
+                                      "url":  "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Oil Dips on Surplus Expectations",
+                       "text":  "Oil prices edged lower on Tuesday as expectations of a global supply surplus outweighed sharp production cuts by Saudi Arabia.",
+                       "source":  {
+                                      "name":  "Anadolu Agency",
+                                      "url":  "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Anthropic Set to Join the Nasdaq-100",
+                       "text":  "A market-data page says Nasdaq has said Anthropic will join the Nasdaq-100 index before the open on 21 December under its fast-entry rules. The company\u0027s presence on the index list could not be checked against Nasdaq\u0027s own announcement.",
+                       "source":  {
+                                      "name":  "CME Group",
+                                      "url":  "https://www.cmelitegroup.com/knowledge-hub/nasdaq-100-reconstitution/"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Japan\u0027s Big Manufacturers Most Upbeat Since 1991",
+                       "text":  "The Bank of Japan\u0027s Tankan survey put the index for large manufacturers at 27, against a forecast of 26, the highest since 1991.",
+                       "source":  {
+                                      "name":  "Newsquawk",
+                                      "url":  "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Le Pen\u0027s Party to Spare French Government in Budget Votes",
+                       "text":  "Prime Minister Sébastien Lecornu faced four more no-confidence motions as he forces the 2027 budget through under Article 49.3. The National Rally said it would not oppose him in return for a tax exemption on pensions.",
+                       "source":  {
+                                      "name":  "France 24",
+                                      "url":  "https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Trump to Host Israel\u0027s New Prime Minister Next Week",
+                       "text":  "President Trump will host Prime Minister Gadi Eisenkot at Mar-a-Lago next week to discuss Gaza and the Iran war, Al Jazeera reports.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Gaza Strikes Continue Despite Ceasefire",
+                       "text":  "Medics reported 10 people killed and 29 wounded over 48 hours, including a girl shot near Deir el-Balah. The Israeli military says it targets militants.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Nithya Raman Takes Over as Los Angeles Mayor",
+                       "text":  "Ms Raman, who beat incumbent Karen Bass in November, was sworn in as the city\u0027s first South Asian mayor. She named an all-women senior team.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "US Judge Blocks Trump\u0027s Golf Course Plan in Washington",
+                       "text":  "A federal judge has blocked the president\u0027s plans to redevelop the East Potomac golf course, Al Jazeera reports.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Six Soldiers Die in Indonesian Helicopter Crash",
+                       "text":  "A military helicopter crashed in West Java, killing six soldiers and injuring one.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Serbia Shaken by Explosives Plant Blast",
+                       "text":  "Residents near Barič say they are in shock after the blast at the Prva Iskra factory, and detonations are hampering access. Serbia has tightened security at military sites.",
+                       "source":  {
+                                      "name":  "Anadolu Agency",
+                                      "url":  "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Australia Marked Bondi Attack Anniversary",
+                       "text":  "Flags flew at half-mast on the first anniversary of the Bondi Beach attack, which killed 15 people at a Hanukkah event. Prime Minister Anthony Albanese said more action would follow royal commission findings due on 18 December.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Namibia Declared Free of Trachoma as a Public Health Problem",
+                       "text":  "The World Health Organization validated the elimination on 2 December, making Namibia the 35th country to reach the milestone. It did so without a dedicated programme, folding surveillance into existing eye health services.",
+                       "source":  {
+                                      "name":  "allAfrica",
+                                      "url":  "https://allafrica.com/stories/202612020365.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Facebook, Instagram and WhatsApp Recover After Overnight Outage",
+                       "text":  "Meta\u0027s services were disrupted late on Sunday and into Monday. The company has not said what caused it and says the problems are resolved.",
+                       "source":  {
+                                      "name":  "Yahoo News (Reuters)",
+                                      "url":  "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Trump Says AI Needs Some Rules, Not Too Many",
+                       "text":  "At the G20 the US president said regulation of artificial intelligence is necessary but that he rejects excessive regulation, and that safety talks with China would follow.",
+                       "source":  {
+                                      "name":  "SBS News",
+                                      "url":  "https://news.sbs.co.kr/english/article.do?news_id=N1008894826"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Volkswagen Pay Talks Break Down",
+                       "text":  "Wage negotiations at Volkswagen have broken down, raising the risk of strikes in January.",
+                       "source":  {
+                                      "name":  "Longbridge",
+                                      "url":  "https://longbridge.com/en/news/308855461"
+                                  }
+                   }
+               ]
+}
