@@ -1,0 +1,1659 @@
+{
+    "label":  "Midday Edition",
+    "number":  18,
+    "publishedAt":  "2026-12-17T11:59:27+00:00",
+    "stories":  [
+                    {
+                        "id":  "pompeii-latrine",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "pompeii",
+                                     "ancient rome",
+                                     "diet"
+                                 ],
+                        "headline":  "Pompeii’s Sealed Latrine Gives Scientists a Taste of What Romans Really Ate",
+                        "deck":  "About 220 litres of preserved waste from a rare double cesspit could reveal the diet and health of ordinary households",
+                        "body":  [
+                                     "Archaeologists at Pompeii have uncovered a latrine linked to two cesspits at the House of Queen Carolina. About 220 litres of organic-rich sediment, sealed by the eruption of Vesuvius, has been recovered from one pit.",
+                                     "Early analysis has already found seeds from figs, grapes and other fruits. Researchers say the deposit could show what people ate and which parasites they carried, and they plan to compare it with a humbler house that shared the same system."
+                                 ],
+                        "article":  [
+                                        "Archaeologists working at Pompeii have excavated an unusual underground latrine connected to two cesspits at the House of Queen Carolina, and say it could become one of the best records yet of what ordinary people ate in the Roman world. The find was reported on 17 December by Euronews and other outlets.",
+                                        "According to the reports, the latrine was a closed system, not linked to a public sewer, which is described as rare for an ancient Roman city. Because the eruption of Vesuvius in AD 79 sealed the deposits, the waste has lain undisturbed ever since. About 220 litres of organic-rich sediment was recovered from one of the pits, although some outlets cite a figure of about 250 kilograms, so the exact amount differs between reports.",
+                                        "Jessica Feito, Pompeii’s chief archaeobotanist, has already identified seeds from figs, grapes and other fruits. Other reports mention fish bones and mineralised food remains. Kitchen waste was mixed in with human waste, which, the reports note, makes it hard to tie particular foods to particular people.",
+                                        "Researchers are now testing the material for traces of food, for parasites and for ancient genetic material. Such analysis can show not only what residents ate but also what illnesses they had. Reports disagree on whether the pits were about to be emptied when the volcano erupted; one suggests they were, because waste was regularly collected for use as fertiliser.",
+                                        "The team plans to excavate a much humbler house that shared the same latrine system. Comparing the two households could show how diet and health differed between wealthier and poorer residents of the same neighbourhood.",
+                                        "As with many early-stage archaeological announcements, the findings are preliminary. Detailed results from the laboratory work are expected to be published later, and conclusions about the wider Roman diet will depend on how typical this household was."
+                                    ],
+                        "context":  "Pompeii was buried by ash in AD 79 and has been excavated for more than two centuries. Waste deposits are valued by archaeologists because they preserve evidence of everyday life that written sources rarely mention.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/pompeii-latrine.jpg",
+                                      "caption":  "Pompeii, where the latrine was found (file photo).",
+                                      "credit":  "Carsten Steger, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "The ruins of Pompeii."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/pompeii-latrine-2.jpg",
+                                       "caption":  "A street in Pompeii (file photo).",
+                                       "credit":  "Lord Pheasant at English Wikipedia, Public domain, via Wikimedia Commons",
+                                       "alt":  "Excavated ruins at Pompeii."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+                                        },
+                                        {
+                                            "name":  "National Geographic",
+                                            "url":  "https://www.nationalgeographic.com/newsletters/article/pompeii-toilets-stones-and-bones"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cave-bear-graveyard",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "cave bears",
+                                     "ice age",
+                                     "palaeontology"
+                                 ],
+                        "headline":  "Mountain Guide’s Cave in the Dolomites Holds an Ice-Age Bear Graveyard",
+                        "deck":  "Hundreds of bones lie in a cave near 2,850 metres, now fenced off for research",
+                        "body":  [
+                                     "A mountain guide found a cave in the Italian Dolomites in July that holds hundreds of ice-age bear bones. Reports say many skeletons are nearly complete.",
+                                     "The site, inside a protected nature area, has been secured with a fence and monitoring system. Researchers hope it will show how cave bears lived in the region."
+                                 ],
+                        "article":  [
+                                        "A cave found by a mountain guide in the Dolomites, in the northern Italian Alps, is being treated as a major prehistoric site after hundreds of ice-age bear bones were reported inside it. Live Science and other outlets reported on the find this week, and the Bolzano provincial archaeology office is overseeing the work.",
+                                        "The guide, Kurt Walde, found the cave below the Conturines peak in early July 2026. Reports put its altitude at about 2,850 metres, though some outlets give almost 3,000 metres. It lies on a steep rock face in the Col Toronn area of the Val Badia.",
+                                        "Accounts of the contents vary. One says the exact number of bear remains has yet to be determined; another describes a very large number of fossil skeletons, many nearly complete. The species is not settled: two candidates named in the coverage are Ursus ladinicus and Ursus spelaeus. The nearby, older Conturines cave has previously yielded a cave lion jawbone, and researchers say the new cave could hold remains of other extinct animals too.",
+                                        "Because the cave sits in a Natura 2000 protected area, the province has coordinated each step with its state-domain agency and nature office. A security fence and monitoring system were fitted to the entrance in October.",
+                                        "Researchers say they now plan to study how cave bears lived in the region. Dating and species identification are still to come, and the findings may change as that work proceeds."
+                                    ],
+                        "context":  "Cave bears were large ice-age relatives of brown bears that died out roughly 24,000 years ago. Caves where they hibernated, and sometimes died, are among the best sources of evidence about prehistoric ecosystems.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/cave-bear-graveyard.jpg",
+                                      "caption":  "Cave bear skeleton (file photo).",
+                                      "credit":  "Ra\u0027ike (see also: de:Benutzer:Ra\u0027ike), CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "A cave bear skeleton."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/cave-bear-graveyard-2.jpg",
+                                       "caption":  "The Gadertal (Val Badia) in the Dolomites (file photo).",
+                                       "credit":  "Alex1011, CC BY 2.5, via Wikimedia Commons",
+                                       "alt":  "Mountains in the Dolomites."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Live Science",
+                                            "url":  "https://www.livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine (archaeologymag.com)",
+                                            "url":  "https://archaeologymag.com/2026/10/cave-bear-remains-in-dolomites-are-sealed-off/"
+                                        },
+                                        {
+                                            "name":  "Earth.com",
+                                            "url":  "https://www.earth.com/animals/dolomites-cave-bear-skeletons-discovery/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dawenkou-potter",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "china",
+                                     "neolithic",
+                                     "pottery"
+                                 ],
+                        "headline":  "5,700-Year-Old Grave in China Is Thought to Be a Potter’s, Buried With Her Tools",
+                        "deck":  "The Dawenkou site in Shandong is named among the province’s five major archaeological finds of 2026",
+                        "body":  [
+                                     "Excavators at the Dawenkou site near Tai’an, in China’s Shandong province, have uncovered a grave thought to belong to a potter who lived about 5,700 years ago.",
+                                     "The burial included pottery-making tools. Provincial authorities have named the work among Shandong’s five major archaeological discoveries of 2026."
+                                 ],
+                        "article":  [
+                                        "Archaeologists working at the Dawenkou site near Tai’an in Shandong province, eastern China, have reported a roughly 5,700-year-old grave that they believe belonged to a potter. The finding was reported on 17 December by GreekReporter, which cited Chinese coverage.",
+                                        "The grave contained pottery and tools used to make it, which is why the excavators link the person buried there with the craft. The reports say the burial sheds light on the lives of prehistoric craftspeople, a group about whom little is usually recorded.",
+                                        "Shandong’s provincial authorities have named the work among the province’s five major archaeological discoveries of 2026. Selections of this kind are made each year by Chinese heritage authorities and highlight excavations considered significant for the understanding of early society.",
+                                        "The Dawenkou culture, which takes its name from this region, flourished in the Neolithic period and is known for distinctive pottery. Finds of workshop tools alongside burials can help researchers understand how specialised craft production was organised and what status craftspeople held.",
+                                        "Detailed scientific publication of the excavation is still awaited, and the interpretation of the grave’s occupant as a potter rests on the objects found with the burial."
+                                    ],
+                        "context":  "The Dawenkou culture was a Neolithic society in the lower Yellow River region, active roughly between 4300 and 2600 BC. It is known for its pottery and for burials that show growing differences in wealth.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/dawenkou-potter.jpg",
+                                      "caption":  "Dawenkou culture black pottery goblets in a museum (file photo).",
+                                      "credit":  "Prof. Gary Lee Todd, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Neolithic pottery."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/dawenkou-potter-2.jpg",
+                                       "caption":  "A dog-shaped pottery vessel of the Dawenkou culture (file photo).",
+                                       "credit":  "Prof. Gary Lee Todd, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Dawenkou pottery vessel."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GreekReporter",
+                                            "url":  "https://greekreporter.com/2026/12/17/grave-pottery-tools-china/"
+                                        },
+                                        {
+                                            "name":  "Archaeology Magazine",
+                                            "url":  "https://archaeology.org/news/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "melanoma-vaccine",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "vaccines",
+                                     "melanoma",
+                                     "mrna"
+                                 ],
+                        "headline":  "Personalised mRNA Vaccine Cuts Melanoma Return Risk by 42 Per Cent in Large Trial",
+                        "deck":  "The phase three results, published in the New England Journal of Medicine, come from the Moderna and Merck vaccine intismeran",
+                        "body":  [
+                                     "A personalised mRNA vaccine given with the immunotherapy drug pembrolizumab cut the risk of melanoma returning or causing death by 42 per cent in a phase three trial of 1,137 patients.",
+                                     "Two-year recurrence-free rates were 82.2 per cent with the combination and 70.0 per cent with the drug alone. Overall survival data and longer follow-up are still awaited."
+                                 ],
+                        "article":  [
+                                        "A personalised cancer vaccine developed by Moderna and Merck reduced the risk of high-risk melanoma returning, or the patient dying, by 42 per cent in a large phase three trial, according to results reported this month. The study is called INTerpath-001.",
+                                        "It enrolled 1,137 people with melanoma that had been surgically removed but carried a high risk of coming back. They were randomly assigned to receive the vaccine, intismeran, plus the immunotherapy pembrolizumab, or pembrolizumab plus a placebo. Reports say the results were presented at the ESMO conference and published in the New England Journal of Medicine.",
+                                        "The 42 per cent figure is a relative reduction, with a hazard ratio of 0.58. In absolute terms, 82.2 per cent of patients on the combination were free of recurrence at two years, compared with 70.0 per cent of those on pembrolizumab alone. The combination also cut the risk of the cancer spreading to other parts of the body, or of death, by 38 per cent.",
+                                        "A prespecified analysis starting six months after enrolment showed a larger reduction, 58 per cent, but this was a secondary analysis rather than the headline result.",
+                                        "Explainers note the limits of the study. It did not test the vaccine in people who have not had melanoma, in unresected metastatic disease, or as a replacement for surgery. Overall survival data were not part of the results reported so far, and longer follow-up is needed.",
+                                        "The vaccine is made for each patient, based on the genetic makeup of their own tumour. An earlier, smaller phase two trial had first suggested the approach could reduce recurrence. Regulators will need to review the full data before any approval."
+                                    ],
+                        "context":  "Melanoma is the most serious type of skin cancer. Personalised mRNA vaccines use the same technology as some Covid-19 vaccines but are built to train the immune system to recognise a patient’s own tumour.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/melanoma-vaccine.jpg",
+                                      "caption":  "A melanoma on skin (file photo).",
+                                      "credit":  "Unknown author, Public domain, via Wikimedia Commons",
+                                      "alt":  "A melanoma skin lesion."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/melanoma-vaccine-2.jpg",
+                                       "caption":  "A vial labelled as an mRNA vaccine (illustrative file photo).",
+                                       "credit":  "Spencerbdavis, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Illustration of an mRNA vaccine."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceAlert",
+                                            "url":  "https://www.sciencealert.com/world-first-cancer-vaccine-cuts-melanoma-recurrence-or-death-risk-by-42-in-landmark-trial"
+                                        },
+                                        {
+                                            "name":  "The Pharmacist",
+                                            "url":  "https://www.thepharmacist.co.uk/clinical/vaccinations-and-infections/personalised-cancer-vaccine-cuts-melanoma-recurrence-risk-by-42/"
+                                        },
+                                        {
+                                            "name":  "Hospital Clinic Barcelona",
+                                            "url":  "https://www.clinicbarcelona.org/en/news/a-personalised-therapeutic-mrna-vaccine-reduces-melanoma-recurrence"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dormouse-upturn",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "dormouse",
+                                     "conservation",
+                                     "uk nature"
+                                 ],
+                        "headline":  "Hazel Dormouse Numbers Rise by Almost 10 Per Cent After Decades of Decline",
+                        "deck":  "The People’s Trust for Endangered Species says the upturn is real but populations remain far below 2000 levels",
+                        "body":  [
+                                     "Hazel dormouse populations in England and Wales grew by almost 10 per cent between 2020 and 2025, according to the latest analysis from the People’s Trust for Endangered Species.",
+                                     "Researchers stress the estimate is uncertain and that numbers remain almost 60 per cent below those of 2000. Warmer summers and conservation work are both cited."
+                                 ],
+                        "article":  [
+                                        "Britain’s hazel dormouse has had a modest turnaround, according to a new analysis of volunteer monitoring data by the People’s Trust for Endangered Species (PTES). The report found that populations in England and Wales grew by almost 10 per cent between 2020 and 2025.",
+                                        "The finding follows a long decline. The previous report, in 2023, found that the population had fallen by 70 per cent between 2000 and 2022. The new analysis says populations are still almost 60 per cent lower than in 2000, according to PTES’s Ian White. Coverage gives different long-term figures, 51, 59-60 and 70 per cent, depending on the report and the period measured.",
+                                        "Sources link the recent rise to warmer, drier springs and summers, and to conservation work such as woodland management. The researchers caution that there is considerable uncertainty around the estimate, which rests on data collected from hundreds of sites by volunteers.",
+                                        "Separate reporting from Wales describes dormouse footprints found on the Gower peninsula revealing new sites for the species.",
+                                        "The hazel dormouse is a small, nocturnal woodland mammal that hibernates for much of the winter. It is legally protected in Britain."
+                                    ],
+                        "context":  "The hazel dormouse has declined across Britain for decades because of the loss of woodland and hedgerows. Volunteer-led monitoring schemes provide most of the long-term data on how it is faring.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/dormouse-upturn.jpg",
+                                      "caption":  "A hazel dormouse (file photo).",
+                                      "credit":  "Frank Vassen from Brussels, Belgium, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "A hazel dormouse."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/dormouse-upturn-2.jpg",
+                                       "caption":  "Woodland habitat (file photo).",
+                                       "credit":  "Danielle Schwarz, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Woodland in winter."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "BBC News via Yahoo",
+                                            "url":  "https://www.yahoo.com/news/world/articles/glimmer-good-news-britains-sleepy-005648638.html"
+                                        },
+                                        {
+                                            "name":  "Countryfile",
+                                            "url":  "https://www.countryfile.com/news/britains-dormouse-population-has-more-than-halved-since-2000-finds-study"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "kober-pressups",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "records",
+                                     "fitness",
+                                     "suffolk",
+                                     "ageing"
+                                 ],
+                        "headline":  "Bill Kober, 98, Becomes First Guinness Record Holder for 25 Press-Ups",
+                        "deck":  "The Suffolk man did the press-ups at a leisure centre near Ipswich and says he has established a record rather than broken one",
+                        "body":  [
+                                     "Bill Kober, a 98-year-old from Suffolk, has been confirmed by Guinness World Records as the oldest person to complete 25 consecutive press-ups.",
+                                     "He did them at Martlesham Leisure Centre near Ipswich on 25 November, aged 98 years and 165 days. Guinness created the age category after spotting him in a BBC Suffolk feature."
+                                 ],
+                        "article":  [
+                                        "A 98-year-old man from Suffolk has become the first holder of a new Guinness World Records title, for the oldest person to perform 25 consecutive press-ups.",
+                                        "Bill Kober completed the challenge on Wednesday 25 November at Martlesham Leisure Centre near Ipswich. He was 98 years and 165 days old. Guinness has now verified the attempt and confirmed him as record holder.",
+                                        "Guinness found out about him through a BBC Suffolk feature on his daily exercise routine and contacted him. Because the category was new, he is its inaugural holder. “I haven’t broken a record; I’ve established one,” he said, according to reports. He added that the hardest part was the last five press-ups.",
+                                        "Accounts differ on his routine. One report says he usually does 20 press-ups each morning, while another says he does 40 a day, split between morning and evening sessions.",
+                                        "Reports of the record appeared in UPI and in Ipswich local media on 15 December."
+                                    ],
+                        "context":  "Guinness World Records regularly creates new age-based categories for feats of strength and endurance. Public health bodies say regular strength exercise can help older adults maintain muscle and balance.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/kober-pressups.jpg",
+                                      "caption":  "A person doing a press-up (illustrative file photo).",
+                                      "credit":  "Kevin Stabinsky (USAG Fort McPherson), Public domain, via Wikimedia Commons",
+                                      "alt":  "A man doing press-ups."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/kober-pressups-2.jpg",
+                                       "caption":  "Christchurch Mansion, Ipswich (file photo).",
+                                       "credit":  "Velvet, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A view of Ipswich."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "UPI",
+                                            "url":  "https://www.upi.com/Odd_News/2026/12/15/guinness-world-records-oldest-person-25-pushups/9191797345457/"
+                                        },
+                                        {
+                                            "name":  "Ipswich.co.uk",
+                                            "url":  "https://www.ipswich.co.uk/suffolk-man-98-sets-guinness-world-record-for-25-press-ups-in-a-row/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "met-office-warmest",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "met office",
+                                     "uk weather",
+                                     "temperature"
+                                 ],
+                        "headline":  "Met Office Says 2026 Is “Virtually Certain” to Be the UK’s Warmest Year on Record",
+                        "deck":  "On figures to 14 December the annual mean is projected at 10.24C, above the 10.10C record set in 2025",
+                        "body":  [
+                                     "The Met Office says 2026 will be the UK’s warmest year in records going back to 1884. Based on data to 14 December, it projects an annual mean of 10.24C if the rest of the month is average.",
+                                     "The current record is 10.10C, set in 2025. England and Wales are also on course for their own records, and the full analysis is due in early January."
+                                 ],
+                        "article":  [
+                                        "The Met Office has said that 2026 will be the warmest year on record for the UK, with the result described as virtually certain unless late December is far colder than average. The statement is based on figures to 14 December.",
+                                        "If the rest of the month is average, the forecaster projects a UK annual mean temperature of 10.24C. The current record is 10.10C, set last year. Records go back to 1884. The result will be provisional until the year ends.",
+                                        "England is on course for its own record, with a mean of about 11.7C, and Wales is also on course to beat its annual record. Summer 2026 was the UK’s hottest on record, with heatwaves that set new highs for May and June. Four of the last five years rank among the top five warmest since 1884.",
+                                        "One report says a fuller provisional analysis is scheduled for 4 January 2027.",
+                                        "Scientists generally attribute the long-term rise in UK temperatures to human-caused climate change, while individual years are also shaped by natural variability."
+                                    ],
+                        "context":  "The UK’s ten warmest years have all occurred since 2002. The Met Office issues provisional annual statistics in early January and a more detailed review later in the year.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/met-office-warmest.jpg",
+                                      "caption":  "The Met Office headquarters in Exeter (file photo).",
+                                      "credit":  "William M. Connolley at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The Met Office headquarters."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/met-office-warmest-2.jpg",
+                                       "caption":  "The former Meteorological Office headquarters at Bracknell (file photo).",
+                                       "credit":  "Anthony Eden, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A hot summer day in the UK."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Met Office",
+                                            "url":  "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2026-will-be-the-uks-warmest-year-on-record"
+                                        },
+                                        {
+                                            "name":  "Yorkshire Post",
+                                            "url":  "https://www.yorkshirepost.co.uk/news/weather/2026-uks-warmest-year-met-office-9510367"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "burnham-plan-unveiled",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "public spending"
+                                 ],
+                        "headline":  "Burnham’s Ten-Year Plan Unveiled With Train Fare Cap and Council Housing Push",
+                        "deck":  "The CBI says the country needs “a 10-month plan, not a 10-year plan”; the Conservatives call it a socialist wish list",
+                        "body":  [
+                                     "Andy Burnham has published his ten-year plan, which one report says caps long-distance train fares, offers free bus travel for 16- and 17-year-olds from April 2028 and promises a £60bn council housebuilding programme.",
+                                     "The CBI says it needs more urgent action on energy and employment costs, while Kemi Badenoch calls it “an expensive and time-consuming socialist wish list”."
+                                 ],
+                        "article":  [
+                                        "Prime Minister Andy Burnham unveiled his ten-year plan for Britain on Thursday, under the banner “Hope for Britain”. Reuters reports its stated ambitions include reindustrialising the economy, better care for older people, devolving power, closer ties with the EU and using artificial intelligence.",
+                                        "One report, from Archynewsy, says specific measures include a cap on long-distance train fares, free bus travel for 16- and 17-year-olds from April 2028 and a £60bn council housebuilding programme with £20bn in new money. The figures could not be confirmed against a primary government document in the sources reviewed.",
+                                        "Mr Burnham has said the plan includes spending cuts in some areas to pay for priorities elsewhere. He has told Channel 4 News that he is prepared to make cuts across departments, and the government says the plan is fully funded. He has also acknowledged a weak backdrop, saying “the room for manoeuvre is not what it once was”.",
+                                        "Reaction has been mixed. Conservative leader Kemi Badenoch called it “an expensive and time-consuming socialist wish list”. Green leader Zack Polanski said it fails to address wealth inequality and omits climate. The CBI’s chief executive, Rain Newton-Smith, said the country needs “a 10-month plan, not a 10-year plan” and urged urgent action on energy and employment costs; she had earlier warned that talk of public control could sound to some like code for renationalisation.",
+                                        "The Financial Times reported that some Labour MPs and officials privately called the plan a rush job before the Christmas recess, while government allies said it gives businesses certainty on matters such as grid connections.",
+                                        "Later governments and Parliaments are not bound by a ten-year plan, and forecasters are expected to assess its costings."
+                                    ],
+                        "context":  "Mr Burnham became Prime Minister this year. Long-term plans give a government a framework but depend on later spending decisions and elections.",
+                        "perspectives":  "Supporters say a long-term plan gives businesses and services certainty. Critics say it is not fully costed, may deter investors, or does not go far enough on inequality and climate.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/burnham-plan-unveiled.jpg",
+                                      "caption":  "Prime Minister Andy Burnham (file photo).",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Andy Burnham."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/burnham-plan-unveiled-2.jpg",
+                                       "caption":  "10 Downing Street (file photo).",
+                                       "credit":  "Sergeant Tom Robinson RLC, OGL v1.0, via Wikimedia Commons",
+                                       "alt":  "10 Downing Street."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News (AP)",
+                                            "url":  "https://abcnews.com/International/wireStory/andy-burnham-10-year-plan-fix-britain-decade-138996179"
+                                        },
+                                        {
+                                            "name":  "The News International",
+                                            "url":  "https://www.thenews.com.pk/latest/1428009-andy-burnhams-10-year-plan-for-britain-sparks-political-backlash"
+                                        },
+                                        {
+                                            "name":  "Archynewsy",
+                                            "url":  "https://archynewsy.com/burnham-unveils-10-year-plan-with-train-fare-cap-free-teen-bus-travel-and-60bn-council-housing-push"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bbc-150-licence",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bbc",
+                                     "licence fee",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Government Plans £150 Universal BBC Charge to Replace the £180 Licence Fee",
+                        "deck":  "A national media licence from 2028 would apply to every household, with a £100 concessionary rate",
+                        "body":  [
+                                     "The government has set out plans to replace the £180 TV licence with a £150 “national media licence” from 2028, payable by every household.",
+                                     "Culture Secretary Lisa Nandy also announced an end to political appointments to the BBC board and a move of its headquarters out of London within ten years. Nigel Farage called the charge “extortion”."
+                                 ],
+                        "article":  [
+                                        "The government has unveiled a shake-up of BBC funding that would replace the £180 television licence fee with a £150 “national media licence” from 2028, to coincide with the BBC’s new Royal Charter. Under the plan every UK household would pay.",
+                                        "Prime Minister Andy Burnham described it as the first cut in the licence fee’s history, a reduction of about 20 per cent. He argued the current system is unfair, saying 80 per cent of households pay while estimates suggest 95 per cent use BBC services; STV put that figure at 94 per cent.",
+                                        "The overhaul includes a hardship fund and a £100 concessionary licence for poorer households. Existing concessions, such as free or discounted licences for some older people, are to remain.",
+                                        "Culture Secretary Lisa Nandy outlined further measures, including ending political appointments to the BBC’s board and relocating its headquarters out of London within ten years.",
+                                        "Nigel Farage called the charge “extortion” and pledged to abolish the licence fee. Conservative leader Kemi Badenoch said Mr Burnham “has no mandate to put up taxes on working people without an election”.",
+                                        "Licence fee income has fallen by about a quarter in real terms since 2017. The plans would need legislation, and details such as enforcement are still to be debated; the Times has separately reported that civil courts could be used."
+                                    ],
+                        "context":  "The BBC’s current Royal Charter expires at the end of 2027. The licence fee has long been debated, with critics objecting to the criminal-law enforcement route and supporters saying it protects the BBC’s independence.",
+                        "perspectives":  "Supporters say a universal charge is fairer and stabilises BBC funding. Opponents call it a tax rise on households that do not use the BBC, and want the fee abolished.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/bbc-150-licence.jpg",
+                                      "caption":  "BBC Broadcasting House, London (file photo).",
+                                      "credit":  "Alexander Svensson, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "BBC Broadcasting House."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/bbc-150-licence-2.jpg",
+                                       "caption":  "BBC offices at MediaCityUK, Salford (file photo).",
+                                       "credit":  "David Dixon, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A television."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "STV News",
+                                            "url":  "https://news.stv.tv/world/bbc-licence-fee-shake-up-who-will-pay-the-new-150-charge-and-when"
+                                        },
+                                        {
+                                            "name":  "Channels Television",
+                                            "url":  "https://www.channelstv.com/2026/12/16/uk-households-to-fund-bbc-under-new-govt-plans/"
+                                        },
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://ukpulse.co.uk/news/culture-secretary-announces-bbc-licence-fee-shake-up"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "law-commission-compensation",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "justice",
+                                     "law commission",
+                                     "wrongful convictions"
+                                 ],
+                        "headline":  "Law Commission Urges End to Caps on Compensation for Wrongful Convictions",
+                        "deck":  "It also says the “almost impossible” proof test should go, with independent assessors replacing the Justice Secretary",
+                        "body":  [
+                                     "The Law Commission has recommended scrapping the caps on compensation for people wrongly convicted in England and Wales, currently £650,000 for up to ten years in prison and £1.3 million for longer.",
+                                     "It proposes a fixed annual payment per year of imprisonment and an end to the requirement to prove innocence beyond reasonable doubt. The Ministry of Justice is considering the report."
+                                 ],
+                        "article":  [
+                                        "The Law Commission has called for a major overhaul of how people whose convictions are overturned are compensated in England and Wales, recommending that the existing caps be abolished.",
+                                        "At present payouts are limited to £650,000 for up to ten years of wrongful imprisonment and £1.3 million for longer terms. The commission proposes a fixed annual payment for each year behind bars, adjusted regularly by legislation, and no separate limit on lost earnings.",
+                                        "It also criticises the legal test. Currently people must prove beyond reasonable doubt that they did not commit the offence, which the commission described as almost impossible to meet. It recommends dropping that requirement.",
+                                        "Decisions on eligibility would move from the Justice Secretary to independent assessors. Those whose convictions are quashed should also be eligible for the rehabilitation support offered to prisoners released on licence.",
+                                        "The Ministry of Justice is considering the report. Any change to the rates or caps would need legislation approved by Parliament."
+                                    ],
+                        "context":  "The Law Commission is the statutory body that recommends reforms to the law of England and Wales. Its proposals are not binding on government.",
+                        "perspectives":  "Campaigners say the current system punishes people twice. Government has previously argued compensation should be reserved for cases where innocence is clear, and any change would carry a cost to the public purse.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/law-commission-compensation.jpg",
+                                      "caption":  "The Royal Courts of Justice, London (file photo).",
+                                      "credit":  "David Castor, CC0, via Wikimedia Commons",
+                                      "alt":  "The Royal Courts of Justice."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/law-commission-compensation-2.jpg",
+                                       "caption":  "HM Prison Wandsworth (file photo).",
+                                       "credit":  "Robin Webster, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A prison cell."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "UK Pulse",
+                                            "url":  "https://ukpulse.co.uk/news/law-commission-urges-lower-bar-for-wrongful-conviction-compensation"
+                                        },
+                                        {
+                                            "name":  "Briev",
+                                            "url":  "https://briev.ai/story/law-commission-urges-removal-of-compensation-caps-for-wrongfully-2472f428"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dumfries-cyber-fine",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "cyber security",
+                                     "data protection",
+                                     "scotland"
+                                 ],
+                        "headline":  "NHS Dumfries and Galloway Fined £102,900 After Cyber Attack Exposed 474,741 People’s Data",
+                        "deck":  "The Information Commissioner’s Office criticised a five-character password policy and missing multi-factor authentication",
+                        "body":  [
+                                     "The Information Commissioner’s Office has fined NHS Dumfries and Galloway £102,900 over a 2024 cyber attack that stole data on at least 474,741 people.",
+                                     "The ICO said an attacker used valid credentials to gain remote access and went undetected for more than a week. The board has paid the fine and says it has strengthened its security."
+                                 ],
+                        "article":  [
+                                        "The UK’s data watchdog has fined NHS Dumfries and Galloway £102,900 after a cyber attack in which about 4.7 terabytes of data were taken from its network. The Information Commissioner’s Office (ICO) announced the penalty on 16 December.",
+                                        "It said the personal data of at least 474,741 people was stolen. The board was alerted by the National Crime Agency in February 2024. The attacker set up a malicious VPN session using valid credentials for an account that should not have been able to access the network remotely, and the attack continued for more than a week without detection. It was later linked to the INC Ransom group.",
+                                        "The ICO criticised a password policy that allowed passwords of just five characters and did not screen for known compromised credentials. Other reported gaps included the lack of multi-factor authentication for remote and privileged access.",
+                                        "The final penalty reflects a voluntary settlement, including admissions, and the board agreed not to appeal; it has paid in full. The board has apologised and says it has strengthened access controls, authentication and monitoring, which the ICO noted when setting the fine.",
+                                        "Infosecurity Magazine called the fine small given the seriousness of the breach and noted it is unusual for the ICO to fine public bodies at all."
+                                    ],
+                        "context":  "Health bodies hold large amounts of sensitive data and are frequent ransomware targets. The ICO has generally taken a lighter approach to fining public-sector organisations.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/dumfries-cyber-fine.jpg",
+                                      "caption":  "Dumfries and Galloway Royal Infirmary (file photo).",
+                                      "credit":  "Dg feedback, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Dumfries and Galloway Royal Infirmary."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/dumfries-cyber-fine-2.jpg",
+                                       "caption":  "Cyber security illustration (file photo).",
+                                       "credit":  "Dg feedback, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Cyber security concept."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Information Commissioner’s Office",
+                                            "url":  "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/102-900-fine-issued-to-nhs-dumfries-and-galloway-following-major-cyber-attack/"
+                                        },
+                                        {
+                                            "name":  "Infosecurity Magazine",
+                                            "url":  "https://infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway"
+                                        },
+                                        {
+                                            "name":  "FutureScot",
+                                            "url":  "https://futurescot.com/nhs-dumfries-and-galloway-fined-over-cyberattack-that-exposed-data-of-almost-475000-people/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tiktok-fine",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "tiktok",
+                                     "social media",
+                                     "eu",
+                                     "regulation"
+                                 ],
+                        "headline":  "EU Fines TikTok €1.91 Billion Over Addictive Design in Largest Digital Services Act Penalty",
+                        "deck":  "TikTok says it strongly disagrees and will appeal; it has until May 2027 to submit an action plan",
+                        "body":  [
+                                     "The European Commission has fined TikTok €1.91 billion for harmful addictive design under the Digital Services Act, citing features such as infinite scroll and autoplay.",
+                                     "TikTok must introduce effective screen-time breaks and stop minors using the app at night. The company says it disagrees and will appeal to the EU courts."
+                                 ],
+                        "article":  [
+                                        "The European Commission fined TikTok €1.91 billion (about $2.04 billion) on Thursday for what it called harmful addictive design, the largest penalty so far under the EU’s Digital Services Act.",
+                                        "Regulators said features including infinite scroll, autoplay, short videos and highly personalised feeds encourage excessive use, particularly among children. They found that TikTok’s existing tools, such as screen-time limits, were inadequate and cited data suggesting some users can watch more than 500 videos a day.",
+                                        "The Commission is requiring TikTok to switch off the addictive features, introduce effective screen-time breaks and stop minors using the app at night. Autoplay must be off by default. The company has until May 2027 to submit an action plan; missing it could bring further fines of up to 5 per cent of average daily worldwide turnover for each day of delay.",
+                                        "TikTok said it strongly disagrees and will appeal. A spokesperson said the Commission “made a political decision to walk away without meaningful engagement” on its proposals. The Commission said the proposals came too late and were too limited.",
+                                        "In July the Commission told Meta to change the addictive design of Facebook and Instagram or face large fines. Outlets differ on whether to call the TikTok penalty a record or simply the largest under the act."
+                                    ],
+                        "context":  "The Digital Services Act, in force since 2024, requires very large online platforms to assess and reduce risks including harm to minors. Fines can reach 6 per cent of global turnover.",
+                        "perspectives":  "Regulators and child-safety campaigners say engagement-driven design harms young people. TikTok argues it has offered meaningful safeguards and that the decision is political.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/tiktok-fine.jpg",
+                                      "caption":  "TikTok offices (file photo).",
+                                      "credit":  "Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "The TikTok logo."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/tiktok-fine-2.jpg",
+                                       "caption":  "The European Commission’s Berlaymont building in Brussels (file photo).",
+                                       "credit":  "EmDee, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Berlaymont building."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ",
+                                            "url":  "https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine/"
+                                        },
+                                        {
+                                            "name":  "Brussels Times",
+                                            "url":  "https://www.brusselstimes.com/belgium/2454633/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-app-design"
+                                        },
+                                        {
+                                            "name":  "Yahoo Finance",
+                                            "url":  "https://finance.yahoo.com/media-advertising/articles/eu-fines-tiktok-1-91-111830904.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "epstein-override",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "epstein files",
+                                     "trump",
+                                     "congress"
+                                 ],
+                        "headline":  "House to Vote on Overriding Trump’s Veto of Epstein Files Bill",
+                        "deck":  "The bill passed the House 419-4 and the Senate by unanimous consent; an override needs two-thirds in both chambers",
+                        "body":  [
+                                     "President Trump vetoed the Epstein Files Transparency Act II just before a midnight deadline, calling it “patently unconstitutional” and saying it would put victims’ privacy at risk.",
+                                     "The House has agreed to vote on an override on Thursday, its last scheduled legislative day of the year. Finding time for a Senate vote could be difficult."
+                                 ],
+                        "article":  [
+                                        "President Donald Trump has vetoed a bipartisan bill that would have required the release of more files related to Jeffrey Epstein, and the House of Representatives is due to vote on overriding him on Thursday morning.",
+                                        "In his veto message Mr Trump called the bill “patently unconstitutional” and said it would put victims’ privacy at risk, according to CNBC and NPR. He acted minutes before the deadline to sign or reject it.",
+                                        "The House agreed by unanimous consent to hold the vote, and Speaker Mike Johnson said it would happen on Thursday morning. Overriding a veto needs a two-thirds majority in both chambers. The bill passed the House 419-4 and the Senate by unanimous consent earlier this month, which suggests the numbers could be there.",
+                                        "Even if the House overrides, the Senate would also need to vote, and reports say finding time in the closing weeks of the lame-duck session could prove difficult. Thursday is the House’s last scheduled legislative day of the year.",
+                                        "The outcome of the House vote was not available at the time of writing."
+                                    ],
+                        "context":  "Congress passed an earlier Epstein files transparency law this year. The second bill concerns further disclosure of material held by government agencies.",
+                        "perspectives":  "The White House argues the bill is unconstitutional and risks victims’ privacy. Supporters in both parties say the public is entitled to see the records.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/epstein-override.jpg",
+                                      "caption":  "The US Capitol (file photo).",
+                                      "credit":  "Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The US Capitol building."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/epstein-override-2.jpg",
+                                       "caption":  "The White House (file photo).",
+                                       "credit":  "(top)Cezary p(bottom)MattWade, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The White House."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+                                        },
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hormuz-tankers-oil",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "strait of hormuz",
+                                     "oil",
+                                     "shipping"
+                                 ],
+                        "headline":  "Oil Rises Above $86 a Barrel as Iran Widens Tanker Attacks Near Hormuz",
+                        "deck":  "Iran’s Revolutionary Guards describe a “new phase of management” of the waterway; Reuters could not verify the claim",
+                        "body":  [
+                                     "Brent crude settled at $86.18 on Wednesday, up 3.6 per cent, after Iran’s Revolutionary Guards said four tankers were on fire in the Strait of Hormuz. Reuters could not immediately verify the report.",
+                                     "Later quotes put Brent near $88 after drone strikes near Fujairah and Basra. One analysis says regional oil exports have recovered to nearly three-quarters of pre-war levels."
+                                 ],
+                        "article":  [
+                                        "Oil prices have climbed as attacks on tankers around the Strait of Hormuz have widened. Brent crude futures settled at $86.18 a barrel on Wednesday, up $3.01 or 3.6 per cent, after Iran’s Revolutionary Guards said four tankers were on fire in the strait and described the action as a “new phase of management” of the waterway. Reuters said it could not immediately verify the report.",
+                                        "On Thursday some sources put Brent at about $88, with US crude near $80, after drone strikes near Fujairah and Basra. Quotes differ because they were recorded at different times. A fall of 2.1 million barrels in US crude stocks, reported by the Energy Information Administration, also supported prices.",
+                                        "Counts of the attacks are contested. One tracker logged three attacks in the strait on 15 December, two of them on tankers, and noted that attributing the campaign to Iran rests on press reporting rather than the official log.",
+                                        "Analysts say oil is still flowing. One analysis from Iran International says regional exports have recovered to nearly three-quarters of their pre-war levels, though freight and insurance costs have risen.",
+                                        "The Bank of England has previously cited the Middle East conflict as a risk to inflation, and higher oil prices typically feed through to UK petrol and heating costs."
+                                    ],
+                        "context":  "About a fifth of the world’s oil trade passes through the Strait of Hormuz. Disruption there raises shipping insurance costs as well as crude prices.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/hormuz-tankers-oil.jpg",
+                                      "caption":  "Satellite image of the Strait of Hormuz (file photo).",
+                                      "credit":  "MODIS Land Rapid Response Team, NASA GSFC, Public domain, via Wikimedia Commons",
+                                      "alt":  "A tanker in the Strait of Hormuz."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/hormuz-tankers-oil-2.jpg",
+                                       "caption":  "An oil tanker at sea (file photo).",
+                                       "credit":  ", Public domain, via Wikimedia Commons",
+                                       "alt":  "An oil tanker."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Iran International",
+                                            "url":  "https://www.iranintl.com/en/202612174575"
+                                        },
+                                        {
+                                            "name":  "Finimize",
+                                            "url":  "https://finimize.com/content/oil-prices-rose-as-tanker-attacks-put-hormuz-back-in-focus"
+                                        },
+                                        {
+                                            "name":  "Oklahoma Energy Today",
+                                            "url":  "https://okenergytoday.com/2026/12/irans-latest-attacks-on-tankers-sent-oil-prices-up-3/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "saudi-nuclear-israel",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "saudi arabia",
+                                     "israel",
+                                     "nuclear",
+                                     "trump"
+                                 ],
+                        "headline":  "Trump Links Saudi Nuclear Deal to Israel Recognition but Riyadh Holds Firm, Reuters Analysis Says",
+                        "deck":  "After meeting Prince Khalid bin Salman in Miami, the president said: “I don’t want to threaten anything”",
+                        "body":  [
+                                     "A Reuters analysis says President Trump is using a civilian nuclear cooperation deal as leverage to push Saudi Arabia towards recognising Israel, but that Riyadh is not budging.",
+                                     "Sources say Crown Prince Mohammed bin Salman wants firm security guarantees and credible progress towards Palestinian statehood first."
+                                 ],
+                        "article":  [
+                                        "President Donald Trump is using a civilian nuclear deal as leverage to encourage Saudi Arabia to recognise Israel, but Riyadh is holding firm, according to a Reuters analysis published on 17 December.",
+                                        "Mr Trump has said since July that a civilian nuclear cooperation agreement would not proceed unless Saudi Arabia joins the Abraham Accords. At a recent meeting in Miami with Saudi Defence Minister Prince Khalid bin Salman he repeated his call but avoided publicly committing to withholding the deal. Asked directly, he said: “I don’t want to threaten anything.”",
+                                        "Sources told Reuters that Crown Prince Mohammed bin Salman cannot recognise Israel without firm security guarantees and credible progress towards a Palestinian state. A Saudi-associated source called the nuclear accord non-essential to the kingdom.",
+                                        "Some analysts argue the pressure could expose the limits of US leverage, with a risk that Mr Trump keeps offering valuable concessions without securing recognition. The White House declined to comment and pointed reporters to the State Department and to earlier remarks.",
+                                        "The proposed agreement would allow the United States to share nuclear technology with Saudi Arabia under an arrangement required by US law."
+                                    ],
+                        "context":  "The Abraham Accords, brokered in 2020, normalised relations between Israel and several Arab states. Saudi Arabia has long said it would normalise ties only alongside a path to Palestinian statehood.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/saudi-nuclear-israel.jpg",
+                                      "caption":  "President Donald Trump (official portrait, file photo).",
+                                      "credit":  "Daniel Torok, Public domain, via Wikimedia Commons",
+                                      "alt":  "The skyline of Riyadh."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/saudi-nuclear-israel-2.jpg",
+                                       "caption":  "Crown Prince Mohammed bin Salman (file photo).",
+                                       "credit":  "وكالة الأنباء السعودية, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A nuclear power plant."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters analysis via WSAU",
+                                            "url":  "https://wsau.com/2026/12/17/analysis-trump-gambles-on-saudi-nuclear-deal-to-win-israel-recognition-riyadh-holds-firm/"
+                                        },
+                                        {
+                                            "name":  "Jerusalem Post",
+                                            "url":  "https://jpost.com/middle-east/abraham-accords/article-918523"
+                                        },
+                                        {
+                                            "name":  "Modern Diplomacy",
+                                            "url":  "https://moderndiplomacy.eu/2026/12/17/can-trump-broker-saudi-israel-normalization-through-a-nuclear-deal-riyadh-holds-firm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "zelensky-trump-peace",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "peace talks",
+                                     "zelensky",
+                                     "trump"
+                                 ],
+                        "headline":  "Zelensky Rejects Trump’s Claim That Ukraine Does Not Want Peace",
+                        "deck":  "He calls it “nonsense”, says he is ready for a “fair compromise” and wants a ceasefire along current lines first",
+                        "body":  [
+                                     "President Zelensky has called Donald Trump’s claim that Ukraine does not want peace “nonsense”, after Mr Trump said at the G20 that Vladimir Putin wants a deal and Mr Zelensky does not.",
+                                     "He says Russia’s formula is that Ukraine leaves Donbas and Russia stops the war. Macron said that if any country wants peace, it is Ukraine."
+                                 ],
+                        "article":  [
+                                        "Ukrainian President Volodymyr Zelensky has rebutted Donald Trump’s assertion that Kyiv is the obstacle to peace, calling it “nonsense” and saying Ukraine is ready for a “fair compromise”, according to CBS News and the Kyiv Independent.",
+                                        "Mr Trump said at the G20 summit that Vladimir Putin wants a deal and Mr Zelensky does not. In remarks to French media Mr Zelensky said Mr Trump “is taking President Putin’s side”.",
+                                        "Mr Zelensky said a ceasefire along current front lines would need to be established before wider discussions about permanently ending the war. He described Russia’s formula as “Ukraine leaves Donbas and Russia stops the war” and said he wants credible security guarantees in any agreement.",
+                                        "He has challenged Mr Trump to host direct trilateral talks with Mr Putin and said he would meet him in any country except Ukraine, Russia and Belarus, according to one report.",
+                                        "French President Emmanuel Macron said: “If there is a country that wants peace, it is Ukraine.” European Commission President Ursula von der Leyen said she hoped a US-brokered ceasefire over Christmas could lead to a lasting peace. US envoys Steve Witkoff and Jared Kushner had hailed this week’s prisoner swap as a key step.",
+                                        "Ukraine’s budget shortfall remained unresolved at this week’s EU summit in Brussels."
+                                    ],
+                        "context":  "Peace efforts have repeatedly stalled over territory, security guarantees and the sequencing of a ceasefire. Russia has not accepted a ceasefire on current lines.",
+                        "perspectives":  "Kyiv says it wants a ceasefire first and a fair compromise; Washington has said Moscow wants a deal. Moscow’s stated position, as characterised by Mr Zelensky, is that Ukraine must leave Donbas.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/zelensky-trump-peace.jpg",
+                                      "caption":  "Volodymyr Zelensky (file photo).",
+                                      "credit":  "http://www.president.gov.ua/, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Volodymyr Zelensky."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/zelensky-trump-peace-2.jpg",
+                                       "caption":  "The Europa building in Brussels, where EU leaders meet (file photo).",
+                                       "credit":  "Samynandpartners, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Europa building in Brussels."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/"
+                                        },
+                                        {
+                                            "name":  "Kyiv Independent",
+                                            "url":  "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "gaza-aid-yellow-line",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "gaza",
+                                     "humanitarian aid",
+                                     "israel"
+                                 ],
+                        "headline":  "Aid Groups Say Israeli Forces Along Gaza’s “Yellow Line” Are Hampering Deliveries",
+                        "deck":  "Human Rights Watch reports limits on access; Gaza authorities dispute that aid has improved",
+                        "body":  [
+                                     "Human Rights Watch says Israeli military conduct along the shifting “Yellow Line” in Gaza has made it hard or impossible for aid groups to operate in some areas.",
+                                     "Gaza’s authorities say a rise in trucks mainly involves commercial goods. EU foreign policy chief Kaja Kallas, after visiting, called the situation “catastrophic”."
+                                 ],
+                        "article":  [
+                                        "Humanitarian access in Gaza remains restricted more than a year into the ceasefire, according to a report by Human Rights Watch published on 15 December. It says Israeli military conduct near the shifting “Yellow Line” has made it hard or impossible for aid groups to operate in some areas.",
+                                        "One aid worker cited said operations near the so-called Orange Line are limited to two hours a day, and that deliveries sometimes stop for up to two weeks.",
+                                        "Gaza’s government media office disputes Israeli claims of winter aid deliveries. Its Social Development and Relief Minister said a recent rise in truck numbers largely involved commercial goods, with no tangible improvement in humanitarian supplies. Gaza’s Health Ministry says 1,786 Palestinians have been killed and 6,471 wounded by Israeli violations since the ceasefire took effect on 10 October 2025. These figures could not be independently verified.",
+                                        "EU foreign policy chief Kaja Kallas visited the region and called the situation in Gaza “catastrophic”, stressing the need for more aid. Israel’s new government has signalled a shift on Gaza but has yet to act, according to reports.",
+                                        "On Thursday the Egyptian Red Crescent launched its 336th aid convoy, carrying more than 1,959 metric tonnes of food, medical supplies and fuel, plus tents, blankets and winter clothing."
+                                    ],
+                        "context":  "The ceasefire began in October 2025. The “Yellow Line” marks the boundary of areas where Israeli forces remain, and arrangements for aid have been repeatedly disputed.",
+                        "perspectives":  "Israel has said it is allowing winter aid in. Human rights groups and Gaza officials say restrictions persist and conditions are deteriorating.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/gaza-aid-yellow-line.jpg",
+                                      "caption":  "Aid trucks heading to Gaza (file photo).",
+                                      "credit":  "Al Jazeera English, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Aid trucks."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/gaza-aid-yellow-line-2.jpg",
+                                       "caption":  "Gaza City (file photo).",
+                                       "credit":  "Jaber Jehad Badwan, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Rafah crossing."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Human Rights Watch",
+                                            "url":  "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
+                                        },
+                                        {
+                                            "name":  "Middle East Monitor",
+                                            "url":  "https://middleeastmonitor.com/20261216-gazas-humanitarian-situation-deteriorating-despite-israeli-claims-of-winter-aid-deliveries-media-office"
+                                        },
+                                        {
+                                            "name":  "See News",
+                                            "url":  "https://see.news/erc-sends-336th-gaza-aid-convoy-carrying-food-medicine-fuel"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "apple-micron-deal",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "markets",
+                                     "apple",
+                                     "chips",
+                                     "wall street"
+                                 ],
+                        "headline":  "Apple’s $8.5 Billion Micron Deal Helps Wall Street Rebound as FTSE 100 Slips",
+                        "deck":  "The Nasdaq rose about 1.5 per cent while London’s index fell for a fifth day ahead of the Bank of England decision",
+                        "body":  [
+                                     "Micron said it has signed an $8.5 billion contract to supply US-made memory chips to Apple, and chip stocks led a rebound on Wall Street on Wednesday. The Nasdaq rose about 1.4 to 1.5 per cent.",
+                                     "In London the FTSE 100 fell 1 per cent, its fifth straight loss, ahead of the Bank of England’s rate decision."
+                                 ],
+                        "article":  [
+                                        "US stocks rebounded on Wednesday after a two-day slide, led by chipmakers after Micron announced an $8.5 billion deal to supply memory chips to Apple.",
+                                        "The contract covers memory for Apple’s internally designed 5G modems, to be made at Micron’s Manassas, Virginia plant, with production expected to begin in 2028. Micron shares rose by between 6.3 and 7.9 per cent depending on the outlet and time of measurement. The Nasdaq Composite gained about 1.4 to 1.5 per cent and the Philadelphia semiconductor index jumped by around 5 to 6 per cent, according to different reports.",
+                                        "Analysts differed on the reading. One said volumes for a major customer are locked in beyond 2030; another said investors weighed short-term capital commitments against the benefit of supply independent of Asia. Sentiment was also helped by reports that President Trump signalled an intention to widen semiconductor exports to China.",
+                                        "In London the FTSE 100 fell 1.02 per cent to 10,496.61, its fifth consecutive loss after a record close last Wednesday. Softer UK inflation had reduced bets on a Bank of England rate rise, which markets were still expecting at noon on Thursday.",
+                                        "One report also said the Federal Reserve had flagged two more rate rises after lifting rates for the second time in 2026."
+                                    ],
+                        "context":  "Memory chips are a key component in phones and AI hardware, and the sector has been volatile this year amid questions about AI company valuations.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/apple-micron-deal.png",
+                                      "caption":  "A Micron Technology facility (file photo).",
+                                      "credit":  "Malaysia Skyline, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "A Micron facility."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/apple-micron-deal-2.jpg",
+                                       "caption":  "Apple Park, Cupertino (file photo).",
+                                       "credit":  "Daniel L. Lu (user:dllu), CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Apple logo."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "TipRanks",
+                                            "url":  "https://www.tipranks.com/news/nasdaq-rallies-after-apples-8-5-billion-micron-deal"
+                                        },
+                                        {
+                                            "name":  "Seoul Economic Daily",
+                                            "url":  "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+                                        },
+                                        {
+                                            "name":  "Business Recorder",
+                                            "url":  "https://www.brecorder.com/news/40454007/ftse-100-falls-1pc-ahead-of-boe-rate-decision"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "banksy-caine",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "art",
+                                     "banksy",
+                                     "michael caine",
+                                     "london"
+                                 ],
+                        "headline":  "Banksy Turns Whitehall Security Cameras Into the Eyes of Michael Caine",
+                        "deck":  "The tribute on a government building reads “R.I.P. Michael Caine” and nods to The Ipcress File",
+                        "body":  [
+                                     "Banksy has painted a tribute to Michael Caine on Whitehall in London, using two existing security cameras on Gwydyr House as the actor’s eyes.",
+                                     "The artist confirmed the work on Instagram. Caine died on 1 December aged 93."
+                                 ],
+                        "article":  [
+                                        "The street artist Banksy has created a tribute to the actor Michael Caine on a government building in Whitehall, central London, using two security cameras as the actor’s eyes.",
+                                        "According to the Associated Press, the cameras were already mounted side by side on the wall of Gwydyr House. A U-shaped nose sprayed on the brick below and a horizontal line rising slightly into Caine’s familiar smirk complete the face. A caption reads “R.I.P. Michael Caine”. Banksy confirmed the work by posting a photograph on social media.",
+                                        "Outlets link the piece to Caine’s breakout role as the spy Harry Palmer in the 1965 film The Ipcress File, in which he conducts surveillance around London. Surveillance is a recurring theme in the artist’s work, with reports recalling the 2008 piece One Nation Under CCTV.",
+                                        "Caine died on 1 December at the age of 93. He had announced his retirement from acting in 2023 after starring in The Great Escaper.",
+                                        "One report described the work as “believed to be” by Banksy, but the confirmation on the artist’s own Instagram account is reported by other outlets."
+                                    ],
+                        "context":  "Banksy is an anonymous British street artist whose works are often placed in public view and later confirmed on his Instagram page.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/banksy-caine.jpg",
+                                      "caption":  "Gwydyr House on Whitehall, where the artwork appeared (file photo).",
+                                      "credit":  "Stephen Richards, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "A Banksy mural."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/banksy-caine-2.jpg",
+                                       "caption":  "Michael Caine (file photo).",
+                                       "credit":  ", CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Michael Caine."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ABC10 (Associated Press)",
+                                            "url":  "https://www.abc10.com/article/news/nation-world/banksy-michael-caine-art-security-cameras-london/507-da54b6fe-1963-46b4-b120-c1f5e25ba5b9"
+                                        },
+                                        {
+                                            "name":  "MyArtBroker",
+                                            "url":  "https://www.myartbroker.com/artist-banksy/articles/banksy-michael-caine-tribute-whitehall-2026"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dune-three-globes",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "film",
+                                     "dune",
+                                     "golden globes",
+                                     "the odyssey"
+                                 ],
+                        "headline":  "Dune: Part Three Opens Friday After a Single Golden Globe Nomination as The Odyssey Leads",
+                        "deck":  "Christopher Nolan’s film took nine nominations; Hans Zimmer’s score is the sequel’s only nod",
+                        "body":  [
+                                     "Dune: Part Three opens in cinemas on 18 December after receiving one Golden Globe nomination, for Hans Zimmer’s score. Christopher Nolan’s The Odyssey leads the film field with nine.",
+                                     "Early premiere reactions were described as mixed but largely positive; full critical consensus was not yet available."
+                                 ],
+                        "article":  [
+                                        "Denis Villeneuve’s Dune: Part Three arrives in cinemas on Friday 18 December after an awards setback: the film received a single Golden Globe nomination, for Hans Zimmer’s original score.",
+                                        "The nominations were announced on 7 December. Christopher Nolan’s The Odyssey led the film field with nine nods, ahead of La Bola Negra and The Invite with seven each. The ceremony is set for 10 January 2027.",
+                                        "Dune: Part Three missed best motion picture (drama), and Villeneuve was left out of the best director category, as was Timothée Chalamet’s performance. Both earlier Dune films had been nominated for best drama picture.",
+                                        "Reaction to early screenings has varied. First reactions after the premiere, posted on 2 and 3 December, were described by TheWrap as mixed but largely positive, and one outlet called the film a “spectacular spectacle”. Full reviews and box-office figures are still to come."
+                                    ],
+                        "context":  "Awards-season nominations often shape how films are marketed, although box-office performance and critical reviews are separate measures.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/dune-three-globes.jpg",
+                                      "caption":  "Director Denis Villeneuve (file photo).",
+                                      "credit":  "Raph_PH, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "A Dune film scene."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/dune-three-globes-2.jpg",
+                                       "caption":  "Timothee Chalamet (file photo).",
+                                       "credit":  "Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A Golden Globe trophy."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/GMA/News/golden-globes-nominations-2027-biggest-snubs-surprises/story?id=138723586"
+                                        },
+                                        {
+                                            "name":  "The Hollywood Reporter",
+                                            "url":  "https://www.hollywoodreporter.com/movies/movie-news/2027-golden-globe-nominations-analysis-1236770584/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "sheen-welsh-theatre",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "theatre",
+                                     "wales",
+                                     "michael sheen",
+                                     "arts funding"
+                                 ],
+                        "headline":  "Michael Sheen Warns Welsh National Theatre Will Stop Without Core Funding",
+                        "deck":  "“As it stands right now, we’ve got no funding,” the actor told BBC Radio Wales",
+                        "body":  [
+                                     "Michael Sheen says the Welsh National Theatre has no core funding and “it’ll stop” if Wales does not want it to continue. He made the comments on BBC Radio Wales on 13 December.",
+                                     "The company says it drew more than 100,000 people to its first productions, while some in the sector have questioned its Arts Council of Wales grant."
+                                 ],
+                        "article":  [
+                                        "The actor Michael Sheen has warned that the Welsh National Theatre, which he launched, has run out of core funding and may not survive without it.",
+                                        "Speaking on BBC Radio Wales, he said: “As it stands right now, we’ve got no funding. It’s up to Wales if they want us to keep going, because if they don’t, then it’ll stop.” He said the company’s funding had been for individual projects and described it as “lurching” from one production to the next.",
+                                        "He said he had been prepared to put £200,000 of his own money in to keep it going, though in the end he did not have to, and that the prospect had been a source of considerable stress.",
+                                        "The company was founded after National Theatre Wales closed in December 2024, following the end of its funding in April 2024, and Mr Sheen launched the replacement in January 2025. It has drawn more than 100,000 people to its first productions.",
+                                        "Some in the sector have questioned its Arts Council of Wales grant of almost £300,000; Mr Sheen rejects claims of preferential treatment and says it applied like other organisations. Outlets differ on tone, with some saying it faces imminent closure while his own quotes say it cannot continue in its current form."
+                                    ],
+                        "context":  "Arts organisations in Wales have faced funding pressures in recent years. The Arts Council of Wales distributes public money to the sector.",
+                        "perspectives":  "Mr Sheen says the company needs sustainable core funding. Some in the sector have questioned why it received a grant at all, a view he rejects.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/sheen-welsh-theatre.jpg",
+                                      "caption":  "Michael Sheen (file photo).",
+                                      "credit":  "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Michael Sheen."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/sheen-welsh-theatre-2.jpg",
+                                       "caption":  "Wales Millennium Centre, Cardiff (file photo).",
+                                       "credit":  "DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Wales Millennium Centre."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Nation.Cymru",
+                                            "url":  "https://nation.cymru/culture/michael-sheen-warns-welsh-national-theatre-needs-funding-to-survive"
+                                        },
+                                        {
+                                            "name":  "BroadwayWorld",
+                                            "url":  "https://www.broadwayworld.com/westend/article/Michael-Sheen-Warns-Welsh-National-Theatre-Will-Stop-Without-Sustainable-Funding-20261214"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts-rock-out",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "alexandra palace"
+                                 ],
+                        "headline":  "Josh Rock Out in First Round at Alexandra Palace as Doets and Owen Advance",
+                        "deck":  "Adam Gawlas won 3-1; Luke Humphries, Kevin Doets and Rob Owen all won 3-0",
+                        "body":  [
+                                     "Josh Rock suffered a first-round exit at the World Darts Championship, losing 3-1 to Adam Gawlas at Alexandra Palace.",
+                                     "Kevin Doets beat Dawid Herberg 3-0 and Rob Owen beat David Cameron by the same score. Niko Springer edged Bissell 3-2."
+                                 ],
+                        "article":  [
+                                        "Josh Rock was knocked out in the first round of the World Darts Championship on Wednesday, losing 3-1 to Adam Gawlas at Alexandra Palace, Sky Sports reported.",
+                                        "Elsewhere in the session, Kevin Doets beat Dawid Herberg 3-0 and Rob Owen defeated Canada’s David Cameron 3-0. Niko Springer beat Bissell 3-2 in a close match, and Christian Perez won 3-1 against Sebastian Bialecki.",
+                                        "Earlier results from the first-round sessions include Archie Self’s debut win over Cristo Reyes and Jonny Clayton’s 3-2 defeat to Joe Hunt. Raymond van Barneveld beat Gemma Hayter 3-1 for his first Alexandra Palace win in three years, and Luke Humphries beat Owen Bates 3-0, dropping just two legs.",
+                                        "Defending champion Luke Littler won his opener 3-0 against Christian Kist on 11 December.",
+                                        "The tournament continues through the Christmas period, with the final in the new year."
+                                    ],
+                        "context":  "Sky Sports described Rock’s defeat as a shock early exit. The World Darts Championship is played at Alexandra Palace in north London over the Christmas period.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/darts-rock-out.png",
+                                      "caption":  "Josh Rock in action (file photo).",
+                                      "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Josh Rock throwing darts."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/darts-rock-out-2.jpg",
+                                       "caption":  "Alexandra Palace, London (file photo).",
+                                       "credit":  "Jack Rose, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Alexandra Palace."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13624526/world-darts-championship-josh-rock-suffers-shock-early-exit-to-adam-gawlas-at-alexandra-palace-after-kevin-doets-wins"
+                                        },
+                                        {
+                                            "name":  "Sky Sports (live blog)",
+                                            "url":  "https://www.skysports.com/darts/live-blog/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "newcastle-new-stadium",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "newcastle united",
+                                     "stadium",
+                                     "football"
+                                 ],
+                        "headline":  "Newcastle Say Their Preferred Direction Is a £1.3bn Stadium Away From St James’ Park",
+                        "deck":  "The club says it is not a final decision; it would hold at least 66,000 and planning permission is expected to be a hurdle",
+                        "body":  [
+                                     "Newcastle United have said their preferred direction is to leave St James’ Park for a new stadium of at least 66,000 seats, reported at about £1.3bn. The club stresses it is not a final decision.",
+                                     "It says a stadium-led regeneration could be worth £2bn to the economy and create more than 26,000 jobs."
+                                 ],
+                        "article":  [
+                                        "Newcastle United have announced that the board has approved a preferred direction to move out of St James’ Park, where the club has played throughout its 134-year history, and build a new stadium. The club says this is not a final decision.",
+                                        "The new ground would hold at least 66,000 and cost about £1.3bn, according to reports, though some outlets round it to “£1bn+”. It forms part of a masterplan for the St James’ Quarter that would also bring new homes, leisure and commercial development. The club says a stadium-led regeneration could be worth £2bn to the economy and create more than 26,000 jobs.",
+                                        "One report names Leazes Park, part of a large green space running into the Town Moor, as a possible site and says planning permission could be a stumbling block, with local objections expected. The Telegraph reported that if the club cannot make a new stadium work, it will look again at expanding St James’ Park.",
+                                        "No design has been finalised. The club says the new year will bring consultations with architects and engineers and engagement with supporter groups."
+                                    ],
+                        "context":  "St James’ Park is hemmed in by the city centre, which limits expansion. Newcastle’s owners, backed by Saudi Arabia’s Public Investment Fund, have been looking at options for several years.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/newcastle-new-stadium.jpg",
+                                      "caption":  "St James’ Park (file photo).",
+                                      "credit":  "Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+                                      "alt":  "St James’ Park stadium."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/newcastle-new-stadium-2.jpg",
+                                       "caption":  "Newcastle upon Tyne (file photo).",
+                                       "credit":  "JimmyGuano, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Leazes Park."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Irish Examiner",
+                                            "url":  "https://www.irishexaminer.com/sport/soccer/arid-41951221.html"
+                                        },
+                                        {
+                                            "name":  "TNT Sports",
+                                            "url":  "https://www.tntsports.co.uk/football/premier-league/2026-2027/newcastle-united-announce-plans-new-world-class-stadium_sto23365173/story.shtml"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/sports/football/newcastle-confirm-13bn-move-to-new-66000-seat-stadium.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "munster-bristol",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "rugby union",
+                                     "champions cup",
+                                     "munster"
+                                 ],
+                        "headline":  "Munster Survive 12-Man Spell to Beat Bristol 15-14 and Stay Perfect in the Champions Cup",
+                        "deck":  "Alex Kendellen scored the winning try on Saturday at Ashton Gate; it was Munster’s first away win at an English club since 2022",
+                        "body":  [
+                                     "Munster beat Bristol 15-14 at Ashton Gate on Saturday 12 December to stay unbeaten in the Champions Cup, despite spending a spell with 12 players.",
+                                     "Alex Kendellen scored the decisive try in the 57th minute and JJ Hanrahan’s conversion proved the difference."
+                                 ],
+                        "article":  [
+                                        "Munster held off Bristol 15-14 at Ashton Gate on Saturday 12 December to stay perfect in this season’s Investec Champions Cup, according to RTÉ and The Irish Times.",
+                                        "They survived a first-half spell down to 12 men that produced a penalty try but no further damage. Bristol centre Matias Moroni was yellow-carded early in the second half for head contact, which set up a maul-driven score by Alex Kendellen in the 57th minute. JJ Hanrahan’s conversion proved decisive.",
+                                        "Bristol hit back late with a score from Harry Randall that cut the gap to one point but could not complete the comeback. It was Munster’s first away victory against an English club since December 2022.",
+                                        "This week, reports said two Champions Cup coaches faced scrutiny or possible bans over criticism of match officials, though details were not confirmed in the sources reviewed.",
+                                        "The result is from last weekend; Munster’s next fixture was not confirmed in the reports reviewed."
+                                    ],
+                        "context":  "The Champions Cup is European rugby union’s top club competition, contested by teams from England, France, Ireland, Scotland, Wales, Italy and South Africa.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/munster-bristol.jpg",
+                                      "caption":  "Munster supporters at a past match (file photo, 2006).",
+                                      "credit":  "Citizenkane_01, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Munster players."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/munster-bristol-2.jpg",
+                                       "caption":  "Ashton Gate, Bristol (file photo).",
+                                       "credit":  "SGGH, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Ashton Gate stadium."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ Sport",
+                                            "url":  "https://www.rte.ie/sport/rugby/2026/1212/1602719-champions-cup-bristol-v-munster-updates/"
+                                        },
+                                        {
+                                            "name":  "The Irish Times",
+                                            "url":  "https://www.irishtimes.com/sport/rugby/2026/12/12/bristol-v-munster-live-updates-follow-the-action-from-champions-cup/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "robot-table-tennis",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "robots",
+                                     "records",
+                                     "china",
+                                     "technology"
+                                 ],
+                        "headline":  "Humanoid Robot Moya Sets Guinness Record With 3,231 Table Tennis Rallies in a Row",
+                        "deck":  "The robot, built by Shanghai firm DroidUp, played a cooperative rally without missing",
+                        "body":  [
+                                     "A humanoid robot called Moya, made by DroidUp in Shanghai, has set a Guinness World Record by completing 3,231 consecutive table tennis rallies without missing.",
+                                     "The record-setting match was a cooperative rally rather than a competitive game."
+                                 ],
+                        "article":  [
+                                        "A humanoid robot has set a Guinness World Record for table tennis. Moya, built by the Shanghai company DroidUp, completed 3,231 consecutive rallies without a miss, according to a report published on 8 December.",
+                                        "The report stresses that the record-setting match was a cooperative rally, in which the aim was to keep the ball in play, rather than a competitive game against an opponent.",
+                                        "Guinness World Records has been logging a growing number of robot-related feats this year. A year-end roundup it published on 11 December covered a range of the year’s notable records, from a train-shaped chocolate sculpture to the woman with the longest hair.",
+                                        "Details of the test conditions were not available in the sources reviewed, and the claim comes from a blog summary of the record, so the Guinness entry itself should be consulted for the precise terms."
+                                    ],
+                        "context":  "Table tennis is a common test for robot perception and control because the ball moves fast and the robot must react in fractions of a second.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/robot-table-tennis.jpg",
+                                      "caption":  "NASA\u0027s Valkyrie humanoid robot (file photo; not the robot in this story).",
+                                      "credit":  "NASA/Bill Stafford, James Blair, Regan Geeseman, Public domain, via Wikimedia Commons",
+                                      "alt":  "A humanoid robot."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/robot-table-tennis-2.jpg",
+                                       "caption":  "A table tennis table (file photo).",
+                                       "credit":  "Pierre-Yves Beaudouin, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A table tennis table."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Mike Kalil blog",
+                                            "url":  "https://mikekalil.com/blog/robots-2026-guinness-world-records/"
+                                        },
+                                        {
+                                            "name":  "Guinness World Records",
+                                            "url":  "https://www.guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "christmas-getaway",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "travel",
+                                     "christmas",
+                                     "rail",
+                                     "roads"
+                                 ],
+                        "headline":  "RAC Expects 34.9 Million Car Trips Before Christmas as Rail Works Hit Some Stations",
+                        "deck":  "It would be the second-busiest festive getaway on record; Paddington and Birmingham New Street face disruption",
+                        "body":  [
+                                     "The RAC forecasts 34.9 million leisure car journeys before Christmas Day, which would be the second-busiest getaway on record, with the M25 anticlockwise named as a likely trouble spot.",
+                                     "Network Rail says Christmas Eve to 4 January is the quietest period on the railway, but engineering works affect Paddington and Birmingham New Street."
+                                 ],
+                        "article":  [
+                                        "Drivers are being warned to expect busy roads in the run-up to Christmas. The RAC forecasts 34.9 million leisure car journeys before Christmas Day, which would make this year’s getaway the second busiest on record. The M25 anticlockwise, between junction 17 for Maple Cross and junction 12 for the M3, is named as a likely trouble spot.",
+                                        "Network Rail says the period from Christmas Eve to 4 January is the quietest on the railway, with no passenger trains on Christmas Day and very few on Boxing Day.",
+                                        "Planned engineering works will still affect some journeys. Disruption at London Paddington is expected from 27 December to 3 January inclusive, and Birmingham New Street is closed from Christmas Eve until 28 December. Passengers at Huddersfield face disruption from Christmas Day to 1 February as the Transpennine Route Upgrade enters its final phase.",
+                                        "TransPennine Express has warned of possible disruption from planned RMT conductor strike action, while a London Tube strike was called off earlier this week.",
+                                        "The Met Office outlook is for a mild start to the week followed by wetter, windier weather before Christmas; check the latest warnings before travelling."
+                                    ],
+                        "context":  "The days before Christmas are among the busiest for UK roads, and Network Rail schedules major engineering work in the quiet period after the holiday.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/christmas-getaway.jpg",
+                                      "caption":  "The Dartford Crossing on the M25 (file photo).",
+                                      "credit":  "Richard Bird, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Traffic on a motorway."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/christmas-getaway-2.jpg",
+                                       "caption":  "A railway station (file photo).",
+                                       "credit":  "Jeff Hitchcock, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "A busy railway station."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/uk-drivers-issued-major-traffic-000113559.html"
+                                        },
+                                        {
+                                            "name":  "AOL (Network Rail)",
+                                            "url":  "https://www.aol.co.uk/articles/network-rail-issues-warning-brits-103100000.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "largest-scorpion",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "fossils",
+                                     "scorpions",
+                                     "natural history museum"
+                                 ],
+                        "headline":  "Fossils Held for 150 Years Reveal the Largest Scorpion Known, About a Metre Long",
+                        "deck":  "Praearcturus gigas lived about 415 million years ago, before trees existed",
+                        "body":  [
+                                     "Researchers using modern techniques have confirmed that fossils held for more than 150 years at the Natural History Museum belong to Praearcturus gigas, the largest scorpion known, estimated at about a metre in length.",
+                                     "No complete specimen has been found, so the size is an estimate."
+                                 ],
+                        "article":  [
+                                        "Fossils kept in the collection of the Natural History Museum in London for more than 150 years have been identified as the remains of the largest scorpion known to science, according to a study published in the journal Palaeontology.",
+                                        "The animal, Praearcturus gigas, lived about 415 million years ago in the Devonian period. Researchers estimate it was around a metre long, with pincers more than 16 centimetres long. The estimate comes from partial remains, since no complete specimen showing the animal from head to tail has been recovered.",
+                                        "The team used modern analytical methods, including CT scanning, and compared the fossils with newly described species. A key comparison was Eramoscorpius, a well-preserved scorpion from Silurian rocks in Canada. The fossils may also hint that the giant had a partly aquatic lifestyle.",
+                                        "Some outlets have compared it to a dog or a coffee table in size. The Natural History Museum’s own release says perhaps one metre, and the evidence does not support the larger comparisons.",
+                                        "The research was reported by the museum and the University of Manchester earlier in the year and was revisited by ScienceDaily this week."
+                                    ],
+                        "context":  "Early scorpions were among the first animals to move onto land or to live at the water’s edge. The Devonian is sometimes called the Age of Fishes.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/largest-scorpion.jpg",
+                                      "caption":  "Fossil specimens and drawings of Praearcturus gigas (file image).",
+                                      "credit":  "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "A fossil scorpion."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/largest-scorpion-2.jpg",
+                                       "caption":  "The Natural History Museum, London (file photo).",
+                                       "credit":  "Daniel Lu (User:dllu), CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Natural History Museum."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Natural History Museum",
+                                            "url":  "https://www.nhm.ac.uk/discover/news/2026/june/worlds-largest-scorpion-revealed-415-million-year-old-fossils.html"
+                                        },
+                                        {
+                                            "name":  "University of Manchester",
+                                            "url":  "https://www.manchester.ac.uk/about/news/worlds-largest-scorpion-revealed-from-415-million-year-old-fossils/"
+                                        },
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "roman-telescope-images",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "telescopes",
+                                     "nasa",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Roman Space Telescope’s First Images Include a Mosaic of 300 Million Stars",
+                        "deck":  "NASA’s new wide-field observatory launched on 30 August and is due to begin full science operations by 1 January",
+                        "body":  [
+                                     "NASA has released the first seven science images from the Nancy Grace Roman Space Telescope, including the Orion Nebula, the Carina Nebula and the core of the Milky Way. One mosaic contains about 300 million stars.",
+                                     "The telescope, launched on a Falcon Heavy on 30 August, is still being commissioned."
+                                 ],
+                        "article":  [
+                                        "NASA’s Nancy Grace Roman Space Telescope has shown its first images, released at the American Geophysical Union meeting in San Francisco on 7 December.",
+                                        "The seven images include the Orion Nebula, the Large Magellanic Cloud, the Carina Nebula, the centre of the Milky Way, the galaxy cluster Abell 3128 and the galaxy Fornax A. One mosaic contains about 300 million stars.",
+                                        "Roman launched on 30 August 2026 on a SpaceX Falcon Heavy rocket. It is still being commissioned and is set to begin full scientific operations by 1 January 2027.",
+                                        "Orion had already been imaged by Hubble and Webb, and one preview noted that the first images were not a discovery. Their significance is the size of the field of view, much wider than Hubble’s, and the speed at which the telescope can cover the sky. Its 2.4-metre mirror is smaller than Webb’s.",
+                                        "Astronomers plan to use Roman to survey huge areas of sky for studies of dark energy, planets and galaxy evolution."
+                                    ],
+                        "context":  "The telescope is named after Nancy Grace Roman, NASA’s first chief astronomer, who is sometimes called the mother of Hubble.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/roman-telescope-images.jpg",
+                                      "caption":  "The Nancy Grace Roman Space Telescope (file photo).",
+                                      "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                      "alt":  "The Roman Space Telescope."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/roman-telescope-images-2.jpg",
+                                       "caption":  "The Orion Nebula (file photo).",
+                                       "credit":  "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team, Public domain, via Wikimedia Commons",
+                                       "alt":  "The Orion Nebula."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NASA Science",
+                                            "url":  "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html"
+                                        },
+                                        {
+                                            "name":  "Space Policy Online",
+                                            "url":  "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cancer-sugar-mice",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cancer",
+                                     "research",
+                                     "melanoma"
+                                 ],
+                        "headline":  "Compound That Makes Cancer Cells Overeat Sugar Kills Most Melanoma Cells in Mice",
+                        "deck":  "The University of Texas at Austin study, in Nature Chemical Biology, is preclinical; separate studies report immune-system advances",
+                        "body":  [
+                                     "Researchers at the University of Texas at Austin report a compound that makes cancer cells consume more sugar. In mice with melanoma it killed most cancer cells with much less effect on healthy ones.",
+                                     "The work is at an early stage and has not been tested in people."
+                                 ],
+                        "article":  [
+                                        "A team at the University of Texas at Austin has reported a compound that pushes cancer cells to take up more sugar, with fatal results for the cells. The study appeared in Nature Chemical Biology, and was covered by ScienceDaily on 9 December.",
+                                        "In mice with melanoma, the treatment killed most cancer cells while having considerably less impact on non-cancerous cells. The results are preclinical, meaning they have not been tested in people.",
+                                        "Other December studies point in a similar early-stage direction. A University of Basel-led team reported in Nature that a protein holds back the immune response to cancer, and removing it strengthened the response and slowed tumour growth in mice. An RCSI-led team reported that an experimental mRNA vaccine shrank childhood cancer tumours by 70 per cent in preclinical tests.",
+                                        "Researchers routinely caution that most results in mice do not translate into treatments for patients. The more clinically advanced news this month was the phase three result for a personalised melanoma vaccine, covered separately in this edition.",
+                                        "The next steps for the sugar study would be safety work and further animal studies before any human trial could be considered."
+                                    ],
+                        "context":  "Cancer cells often consume far more glucose than normal cells, a feature researchers have long tried to exploit.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/cancer-sugar-mice.jpg",
+                                      "caption":  "Cultured cancer cells with and without glucose (file image).",
+                                      "credit":  "Axislit, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Cancer cells."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/cancer-sugar-mice-2.png",
+                                       "caption":  "Killer T cells surrounding a cancer cell (file image).",
+                                       "credit":  "The National Institutes of Health, Public domain, via Wikimedia Commons",
+                                       "alt":  "A laboratory."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+                                        },
+                                        {
+                                            "name":  "University of Basel",
+                                            "url":  "https://www.unibas.ch/en/News-Events/News/Uni-Research/Researchers-discover-a-brake-on-cancer-immunity-and-how-to-release-it--immune-therapy.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tigers-conservation",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "conservation",
+                                     "tigers",
+                                     "climate"
+                                 ],
+                        "headline":  "Tigers, Condors and Pupfish Lead a Year of Conservation Wins",
+                        "deck":  "WWF says wild tiger numbers in Asia have risen by almost 70 per cent since 2010, though its Living Planet Report remains grim overall",
+                        "body":  [
+                                     "WWF’s year-end review says the number of wild tigers has risen from around 3,200 to about 5,700 since 2010. Other recoveries include California condors, now more than 600, and a desert pupfish.",
+                                     "WWF’s Living Planet Report 2026 still finds the average monitored wildlife population down 73 per cent."
+                                 ],
+                        "article":  [
+                                        "Conservation groups are pointing to several recoveries as the year ends. WWF’s year-end review says the number of tigers in Asia has climbed to about 5,700, up from around 3,200 in 2010, an increase of nearly 70 per cent, a figure Euronews also reported.",
+                                        "The California condor population has grown to more than 600 birds, most flying free, and a condor treated for severe wing fractures at the Oregon Zoo was released this month. An NPS survey found 137 pupfish in October, up from 38 in spring 2025, after earthquakes hit their cavern habitat. Euronews also reported on the sei whale and Arabian oryx, with more than 1,200 mature oryx now in the wild.",
+                                        "WWF also calls the monarch butterfly rebound promising, citing a survey of the forests where they overwinter.",
+                                        "The good news sits against a grim backdrop. WWF’s Living Planet Report 2026 found that the average monitored wildlife population has fallen by 73 per cent, while highlighting recoveries in tigers, sea turtles, tuna and elephants.",
+                                        "Conservationists stress that the gains are fragile and depend on continued habitat protection and funding."
+                                    ],
+                        "context":  "The Living Planet Index tracks thousands of monitored wildlife populations. Recoveries of individual species show that targeted conservation can work even while overall declines continue.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/tigers-conservation.jpg",
+                                      "caption":  "A Bengal tiger (file photo).",
+                                      "credit":  "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A tiger."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/tigers-conservation-2.jpg",
+                                       "caption":  "A California condor (file photo).",
+                                       "credit":  "Don Graham from Redlands, CA, USA - God bless it!, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A California condor."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "WWF",
+                                            "url":  "https://www.worldwildlife.org/news/stories/conservation-highlights-of-2026/"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back"
+                                        },
+                                        {
+                                            "name":  "KTVZ",
+                                            "url":  "https://ktvz.com/news/2026/12/15/oregon-zoo-repairs-broken-wing-sends-condor-soaring"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "openai-beal-claim",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "mathematics",
+                                     "openai"
+                                 ],
+                        "headline":  "OpenAI Says One of Its Models Proved Beal’s Conjecture; Independent Checks Are Under Way",
+                        "deck":  "A Lean check has passed, but mathematicians say that does not settle whether it proves what the papers claim",
+                        "body":  [
+                                     "OpenAI announced on 16 December that an unreleased model had proved Beal’s conjecture, a problem carrying a $1m prize. The claim has not been independently verified.",
+                                     "MIT’s Andrew Sutherland reported that the proof passed computer checks in Lean, but cautioned that whether it matches the papers’ claim is a separate question."
+                                 ],
+                        "article":  [
+                                        "OpenAI says one of its models has proved Beal’s conjecture, a number theory problem that has been open for more than three decades, but the claim has not been independently verified, according to Euronews and TRT World.",
+                                        "The proof was reportedly written by an unreleased internal model, so outsiders cannot test the system directly. It was formalised in Lean, a proof-checking language, and MIT’s Andrew Sutherland reported that it passed independent computer checks. He cautioned that whether the proof is what the papers claim is “a separate question, not settled by these checks”.",
+                                        "One report says the Lean proof differs from the one in the first paper, so checking the Lean files does not check the paper. Reviewers must also confirm that the Lean statement matches Beal’s conjecture.",
+                                        "Reaction from mathematicians has so far been sparse. Abhishek Saha of Queen Mary University of London praised the result on X without saying he had checked it. OpenAI’s earlier batch of claims on 12 December drew sceptical responses, and its claims related to the Navier-Stokes equations and the Riemann hypothesis have also not been verified.",
+                                        "The $1 million prize is not in play yet, because it requires a peer-reviewed proof and a waiting period after publication. The same batch of claims also includes a new proof of Fermat’s Last Theorem, which one source says follows from Beal’s conjecture."
+                                    ],
+                        "context":  "Beal’s conjecture, posed by Andrew Beal in the 1990s, concerns equations of the form A to the power x plus B to the power y equals C to the power z. Lean is software that checks the logic of formal proofs line by line.",
+                        "perspectives":  "OpenAI says its model has proved the conjecture. Mathematicians say the claim is unverified and that a passing Lean check is not the same as a reviewed proof.",
+                        "image":  {
+                                      "url":  "images/2026-12-17-midday/openai-beal-claim.jpg",
+                                      "caption":  "A San Francisco building associated with OpenAI (file photo).",
+                                      "credit":  "Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "The OpenAI logo."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-midday/openai-beal-claim-2.jpg",
+                                       "caption":  "Mathematics on a blackboard (file photo).",
+                                       "credit":  "Jacob Rus, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A blackboard with equations."
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge"
+                                        },
+                                        {
+                                            "name":  "TRT World",
+                                            "url":  "https://www.trtworld.com/article/3d246d009c85"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Bank of England Rate Decision Due at Noon",
+                       "text":  "The Bank’s last scheduled decision of 2026 is due at 12:00. Most forecasters expect Bank Rate to rise from 4 per cent to 4.25 per cent, though some economists expect a hold.",
+                       "source":  {
+                                      "name":  "IG",
+                                      "url":  "https://www.ig.com/uk/learn/trading/uk-interest-rates-bank-of-england-december-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Princess Diana’s “Revenge Dress” Sells for $7.2 Million",
+                       "text":  "Sotheby’s sold the black dress for about $7.2 million including fees, a record for a fashion garment at auction. The hammer price was $5.8 million against a high estimate of $300,000.",
+                       "source":  {
+                                      "name":  "CNBC",
+                                      "url":  "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "South Korea’s Lee to Meet Trump at Mar-a-Lago",
+                       "text":  "President Lee Jae Myung will hold a summit with Donald Trump on Friday at Mar-a-Lago, according to Seoul’s national security adviser. Reuters also reports the two sides are eyeing a 2027 announcement of a target year for wartime command transfer.",
+                       "source":  {
+                                      "name":  "Yahoo News (Reuters bulletin)",
+                                      "url":  "https://sg.news.yahoo.com/latest-news-bulletin-december-16th-110015768.html"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "EU Leaders Back Next Step for Ukraine’s Membership",
+                       "text":  "EU leaders backed a step in Ukraine’s membership process at their Brussels summit, though Ukraine’s budget shortfall remained unresolved, according to news bulletins.",
+                       "source":  {
+                                      "name":  "Yahoo News (Reuters bulletin)",
+                                      "url":  "https://sg.news.yahoo.com/latest-news-bulletin-december-16th-110015768.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Met Police Investigating Threatening Emails to Mosques",
+                       "text":  "The Met Police is investigating threatening emails sent to mosques and Muslim schools across the UK and says there is currently no information to suggest an actual threat to those venues.",
+                       "source":  {
+                                      "name":  "Religion Media Centre",
+                                      "url":  "https://religionmediacentre.org.uk/morning-news-bulletin/religion-news-17-december-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "FTSE 100 Falls for a Fifth Session",
+                       "text":  "The index fell 1.02 per cent to 10,496.61 on Wednesday, its fifth straight loss after a record close a week earlier, as softer UK inflation reduced bets on a rate rise.",
+                       "source":  {
+                                      "name":  "Business Recorder",
+                                      "url":  "https://www.brecorder.com/news/40454007/ftse-100-falls-1pc-ahead-of-boe-rate-decision"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Brain May Have a Natural Defence Against Aggressive Tumours",
+                       "text":  "ScienceDaily lists a 15 December report that the brain may have a natural defence against aggressive brain tumours. The work is at an early research stage.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Electron Waves Trapped Inside a Metal for the First Time",
+                       "text":  "Columbia University researchers report trapping electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/news/top/science/"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Hidden Bone-Building Switch Found in Mice",
+                       "text":  "A Leipzig team has identified a molecular switch that helps build stronger bones while preventing breakdown. Results so far are in mice, and it may inform osteoporosis research.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Broadway Musical Galileo to Close Five Weeks After Opening",
+                       "text":  "The Broadway musical Galileo will close only five weeks after opening, following poor reviews, ArtsJournal reported on 14 December.",
+                       "source":  {
+                                      "name":  "ArtsJournal",
+                                      "url":  "https://www.artsjournal.com/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Taylor Swift Tops Amazon Music’s 2026 Artist List",
+                       "text":  "Amazon Music named Taylor Swift its most popular artist of 2026, while Apple Music published its own most-streamed list that included Drake.",
+                       "source":  {
+                                      "name":  "Life.liga.net",
+                                      "url":  "https://life.liga.net/en/culture"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Samsung Unveils $130 Billion Chipmaking Plan",
+                       "text":  "Samsung’s $130 billion chipmaking plan fuelled fresh optimism about AI demand, according to reports on 17 December.",
+                       "source":  {
+                                      "name":  "IOL",
+                                      "url":  "https://iol.co.za/news/world/2026-12-17-samsungs-130-billion-chipmaking-plan-fuels-fresh-ai-optimism/"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Oxford Team Reports Semiconductor Mechanism Relevant to Solar Cells",
+                       "text":  "An Oxford and Wuhan University study in Nature, published on 28 October, found bismuth sulphide sidesteps a trade-off between absorbing light and keeping charges alive. It shows a mechanism rather than a finished solar cell.",
+                       "source":  {
+                                      "name":  "University of Oxford",
+                                      "url":  "https://www.ox.ac.uk/news/2026-10-28-semiconductor-breakthrough-overcomes-major-challenge-in-capturing-solar-energy"
+                                  }
+                   }
+               ]
+}
