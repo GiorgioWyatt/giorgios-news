@@ -1,0 +1,1574 @@
+{
+    "label":  "Morning Edition",
+    "number":  17,
+    "publishedAt":  "2026-12-17T10:45:00+00:00",
+    "stories":  [
+                    {
+                        "id":  "pristine-galaxy",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "galaxies",
+                                     "astronomy",
+                                     "big bang"
+                                 ],
+                        "headline":  "Galaxy Found That Is Almost Untouched Since the Big Bang",
+                        "deck":  "A chance observation reveals gas with almost none of the elements made by later generations of stars",
+                        "body":  [
+                                     "Astronomers have identified the most chemically pristine galaxy ever observed. Called UMP-DLA-1, its gas is almost entirely the hydrogen and helium made in the Big Bang, with carbon about 11,000 times rarer than in the Solar System.",
+                                     "The result, published in Nature on 16 December, was found by chance using the Gemini South telescope in Chile. It is seen as it was about 1.1 billion years after the Big Bang."
+                                 ],
+                        "article":  [
+                                        "A team using the Gemini South telescope in Chile has found a galaxy whose gas is the closest to the raw material of the Big Bang that astronomers have ever measured. The galaxy, named UMP-DLA-1, is described in a paper published in Nature on 16 December.",
+                                        "The discovery was a surprise. It turned up during observations for a programme called GHOSTLy, which uses the Gemini High-Resolution Optical SpecTrograph (GHOST) on Gemini South. The galaxy was not seen directly. Instead, its gas absorbed some of the light from a much more distant, brighter object, a quasar, and the pattern of absorption acts like a fingerprint of the elements present.",
+                                        "That fingerprint showed almost nothing but hydrogen and helium, the two elements formed in the first minutes after the Big Bang. Heavier elements such as carbon and oxygen, which are made inside stars and scattered when they die, were extremely scarce. The researchers report that carbon is about 11,000 times rarer than in the Solar System.",
+                                        "The galaxy is observed as it was roughly 1.1 billion years after the Big Bang. According to the reports, it probably contains fewer than 10,000 stars, compared with the 100 to 400 billion in the Milky Way, and those stars are too faint to be seen directly.",
+                                        "Why does it matter? With so little carbon and oxygen, gas cools poorly, which makes it harder to form small, long-lived stars. Researchers say the find rules out some models in which the earliest generation of stars, known as Population III stars, spread heavy elements widely through their surroundings, and it opens a new category of object to study. Outlets give slightly different titles for the Nature paper, so readers wanting to cite it should check the journal listing.",
+                                        "The team says it hopes to search for more such galaxies using the same method, which relies on background quasars rather than on spotting faint starlight."
+                                    ],
+                        "context":  "Almost every element heavier than helium was made inside stars. Finding gas that has barely been enriched lets astronomers study conditions close to the very first generations of stars and galaxies.",
+                        "sources":  [
+                                        {
+                                            "name":  "Durham University",
+                                            "url":  "https://www.durham.ac.uk/news-events/latest-news/2026/12/astronomers-discover-most-chemically-pristine-galaxy-ever-seen-/"
+                                        },
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html"
+                                        },
+                                        {
+                                            "name":  "EurekAlert",
+                                            "url":  "https://www.eurekalert.org/news-releases/1156074"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/pristine-galaxy.jpg",
+                                      "caption":  "Artist’s impression of a quasar, the type of bright background light that revealed the galaxy’s gas (illustration).",
+                                      "credit":  "ESO/M. Kornmesser, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Artist’s impression of a quasar, the type of bright background light that revealed the galaxy’s gas."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/pristine-galaxy-2.jpg",
+                                       "caption":  "The Gemini South telescope in Chile, used to find the galaxy.",
+                                       "credit":  "International Gemini Observatory/NOIRLab/NSF/AURA/M. Paredes, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "The Gemini South telescope in Chile, used to find the galaxy."
+                                   }
+                    },
+                    {
+                        "id":  "burnham-ten-year-plan",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "public spending"
+                                 ],
+                        "headline":  "Burnham Sets Out Ten-Year Plan With Spending Cuts and EU Options",
+                        "deck":  "The Prime Minister says some budgets will be cut to pay for lower bills and other priorities",
+                        "body":  [
+                                     "Andy Burnham is presenting his ten-year plan today. He has said it will include cuts in some areas to pay for priorities elsewhere, but when asked how he would fund the measures he said only: “We’ll set it out.”",
+                                     "Reports say it will offer options for long-term relations with the EU, from rejoining to a Swiss-style model, without choosing one."
+                                 ],
+                        "article":  [
+                                        "Prime Minister Andy Burnham is due to set out his ten-year plan for the country today, a document he has described as a reset for Britain stretching into the mid-2030s. Reuters and the Times report that it will include spending cuts to help pay for its policies.",
+                                        "Mr Burnham has spoken of “re-prioritisation” rather than a general squeeze. Asked how the measures would be paid for, he said only: “We’ll set it out.” Reports say the plan will not include a roadmap for cutting taxes, which are estimated to be at their highest level since the Second World War, but will look at reducing other costs for households such as energy bills. The Times also reports proposals for greater public control of utilities.",
+                                        "On Europe, the plan is expected to lay out several options for the UK’s long-term relationship with the EU without endorsing any single one. One report says the options range from a Swiss-style arrangement to full rejoining. Rejoining would need the unanimous backing of all 27 EU member states.",
+                                        "Kemi Badenoch, the Conservative leader, has called the plan “an expensive and time-consuming socialist wish list”. An Associated Press analysis notes that Mr Burnham may not have a decade in office in which to carry it out.",
+                                        "The government has not yet published the full detail. Further reaction is expected from the other parties, from business groups and from the Treasury’s forecasters once the numbers are available."
+                                    ],
+                        "context":  "Mr Burnham became Prime Minister this year. Ten-year plans give a government a long-term framework, but later governments and Parliaments are not bound by them.",
+                        "perspectives":  "Supporters say a long-term plan gives businesses and public services certainty and that re-prioritising spending is a normal part of government. Critics, including the Conservatives, say it will be expensive and has not been fully costed, while some on the left may resist cuts to any budgets.",
+                        "sources":  [
+                                        {
+                                            "name":  "MoneyWeek live",
+                                            "url":  "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan"
+                                        },
+                                        {
+                                            "name":  "Brit Brief",
+                                            "url":  "https://britbrief.co.uk/politics/policymaking/burnhams-10-year-plan-tax-cuts-cheaper-bills-spending-cuts.html"
+                                        },
+                                        {
+                                            "name":  "Associated Press via NY1",
+                                            "url":  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/17/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a-decade-to-enact-it"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/burnham-ten-year-plan.jpg",
+                                      "caption":  "Prime Minister Andy Burnham (official portrait).",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Prime Minister Andy Burnham."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/burnham-ten-year-plan-2.jpg",
+                                       "caption":  "10 Downing Street (file photo).",
+                                       "credit":  "Sergeant Tom Robinson RLC, OGL v1.0, via Wikimedia Commons",
+                                       "alt":  "10 Downing Street."
+                                   }
+                    },
+                    {
+                        "id":  "boe-rate-decision",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bank of england",
+                                     "interest rates",
+                                     "mortgages",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Bank of England Decides on Interest Rates at Noon",
+                        "deck":  "Most economists expect a quarter-point rise to 4.25 per cent, though the call is close",
+                        "body":  [
+                                     "The Bank of England announces its final interest-rate decision of 2026 at noon. Bank Rate is 4 per cent after a rise from 3.75 per cent on 5 November, the first increase since 2023.",
+                                     "A Reuters poll found 34 of 60 economists expected a rise to 4.25 per cent, though Barclays says rates could be held."
+                                 ],
+                        "article":  [
+                                        "The Bank of England’s Monetary Policy Committee announces its last decision of the year at 12:00 today. Bank Rate stands at 4 per cent, after the committee raised it from 3.75 per cent on 5 November, its first increase since 2023.",
+                                        "Forecasters are divided but lean towards another rise. A Reuters poll on 11 December found 34 of 60 economists expecting an increase to 4.25 per cent. Markets have priced roughly a 75 to 80 per cent chance of a quarter-point rise. Barclays has said the Bank could instead leave rates unchanged at 4 per cent. None of the sources consulted expects a cut.",
+                                        "The latest data are mixed. Inflation held at 3.6 per cent in November, below the 3.7 per cent that most economists expected, helped by falling petrol prices. But the energy price cap rises by 26 per cent on 1 January, and one report says the Bank’s own projections show inflation climbing towards 5 per cent next spring. Governor Andrew Bailey has suggested the peak could be lower after oil and energy prices fell.",
+                                        "A rise would feed through to people with variable-rate and tracker mortgages and to those remortgaging, while savers would see better returns. The FTSE 100 fell to a two-week low on 16 December ahead of the decision.",
+                                        "The next decision is due on 4 February 2027, alongside a new Monetary Policy Report."
+                                    ],
+                        "context":  "Bank Rate sets the cost of borrowing across the economy. The Bank raises it to bring inflation back towards its 2 per cent target and lowers it to support growth.",
+                        "sources":  [
+                                        {
+                                            "name":  "IG",
+                                            "url":  "https://www.ig.com/uk/learn/trading/uk-interest-rates-bank-of-england-december-2026"
+                                        },
+                                        {
+                                            "name":  "MoneyWeek live",
+                                            "url":  "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
+                                        },
+                                        {
+                                            "name":  "Portfolio Adviser",
+                                            "url":  "https://portfolio-adviser.com/uk-inflation-data-throws-a-curveball-ahead-of-monetary-policy-meeting/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/boe-rate-decision.jpg",
+                                      "caption":  "The Bank of England in the City of London (file photo).",
+                                      "credit":  "acediscovery, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "The Bank of England in the City of London."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/boe-rate-decision-2.jpg",
+                                       "caption":  "Bank of England Governor Andrew Bailey (official portrait).",
+                                       "credit":  "UK Government, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Bank of England Governor Andrew Bailey."
+                                   }
+                    },
+                    {
+                        "id":  "bbc-levy-rates",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bbc",
+                                     "licence fee",
+                                     "uk politics"
+                                 ],
+                        "headline":  "BBC Levy Could Be Enforced Through Civil Courts, Times Reports",
+                        "deck":  "A reduced £100 rate would apply to benefit claimants and under-25s, the paper says",
+                        "body":  [
+                                     "The government’s plan to replace the TV licence with a household levy has new detail. The Times reports that the £150 charge could be enforced through civil proceedings, with a reduced £100 rate for benefit claimants and under-25s.",
+                                     "The plan has been criticised by Reform UK and the Conservatives. Ministers say most households would pay less than the current £180 fee."
+                                 ],
+                        "article":  [
+                                        "New details have emerged of the government’s proposal to replace the television licence fee with a charge on every household. The Times reports that the proposed £150 levy could be enforced through civil proceedings rather than the criminal courts, and that people claiming benefits and those under 25 would pay a reduced rate of £100.",
+                                        "The detail has not been confirmed by the government. Culture Secretary Lisa Nandy has said a white paper setting out the preferred model will be published before Christmas, and she has ruled out both full commercialisation of the BBC and funding from general taxation.",
+                                        "Opposition has been strong. Reform UK says it will challenge the plan in court, and its MP Lee Anderson said he was willing to be arrested rather than pay. Conservative leader Kemi Badenoch calls it a poll tax. The Liberal Democrats have said they will oppose legislation.",
+                                        "Prime Minister Andy Burnham argues that the public would get a permanently lower fee, £150 against the current £180. Supporters of the idea note that about 80 per cent of households currently pay the licence fee while an estimated 95 per cent use BBC services.",
+                                        "Any new charge would need an Act of Parliament. The BBC’s royal charter runs out at the end of December 2027, which sets the timetable for a decision."
+                                    ],
+                        "context":  "The licence fee has funded the BBC since its early days. As more viewers move to streaming, successive governments have looked for alternatives.",
+                        "perspectives":  "Supporters say a flat levy is cheaper for most payers and reflects near-universal use of BBC services. Opponents say it is a new tax on people who may not use the BBC, and some prefer a subscription model.",
+                        "sources":  [
+                                        {
+                                            "name":  "MoneyWeek live",
+                                            "url":  "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/household-levy-fund-bbc-being-084819800.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/bbc-levy-rates.jpg",
+                                      "caption":  "New Broadcasting House, the BBC’s London headquarters (file photo).",
+                                      "credit":  "Alexander Svensson, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "New Broadcasting House, the BBC’s London headquarters."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/bbc-levy-rates-2.jpg",
+                                       "caption":  "Culture Secretary Lisa Nandy (official portrait).",
+                                       "credit":  "Lauren Hurley / No 10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Culture Secretary Lisa Nandy."
+                                   }
+                    },
+                    {
+                        "id":  "inflation-energy-cap",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cost of living",
+                                     "inflation",
+                                     "energy bills",
+                                     "fuel prices"
+                                 ],
+                        "headline":  "Inflation Holds at 3.6 Per Cent but Energy Bills Jump in January",
+                        "deck":  "Cheaper petrol offset dearer food in November, but the price cap rises by 26 per cent on 1 January",
+                        "body":  [
+                                     "UK inflation was unchanged at 3.6 per cent in November, below the 3.7 per cent most economists expected. Petrol fell 8.7p to 166p a litre, while food inflation rose to 1.5 per cent.",
+                                     "The energy price cap rises 26 per cent on 1 January, and forecasters say inflation could reach about 4 per cent early next year."
+                                 ],
+                        "article":  [
+                                        "Consumer price inflation held at 3.6 per cent in the 12 months to November, the Office for National Statistics said. Most economists had expected a rise to 3.7 per cent, so the figure came as a modest surprise.",
+                                        "Falling fuel costs helped. The average price of petrol dropped by 8.7p to 166p a litre between October and November. Pushing the other way, food and non-alcoholic drinks inflation rose to 1.5 per cent from 0.9 per cent in October, with the ONS pointing to items including crisps, cakes, cheddar, frozen prawns and fresh berries.",
+                                        "The bigger concern is the new year. The energy price cap goes up by 26 per cent on 1 January. Matt Swannell of the EY Item Club said headline inflation is still set to rise to 4 per cent in the new year. Schroders economist David Rees said inflation is unlikely to peak before mid-2027.",
+                                        "Not everyone agrees on how high it will go. Bank of England Governor Andrew Bailey has suggested the peak could be lower after oil and energy prices fell.",
+                                        "The figures arrived a day before the Bank of England’s interest-rate decision. The next inflation release is due on 20 January."
+                                    ],
+                        "context":  "Inflation measures how fast prices rise. Even when it stays flat, prices remain higher than a year ago, which is why households feel the squeeze after earlier rises.",
+                        "sources":  [
+                                        {
+                                            "name":  "Office for National Statistics",
+                                            "url":  "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+                                        },
+                                        {
+                                            "name":  "Deeside.com",
+                                            "url":  "https://www.deeside.com/uk-inflation-unchanged-at-3-6-in-november-as-petrol-falls-and-food-goes-up/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/inflation-energy-cap.jpg",
+                                      "caption":  "The Office for National Statistics building in Newport, which publishes the inflation figures (file photo).",
+                                      "credit":  "M J Roscoe, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "The Office for National Statistics building in Newport, which publishes the inflation figures."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/inflation-energy-cap-2.jpg",
+                                       "caption":  "An electricity meter (file photo).",
+                                       "credit":  "Greg Goebel from Loveland CO, USA, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "An electricity meter."
+                                   }
+                    },
+                    {
+                        "id":  "poundland-rescued",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "poundland",
+                                     "retail",
+                                     "jobs",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Poundland Rescued From Administration in Last-Minute Deal",
+                        "deck":  "A Blackburn-based investor buys the whole chain, saving around 10,500 jobs",
+                        "body":  [
+                                     "Poundland has been bought out of administration by an investment group led by property entrepreneur Salim Patel, of the Blackburn firm Adhan Group. Completion is expected in about six weeks.",
+                                     "The sale covers all of its stores in Britain and the Isle of Man and 40 Dealz stores in Ireland, with about 10,500 jobs."
+                                 ],
+                        "article":  [
+                                        "Poundland and Dealz Ireland have been bought out of administration in a last-minute rescue by an investment vehicle led by Salim Patel of Adhan Group, a property firm based in Blackburn. The administrators expect the deal to complete in about six weeks. The price has not been disclosed.",
+                                        "The sale covers Poundland’s whole store network in Britain and the Isle of Man, 40 Dealz stores in Ireland, distribution centres and offices. Coverage puts the figure at roughly 600 stores and 10,000 to 10,500 jobs. Administrators AlixPartners kept all stores trading through the Christmas period.",
+                                        "Poundland entered administration on 25 November after a sale process failed. Its owner, Gordon Brothers, bought the chain for £1 last year. Reports say several earlier bidders withdrew and that administrators had prepared for a break-up sale in which groups of stores might have gone to chains such as Tesco, B\u0026M or Lidl.",
+                                        "A spokesperson for Adhan Group said the new owner intends to work with the current management team, led by Barry Williams. How many stores will remain open under the new owner has not been set out in the sources seen."
+                                    ],
+                        "context":  "Poundland was once a fixture of British high streets as a single-price retailer. Rising costs and competition from supermarkets and online sellers have squeezed discount chains.",
+                        "sources":  [
+                                        {
+                                            "name":  "RTÉ",
+                                            "url":  "https://www.rte.ie/news/business/2026/1217/1603206-poundland-bought-out-of-administration/"
+                                        },
+                                        {
+                                            "name":  "Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/poundland-bought-administration-last-minute-082248421.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/poundland-rescued.jpg",
+                                      "caption":  "The Poundland logo.",
+                                      "credit":  "Poundland (company logo), Public domain, via Wikimedia Commons",
+                                      "alt":  "The Poundland logo."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/poundland-rescued-2.jpg",
+                                       "caption":  "Blackburn, the Lancashire town where the buyer, Adhan Group, is based (file photo of Blackburn Cathedral).",
+                                       "credit":  "Stephen Craven, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Blackburn, the Lancashire town where the buyer, Adhan Group, is based."
+                                   }
+                    },
+                    {
+                        "id":  "flu-record",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "flu",
+                                     "winter pressures",
+                                     "health"
+                                 ],
+                        "headline":  "Record Numbers of Flu Patients Fill Hospital Beds Before Christmas",
+                        "deck":  "NHS England reports its highest weekly flu figure ever, with Covid patients also well above last year",
+                        "body":  [
+                                     "NHS England says hospital flu patients rose 51 per cent in a week to an average of 5,793 a day, the highest weekly figure it has recorded. Covid patients, at 2,203, were nearly two and a half times last year’s level.",
+                                     "Health leaders warn numbers could keep climbing over Christmas, and urge people to get vaccinated."
+                                 ],
+                        "article":  [
+                                        "Flu is putting the NHS in England under record pressure before Christmas. NHS England reported that the number of flu patients in hospital rose by 51 per cent in a week to an average of 5,793 a day, the highest daily average for any week it has recorded.",
+                                        "Covid is adding to the strain. Last week 2,203 patients with Covid-19 were in hospital, compared with 863 in the same week last year. NHS England also said November saw the highest ever number of A\u0026E attendances since records began in 2010, at 82,365 a day.",
+                                        "Health Secretary Wes Streeting has said flu admissions at the end of November were more than four times the level a year earlier, and has asked hospitals to put the patients with the greatest clinical need first. NHS England says a record 17.4 million flu vaccinations have been given this autumn and winter, 1.2 million more than a year earlier.",
+                                        "Officials warn that case numbers could rise further as people travel and gather for Christmas, creating more chances for the virus to spread. They are urging eligible people who have not yet had their jab to book one. Other sources consulted did not repeat the 5,793 figure, so it is attributed here to NHS England."
+                                    ],
+                        "context":  "Winter flu waves regularly strain hospitals. This year’s wave arrived early, adding to pressure on emergency departments that were already busy.",
+                        "sources":  [
+                                        {
+                                            "name":  "NHS England",
+                                            "url":  "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/"
+                                        },
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news/2026-12-03/thousands-fill-hospital-beds-as-huge-flu-wave-sweeps-england-nhs-leaders-warn"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/flu-record.jpg",
+                                      "caption":  "An electron microscope image of influenza virus particles (file image).",
+                                      "credit":  "Cynthia Goldsmith / CDC, Public domain, via Wikimedia Commons",
+                                      "alt":  "An electron microscope image of influenza virus particles."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/flu-record-2.jpg",
+                                       "caption":  "An NHS hospital in England (file photo).",
+                                       "credit":  "David Hallam-Jones, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "An NHS hospital in England."
+                                   }
+                    },
+                    {
+                        "id":  "mosque-threat-emails",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "policing",
+                                     "mosques",
+                                     "hate crime",
+                                     "uk"
+                                 ],
+                        "headline":  "Police Step Up Patrols After Threatening Emails to Mosques and Faith Schools",
+                        "deck":  "The Met says the emails were meant to frighten people and that it has no sign of an imminent attack",
+                        "body":  [
+                                     "The Metropolitan Police is increasing visible patrols near some mosques and Islamic faith schools after threatening emails reached venues in London and across the UK.",
+                                     "The force says the emails threatened serious violence but that there is no sign of an imminent attack, and it is keeping that assessment under review."
+                                 ],
+                        "article":  [
+                                        "The Metropolitan Police has announced more visible patrols near some mosques and faith schools after threatening emails reached venues in London and elsewhere in the UK. Several outlets report that the emails threatened serious violence.",
+                                        "The Met says the messages were clearly intended to frighten people. It has found no information to suggest there is an imminent attack, and is keeping its assessment under review. Officers have asked anyone with information to call 101 or report online.",
+                                        "One report says the emails were received on 16 December. The Met has linked its concern to a shooting at a mosque in Milwaukee in the United States and to a series of similar threatening emails sent to Muslim venues there. That link is the police’s own framing, and the sources do not confirm that the UK and US messages share an author or origin.",
+                                        "The venues have not been named and police have not said where the emails came from. Faith groups have in the past urged the government to improve protection for places of worship."
+                                    ],
+                        "context":  "Places of worship in the UK have received threats before. Police generally combine visible patrols with advice to venues while they investigate the source of such messages.",
+                        "sources":  [
+                                        {
+                                            "name":  "GB News",
+                                            "url":  "https://www.gbnews.com/news/met-police-alert-mosques-faith-schools"
+                                        },
+                                        {
+                                            "name":  "Yahoo News",
+                                            "url":  "https://www.yahoo.com/news/world/articles/met-police-patrol-near-mosques-041604987.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/mosque-threat-emails.jpg",
+                                      "caption":  "The New Scotland Yard sign outside the Metropolitan Police’s headquarters (file photo).",
+                                      "credit":  "Matt Brown, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "The New Scotland Yard sign outside the Metropolitan Police’s headquarters."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/mosque-threat-emails-2.jpg",
+                                       "caption":  "Metropolitan Police officers on patrol in London (file photo).",
+                                       "credit":  "Octagon, Public domain, via Wikimedia Commons",
+                                       "alt":  "Metropolitan Police officers on patrol in London."
+                                   }
+                    },
+                    {
+                        "id":  "un-post-syria-strike",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "israel",
+                                     "syria",
+                                     "united nations",
+                                     "middle east"
+                                 ],
+                        "headline":  "Four UN Peacekeepers Killed After Israeli Shell Hits Post in Syria",
+                        "deck":  "Israel calls the strike inadvertent and its new Prime Minister orders an investigation",
+                        "body":  [
+                                     "Four Nepalese peacekeepers died when an Israeli artillery shell hit a UN facility in southern Syria on Wednesday, the UN said. The toll was first reported as two, and a number of others were wounded.",
+                                     "Israel says the strike was inadvertent. Damascus called it a “blatant attack”."
+                                 ],
+                        "article":  [
+                                        "An Israeli artillery shell struck a United Nations facility in southern Syria on Wednesday, killing four Nepalese peacekeepers, the UN said. Al Jazeera and other outlets first reported two deaths; the toll later rose to four. Reports vary on the number of wounded, from six to about a dozen or more.",
+                                        "The Israeli military said the shell veered off course and hit the facility inadvertently. Its preliminary finding is that the cause is unclear. Prime Minister Gadi Eisenkot has ordered a thorough investigation and medical and evacuation help for the injured.",
+                                        "Syria’s Foreign Ministry condemned the strike as a “blatant attack” and called for the withdrawal of Israeli forces from Syrian territory. The incident came ahead of a UN Security Council vote on renewing the mandate of UNDOF, the force that monitors the 1974 ceasefire line on the Golan Heights.",
+                                        "The UN has not yet set out its own findings. Israeli forces have operated in parts of southern Syria since the fall of the Assad government, a presence Damascus has repeatedly protested."
+                                    ],
+                        "context":  "UNDOF has monitored the line between Israeli and Syrian forces on the Golan Heights since 1974. Peacekeeper deaths from hostile or accidental fire are rare and usually prompt formal inquiries.",
+                        "perspectives":  "Israel says the strike was accidental and is investigating. Syria describes it as a deliberate or reckless attack and wants Israeli troops to leave. The UN has yet to publish its own account.",
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
+                                        },
+                                        {
+                                            "name":  "Washington Post",
+                                            "url":  "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
+                                        },
+                                        {
+                                            "name":  "ABC News (Australia)",
+                                            "url":  "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/un-post-syria-strike.jpg",
+                                      "caption":  "A UNDOF vehicle on the Golan Heights (file photo).",
+                                      "credit":  "Spaceboyjosh, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A UNDOF vehicle on the Golan Heights."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/un-post-syria-strike-2.jpg",
+                                       "caption":  "Quneitra, the war-damaged town on the ceasefire line monitored by the UN force (file photo).",
+                                       "credit":  "Christian Koehn, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Quneitra, the war-damaged town on the ceasefire line monitored by the UN force."
+                                   }
+                    },
+                    {
+                        "id":  "eisenkot-inquiry",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "gaza",
+                                     "october 7",
+                                     "middle east"
+                                 ],
+                        "headline":  "Israel’s New Prime Minister Approves State Inquiry Into 7 October Failures",
+                        "deck":  "Gadi Eisenkot’s first weeks in office combine a diplomatic reset with continued strikes in Gaza",
+                        "body":  [
+                                     "Prime Minister Gadi Eisenkot’s cabinet has approved a state commission of inquiry into the security failures before 7 October 2023. It will cover about a decade, including his own tenure as military chief of staff.",
+                                     "He took over from Benjamin Netanyahu about a week ago. Israeli strikes in Gaza continue under the October 2025 ceasefire."
+                                 ],
+                        "article":  [
+                                        "Israel’s cabinet under new Prime Minister Gadi Eisenkot has approved a state commission of inquiry into the security failures that preceded the Hamas-led attack of 7 October 2023. The inquiry will examine roughly the decade before the attack, which includes Mr Eisenkot’s own four years as military chief of staff under Benjamin Netanyahu.",
+                                        "Mr Eisenkot took office about a week before this week’s strike on a UN post in Syria. Reports describe an effort to reset relations with Western governments, and Israel has said it will reopen its embassy in Dublin and return to Madrid.",
+                                        "On the ground, much remains unchanged. The US-brokered ceasefire in Gaza from October 2025 is still nominally in place, but Israeli strikes continue. The Israeli military says it acts in line with the agreement when it targets people who cross the so-called Yellow Line.",
+                                        "Aid figures are disputed. The monitoring group Euro-Med reports an average of 27 aid trucks a day entering Gaza under Mr Eisenkot, against about 94 a day previously. That figure comes from an advocacy monitor and has not been confirmed by Israeli or UN sources in the reports seen. One analysis argues he is poised to follow policies on Syria, Gaza and Lebanon similar to his predecessor’s."
+                                    ],
+                        "context":  "Israel has not previously held a full state commission on 7 October. Mr Netanyahu had resisted one, saying the timing was wrong during the war.",
+                        "perspectives":  "Supporters of the inquiry say accountability is overdue. Critics argue that a commission examining a decade of policy risks becoming political. Palestinian officials and aid groups say the ceasefire is not being respected; Israel says it is responding to threats.",
+                        "sources":  [
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297"
+                                        },
+                                        {
+                                            "name":  "Yahoo News",
+                                            "url":  "https://www.yahoo.com/news/world/articles/eisenkot-orders-inquiry-deadly-un-211231111.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/eisenkot-inquiry.jpg",
+                                      "caption":  "Israeli Prime Minister Gadi Eisenkot.",
+                                      "credit":  "Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Israeli Prime Minister Gadi Eisenkot."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/eisenkot-inquiry-2.jpg",
+                                       "caption":  "The Prime Minister’s Office in Jerusalem (file photo).",
+                                       "credit":  "Rakoon, CC0, via Wikimedia Commons",
+                                       "alt":  "The Prime Minister’s Office in Jerusalem."
+                                   }
+                    },
+                    {
+                        "id":  "prisoner-swap-day-two",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "prisoners of war"
+                                 ],
+                        "headline":  "Second Day of Prisoner Swap Brings 502 Ukrainians Home",
+                        "deck":  "Russia and Ukraine exchange hundreds more captives as US envoys watch; a third swap is expected this month",
+                        "body":  [
+                                     "Russia and Ukraine swapped 502 prisoners each on Wednesday, after 500 each the day before, in what is described as the biggest exchange of the war. A third swap is expected later this month.",
+                                     "US envoys Steve Witkoff and Jared Kushner watched, but the two sides remain far apart on a peace settlement."
+                                 ],
+                        "article":  [
+                                        "Ukraine brought home 502 prisoners of war on Wednesday, with Russia receiving the same number, on the second day of a US-brokered exchange. The sides had each swapped 500 people the day before. The exchange took place near the Belarusian-Ukrainian border.",
+                                        "A third swap is expected later this month, which would bring the total number of soldiers released on both sides to more than 3,400, according to reports.",
+                                        "US envoys Steve Witkoff and Jared Kushner watched the exchange and told reporters they hoped it could help end the almost five-year war. Ukrainian officials and a Russian diplomat also met on the sidelines to discuss a ceasefire and humanitarian issues. Reports say the agreement did little to remove the main obstacles to a settlement, with both sides far apart in their demands.",
+                                        "Fighting continues. Reuters reported that Russian attacks killed at least eight people and wounded more than 70 in the Zaporizhzhia and Kharkiv regions over 24 hours, while another report said overnight strikes on Zaporizhzhia city alone killed one person and injured more than 20. A Ukrainian strike on Russian-controlled parts of the Zaporizhzhia region killed two people, according to the Russian-installed governor. These figures differ between sources and may change."
+                                    ],
+                        "context":  "Prisoner exchanges have continued through the war even when other talks stalled, and are among the few areas where the two governments regularly cooperate.",
+                        "sources":  [
+                                        {
+                                            "name":  "Kyiv Independent",
+                                            "url":  "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
+                                        },
+                                        {
+                                            "name":  "PBS NewsHour",
+                                            "url":  "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+                                        },
+                                        {
+                                            "name":  "RTÉ",
+                                            "url":  "https://www.rte.ie/news/2026/1216/1603064-russia-ukraine/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/prisoner-swap-day-two.jpg",
+                                      "caption":  "US envoy Steve Witkoff, who watched the exchange (file photo).",
+                                      "credit":  "U.S. Embassy Jerusalem, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "US envoy Steve Witkoff, who watched the exchange."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/prisoner-swap-day-two-2.jpg",
+                                       "caption":  "Jared Kushner, who also attended (file photo).",
+                                       "credit":  "The White House, Public domain, via Wikimedia Commons",
+                                       "alt":  "Jared Kushner, who also attended."
+                                   }
+                    },
+                    {
+                        "id":  "epstein-veto",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "us politics",
+                                     "donald trump",
+                                     "epstein files"
+                                 ],
+                        "headline":  "Trump Vetoes Epstein Files Bill as House Prepares Override Vote",
+                        "deck":  "The bill, passed 419 to 4 in the House and unanimously in the Senate, would let survivors sue the Justice Department",
+                        "body":  [
+                                     "President Trump vetoed the Epstein Files Transparency Act II minutes before a midnight deadline on Wednesday. He called it unconstitutional and said it would endanger victims’ privacy.",
+                                     "The House is expected to vote on an override on Thursday, which needs two-thirds of those voting in each chamber."
+                                 ],
+                        "article":  [
+                                        "President Donald Trump has vetoed a bill designed to force the release of more Justice Department files on Jeffrey Epstein. He sent the veto message to the House clerk minutes before a midnight deadline on Wednesday; had he done nothing, the bill would have become law automatically.",
+                                        "The bill, known as the Epstein Files Transparency Act II, would let survivors, state attorneys general and members of Congress sue the Justice Department for failing to comply with the original 2025 law. It passed the House 419 to 4 and the Senate unanimously. Accounts differ on its scope: The Hill says it would also require unredacted documents, while 19th News says it would explicitly bar the department from withholding millions of documents.",
+                                        "In his message Mr Trump called the bill unconstitutional, said it would intrude on executive authority and argued it would not sufficiently protect witnesses and the privacy of victims.",
+                                        "Overriding a veto needs a two-thirds majority in both chambers. Given the margins by which it passed, supporters have the numbers on paper, and the House was expected to hold an override vote on Thursday morning. At the time of writing, the sources seen did not report the outcome."
+                                    ],
+                        "context":  "The first Epstein Files Transparency Act became law in 2025. Survivors and lawmakers from both parties have since complained that the Justice Department has withheld or delayed material.",
+                        "perspectives":  "Supporters, including survivors and lawmakers of both parties, say the courts need to be able to enforce disclosure. The White House says the bill is unconstitutional and could expose victims and witnesses.",
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+                                        },
+                                        {
+                                            "name":  "19th News",
+                                            "url":  "https://19thnews.org/2026/12/trump-vetoes-new-epstein-bill/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/epstein-veto.jpg",
+                                      "caption":  "President Donald Trump (official portrait).",
+                                      "credit":  "Daniel Torok, Public domain, via Wikimedia Commons",
+                                      "alt":  "President Donald Trump."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/epstein-veto-2.jpg",
+                                       "caption":  "The US Capitol, where the House is due to vote on an override (file photo).",
+                                       "credit":  "Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "The US Capitol, where the House is due to vote on an override."
+                                   }
+                    },
+                    {
+                        "id":  "eu-india-trade-deal",
+                        "topic":  "World",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "trade",
+                                     "european union",
+                                     "india"
+                                 ],
+                        "headline":  "EU and India Seal Trade Deal Nearly Two Decades in the Making",
+                        "deck":  "Duties on European cars into India would fall from as much as 110 per cent to 10 per cent over five years",
+                        "body":  [
+                                     "The EU and India have signed a free trade agreement in Brussels that has been under negotiation since 2007, according to reports, creating a market of about two billion people.",
+                                     "India’s duties on European cars would fall from up to 110 per cent to 10 per cent over five years, within a 250,000-vehicle annual quota."
+                                 ],
+                        "article":  [
+                                        "EU leaders and India have signed a free trade agreement that has been negotiated since 2007, according to reports of the signing in Brussels this week. Headlines describe it as creating a market of around two billion people.",
+                                        "One of the best-known elements is cars. India’s import duties on European vehicles would fall from as much as 110 per cent to 10 per cent over five years, within an annual quota of 250,000 vehicles.",
+                                        "The agreement is not yet in force. Reports say the European Parliament is likely to vote on it in April or May 2027, and member states also have a role in ratification. India’s own approval process would also have to be completed.",
+                                        "The deal arrives as the EU weighs the consequences of the G20 summit in Miami and as trade relations with the United States are in flux. Some analysts see it as part of the EU’s effort to diversify its trading partners. Details of other provisions, such as agriculture, services and labour standards, were not set out in the sources seen, and some outlets differ on how final the signing is."
+                                    ],
+                        "context":  "Talks between the EU and India began in 2007, stalled in 2013 and restarted in 2022. India is one of the world’s fastest-growing large economies.",
+                        "sources":  [
+                                        {
+                                            "name":  "Dainik Jagran",
+                                            "url":  "https://english.dainikjagranmpcg.com/international/world-news-roundup-december-17-2026-india-eu-trade-deal-us-iran/article-51903"
+                                        },
+                                        {
+                                            "name":  "Tafs.uz",
+                                            "url":  "https://tafs.uz/en/2026/12/16/the-summit-that-wont-happen-eu-postpones-budget-fight-signs-deal-with-india-and-weighs-the-fallout-of-the-g20-summit-in-miami"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/eu-india-trade-deal.jpg",
+                                      "caption":  "European Commission President Ursula von der Leyen (file photo).",
+                                      "credit":  "European People\u0027s Party, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "European Commission President Ursula von der Leyen."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/eu-india-trade-deal-2.jpg",
+                                       "caption":  "Indian Prime Minister Narendra Modi (official portrait).",
+                                       "credit":  "Prime Minister\u0027s Office, GODL-India, via Wikimedia Commons",
+                                       "alt":  "Indian Prime Minister Narendra Modi."
+                                   }
+                    },
+                    {
+                        "id":  "meps-combustion-ban",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "climate",
+                                     "electric cars",
+                                     "european union",
+                                     "cars"
+                                 ],
+                        "headline":  "MEPs Vote to Soften the EU’s 2035 Petrol and Diesel Car Ban",
+                        "deck":  "Parliament backs a looser emissions target, but the change is not yet law",
+                        "body":  [
+                                     "The European Parliament voted 363 to 189, with 102 abstentions, to loosen the 2035 ban on new petrol and diesel cars. Parliament must now negotiate a final text with member states.",
+                                     "Reports differ on the new target: one says an 87.5 per cent cut in CO2 against 2021, another 95 per cent."
+                                 ],
+                        "article":  [
+                                        "The European Parliament voted on 15 December to loosen the EU’s 2035 combustion-engine ban, backing a position by 363 votes to 189 with 102 abstentions. It is not yet law: Parliament must now negotiate the final text with EU member states.",
+                                        "The compromise came from the three centrist groups, the EPP, S\u0026D and Renew Europe. Supporters cite industrial competitiveness and the pressures on carmakers. One source says MEPs lowered the 2035 CO2 reduction target for carmakers to 87.5 per cent compared with 2021 levels, below the 90 per cent proposed by the European Commission last year; another report gives 95 per cent, so the exact figure should be checked against the final text.",
+                                        "Under Parliament’s position, new cars with combustion engines could still be sold after 2035. Campaigners who want a faster shift to electric vehicles have criticised the vote, while some manufacturers and trade groups welcomed more flexibility.",
+                                        "The vote shows how concerns over competitiveness are reshaping political alliances in Brussels and loosening some of the bloc’s climate rules. The next step is negotiation between Parliament, the Commission and national governments."
+                                    ],
+                        "context":  "The 2035 rule was agreed in 2023 as a central part of the EU’s climate plan, requiring all new cars to emit no CO2. Carmakers have been lobbying for flexibility as Chinese electric cars gain market share.",
+                        "perspectives":  "Supporters of softening say carmakers need time and flexibility to stay competitive. Critics say weakening the rule undermines climate goals and investment certainty for electric vehicles.",
+                        "sources":  [
+                                        {
+                                            "name":  "FleetPoint",
+                                            "url":  "https://www.fleetpoint.org/logistics/distribution/europe/meps-vote-to-soften-the-2035-combustion-engine-ban/"
+                                        },
+                                        {
+                                            "name":  "Car Magazine (South Africa)",
+                                            "url":  "https://www.carmag.co.za/news/industry-news/eu-parliament-relax-2035-combustion-engine-ban/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/meps-combustion-ban.jpg",
+                                      "caption":  "The European Parliament’s chamber in Strasbourg, where MEPs voted (file photo).",
+                                      "credit":  "Diliff, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The European Parliament’s chamber in Strasbourg, where MEPs voted."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/meps-combustion-ban-2.jpg",
+                                       "caption":  "Diagram of a four-stroke petrol engine, the type of engine at the centre of the rules.",
+                                       "credit":  "User:Wapcaplet, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Diagram of a four-stroke petrol engine, the type of engine at the centre of the rules."
+                                   }
+                    },
+                    {
+                        "id":  "states-sue-ai-labs",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "ai safety",
+                                     "technology law"
+                                 ],
+                        "headline":  "Four US States Sue AI Developers Over ‘High-Risk’ Models",
+                        "deck":  "Attorneys general want development and release halted until independent safety checks are in place",
+                        "body":  [
+                                     "Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire have sued leading AI developers, asking a federal court to halt the release of high-risk models until independent safety checks exist.",
+                                     "Defendants include OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese firms. The states are not seeking financial penalties."
+                                 ],
+                        "article":  [
+                                        "Four US states have filed a lawsuit against some of the world’s biggest artificial intelligence developers. The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed the case in federal court in Rhode Island. They are asking the court to halt the development and release of what they call high-risk AI models until independent safety checks are in place.",
+                                        "Reports differ on how many companies are named. Defendants include OpenAI, Anthropic, Google and its parent Alphabet, Meta and SpaceX, as well as Chinese firms such as DeepSeek, Alibaba, Moonshot AI and Z.ai. The states are not asking for financial penalties.",
+                                        "OpenAI said it will keep working with officials on AI safety. Anthropic said it supports independent evaluations of advanced models but disputes the allegations. The other companies had not commented in the reports seen.",
+                                        "No court has yet ruled on the request for a preliminary injunction. Legal experts have noted that AI regulation in the US has mostly been left to individual states and to voluntary company commitments, and that federal action remains limited."
+                                    ],
+                        "context":  "There is no comprehensive federal AI law in the United States. States have begun using consumer-protection and public-safety powers to try to set limits on the technology.",
+                        "perspectives":  "The states argue the risks are serious enough to require independent testing before release. The companies say they support safety work and testing, and some dispute the legal basis for the claims.",
+                        "sources":  [
+                                        {
+                                            "name":  "PBS NewsHour",
+                                            "url":  "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+                                        },
+                                        {
+                                            "name":  "NPR",
+                                            "url":  "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+                                        },
+                                        {
+                                            "name":  "CBS News",
+                                            "url":  "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/states-sue-ai-labs.jpg",
+                                      "caption":  "The Rhode Island State House in Providence; the case was filed in federal court in the state (file photo).",
+                                      "credit":  "Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "The Rhode Island State House in Providence; the case was filed in federal court in the state."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/states-sue-ai-labs-2.jpg",
+                                       "caption":  "A large data centre, the kind of facility used to train AI models (file photo).",
+                                       "credit":  "Swilsonmc, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A large data centre, the kind of facility used to train AI models."
+                                   }
+                    },
+                    {
+                        "id":  "google-ftc-settlement",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "google",
+                                     "children online",
+                                     "privacy"
+                                 ],
+                        "headline":  "Google to Pay $1 Billion Over Children’s Data and Let Schools Switch Off AI in Search",
+                        "deck":  "The US consumer regulator’s record settlement under the children’s privacy law ends a dispute over AI in classrooms",
+                        "body":  [
+                                     "Google has agreed to pay $1 billion in a settlement with the US Federal Trade Commission, described as the largest ever under the children’s privacy law COPPA.",
+                                     "It will also let school administrators and parents turn off AI features in Search, reversing its earlier stance."
+                                 ],
+                        "article":  [
+                                        "Google has agreed a $1 billion settlement with the US Federal Trade Commission over the handling of children’s data and AI features, reports say. It is described as the largest settlement on record under the Children’s Online Privacy Protection Act, known as COPPA.",
+                                        "As part of the deal, Google will let administrators of schools for children aged five to 18, and parents, turn off AI features in Google Search. That reverses Google’s earlier position that AI and Search were too deeply integrated to be separated. The company said the change followed feedback from educators, parents and policymakers.",
+                                        "The sources seen give limited detail on the allegations and on how the money will be used. Readers should note that the settlement terms and the regulator’s own statement should be checked for the full scope.",
+                                        "The announcement came on the same day that four US states sued AI developers over safety, and amid wider debate about children’s use of AI tools in schools."
+                                    ],
+                        "context":  "COPPA restricts how online services can collect data from children under 13. The FTC has made children’s data and AI a recurring enforcement area.",
+                        "sources":  [
+                                        {
+                                            "name":  "TipRanks / The Fly",
+                                            "url":  "https://www.tipranks.com/news/the-fly/ai-daily-google-to-pay-1b-in-ftc-settlement-over-ai-childrens-data-thefly-news"
+                                        },
+                                        {
+                                            "name":  "wpnews",
+                                            "url":  "https://wpnews.pro/news/ai-news-december-17-2026-ags-sue-six-labs-to-freeze-training-google-s-cyber-140"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/google-ftc-settlement.jpg",
+                                      "caption":  "Google’s campus in Mountain View, California (file photo).",
+                                      "credit":  "Austin McKinley, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Google’s campus in Mountain View, California."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/google-ftc-settlement-2.jpg",
+                                       "caption":  "The Federal Trade Commission’s headquarters building in Washington (file photo).",
+                                       "credit":  "Carol M. Highsmith (born 1946), Public domain, via Wikimedia Commons",
+                                       "alt":  "The Federal Trade Commission’s headquarters building in Washington."
+                                   }
+                    },
+                    {
+                        "id":  "nvidia-chips-recovered",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "crime",
+                                     "nvidia",
+                                     "technology",
+                                     "supply chain"
+                                 ],
+                        "headline":  "$200 Million of Stolen Nvidia Chips Found in Hijacked Lorries",
+                        "deck":  "A police chase in southern California led officers to two stolen trailers",
+                        "body":  [
+                                     "Police in southern California have recovered an estimated $200 million of Nvidia chips from stolen tractor-trailers. Two people have been arrested, and Nvidia has taken the chips back.",
+                                     "A police sergeant described the theft as the work of a “sophisticated criminal syndicate”."
+                                 ],
+                        "article":  [
+                                        "Police in southern California have recovered chips worth an estimated $200 million from stolen tractor-trailers, according to reports on 16 December. One headline puts the figure at $300 million; most outlets say $200 million.",
+                                        "Officers stopped a stolen truck on a freeway in Ontario, California, and arrested the driver, named as Amrinder Singh. Investigators then found a second stolen trailer in Palmdale, north of Los Angeles. A second suspect has also been arrested, and Nvidia has taken possession of the chips.",
+                                        "A Fontana police sergeant told ABC7 that the case appeared to be the work of a “sophisticated criminal syndicate”. Police have not said where the chips were taken from or where they were headed, and the chip models and quantities have not been made public. Some reports say the stop happened last week and others earlier this month.",
+                                        "The investigation is continuing. High-end AI chips are in short supply and command high prices, which analysts say makes shipments an attractive target for organised cargo theft."
+                                    ],
+                        "context":  "Cargo theft from trucks and warehouses is a growing problem in California. Advanced AI processors are small, valuable and easy to resell.",
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+                                        },
+                                        {
+                                            "name":  "NBC News",
+                                            "url":  "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868"
+                                        },
+                                        {
+                                            "name":  "KTLA",
+                                            "url":  "https://ktla.com/news/california/socal-freeway-stolen-truck-nvidia-chips-recovered/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/nvidia-chips-recovered.jpg",
+                                      "caption":  "Nvidia’s headquarters in Santa Clara, California (file photo).",
+                                      "credit":  "Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Nvidia’s headquarters in Santa Clara, California."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/nvidia-chips-recovered-2.jpg",
+                                       "caption":  "Palmdale, California, where a second stolen trailer was found (file photo).",
+                                       "credit":  "G-BDXH, CC0, via Wikimedia Commons",
+                                       "alt":  "Palmdale, California, where a second stolen trailer was found."
+                                   }
+                    },
+                    {
+                        "id":  "un-secretary-general-deadlock",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "united nations",
+                                     "diplomacy",
+                                     "antonio guterres"
+                                 ],
+                        "headline":  "UN Faces Year-End Deadline With No Successor to Guterres",
+                        "deck":  "The Security Council prepares an unprecedented 11th round of voting as his term ends on 31 December",
+                        "body":  [
+                                     "António Guterres steps down on 31 December and the Security Council has still not recommended a successor. Reports say it is preparing an unprecedented 11th round of voting.",
+                                     "The UN Charter has no fallback if no one is chosen, and no secretary-general has left without a successor in place."
+                                 ],
+                        "article":  [
+                                        "With two weeks to go, the United Nations has not agreed on its next secretary-general. António Guterres’s term ends on 31 December, and the Security Council, whose recommendation is needed before the General Assembly can appoint, remains deadlocked.",
+                                        "Reports say the council is preparing for an unprecedented 11th round of voting, although counts of previous rounds differ: one source says ten straw polls so far, and another from November cited eight.",
+                                        "The Charter’s Article 97 sets out the process but says nothing about a vacancy. Analysts note there is no line of succession and no deadlock procedure. In 1950 the General Assembly kept Trygve Lie in office without a fresh council recommendation, but one report says the United States has signalled it does not want Mr Guterres to stay beyond his term.",
+                                        "Options discussed by analysts include recommending a candidate for a term shorter than five years, or appointing an acting secretary-general. The Lowy Institute argues the real fight is over what the five veto-wielding powers want the job to be.",
+                                        "No secretary-general has ever completed a term without a successor in place."
+                                    ],
+                        "context":  "The five permanent Security Council members, the US, Russia, China, the UK and France, can each veto a candidate, which is why the selection often turns on great-power bargaining.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632"
+                                        },
+                                        {
+                                            "name":  "Gulf News",
+                                            "url":  "https://gulfnews.com/world/americas/what-happens-if-the-united-nations-enters-2027-without-a-secretary-general-1.500785101"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/un-secretary-general-deadlock.jpg",
+                                      "caption":  "UN Secretary-General António Guterres (file photo).",
+                                      "credit":  "European Commission (Christophe Licoppe), CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "UN Secretary-General António Guterres."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/un-secretary-general-deadlock-2.jpg",
+                                       "caption":  "The United Nations Secretariat Building in New York (file photo).",
+                                       "credit":  "ajay_suresh, Public domain, via Wikimedia Commons",
+                                       "alt":  "The United Nations Secretariat Building in New York."
+                                   }
+                    },
+                    {
+                        "id":  "tightest-black-hole-pair",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "black holes",
+                                     "astronomy",
+                                     "nasa"
+                                 ],
+                        "headline":  "Tightest Pair of Supermassive Black Holes in the Young Universe Confirmed",
+                        "deck":  "Two giants about 570 light-years apart, seen as they were when the cosmos was two billion years old",
+                        "body":  [
+                                     "NASA’s Chandra X-ray Observatory has confirmed the closest pair of supermassive black holes found in the early universe, in a system called MG B2016+112, about 11.8 billion light-years away.",
+                                     "The two are roughly 570 light-years apart, and the second was hidden behind thick gas."
+                                 ],
+                        "article":  [
+                                        "Astronomers have confirmed a pair of supermassive black holes in the early universe that are closer together than any other pair known from that era, NASA announced on 9 December. The system, MG B2016+112, is about 11.8 billion light-years from Earth, seen when the universe was roughly two billion years old.",
+                                        "The two black holes are about 570 light-years apart. Earlier data had left open the possibility that the second object was only a jet from the first. Much deeper Chandra observations, obtained by Schwartz and collaborators, show that the X-ray emission from the second source can only be explained by a second supermassive black hole heavily obscured by gas.",
+                                        "The team also used optical data from the Very Large Telescope’s MUSE instrument, and gravitational lensing, in which a foreground galaxy magnifies the light, helped separate the two sources. The findings appear in two papers in The Astrophysical Journal and The Astrophysical Journal Letters.",
+                                        "Some outlets note a caveat: the second source could still be a bright knot in a jet launched by the first black hole, though the authors favour the two-black-hole interpretation.",
+                                        "Close pairs matter because black holes are thought to merge after their host galaxies collide, a process that can produce gravitational waves."
+                                    ],
+                        "context":  "Most large galaxies host a supermassive black hole. When galaxies merge, their central black holes can sink towards each other and eventually combine.",
+                        "sources":  [
+                                        {
+                                            "name":  "NASA Science",
+                                            "url":  "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+                                        },
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace"
+                                        },
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/tightest-black-hole-pair.jpg",
+                                      "caption":  "Artist’s illustration of the Chandra X-ray Observatory (illustration).",
+                                      "credit":  "NASA/CXC/NGST, Public domain, via Wikimedia Commons",
+                                      "alt":  "Artist’s illustration of the Chandra X-ray Observatory."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/tightest-black-hole-pair-2.jpg",
+                                       "caption":  "The black hole at the centre of galaxy Messier 87, imaged by the Event Horizon Telescope (a different black hole, shown for illustration).",
+                                       "credit":  "Event Horizon Telescope, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "The black hole at the centre of galaxy Messier 87, imaged by the Event Horizon Telescope."
+                                   }
+                    },
+                    {
+                        "id":  "disappearing-planet",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "exoplanets",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Planet That Vanished From View Was Pulled Away by a Hidden Neighbour",
+                        "deck":  "Astronomers explain why TOI-2535 b stopped crossing its star, and say it should return in decades",
+                        "body":  [
+                                     "Astronomers describe the first known “disappearing planet”, TOI-2535 b, a hot Jupiter about 1,000 light-years away that stopped crossing in front of its star earlier this year.",
+                                     "They say an unseen planet on a tilted orbit is pulling on it, making the orbit wobble like a spinning top."
+                                 ],
+                        "article":  [
+                                        "A giant planet about 1,000 light-years away has dropped out of sight, and astronomers now think they know why. The planet, TOI-2535 b, is a hot Jupiter first spotted in data from NASA’s TESS satellite, which finds planets by the tiny dips in starlight as they pass in front of their stars.",
+                                        "Its crossings first ran early or late by up to six hours, then became shorter and shallower, and stopped altogether earlier this year. A team led by Samuel Yee at UCLA reports that the planet did not vanish. Their view is that an unseen companion on a tilted orbit is tugging on it, so that the two wobble like spinning tops and the planet drifts out of alignment with our line of sight.",
+                                        "Reports say the transits should resume in roughly 30 to 50 years, though the hidden companion could be detected sooner by other methods. The “first ever” description comes from the UCLA team and press coverage built on it; the reports seen did not include independent confirmation of that priority.",
+                                        "The finding is a reminder that planetary systems can be more dynamic than snapshots suggest."
+                                    ],
+                        "context":  "The transit method has found thousands of planets. Orbital tilt changes caused by other planets can alter the geometry enough to hide a planet from Earth.",
+                        "sources":  [
+                                        {
+                                            "name":  "UCLA Newsroom",
+                                            "url":  "https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top"
+                                        },
+                                        {
+                                            "name":  "Space.com",
+                                            "url":  "https://www.space.com/astronomy/exoplanets/a-distant-exoplanet-mysteriously-vanished-from-sight-astronomers-just-discovered-why"
+                                        },
+                                        {
+                                            "name":  "Sky at Night Magazine",
+                                            "url":  "https://www.skyatnightmagazine.com/space-science/news/toi-2535-b-disappearing-planet"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/disappearing-planet.jpg",
+                                      "caption":  "NASA’s TESS satellite, which detected the planet (illustration).",
+                                      "credit":  "Orbital ATK / NASA, Public domain, via Wikimedia Commons",
+                                      "alt":  "NASA’s TESS satellite, which detected the planet."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/disappearing-planet-2.jpg",
+                                       "caption":  "Artist’s impression of a hot Jupiter passing in front of its star (illustration, not TOI-2535 b itself).",
+                                       "credit":  "ESO/M. Kornmesser, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Artist’s impression of a hot Jupiter passing in front of its star."
+                                   }
+                    },
+                    {
+                        "id":  "punk-snail-amber",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "new species",
+                                     "amber",
+                                     "music"
+                                 ],
+                        "headline":  "Spiky Snail From the Dinosaur Age Is Named After Keith Flint",
+                        "deck":  "Hair-like structures on a 99-million-year-old shell reminded researchers of The Prodigy singer’s hairstyle",
+                        "body":  [
+                                     "Palaeontologists have named a 99-million-year-old land snail preserved in Burmese amber Archaeospirostoma flinti, after the late Prodigy frontman Keith Flint.",
+                                     "The name nods to hair-like structures on the shell that the researchers said resembled his hairstyle."
+                                 ],
+                        "article":  [
+                                        "A snail that lived alongside the dinosaurs has been named after the late Keith Flint, frontman of The Prodigy. The species, Archaeospirostoma flinti, was found preserved in Burmese amber by palaeontologists from Eötvös Loránd University (ELTE) in Budapest, Hungary.",
+                                        "The researchers chose the name because of hair-like structures on the shell that they said resembled Flint’s hairstyle. Coverage gives the naming date as 19 November 2026 and says the paper appeared in the journal Ecologica Montenegrina.",
+                                        "The fossil is about 99 million years old, from the Cenomanian stage of the Late Cretaceous. It is the ninth known member of the snail family Cyclophoridae found in this amber, according to the paper. One specimen also preserves an unusual cone-shaped structure that the animal may have used to close its shell.",
+                                        "Amber from Myanmar has produced many well-preserved insects and other small animals, which gives scientists a rare view of life in a Cretaceous forest."
+                                    ],
+                        "context":  "Naming species after cultural figures is an established practice. Amber preserves fine detail that is usually lost in ordinary fossils.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261210215153.htm"
+                                        },
+                                        {
+                                            "name":  "KTBS",
+                                            "url":  "https://www.ktbs.com/news/national/99-million-year-old-snail-named-after-the-prodigy-s-keith-flint/article_534d8e8b-fe04-5039-93e1-efa8720096fc.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/punk-snail-amber.jpg",
+                                      "caption":  "A snail preserved in amber (file photo of a different specimen).",
+                                      "credit":  "RealGatba, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "A snail preserved in amber."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/punk-snail-amber-2.jpg",
+                                       "caption":  "The Prodigy on stage; the new species is named after the band’s late frontman Keith Flint (file photo).",
+                                       "credit":  "Silver Blu3, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "The Prodigy on stage; the new species is named after the band’s late frontman Keith Flint."
+                                   }
+                    },
+                    {
+                        "id":  "dawn-turtle-india",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "new species",
+                                     "dinosaurs",
+                                     "india"
+                                 ],
+                        "headline":  "Skull That Fell Into a Scientist’s Hand Reveals a New Ancient Turtle",
+                        "deck":  "Gokakelys eos lived in India around the time dinosaurs died out, though exactly when is unclear",
+                        "body":  [
+                                     "A new extinct turtle, Gokakelys eos, has been described from a skull that crumbled out of rock between two Deccan Traps lava flows in Karnataka.",
+                                     "It is only the fourth known member of a group of turtles found in India and lived about 65 to 66 million years ago."
+                                 ],
+                        "article":  [
+                                        "A palaeontologist found a new species of turtle when a skull fell directly into the lead author’s hand from a layer of crumbling rock in southern India. The turtle, Gokakelys eos, is described in the Journal of Vertebrate Paleontology.",
+                                        "The skull, roughly 6.3 to 6.5 centimetres long, came from near Upparhatti village in Gokak taluka, Belagavi district, Karnataka. The name refers to the taluka. The rock layer lay between two massive lava flows from the Deccan Traps, a huge volcanic province active around the end of the Cretaceous.",
+                                        "The turtle is the fourth known member of a group called Kurmademydini, all from India, and was a side-necked turtle that pulled its head to the side. Estimates put its age at about 65 to 66 million years, near the Cretaceous–Paleogene boundary. Because the Deccan sequence includes several intervals of normal magnetic polarity, both before and after the dinosaurs’ extinction, it is still unclear whether the turtle lived before or after that event.",
+                                        "Researchers think a group of turtles gathered in a small waterhole during a drought and that heavy rain later buried their remains, though one report suggests the pool dried out completely. The reports seen are mostly news summaries, so the paper itself is the authoritative source."
+                                    ],
+                        "context":  "The Deccan Traps erupted over a vast area of India and are thought to have contributed to climate stress around the time of the end-Cretaceous extinction.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceAlert",
+                                            "url":  "https://sciencealert.com/a-66-million-year-old-skull-fell-into-a-scientists-hand-it-turned-out-to-be-a-new-species-of-turtle"
+                                        },
+                                        {
+                                            "name":  "Science News Today",
+                                            "url":  "https://www.sciencenewstoday.org/did-this-newfound-turtle-from-india-live-before-or-after-the-dinosaurs-died-out-lava-cant-yet-say"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/dawn-turtle-india.jpg",
+                                      "caption":  "A modern long-necked turtle, a living side-necked turtle shown for comparison (file photo).",
+                                      "credit":  "fir0002, GFDL 1.2, via Wikimedia Commons",
+                                      "alt":  "A modern long-necked turtle, a living side-necked turtle shown for comparison."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/dawn-turtle-india-2.jpg",
+                                       "caption":  "Gokak Falls in Karnataka; the fossil was found in Gokak taluka (file photo).",
+                                       "credit":  "Shishirmk at English Wikipedia, Public domain, via Wikimedia Commons",
+                                       "alt":  "Gokak Falls in Karnataka; the fossil was found in Gokak taluka."
+                                   }
+                    },
+                    {
+                        "id":  "wildlife-crossing-opens",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "conservation",
+                                     "california",
+                                     "infrastructure"
+                                 ],
+                        "headline":  "World’s Largest Wildlife Crossing Opens Over a Ten-Lane Los Angeles Freeway",
+                        "deck":  "Coyotes were already using the bridge before the ribbon was cut",
+                        "body":  [
+                                     "The Wallis Annenberg Wildlife Crossing, described as the world’s largest, officially opened on 2 December over the US 101 freeway at Agoura Hills near Los Angeles.",
+                                     "It spans ten lanes, and trail cameras recorded coyotes on it in November."
+                                 ],
+                        "article":  [
+                                        "A vegetated bridge over one of California’s busiest freeways has opened as the world’s largest wildlife crossing. The Wallis Annenberg Wildlife Crossing, at Agoura Hills near Los Angeles, was formally opened on 2 December.",
+                                        "It stretches 1,250 feet over the US 101 and allows animals to cross ten lanes of traffic. Animals had already been using it before the ceremony. Trail cameras captured coyotes exploring the structure in November, including three juveniles seen together.",
+                                        "Reports differ on the cost. One puts the project at $114 million in total, another says the Annenberg foundation donated $25 million towards that budget, and a third cites $37 million raised privately, including $26 million from Wallis Annenberg and her foundation. The crossing honours the late philanthropist Wallis Annenberg.",
+                                        "The campaign for the bridge drew attention through the mountain lion P-22, who became one of Los Angeles’s best-known wild residents. Organisers say 13 acres around the site will be restored, with 50,000 plants growing in a nursery to turn the surrounding land into habitat.",
+                                        "Roads fragment habitat, and isolation can lead to inbreeding in small populations such as the area’s mountain lions."
+                                    ],
+                        "context":  "Wildlife crossings reduce collisions and reconnect habitats cut by highways. Similar, smaller structures are in use in Canada and Europe.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News",
+                                            "url":  "https://abcnews.com/US/worlds-largest-wildlife-crossing-los-angeles-county/story?id=138633776"
+                                        },
+                                        {
+                                            "name":  "FOX 11 Los Angeles",
+                                            "url":  "https://www.foxla.com/news/wallis-annenberg-wildlife-crossing-officially-opens-101-freeway-agoura-hills"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/wildlife-crossing-opens.jpg",
+                                      "caption":  "The wildlife crossing over US 101 and the Santa Monica Mountains, seen in April 2025 before it opened.",
+                                      "credit":  "AragonChristopherR17Z, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "The wildlife crossing over US 101 and the Santa Monica Mountains, seen in April 2025 before it opened."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/wildlife-crossing-opens-2.jpg",
+                                       "caption":  "The mountain lion P-22, who inspired the campaign (file photo).",
+                                       "credit":  "Santa Monica Mountains National Recreation Area, Public domain, via Wikimedia Commons",
+                                       "alt":  "The mountain lion P-22, who inspired the campaign."
+                                   }
+                    },
+                    {
+                        "id":  "el-nino-pacific",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "el nino",
+                                     "pacific",
+                                     "drought"
+                                 ],
+                        "headline":  "Record El Niño Strains Pacific Islands as Fiji Declares National Disaster",
+                        "deck":  "The WMO says the event will continue until at least March 2027",
+                        "body":  [
+                                     "The World Meteorological Organization says a record-breaking El Niño will last until at least March 2027, with central Pacific waters forecast to average a record 3.6 degrees Celsius above normal this winter.",
+                                     "Fiji declared a nationwide state of disaster in mid-November as drought reached crisis levels."
+                                 ],
+                        "article":  [
+                                        "A strong El Niño is straining water supplies and farming across the Pacific. On 3 December the World Meteorological Organization said the record-breaking event would continue until at least March 2027. It forecast sea surface temperatures in the central and eastern equatorial Pacific to average a record 3.6 degrees Celsius above normal from December to February.",
+                                        "The WMO reported water shortages linked to persistently low rainfall between May and October in Papua New Guinea, Solomon Islands, Vanuatu, Fiji and Tonga. Fiji declared a nationwide state of disaster in mid-November as drought reached crisis level, and its weather service expects below-normal rainfall for the rest of 2026 and into early 2027. In the Cook Islands, growers warn that harvest yields are dropping.",
+                                        "Forecasts differ on how extreme the event will be. One report says the US forecaster NOAA has reduced its estimate of the probability of a record-breaking event to roughly 60 per cent, down from earlier estimates of 70 to 83 per cent. The record framing therefore rests mostly on forecasts rather than confirmed observations.",
+                                        "El Niño also changes weather elsewhere, bringing drought to some regions and flooding to others, and tends to push global temperatures higher."
+                                    ],
+                        "context":  "El Niño is a natural warming of the tropical Pacific that recurs every few years. Its effects on rainfall and temperature are felt around the world.",
+                        "sources":  [
+                                        {
+                                            "name":  "World Meteorological Organization",
+                                            "url":  "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+                                        },
+                                        {
+                                            "name":  "Nature World News",
+                                            "url":  "https://www.natureworldnews.com/articles/73934/20261119/fiji-declares-nationwide-state-disaster-el-nino-drought-reaches-crisis-level.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/el-nino-pacific.jpg",
+                                      "caption":  "Sea-surface temperature map of an El Niño event (file image).",
+                                      "credit":  "NOAA Climate.gov, Public domain, via Wikimedia Commons",
+                                      "alt":  "Sea-surface temperature map of an El Niño event."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/el-nino-pacific-2.jpg",
+                                       "caption":  "Suva, the capital of Fiji (file photo).",
+                                       "credit":  "Maksym Kozlenko, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Suva, the capital of Fiji."
+                                   }
+                    },
+                    {
+                        "id":  "darts-self-clayton",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "sport"
+                                 ],
+                        "headline":  "Teenager Archie Self Shines on Alexandra Palace Debut as Clayton Falls",
+                        "deck":  "The 17-year-old beats Cristo Reyes 3-1 while fifth seed Jonny Clayton loses 3-2 to Joe Hunt",
+                        "body":  [
+                                     "Archie Self, aged 17, won 3-1 against Cristo Reyes on his World Darts Championship debut at Alexandra Palace on Wednesday.",
+                                     "Fifth seed Jonny Clayton went out, losing 3-2 to Joe Hunt."
+                                 ],
+                        "article":  [
+                                        "The opening day of the World Darts Championship at Alexandra Palace delivered another upset and a teenage breakthrough. Seventeen-year-old Archie Self beat Cristo Reyes 3-1 on his debut, with Sky Sports calling it a stunning first appearance at the venue.",
+                                        "Fifth seed Jonny Clayton, the Welsh player, crashed out, losing 3-2 to Joe Hunt in a deciding set.",
+                                        "Earlier in the day, Josh Rock lost 3-1 to Adam Gawlas, the Czech player, while Kevin Doets, Christian Perez and Rob Owen also reached the second round.",
+                                        "The tournament continues through the Christmas period, with Luke Littler defending the title he won last year."
+                                    ],
+                        "context":  "The PDC World Championship is played over about three weeks at Alexandra Palace in north London. Early rounds often produce upsets because of the best-of-five-set format.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13624526/world-darts-championship-josh-rock-suffers-shock-early-exit-to-adam-gawlas-at-alexandra-palace-after-kevin-doets-wins"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/darts-self-clayton.jpg",
+                                      "caption":  "Alexandra Palace in north London, home of the World Darts Championship (file photo).",
+                                      "credit":  "Jack Rose, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Alexandra Palace in north London, home of the World Darts Championship."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/darts-self-clayton-2.jpg",
+                                       "caption":  "Jonny Clayton, who lost in the first round (file photo).",
+                                       "credit":  "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Jonny Clayton, who lost in the first round."
+                                   }
+                    },
+                    {
+                        "id":  "darts-humphries-vanb",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "sport"
+                                 ],
+                        "headline":  "Humphries Begins Title Charge as Van Barneveld Ends Three-Year Wait for Ally Pally Win",
+                        "deck":  "The Dutchman beats Gemma Hayter 3-1 on his 34th World Championship appearance",
+                        "body":  [
+                                     "Luke Humphries beat Owen Bates 3-0 to begin his bid for a second world title. Raymond van Barneveld beat Gemma Hayter 3-1, taking the last six legs after losing the second set.",
+                                     "Karel Sedlacek and Niko Springer also won."
+                                 ],
+                        "article":  [
+                                        "Luke Humphries launched his bid for a second world title on Wednesday with a 3-0 win over Owen Bates at Alexandra Palace.",
+                                        "Earlier, Raymond van Barneveld ended a three-year wait for a victory at the venue by beating Gemma Hayter 3-1 on his 34th World Championship appearance. He lost the second set, then won the final six legs.",
+                                        "Karel Sedlacek beat David Munyua 3-0, and Niko Springer beat Tom Bissell 3-2 in a tie-break in the final match of the evening session.",
+                                        "Gemma Hayter had been one of the players in this year’s opening round."
+                                    ],
+                        "context":  "Van Barneveld, a five-time world champion across two organisations, first played at the PDC World Championship decades ago and has returned in recent years.",
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13624477/world-darts-championship-luke-humphries-begins-title-charge-as-raymond-van-barneveld-ends-three-year-wait-for-ally-pally-win"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.co.uk/darts/story/_/id/50802956/world-darts-championship-luke-humphries-first-round-ally-pally"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/darts-humphries-vanb.jpg",
+                                      "caption":  "Luke Humphries (file photo).",
+                                      "credit":  "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Luke Humphries."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/darts-humphries-vanb-2.png",
+                                       "caption":  "Raymond van Barneveld (file photo).",
+                                       "credit":  "Darts Actueel on YouTube, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Raymond van Barneveld."
+                                   }
+                    },
+                    {
+                        "id":  "cacace-ball-preview",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "boxing",
+                                     "belfast",
+                                     "sport"
+                                 ],
+                        "headline":  "Cacace and Ball Prepare for World Title Fight in Belfast on Saturday",
+                        "deck":  "The WBA (Regular) super-featherweight title is at stake over 12 rounds",
+                        "body":  [
+                                     "Anthony Cacace faces Nick Ball in Belfast on Saturday 19 December for the WBA (Regular) super-featherweight title, broadcast on DAZN.",
+                                     "An older preview lists their records as 25-1 and 23-1-1; sources differ on venue and start time."
+                                 ],
+                        "article":  [
+                                        "Two of Britain and Ireland’s best-known boxers meet on Saturday. Anthony Cacace, from Belfast, faces Liverpool’s Nick Ball over 12 rounds for the WBA (Regular) super-featherweight world title in Belfast. The fight is on DAZN.",
+                                        "Sources differ on the venue, with one preview naming the O2 and another the SSE Arena, and on the start time, which was not confirmed in the sources seen.",
+                                        "An older preview lists Cacace’s record as 25 wins and one loss and Ball’s as 23 wins, one loss and one draw, with Ball the favourite at odds of -200. Those figures may have changed.",
+                                        "The card also features other bouts, including Machlan Arthur against Liam MacMillan."
+                                    ],
+                        "context":  "The WBA has several champions in some weight classes, with a ‘regular’ title alongside a ‘super’ title. Fights between British and Irish champions often draw large crowds.",
+                        "sources":  [
+                                        {
+                                            "name":  "BoxingNews",
+                                            "url":  "https://boxingnews.com/event/anthony-cacace-vs-nick-ball-2026-12-19"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/cacace-ball-preview.jpg",
+                                      "caption":  "The Odyssey Arena in Belfast (file photo; sources differ on the fight’s venue).",
+                                      "credit":  "Ross, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "The Odyssey Arena in Belfast."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/cacace-ball-preview-2.png",
+                                       "caption":  "Belfast city centre (file photo).",
+                                       "credit":  "Davidw1406, CC0, via Wikimedia Commons",
+                                       "alt":  "Belfast city centre."
+                                   }
+                    },
+                    {
+                        "id":  "oscar-shortlists",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "film",
+                                     "oscars",
+                                     "christopher nolan",
+                                     "cinema"
+                                 ],
+                        "headline":  "The Odyssey Leads the Oscar Shortlists With Seven Places",
+                        "deck":  "Voting for nominations runs 11 to 15 January, with the ceremony on 14 March",
+                        "body":  [
+                                     "The Academy has announced shortlists in 12 categories for the 99th Oscars. The Odyssey appears on seven, the most of any film, and Warner Bros has the most placements of any studio, with 14.",
+                                     "These are not nominations, which are announced on 21 January."
+                                 ],
+                        "article":  [
+                                        "The Academy of Motion Picture Arts and Sciences revealed shortlists on 15 December in 12 categories for the 99th Academy Awards. Christopher Nolan’s The Odyssey leads the field with seven shortlist places, and Warner Bros has the most of any studio with 14.",
+                                        "Fifteen films advanced in the International Feature category. Rehearsals for a Revolution is the only title on both the International Feature and Documentary Feature shortlists, while Spain’s La Bola Negra appears on five shortlists. The documentary You Can See Everything advanced in documentary, cinematography and original score; 190 films were eligible in the documentary category.",
+                                        "These are shortlists and not nominations. Nomination voting runs from 11 to 15 January 2027 and the nominees will be announced on 21 January. The ceremony is on 14 March 2027.",
+                                        "Some outlets listed the shortlists differently, and one list was garbled, so the full lists should be checked against the Academy announcement."
+                                    ],
+                        "context":  "Shortlists narrow big fields in categories such as documentary and international film before members vote on final nominations.",
+                        "sources":  [
+                                        {
+                                            "name":  "TheWrap",
+                                            "url":  "https://www.thewrap.com/industry-news/awards/oscar-shortlists-2027-the-odyssey-la-bola-negra-dune-digger/"
+                                        },
+                                        {
+                                            "name":  "LAist",
+                                            "url":  "https://laist.com/news/arts-and-entertainment/oscar-shortlists-feature-digger-dune-part-three-taylor-swift-and-a-lot-of-the-odyssey"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/oscar-shortlists.jpg",
+                                      "caption":  "Director Christopher Nolan, whose film The Odyssey leads the shortlists (file photo).",
+                                      "credit":  "PhilipRomano, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Director Christopher Nolan, whose film The Odyssey leads the shortlists."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/oscar-shortlists-2.jpg",
+                                       "caption":  "The Dolby Theatre in Hollywood, where the Oscars are held (file photo).",
+                                       "credit":  "Busition, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "The Dolby Theatre in Hollywood, where the Oscars are held."
+                                   }
+                    },
+                    {
+                        "id":  "christmas-number-one-race",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "music",
+                                     "christmas",
+                                     "charts",
+                                     "wham"
+                                 ],
+                        "headline":  "Last Christmas Is Favourite as the Race for Christmas Number One Opens",
+                        "deck":  "Elton John and CMAT lead the midweek chart, and the winner is revealed on Christmas Day",
+                        "body":  [
+                                     "The race for the UK Christmas number one opens on 18 December. Wham!’s Last Christmas is the bookmakers’ favourite at 4/9, while Elton John and CMAT’s Step Into Christmas leads the midweek chart.",
+                                     "The 75th number one will be announced on Christmas Day, the first time since 2020."
+                                 ],
+                        "article":  [
+                                        "The contest for the 75th UK Christmas number one begins on 18 December. The winner will be revealed on Christmas Day on BBC Radio 1’s Official Chart show with Jack Saunders, from 1pm to 3pm, the first Christmas Day announcement since 2020.",
+                                        "Wham!’s Last Christmas is the favourite, listed at 4/9 by Oddschecker. Elton John and CMAT’s Step Into Christmas leads the midweek chart and could reach the top 53 years after Elton’s original release.",
+                                        "Other contenders include Olivia Rodrigo’s Miss This Christmas, which debuted at 27 on the midweek chart, and Mr Blobby teaming up with The Wild Things on Alone At Christmas.",
+                                        "Last Christmas first reached number two in 1984 and has topped the chart in recent years through streaming."
+                                    ],
+                        "context":  "The Christmas number one is a British tradition. Streaming has made it harder for novelty and charity singles to win.",
+                        "sources":  [
+                                        {
+                                            "name":  "Official Charts",
+                                            "url":  "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+                                        },
+                                        {
+                                            "name":  "Oddschecker",
+                                            "url":  "https://www.oddschecker.com/insight/specials/20261216-christmas-number-one-odds-2026-can-anyone-stop-wham-again"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/christmas-number-one-race.jpg",
+                                      "caption":  "Wham!, whose Last Christmas is the favourite (1984 file photo).",
+                                      "credit":  "Chris Craymer / Epic Records, Public domain, via Wikimedia Commons",
+                                      "alt":  "Wham!, whose Last Christmas is the favourite."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/christmas-number-one-race-2.jpg",
+                                       "caption":  "Elton John, whose duet with CMAT leads the midweek chart (file photo).",
+                                       "credit":  "Raph_PH, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Elton John, whose duet with CMAT leads the midweek chart."
+                                   }
+                    },
+                    {
+                        "id":  "uk-weather-christmas-week",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "weather",
+                                     "met office",
+                                     "christmas"
+                                 ],
+                        "headline":  "Mild Start Gives Way to Wetter, Windier Weather Before Christmas",
+                        "deck":  "The Met Office says low pressure is increasingly likely to dominate the second half of the week",
+                        "body":  [
+                                     "The Met Office says the week begins exceptionally mild before turning wetter and windier, with temperatures returning closer to the December average.",
+                                     "It is too early for a reliable Christmas Day forecast, but longer-range projections favour lower-than-average pressure, meaning more unsettled weather."
+                                 ],
+                        "article":  [
+                                        "The Met Office describes a changeable week. An exceptionally mild start gives way to spells of rain, stronger winds and temperatures closer to the December average.",
+                                        "Changeable Atlantic weather is expected to continue into the start of Christmas week, with more rain and showers likely. Forecasters say low pressure is increasingly likely to become more influential in the second half of the week.",
+                                        "On Christmas Day itself, the Met Office says it is too early for a reliable forecast and confidence falls significantly beyond a few days. Longer-range projections favour lower-than-average pressure in Christmas week, which suggests more unsettled weather.",
+                                        "A white Christmas, by the Met Office’s definition, only requires a single snowflake to be observed falling somewhere in the UK on Christmas Day. No named storm or specific warnings had been reported in the sources seen."
+                                    ],
+                        "context":  "Atlantic low-pressure systems steer rain and wind towards the UK through winter. Mild spells are common when winds come from the south-west.",
+                        "sources":  [
+                                        {
+                                            "name":  "Met Office",
+                                            "url":  "https://www.metoffice.gov.uk/blog/2026/deep-dive-weather-patterns-christmas-prospects-and-rare-tropical-storms"
+                                        },
+                                        {
+                                            "name":  "Met Office",
+                                            "url":  "https://www.metoffice.gov.uk/blog/2026/week-ahead-exceptionally-mild-start-before-wetter-and-windier-weather-arrives"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-morning/uk-weather-christmas-week.jpg",
+                                      "caption":  "Cumulonimbus cloud (file photo).",
+                                      "credit":  "Arnold Paul, CC BY-SA 2.5, via Wikimedia Commons",
+                                      "alt":  "Cumulonimbus cloud."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-morning/uk-weather-christmas-week-2.png",
+                                       "caption":  "A five-day surface pressure forecast chart (file image).",
+                                       "credit":  "Hydrometeorological Prediction Center, Public domain, via Wikimedia Commons",
+                                       "alt":  "A five-day surface pressure forecast chart."
+                                   }
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Liverpool and Crystal Palace Reach EFL Cup Semi-Finals",
+                       "text":  "Liverpool beat Bournemouth 4-2 and Crystal Palace beat Sunderland 1-0 in Wednesday’s EFL Cup quarter-finals, according to Sky Sports’ results page.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football-scores-fixtures/2026-12-16"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "FTSE 100 Falls to Two-Week Low Ahead of Rate Decision",
+                       "text":  "The index fell 0.5 per cent on 16 December after a 1.4 per cent drop the day before, with a global technology sell-off and regulatory worries about UK banks blamed. It had topped 11,000 earlier this month.",
+                       "source":  {
+                                      "name":  "AdvFN",
+                                      "url":  "https://uk.advfn.com/market-news/article/27983/ftse-100-falls-to-two-week-low-as-investors-assess-uk-inflation-ahead-of-bank-of-england-decision"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "London Tube Strike Called Off Before Christmas",
+                       "text":  "Planned London Underground strikes have been called off, avoiding major travel disruption on Thursday, according to Yahoo News UK.",
+                       "source":  {
+                                      "name":  "Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/london-tube-strike-cancellation-means-050000243.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Hundreds Sign Letter Over Liverpool Bishop Shortlist",
+                       "text":  "Hundreds of clergy and lay people in the Diocese of Liverpool signed an open letter objecting that interim bishop Ruth Worsley was not shortlisted for the permanent post, the Religion Media Centre reports.",
+                       "source":  {
+                                      "name":  "Religion Media Centre",
+                                      "url":  "https://religionmediacentre.org.uk/morning-news-bulletin/religion-news-17-december-2026"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Iran Widens Attacks on Shipping Near Hormuz",
+                       "text":  "Iran is widening attacks on shipping around the Strait of Hormuz, targeting oil tankers, transfer operations and support vessels, according to a world news roundup.",
+                       "source":  {
+                                      "name":  "Dainik Jagran",
+                                      "url":  "https://english.dainikjagranmpcg.com/international/world-news-roundup-december-17-2026-india-eu-trade-deal-us-iran/article-51903"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Anwar Says Bid to Topple Malaysian Government Is ‘On Hold’",
+                       "text":  "Malaysian Prime Minister Anwar Ibrahim said on Thursday that attempts to topple his government have been put on hold.",
+                       "source":  {
+                                      "name":  "World News Roundup",
+                                      "url":  "https://english.dainikjagranmpcg.com/international/world-news-roundup-december-17-2026-india-eu-trade-deal-us-iran/article-51903"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "US to End Temporary Protection for Sudanese",
+                       "text":  "The United States is ending temporary protected status for Sudan, according to a roundup of the day’s headlines.",
+                       "source":  {
+                                      "name":  "World News Roundup",
+                                      "url":  "https://english.dainikjagranmpcg.com/international/world-news-roundup-december-17-2026-india-eu-trade-deal-us-iran/article-51903"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Russian Strikes Hit Zaporizhzhia Overnight",
+                       "text":  "One person was killed and more than 20 injured in overnight Russian strikes on the south-eastern Ukrainian city of Zaporizhzhia, according to reports.",
+                       "source":  {
+                                      "name":  "Yahoo News Singapore",
+                                      "url":  "https://sg.news.yahoo.com/russia-hits-zaporizhzhia-kharkiv-ukraine-095453178.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Google Cyber Model Reportedly Finds 140 Chrome Bugs",
+                       "text":  "An AI news digest reports that a Google security model found 140 bugs in the Chrome browser. The figure comes from a single source.",
+                       "source":  {
+                                      "name":  "wpnews",
+                                      "url":  "https://wpnews.pro/news/ai-news-december-17-2026-ags-sue-six-labs-to-freeze-training-google-s-cyber-140"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Museum Scientists Describe More Than 70 New Species This Year",
+                       "text":  "The American Museum of Natural History says its scientists have described over 70 new species in 2026, including three new Velociraptor species identified with a statistical method.",
+                       "source":  {
+                                      "name":  "The City Life",
+                                      "url":  "https://thecitylife.org/2026/12/15/meet-the-remarkable-new-species-discovered-by-american-museum-of-natural-history-scientists-this-year/"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Rescue Donkey Hope Wins Second Guinness Record",
+                       "text":  "A rescue donkey named Hope has set a Guinness World Record for the longest tail on a donkey, her second title, after arriving emaciated and sick.",
+                       "source":  {
+                                      "name":  "WGXA",
+                                      "url":  "https://wgxa.tv/news/local/never-give-up-hope-rescue-jenny-sets-new-world-record-for-longest-tail-on-a-donkey-guinness-world-records-history-ears-america-mammoth-jackstock-farm-20-inches-rare-distinction-hannah-frost-longest-living-broken-august-two-time-guidelines-vet-team-physi"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "Christmas Box Office Forecasts Put Werwulf and Mr. Irrelevant in the Frame",
+                       "text":  "Boxoffice Pro’s first Christmas forecasts put Werwulf at $12-17 million and Mr. Irrelevant at $8-12 million, while Zero A.D.: The Birth of Christ opened to about $14.4 million last weekend.",
+                       "source":  {
+                                      "name":  "Box Office Watch",
+                                      "url":  "https://boxofficewatch.com/"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Christmas Bird Count Under Way",
+                       "text":  "Tens of thousands of volunteers across the Western Hemisphere are taking part in the Audubon Christmas Bird Count, which runs from 14 December to 5 January and is the longest-running bird count in the world.",
+                       "source":  {
+                                      "name":  "Audubon",
+                                      "url":  "https://www.audubon.org/news"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Year’s Biggest Archaeological Discoveries Rounded Up",
+                       "text":  "Greek Reporter lists ten of the biggest archaeological discoveries of 2026, including the work reported on Pharaoh Sahure’s pyramid in Egypt.",
+                       "source":  {
+                                      "name":  "Greek Reporter",
+                                      "url":  "https://greekreporter.com/2026/12/17/biggest-archaeological-discoveries-world-2026/"
+                                  }
+                   }
+               ]
+}
