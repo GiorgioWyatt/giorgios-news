@@ -1,0 +1,1636 @@
+{
+    "label":  "Evening Edition",
+    "number":  19,
+    "publishedAt":  "2026-12-17T21:39:35+00:00",
+    "stories":  [
+                    {
+                        "id":  "cave-wall-dna",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient dna",
+                                     "rock art",
+                                     "prehistory"
+                                 ],
+                        "headline":  "Cave Walls Turn Out to Hold Human DNA Left Thousands of Years Ago",
+                        "deck":  "Researchers recovered ancient human genetic material from rock surfaces in Spanish and Portuguese caves",
+                        "body":  [
+                                     "Scientists have found traces of ancient human DNA on cave walls, including in caves decorated with prehistoric art. Of 54 samples taken from 24 rock art panels in 11 caves, five held authentic ancient human mitochondrial DNA.",
+                                     "The team, led from the Max Planck Institute for Evolutionary Anthropology in Leipzig, says the method could one day reveal who visited and used such caves. The findings were published in Nature Communications."
+                                 ],
+                        "article":  [
+                                        "A study published in Nature Communications reports that the walls of prehistoric caves can preserve human DNA for thousands of years, opening a new way to learn about the people who painted and visited them. The work was led by researchers at the Max Planck Institute for Evolutionary Anthropology in Leipzig, Germany, and forms part of a European project called First Art.",
+                                        "The team, whose first author is Alba Bossoms Mesa and whose senior author is Matthias Meyer, took 54 samples from 24 rock art panels in 11 caves. Their project lead was Hipólito Collado Giraldo of the Extremadura regional government in Spain, and partners came from Spain, Portugal, the UK, China and Germany.",
+                                        "Five of the samples contained authentic ancient human mitochondrial DNA, the genetic material passed down the maternal line. One came from a calcite crust over pigment on a panel in Escoural Cave in Portugal. Two more were unpainted wall fragments from a deeper passage in the same cave. Two others came from unpainted rock near cave art at Covarón Cave in northern Spain; these had been collected as negative controls, meaning they were not expected to hold anything.",
+                                        "In two samples the human DNA appeared without any DNA from other animals. The researchers say this points to direct deposition, possibly through saliva. Three samples came mostly from women, one mostly from a man and one could not be determined. Nuclear DNA from the two Covarón samples was identified as modern human and linked to Western hunter-gatherers.",
+                                        "The authors urge caution. Only one of the 24 art panels yielded DNA, and the team says preservation is highly variable. Bossoms Mesa said they cannot directly connect the traces they found to the creation of the rock art itself. A bird-bone airbrush from Altamira cave produced no ancient human DNA, which the researchers put down most likely to modern contamination and the tiny sample.",
+                                        "Meyer said the work is just the beginning. The team expects that refined methods could help answer who entered caves, how often and in what groups, questions that painted walls alone cannot settle."
+                                    ],
+                        "context":  "Cave art such as the paintings at Altamira in Spain is tens of thousands of years old, but the people who made it are usually known only through scattered bones. Ancient DNA has transformed archaeology over the past 15 years, mostly by sequencing bone and teeth.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (Max Planck Institute release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+                                        },
+                                        {
+                                            "name":  "Nature Communications",
+                                            "url":  "https://doi.org/10.1038/s41467-026-74234-2"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/cave-wall-dna.jpg",
+                                      "caption":  "Entrance to the Escoural Cave in Portugal, one of the caves sampled (file photo).",
+                                      "credit":  "José Miguel Soares, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Concrete-fronted entrance to Escoural Cave in a rocky hillside."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/cave-wall-dna-2.jpg",
+                                       "caption":  "The approach to the Escoural archaeological site in Alentejo, Portugal (file photo).",
+                                       "credit":  "José Miguel Soares, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Path leading to the Escoural Cave site among trees."
+                                   }
+                    },
+                    {
+                        "id":  "bank-of-england-hold",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "bank of england",
+                                     "interest rates",
+                                     "cost of living",
+                                     "inflation"
+                                 ],
+                        "headline":  "Bank of England Holds Rates at 4% in 5–4 Vote Despite Market Bets on a Rise",
+                        "deck":  "Four of nine policymakers wanted a quarter-point increase; inflation is now seen peaking near 4% in mid-2027",
+                        "body":  [
+                                     "The Bank of England kept Bank Rate at 4% on Thursday, voting 5–4 to hold. Four members of the Monetary Policy Committee wanted to raise it to 4.25%.",
+                                     "Markets had priced in roughly a three-in-four chance of a rise. The Bank said inflation, currently 3.6%, could climb to around 4% by mid-2027, depending on energy prices."
+                                 ],
+                        "article":  [
+                                        "The Bank of England left interest rates unchanged at 4% on Thursday, in a 5–4 vote that went against market expectations. It was the last of the Bank’s eight rate decisions of 2026, and the next is due on 4 February 2027.",
+                                        "According to MoneyWeek’s live coverage, Governor Andrew Bailey, Sarah Breeden, Swati Dhingra, Dave Ramsden and Alan Taylor voted to hold. Megan Greene, Clare Lombardelli, Catherine Mann and Huw Pill voted for a 0.25-percentage-point rise. Central Banking described it as a surprise knife-edge vote, and said Bailey stressed it had been a close decision.",
+                                        "Rates stayed at 3.75% for most of the year until 13 November, when the committee raised them to 4%, citing higher inflation linked to the conflict in the Middle East and disruption around the Strait of Hormuz. Official figures published on Wednesday showed consumer price inflation at 3.6% in November, softer than expected.",
+                                        "The committee said inflation could rise to around 4% by mid-2027, down from an earlier projection of about 5%, depending on energy prices and on second-round effects such as higher wages and prices. It said there had been limited evidence so far of knock-on effects from the energy shock. Global energy prices have fallen since November, with Brent crude lower, though still above pre-conflict levels. The Ofgem price cap is expected to rise by 26% in January.",
+                                        "Before the decision, economists were split. Markets had priced a 73% chance of a rise, Deutsche Bank called it a finely balanced call, and Pantheon Macroeconomics expected a rise but thought the vote would be closer than markets implied. The members who voted for an increase were concerned that prolonged inflation above 2% could seep into wages and consumer prices.",
+                                        "Reaction was mixed. Susannah Streeter of Wealth Club said the Bank had spared borrowers “another turn of the screw” and delivered “some much-needed Christmas cheer”. Central Banking reported that the Bank’s chief economist, Pill, called the hold a “missed opportunity” and that a rise in 2027 was signalled. Savers may take some comfort: Moneyfacts data from 11 December put the average new savings rate at 3.93%, above inflation."
+                                    ],
+                        "context":  "Interest rates affect mortgages, savings and loans. The Bank raised rates in November for the first time in over a year after energy prices pushed inflation up, having held at 3.75% through most of 2026.",
+                        "perspectives":  "The five members who voted to hold pointed to a lower inflation projection and to limited evidence of knock-on effects. The four who wanted a rise argued that inflation staying above 2% for longer risks becoming embedded in wages and prices.",
+                        "sources":  [
+                                        {
+                                            "name":  "MoneyWeek",
+                                            "url":  "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
+                                        },
+                                        {
+                                            "name":  "Central Banking",
+                                            "url":  "https://www.centralbanking.com/central-banks/monetary-policy/7978246/boe-holds-at-4-in-surprise-knife-edge-vote"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/bank-of-england-hold.jpg",
+                                      "caption":  "The Bank of England building in the City of London (file photo).",
+                                      "credit":  "Diliff, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "The Bank of England building on Threadneedle Street."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/bank-of-england-hold-2.jpg",
+                                       "caption":  "Bank of England Governor Andrew Bailey (file photo).",
+                                       "credit":  "UK Government, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Portrait of Andrew Bailey, governor of the Bank of England."
+                                   }
+                    },
+                    {
+                        "id":  "arctic-microbe",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "microbiology",
+                                     "arctic",
+                                     "climate",
+                                     "discovery"
+                                 ],
+                        "headline":  "Arctic Microbe Eats Like an Animal and Captures Carbon Like a Plant",
+                        "deck":  "Genetic evidence points to a bacterium that uses light and acetone in the Beaufort Sea",
+                        "body":  [
+                                     "Researchers have identified an Arctic Ocean bacterium that appears to combine traits of plants and animals. Genetic evidence suggests it takes in carbon dioxide using acetone, while also drawing energy from light.",
+                                     "The microbe, Porticoccus arcticus, was found in the Beaufort Sea. The study, from Concordia University and Heriot-Watt University, appears in Nature Communications."
+                                 ],
+                        "article":  [
+                                        "A team led by Concordia University in Montreal reports that a bacterium from the Arctic Ocean seems to blend two ways of living that are usually kept apart. The study was published in Nature Communications, with David A. Walsh of Concordia as corresponding author and Susan McLatchie as lead author. Tony Gutierrez of Heriot-Watt University in Edinburgh was among the co-authors.",
+                                        "The organism, named Porticoccus arcticus, comes from the Beaufort Sea in the Canada Basin. The genetic evidence points to a process called acetone carboxylation, in which the cell combines acetone with carbon dioxide to make compounds it can use. Its genome also holds several proteorhodopsin genes, which let cells harvest energy from light. The acetone and light-harvesting genes were among the most active in the organism.",
+                                        "In some samples the microbe made up as much as 9% of the bacteria detected. The genome is compact but contains all the genes needed for acetone carboxylation.",
+                                        "Walsh described the result as two new discoveries: photoheterotrophy, in which cells use light together with organic food, and carbon fixation driven by acetone. He said the organism combines what animals do, eating food, with what plants do, fixing carbon dioxide. He added that the finding was a surprise, because the team had not been looking for light-using bacteria that break down acetone.",
+                                        "The evidence is based on genomes and gene activity, not on a direct demonstration of the organism’s metabolism in the laboratory, and it is not yet known how it will respond to Arctic warming and the loss of sea ice. The researchers plan to look for similar processes in other oceans and in fresh water. The work was funded by Canada’s NSERC."
+                                    ],
+                        "context":  "Ocean microbes help move carbon between the air and the sea, so understanding how they feed matters for climate models. The Arctic is warming faster than the global average, changing the conditions these organisms live in.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (Concordia University release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+                                        },
+                                        {
+                                            "name":  "Nature Communications",
+                                            "url":  "https://doi.org/10.1038/s41467-026-78082-y"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/arctic-microbe.jpg",
+                                      "caption":  "Satellite view of Arctic sea ice off Baffin Island (file image; the microbe was sampled in the Beaufort Sea).",
+                                      "credit":  "Jeff Schmaltz, Public domain, via Wikimedia Commons",
+                                      "alt":  "Satellite image of snow-covered Arctic islands and sea ice."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/arctic-microbe-2.jpg",
+                                       "caption":  "Broken sea ice in the Arctic Ocean (file photo).",
+                                       "credit":  "Patrick Kelley, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Floes of sea ice on dark Arctic water."
+                                   }
+                    },
+                    {
+                        "id":  "burnham-lords-phones",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "house of lords",
+                                     "social media"
+                                 ],
+                        "headline":  "Burnham’s Ten-Year Plan Reported to Include Scrapping the Lords and Limiting Children’s Smartphones",
+                        "deck":  "The prime minister said funding would involve “reprioritisation”; no roadmap to lower taxes is expected",
+                        "body":  [
+                                     "Andy Burnham’s “Plan for Britain” is being published on Thursday. ITV News reports it includes proposals to scrap the House of Lords and to bar children from owning smartphones.",
+                                     "The Independent reported earlier that it would cover housing, social care, devolution and artificial intelligence, with cuts but no route to lower taxes."
+                                 ],
+                        "article":  [
+                                        "The prime minister’s 10-year Plan for Britain was due to be set out on Thursday. ITV News reported that it includes proposals to scrap the House of Lords and to ban children from owning smartphones. The details of how either would be done were not available to this edition, and the government’s full text has not been checked here.",
+                                        "Ahead of publication, the Independent reported that the plan is expected to cover major state intervention in housing and social care, devolution of power from Westminster, and artificial intelligence in daily life. It said government cuts are expected but there would be no roadmap to lower taxes, which are estimated to be at their highest level since the Second World War. The Telegraph also reported that the plan would not set out a path to lower taxes.",
+                                        "Asked how it would be funded, Mr Burnham told Channel 4 News: “It will involve reprioritisation.” Leaving the G20 summit in Miami, he said he would be prime minister for 10 years “if people will have me that long”, and that the plan’s main purpose was “direction”. He spoke of ticking off achievements in 2036 and said councils cannot “fix something as basic as a pothole”. He said AI could bring “colossal benefits” as well as consequences, and that he had not given up on electoral reform.",
+                                        "The plan follows his earlier commitments, made in a speech in June, to build the largest council house programme since the post-war years, to keep the fiscal rules and to give regions more power. The Guardian has also reported that he will bring in lobbying-transparency laws after the Mandelson scandal.",
+                                        "Reaction is split. The Morning Star published an editorial headlined “Burnham’s 10-year plan is not the reset we need”, while others have questioned how a plan can be paid for without tax rises. The Lord Speaker, Michael Forsyth, has previously warned against replacing the Lords with an elected senate."
+                                    ],
+                        "context":  "Mr Burnham became prime minister this year after Sir Keir Starmer announced he was leaving. Reform of the 800-plus member House of Lords has long been debated, and Parliament has already voted on a statutory ban on mobile phones in schools.",
+                        "perspectives":  "Supporters say a long-term plan gives the country direction and that reform of the Lords and children’s screen time are overdue. Critics, including some on the left and right, argue it lacks a clear funding route or a path to lower taxes.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/andy-burnham-10-plan-government-181030140.html"
+                                        },
+                                        {
+                                            "name":  "The Telegraph via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/burnham-10-plan-not-lower-195625259.html"
+                                        },
+                                        {
+                                            "name":  "ITV News",
+                                            "url":  "https://www.itv.com/news"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/burnham-lords-phones.jpg",
+                                      "caption":  "Andy Burnham at a Labour conference in 2016 (file photo).",
+                                      "credit":  "Rwendland, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Andy Burnham speaking on a stage with a red backdrop."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/burnham-lords-phones-2.jpg",
+                                       "caption":  "The door of 10 Downing Street (file photo).",
+                                       "credit":  "Sergeant Tom Robinson RLC, OGL v1.0, via Wikimedia Commons",
+                                       "alt":  "The black front door of 10 Downing Street with its number and lamp."
+                                   }
+                    },
+                    {
+                        "id":  "priapulid-genomes",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "evolution",
+                                     "genetics",
+                                     "marine biology",
+                                     "discovery"
+                                 ],
+                        "headline":  "Ancient ‘Penis Worms’ Have Barely Changed Their Genomes in 450 Million Years",
+                        "deck":  "First chromosome-level genomes of priapulids offer a window onto early animal life",
+                        "body":  [
+                                     "Scientists have sequenced the genomes of two priapulid worms, creatures whose lineage dates to the Cambrian period about 540 million years ago. The two species split roughly 450 million years ago, yet eight of their chromosomes correspond directly.",
+                                     "The study, in Nature, led from Queen Mary University of London, also found evidence of an ancient whole-genome duplication."
+                                 ],
+                        "article":  [
+                                        "A paper in Nature reports the first chromosome-level genome assemblies for priapulids, nicknamed penis worms, a small group of marine animals that are among the oldest surviving animal lineages. The team was led from Queen Mary University of London, with Ferdinand Marlétaz listed as lead author.",
+                                        "They sequenced Halicryptus spinulosus, with 13 chromosomes, and Priapulus caudatus, with 14, both collected in Swedish waters. P. caudatus came from trawling in the Gullmar Fjord. The two species diverged about 450 million years ago, yet eight of their chromosomes correspond directly, and the genomes are less rearranged than those of arthropods and nematodes.",
+                                        "The worms also preserve ancient groupings of genes that are shared with jellyfish, molluscs and sponges. That makes them useful for working out what the genome of the earliest animals looked like.",
+                                        "The new finding is evidence of a whole-genome duplication in priapulid history. Alex de Mendoza of Queen Mary said priapulids are not as static as previously believed. Despite that, only 22 species are alive today, and he noted that not all whole-genome duplications are equally fruitful.",
+                                        "José M. Martín-Durán, another author, said collecting the animals is hard: two or three hours on the boat would at most yield a handful. The sampling was done in December.",
+                                        "The researchers do not know why priapulids kept their ancestral genome organisation. De Mendoza suggested a mix of lifestyle, generation time, developmental mode and tempo. Next they plan to study the worms’ nervous systems."
+                                    ],
+                        "context":  "Priapulids appear in fossils from the Cambrian period, the burst of animal diversity that began about 540 million years ago. Comparing living relics with other animals helps reconstruct the biology of the first animals.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (Queen Mary University of London release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+                                        },
+                                        {
+                                            "name":  "Nature",
+                                            "url":  "https://doi.org/10.1038/s41586-026-11425-3"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/priapulid-genomes.jpg",
+                                      "caption":  "Halicryptus spinulosus, one of the two priapulid worms sequenced.",
+                                      "credit":  "Ralf Janssen, Sofia A Wennberg and Graham E Budd, CC BY 2.5, via Wikimedia Commons",
+                                      "alt":  "A pale yellow priapulid worm next to a 1cm scale bar."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/priapulid-genomes-2.png",
+                                       "caption":  "Priapulus caudatus, the other priapulid species sequenced.",
+                                       "credit":  "Ralf Janssen, Sofia A Wennberg and Graham E Budd, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "A priapulid worm, Priapulus caudatus, on a white background beside a scale bar."
+                                   }
+                    },
+                    {
+                        "id":  "imperial-brands-bid",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "imperial brands",
+                                     "takeover",
+                                     "tobacco",
+                                     "ftse 100"
+                                 ],
+                        "headline":  "Imperial Brands Receives Third Approach Valuing It at £28.5 Billion",
+                        "deck":  "Altria and Japan Tobacco offer £38 a share after two rejections; a deadline falls on 24 December",
+                        "body":  [
+                                     "Altria, the maker of Marlboro, and Japan Tobacco have made an improved proposal for Imperial Brands at £38 a share, valuing the company at about £28.54bn. It follows two rejected approaches.",
+                                     "Under UK takeover rules the pair must make a firm offer or walk away by 24 December. PA said Imperial’s response had not been reported."
+                                 ],
+                        "article":  [
+                                        "Altria and Japan Tobacco have made a third proposal for Imperial Brands, the Bristol-based maker of Golden Virginia, JPS, Winston, Rizla and Blu, according to PA. The approach offers £38 a share, valuing Imperial at about £28.54bn, or £38.83 a share when a dividend is included.",
+                                        "The bidders said they were disappointed that two earlier proposals had been rejected without engagement, and that the new one was meant to secure prompt and constructive engagement. Imperial’s board had earlier turned down the first joint approach, saying it undervalued the company, according to Reuters. The Financial Times had reported that a higher offer was being prepared.",
+                                        "Shares in the company jumped sharply when the approach became public, reportedly by as much as 17.6% to 3,562p, which gave a market value of about £26.8bn. That is a stock-market valuation and not a takeover price.",
+                                        "Under the UK Takeover Code the two companies have until 24 December to announce a firm offer or walk away. PA did not report a response from Imperial’s board to the latest proposal.",
+                                        "Imperial said last month that it would cut up to 2,500 more jobs globally over four years. The bidders said the company has limited resources to invest in growth. Any deal would involve one of the largest takeovers of a UK company this year and would need regulatory approvals."
+                                    ],
+                        "context":  "Altria sells Marlboro in the United States, while Imperial sells cigarettes, vaping and oral nicotine products mainly outside it. Under UK rules a bidder that publicly confirms a possible offer is given a deadline to make it formal.",
+                        "sources":  [
+                                        {
+                                            "name":  "PA Media via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/imperial-brands-gets-improved-28-181048681.html"
+                                        },
+                                        {
+                                            "name":  "Finimize",
+                                            "url":  "https://finimize.com/content/imperial-brands-turns-down-a-first-bid-from-altria-and-japan-tobacco"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/imperial-brands-bid.jpg",
+                                      "caption":  "Imperial Brands’ offices in Bristol (file photo).",
+                                      "credit":  "Neil Owen, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Glass-fronted office building with a paved forecourt."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/imperial-brands-bid-2.jpg",
+                                       "caption":  "A Rizla rolling device and tobacco pouch; Rizla is one of Imperial’s brands (file photo).",
+                                       "credit":  "R. Henrik Nilsson, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "A tan canvas tobacco pouch with a cigarette rolling device."
+                                   }
+                    },
+                    {
+                        "id":  "duterte-convicted",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "philippines",
+                                     "sara duterte",
+                                     "impeachment",
+                                     "asia politics"
+                                 ],
+                        "headline":  "Philippine Senate Convicts Vice President Sara Duterte and Bars Her From Public Office",
+                        "deck":  "Senators voted 15–4 with one abstention on a charge of unexplained wealth; she denies wrongdoing",
+                        "body":  [
+                                     "The Philippine Senate has convicted Vice President Sara Duterte at her impeachment trial, removing her from office and barring her from public office for life, according to reports. She is the daughter of former president Rodrigo Duterte and had been seen as a likely 2028 presidential contender.",
+                                     "Reuters-sourced summaries put the vote at 15 in favour of conviction, four against and one abstention. The charge concerned unexplained wealth and failure to disclose assets, which she denies."
+                                 ],
+                        "article":  [
+                                        "The Philippine Senate sitting as an impeachment court convicted Vice President Sara Duterte on Thursday over allegations of unexplained wealth and failing to disclose assets. ABC News in Australia and Al Jazeera reported the verdict, and Democracy Now said she was expelled from office and banned from public life.",
+                                        "Summaries citing Reuters put the vote at 15 senators for conviction, four against and one abstention. Fourteen of the 20 senators present were needed to convict. A legal-analysis site says the conviction permanently disqualifies her from public office, which would end her expected bid for the presidency in 2028. These details come from secondary reports and should be checked against the court’s record.",
+                                        "The House of Representatives impeached her in May 2026, with 257 members voting in favour. An earlier impeachment was blocked by the Supreme Court. The trial began in July, and in October prosecutors dropped most of the charges. In September the court voted 13–1 that the two-thirds threshold should be calculated on senators capable of participating.",
+                                        "Ms Duterte, who is the daughter of former president Rodrigo Duterte, has denied the allegations. Protesters rallied before the vote. One campaigner, Rafaela David, said Ms Duterte “did not bring a single page of evidence to refute the allegations against her”. Her father is on trial at the International Criminal Court on charges of crimes against humanity over his anti-drug campaign.",
+                                        "The case has deepened a feud between the Duterte family and the president, Ferdinand Marcos Jr. Supporters of Ms Duterte have described the proceedings as politically motivated, while prosecutors and senators who voted to convict say the evidence on her undeclared wealth was clear. Her allies had abstained on the threshold ruling."
+                                    ],
+                        "context":  "Sara Duterte was elected vice president in 2022 on a joint ticket with Mr Marcos, before their alliance collapsed. In the Philippines the president and vice president are elected separately.",
+                        "perspectives":  "Prosecutors and the senators who voted to convict say she failed to explain or declare her wealth. Ms Duterte denies the allegations and her allies have called the process political.",
+                        "sources":  [
+                                        {
+                                            "name":  "ABC News (Australia)",
+                                            "url":  "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+                                        },
+                                        {
+                                            "name":  "Democracy Now!",
+                                            "url":  "https://www.democracynow.org/2026/12/17/headlines"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/duterte-convicted.jpg",
+                                      "caption":  "Sara Duterte in 2022 (file photo).",
+                                      "credit":  "Philippine information Agency (PIA), Public domain, via Wikimedia Commons",
+                                      "alt":  "Portrait of Sara Duterte in a white jacket."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/duterte-convicted-2.jpg",
+                                       "caption":  "The Senate session hall of the Philippines, where the trial was held (file photo).",
+                                       "credit":  "Skylab iss, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Empty Senate chamber with wooden desks and blue carpet."
+                                   }
+                    },
+                    {
+                        "id":  "china-stone-tools",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "human evolution",
+                                     "china",
+                                     "ice age"
+                                 ],
+                        "headline":  "Stone Tools in China Are 20,000 Years Older Than Thought and Show Advanced Skill",
+                        "deck":  "Toolmakers at Lingjing shaped cores with a planned flaking method during a cold glacial period",
+                        "body":  [
+                                     "Researchers say stone tools from Lingjing in central China are about 146,000 years old, roughly 20,000 years older than earlier estimates. The tools show organised, planned flaking.",
+                                     "The study in the Journal of Human Evolution attributes them to an extinct human group, Homo juluensis."
+                                 ],
+                        "article":  [
+                                        "Archaeologists led by the Field Museum in Chicago and Shandong University have re-dated stone tools from Lingjing in central China and say they show unexpectedly advanced technology during a harsh glacial period. The findings appear in the Journal of Human Evolution.",
+                                        "The lead author, Yuchao Zhao of the Field Museum, and senior author Zhanyang Li of Shandong University describe a method called centripetal flaking, in which a toolmaker strikes flakes from around the edge of a core in a planned way. Some of the cores were asymmetric, with one face serving as the striking platform and the other shaped to produce flakes. The tools are attributed to Homo juluensis, an extinct human group.",
+                                        "The new dating used uranium-thorium analysis of calcite crystals inside a deer-like rib bone. The previous estimate was that the material was no more than about 126,000 years old. Some of the tools are now put at about 146,000 years, which places them in a cold glacial period rather than a warm interglacial.",
+                                        "Zhao said hard times can force people to adapt. He said the system resembles Middle Palaeolithic technologies associated with Neanderthals and with African ancestors, pointing to a shared level of complexity across distant regions.",
+                                        "The release stresses that the work does not show that the cold itself caused the innovation, and that only some, not all, of the tools were dated to 146,000 years. ScienceDaily ran a related story on this research in May, so the December item may be a re-publication. Co-authors included Christopher Bae, Brian Stewart and Hai Cheng."
+                                    ],
+                        "context":  "Homo juluensis, sometimes called the Xujiayao people, is a proposed group of ancient humans known from fossils in northern China. How its tools compare with those of Neanderthals and Homo sapiens is a live question.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (Field Museum release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+                                        },
+                                        {
+                                            "name":  "Journal of Human Evolution",
+                                            "url":  "https://doi.org/10.1016/j.jhevol.2026.103841"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/china-stone-tools.jpg",
+                                      "caption":  "A prepared Levallois-type stone core, a related flaking technique (file photo; not from Lingjing).",
+                                      "credit":  "Didier Descouens, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Three views of a reddish flint stone core."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/china-stone-tools-2.jpg",
+                                       "caption":  "A flint core of the same type found in England (file photo; not from Lingjing).",
+                                       "credit":  "Kent County Council, Walter (Jo) Ahmet, 2017-02-15 15:51:24, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Several views of a grey flint core beside a scale."
+                                   }
+                    },
+                    {
+                        "id":  "aer-lingus-strikes",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "aer lingus",
+                                     "strikes",
+                                     "travel",
+                                     "christmas"
+                                 ],
+                        "headline":  "Aer Lingus Workers Add a Second Christmas Strike Day",
+                        "deck":  "Forsa members will walk out for 14 hours on 26 December as well as 23 December over redundancies",
+                        "body":  [
+                                     "Aer Lingus workers represented by the union Forsa will strike for 14 hours on Saturday 26 December, in addition to a 12-hour stoppage on 23 December. A work-to-rule begins on 23 December.",
+                                     "The dispute is over compulsory redundancies and unilateral changes. The airline called the escalation “extraordinary and deeply disappointing”."
+                                 ],
+                        "article":  [
+                                        "Workers at Aer Lingus have announced a second day of strikes over the Christmas period, according to the Independent. Members of the union Forsa will stop work from 5am to 7pm on Saturday 26 December, adding to a 12-hour stoppage on 23 December. A work-to-rule also begins on 23 December.",
+                                        "The dispute concerns compulsory redundancies and what the union calls unilateral changes. Forsa national secretary Hazel Nolan said the action would be suspended if Aer Lingus confirmed in writing that there would be no compulsory redundancies and that changes would be made only by agreement. She said Aer Lingus had refused. About 2,000 workers voted for industrial action.",
+                                        "Aer Lingus described the escalation as extraordinary and deeply disappointing. It said it would not make matters worse before the two sides attended the Workplace Relations Commission and urged Forsa to withdraw the action and take part in those talks. The airline said it was looking at rebooking, rerouting, refunds and vouchers for affected passengers.",
+                                        "Ireland’s public expenditure minister, Jack Chambers, called the situation a huge concern and urged constructive engagement. The article does not give the number of flights likely to be affected."
+                                    ],
+                        "context":  "Aer Lingus is Ireland’s flag carrier and operates many routes between Ireland and the UK. Christmas week is one of its busiest periods for travel.",
+                        "perspectives":  "The union says it will call off the action if the airline rules out compulsory redundancies and changes imposed without agreement. The airline says it wants talks at the Workplace Relations Commission and that the strikes would harm customers.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/workers-major-airline-announce-second-182522964.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/aer-lingus-strikes.jpg",
+                                      "caption":  "An Aer Lingus Airbus A320 (file photo).",
+                                      "credit":  "Bene Riobó, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "An Aer Lingus Airbus A320 climbing after take-off."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/aer-lingus-strikes-2.jpg",
+                                       "caption":  "Terminal 2 at Dublin Airport (file photo).",
+                                       "credit":  "瑞丽江的河水, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The curved roof of Dublin Airport’s Terminal 2."
+                                   }
+                    },
+                    {
+                        "id":  "bacterial-cellulose",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "materials",
+                                     "plastic",
+                                     "bacteria",
+                                     "innovation"
+                                 ],
+                        "headline":  "Bacteria Are Grown to Make a Biodegradable Material That Rivals Metal in Strength",
+                        "deck":  "A rotating bioreactor aligns cellulose fibres as they form, producing sheets up to 553 megapascals",
+                        "body":  [
+                                     "Researchers at Rice University and the University of Houston have grown bacterial cellulose sheets that reach a tensile strength of up to 436 megapascals. Adding boron nitride nanosheets raised it to about 553.",
+                                     "The material is flexible, foldable, transparent and biodegradable. Possible uses include packaging, textiles and electronics, but scaling up is untested."
+                                 ],
+                        "article":  [
+                                        "Scientists in Texas report a way to make a biodegradable material as strong as some metals by guiding bacteria as they spin cellulose. The work, led by Muhammad Maksud Rahman of the University of Houston and Rice University, appears in Nature Communications. Note that the citation lists a 2025 volume, so the research may be older than the news date suggests.",
+                                        "The method is called dynamic biosynthesis. A rotating bioreactor aligns the motion of cellulose-producing bacteria so the nanofibrils are lined up as they grow, rather than forming a tangle. First author M.A.S.R. Saadi described the process as like training a disciplined bacterial cohort.",
+                                        "The aligned bacterial cellulose reached a tensile strength of up to 436 megapascals. Adding boron nitride nanosheets produced a hybrid of about 553 megapascals, roughly 27% higher than the strongest plain cellulose sheets, which also dissipated heat at three times the rate of the controls. The sheets are flexible, foldable, transparent and biodegradable.",
+                                        "The authors suggest packaging, textiles, electronics and thermal management as uses, with the aim of replacing plastics. No commercial use has been reported and it is not yet known whether the process could be scaled up. The research was funded by the US National Science Foundation, the US Endowment for Forestry and Communities and the Welch Foundation. Co-authors included Pulickel Ajayan and Matteo Pasquali of Rice."
+                                    ],
+                        "context":  "Bacterial cellulose is already used in some food products and wound dressings. Researchers have long looked for strong, biodegradable alternatives to oil-based plastics.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (Rice University release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+                                        },
+                                        {
+                                            "name":  "Nature Communications",
+                                            "url":  "https://doi.org/10.1038/s41467-025-60242-1"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/bacterial-cellulose.jpg",
+                                      "caption":  "Colonies of a cellulose-producing bacterium, Gluconacetobacter hansenii; the cellulose-making colony is on the left (file image from a different study).",
+                                      "credit":  "Esicher, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Two bacterial colonies under a microscope, one filamentous."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/bacterial-cellulose-2.jpg",
+                                       "caption":  "Rice University’s campus in Houston, Texas (file photo).",
+                                       "credit":  "AnnaLellis, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Trees and brick buildings on the Rice University campus."
+                                   }
+                    },
+                    {
+                        "id":  "israel-settlements-protests",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "israel",
+                                     "west bank",
+                                     "settlements",
+                                     "middle east"
+                                 ],
+                        "headline":  "Israel Approves More Than 3,000 West Bank Homes as Unrest Targets Arab Drivers",
+                        "deck":  "The first settlement approvals under Prime Minister Gadi Eisenkot come as ten are arrested after attacks in the north",
+                        "body":  [
+                                     "Israel’s new government has advanced plans for more than 3,000 homes in West Bank settlements and given official status to three outposts. Peace Now said the government could have postponed the meeting.",
+                                     "Separately, police arrested ten people after attacks on Arab drivers in Nahariya and Kiryat Ata on Wednesday."
+                                 ],
+                        "article":  [
+                                        "A Defence Ministry planning panel has given final approval to 938 housing units in West Bank settlements and advanced a further 2,090, along with official status for three outposts that were illegal under Israeli law, according to the Times of Israel and the Guardian. They are the first such approvals under Prime Minister Gadi Eisenkot.",
+                                        "Defence Minister Avigdor Lieberman welcomed the decision, while Foreign Minister Yair Lapid has ruled out a Palestinian state. Peace Now, which opposes settlements, said the government could have postponed the meeting. The approvals complicate efforts to normalise relations with Saudi Arabia. Experts cited by Democracy Now say settlements in the West Bank and East Jerusalem violate the Fourth Geneva Convention, a position Israel disputes.",
+                                        "On the same day, anti-government protesters targeted Arab drivers in Nahariya and Kiryat Ata. A bus driver in Nahariya said he was beaten and his bus vandalised. Police arrested ten people. Mr Eisenkot condemned Tuesday’s attacks in Jerusalem as racist, and Internal Security Minister Yair Golan accused Benjamin Netanyahu of encouraging unrest. Likud accused Mr Golan of seeking dictatorship.",
+                                        "Mr Eisenkot’s coalition relies on Arab-led parties that have not formally joined it, and Mr Netanyahu rejects its legitimacy. Another protest by supporters of Mr Netanyahu is planned in Tel Aviv on Saturday, according to the New York Times via 10 Things."
+                                    ],
+                        "context":  "Israel has built settlements on land it captured in 1967. Most countries regard them as illegal under international law; Israel disagrees. Mr Eisenkot leads Israel’s new government.",
+                        "perspectives":  "Settlement supporters say the homes meet housing needs and Jewish historical ties to the area. Critics, including Peace Now and many governments, say they undermine prospects for a Palestinian state.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Times of Israel",
+                                            "url":  "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/"
+                                        },
+                                        {
+                                            "name":  "The Guardian",
+                                            "url":  "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+                                        },
+                                        {
+                                            "name":  "Democracy Now!",
+                                            "url":  "https://www.democracynow.org/2026/12/17/headlines"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/israel-settlements-protests.jpg",
+                                      "caption":  "Gadi Eisenkot, now Israel’s prime minister (file photo).",
+                                      "credit":  "Ronen Horesh, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Gadi Eisenkot in a dark jacket."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/israel-settlements-protests-2.jpg",
+                                       "caption":  "Israeli settlement caravans in the West Bank near Za’atara (file photo).",
+                                       "credit":  "Ralf Roletschek, GFDL 1.2, via Wikimedia Commons",
+                                       "alt":  "Prefabricated homes on a West Bank hillside."
+                                   }
+                    },
+                    {
+                        "id":  "ancient-crystals",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "geology",
+                                     "early earth",
+                                     "tectonics",
+                                     "discovery"
+                                 ],
+                        "headline":  "Earth’s Oldest Crystals Suggest Continents Were Forming Over 4 Billion Years Ago",
+                        "deck":  "Zircons from Western Australia look like rock formed above a subduction zone, say geologists",
+                        "body":  [
+                                     "A study of Earth’s oldest known crystals, zircons from Jack Hills in Western Australia, suggests that parts of the early Earth had a subduction-like process. This would mean continents were forming over 4 billion years ago.",
+                                     "The Nature paper from the University of Wisconsin–Madison also proposes about 800 million years of habitable surface before the oldest widely accepted fossils."
+                                 ],
+                        "article":  [
+                                        "Geologists at the University of Wisconsin–Madison report in Nature that tiny zircon crystals from Jack Hills in Western Australia, the oldest known fragments of Earth’s crust, formed in conditions that resemble modern subduction zones. Lead author John W. Valley said they look like they formed above a subduction zone.",
+                                        "The team used the WiscSIMS ion microprobe and new methods for measuring trace elements. Most of the Jack Hills crystals chemically resemble continental crust, not rock from the mantle. By contrast, similar-age zircons from South Africa look mantle-derived. Valley says both datasets are correct, which means the Hadean Earth, from about 4.5 to 4 billion years ago, was not covered by a uniform stagnant lid. Different regimes could have operated in different places at the same time.",
+                                        "Valley proposes that hot mantle plumes drove the sinking of surface rock. He said it is not plate tectonics, but it is still subduction: water carried down melts rock and forms granite, which he calls evidence for the first continents and mountain ranges.",
+                                        "He also proposes that Earth had about 800 million years of habitable surface before the oldest widely accepted fossils, which are around 3.5 billion years old. He says this does not answer when life began. The mechanism is a proposal, and no fossil evidence is cited. The work was funded by the European Research Council and the US National Science Foundation."
+                                    ],
+                        "context":  "The Hadean Eon is the earliest part of Earth’s history, and almost no rock survives from it. Zircons are among the few minerals that withstood erosion, and they can be dated with great precision.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (University of Wisconsin–Madison release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
+                                        },
+                                        {
+                                            "name":  "Nature",
+                                            "url":  "https://doi.org/10.1038/s41586-025-10066-2"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/ancient-crystals.jpg",
+                                      "caption":  "A zircon crystal (file photo; not from Jack Hills).",
+                                      "credit":  "Robert M. Lavinsky, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "A red-brown zircon crystal on a pale rock."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/ancient-crystals-2.jpg",
+                                       "caption":  "Cut zircon gemstones in a display tray (file photo).",
+                                       "credit":  "Robert M. Lavinsky, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "A tray of cut zircon gemstones in many colours."
+                                   }
+                    },
+                    {
+                        "id":  "fca-rathi-mps",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "car finance",
+                                     "fca",
+                                     "consumer",
+                                     "uk politics"
+                                 ],
+                        "headline":  "FCA Chief Apologises to MPs After £9.1bn Car Finance Redress Scheme Collapses",
+                        "deck":  "Board says it has confidence in Nikhil Rathi after data errors forced the regulator to drop its plan",
+                        "body":  [
+                                     "The Financial Conduct Authority’s chief executive, Nikhil Rathi, has apologised to MPs after the regulator abandoned its £9.1bn motor finance compensation scheme. The FCA’s chairman said the whole board has confidence in him.",
+                                     "The scheme covered an estimated 12.1 million agreements. Lenders will now probably handle complaints case by case."
+                                 ],
+                        "article":  [
+                                        "FCA chairman Ashley Alder told the Treasury Committee that the “whole board” has confidence in chief executive Nikhil Rathi, after the regulator ditched its £9.1bn motor finance redress scheme, according to PA. Mr Rathi apologised and said he took responsibility.",
+                                        "The scheme was meant to compensate drivers who had been mis-sold car finance, covering an estimated 12.1 million agreements. The FCA abandoned it after data errors. The board chose to stop defending legal challenges to the scheme. On Tuesday the FCA said it had found further categorisation errors that affected the heavily contested litigation, and it said the scheme was very unlikely to be replaced.",
+                                        "The regulator reviewed 31 million agreements and about 100,000 were affected by data inconsistencies. Committee chair Dame Meg Hillier called the scheme “bonkers” given the complexity of the data. Mr Rathi would not say whether staff faced repercussions. He said the FCA had helped secure £7.5bn in lender provisions.",
+                                        "With the scheme gone, lenders will probably handle complaints and compensation case by case, rather than through a single regulator-run process."
+                                    ],
+                        "context":  "The scheme followed a 2025 Supreme Court ruling on hidden commission in car finance. Lenders had set aside billions of pounds in expectation of paying compensation.",
+                        "sources":  [
+                                        {
+                                            "name":  "PA Media via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/fca-board-confidence-boss-despite-172050293.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/fca-rathi-mps.jpg",
+                                      "caption":  "The Financial Conduct Authority’s headquarters at 12 Endeavour Square, Stratford (file photo).",
+                                      "credit":  "Yirba, CC0, via Wikimedia Commons",
+                                      "alt":  "Glass office tower, 12 Endeavour Square."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/fca-rathi-mps-2.jpg",
+                                       "caption":  "Portcullis House, the parliamentary building where select committees meet (file photo).",
+                                       "credit":  "Unknown author, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Portcullis House beside Big Ben’s tower."
+                                   }
+                    },
+                    {
+                        "id":  "somerset-canal",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "heritage",
+                                     "canals",
+                                     "somerset",
+                                     "volunteers"
+                                 ],
+                        "headline":  "Somerset Coal Canal Filled With Water for the First Time in Over a Century",
+                        "deck":  "Volunteers have restored the first 200 metres near Paulton after decades of work",
+                        "body":  [
+                                     "Volunteers have refilled the first 200 metres of the Somersetshire Coal Canal near Paulton for the first time in more than a century. Heavy rain helped fill the channel.",
+                                     "The society behind the project has worked on aqueducts, bridges, locks and tunnels since 1992."
+                                 ],
+                        "article":  [
+                                        "A stretch of the Somersetshire Coal Canal has been filled with water for the first time in over 100 years, according to the Independent. Volunteers from the Somersetshire Coal Canal Society restored and refilled the first 200 metres of the canal near Paulton. The canal runs between Paulton and the Kennet and Avon Canal.",
+                                        "The society has worked on aqueducts, bridges, locks and tunnels since 1992. Restoration lead Martin Turner told the BBC that volunteers were inspired in 2022 to go further after finding reusable stone. Volunteer Dan Mogg, who worked on the project for three years, said he was emotional seeing it filled after heavy rain, and said it looked like a mill pond.",
+                                        "The canal carried coal for nearly 100 years and by the 1820s was moving over 100,000 tons a year. Railways ended its use. It was sold to the Great Western Railway in 1904, which built a line over much of it between 1907 and 1910.",
+                                        "The article did not give a date for further stages of the restoration."
+                                    ],
+                        "context":  "Britain has many abandoned canals that volunteer groups are slowly bringing back, often decades after they last carried cargo.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/somerset-canal-filled-first-time-184044757.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/somerset-canal.jpg",
+                                      "caption":  "Aerial view of Paulton in Somerset, where the canal restoration is taking place (file photo).",
+                                      "credit":  "Adam Cli, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Aerial view of the village of Paulton and surrounding fields."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/somerset-canal-2.jpg",
+                                       "caption":  "The Kennet and Avon Canal, which the Somersetshire Coal Canal once joined (file photo).",
+                                       "credit":  "Derek Harper, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A narrowboat moored on a canal with trees and a house."
+                                   }
+                    },
+                    {
+                        "id":  "oldest-hot-amoeba",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "extremophiles",
+                                     "microbiology",
+                                     "discovery",
+                                     "volcanoes"
+                                 ],
+                        "headline":  "‘Fire Amoeba’ From a California Hot Spring Sets a New Heat Record for Complex Cells",
+                        "deck":  "Incendiamoeba cascadensis was seen dividing at 63°C, above the accepted limit for eukaryotes",
+                        "body":  [
+                                     "Scientists have described a new amoeba, Incendiamoeba cascadensis, from geothermal streams in Lassen Volcanic National Park, California. It was seen dividing at 63°C, above the roughly 60°C limit accepted for complex cells.",
+                                     "The work, published in Cell, says cells exposed to 70°C recovered once cooled."
+                                 ],
+                        "article":  [
+                                        "A team led by Angela Oliverio of Syracuse University has found an amoeba that keeps growing at temperatures once thought impossible for complex life, in a study in the journal Cell. It lives in geothermal streams in Lassen Volcanic National Park, California, at sites of about 47 to 64°C, sampled between 2023 and 2025.",
+                                        "The new species, Incendiamoeba cascadensis, grew at 57°C, matching the earlier amoeba record, and was seen dividing by mitosis at 63°C (145°F). Above that temperature it changes shape and forms a protective outer layer. Cells exposed to 70°C (158°F) recovered when cooled.",
+                                        "Eukaryotes, the group that includes animals, plants and fungi, were generally thought to be limited to about 60°C. Bacteria and archaea can survive far hotter: the overall record holder is the archaeon Methanopyrus kandleri at 122°C.",
+                                        "The genome has extra genes for protein maintenance and DNA repair, and its protein surfaces are enriched in positively charged amino acids, a pattern also seen in some heat-loving bacteria and archaea. First author H. Beryl Rappaport called this convergence. Oliverio said there could be more eukaryotes able to survive at even higher temperatures than currently known.",
+                                        "The new record is only a few degrees above the previous one, and no growth at higher temperatures is claimed for this species. Funders included the US National Science Foundation, NASA, the National Institutes of Health, HHMI and the Moore Foundation."
+                                    ],
+                        "context":  "Studying life at the edge of survival helps scientists understand where life might exist beyond Earth and how cells cope with stress.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (Cell Press release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+                                        },
+                                        {
+                                            "name":  "Cell",
+                                            "url":  "https://doi.org/10.1016/j.cell.2026.08.043"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/oldest-hot-amoeba.jpg",
+                                      "caption":  "Diagram of the Lassen hydrothermal system, where hot springs occur (USGS, file image).",
+                                      "credit":  "USGS, Public domain, via Wikimedia Commons",
+                                      "alt":  "A USGS diagram of Lassen Volcanic National Park’s underground hot water system."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/oldest-hot-amoeba-2.jpg",
+                                       "caption":  "An amoeba under the microscope (file photo of Amoeba proteus; not the new species).",
+                                       "credit":  "SmallRex, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A single amoeba with long arm-like pseudopodia."
+                                   }
+                    },
+                    {
+                        "id":  "cuba-guantanamo",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cuba",
+                                     "us politics",
+                                     "military",
+                                     "caribbean"
+                                 ],
+                        "headline":  "Cuba Warns of Possible Invasion as Pentagon Plans Troop Increase at Guantánamo",
+                        "deck":  "NBC reports hundreds of troops could move to the base for ‘training exercises’; Havana accuses Washington of stonewalling talks",
+                        "body":  [
+                                     "The Pentagon plans to move potentially hundreds of troops to the US base at Guantánamo Bay over coming weeks for training exercises, NBC News reported. Cuban officials have warned it could be a step towards an invasion.",
+                                     "Deputy Foreign Minister Carlos Fernández de Cossío said the US was tightening sanctions and a fuel blockade while stonewalling negotiations."
+                                 ],
+                        "article":  [
+                                        "The Pentagon is planning to send potentially hundreds of troops to the US naval base at Guantánamo Bay, Cuba, over the coming weeks, according to NBC News as relayed by Democracy Now. The troops are described as taking part in training exercises. Cuban officials have warned the move could be a step towards an invasion, a claim that has not been confirmed by Washington.",
+                                        "Cuba’s deputy foreign minister, Carlos Fernández de Cossío, said on Wednesday that the United States was stonewalling negotiations while tightening sanctions and a fuel blockade, which he said has caused a major humanitarian crisis. He said Cuba is willing to try to resolve bilateral differences through serious, responsible and respectful dialogue, without interfering in the internal affairs of the United States and without accepting interference in its own.",
+                                        "The Morning Star separately reported the headline “Cuba rejects US scheme to oversee its economy”, but this edition has not read that article.",
+                                        "The Pentagon has not, in the reports seen here, commented publicly on the scale or purpose of the deployment beyond the training description."
+                                    ],
+                        "context":  "The US has held the Guantánamo Bay naval base since 1903 under a lease Cuba disputes. Washington and Havana have had no normal diplomatic relations for much of the past six decades, apart from a thaw between 2014 and 2017.",
+                        "perspectives":  "Cuban officials describe the build-up and sanctions as pressure that could precede military action. The reports say the US describes the troop movement as exercises; the US has not said it plans an invasion.",
+                        "sources":  [
+                                        {
+                                            "name":  "Democracy Now!",
+                                            "url":  "https://www.democracynow.org/2026/12/17/headlines"
+                                        },
+                                        {
+                                            "name":  "Morning Star",
+                                            "url":  "https://morningstaronline.co.uk/article/world-brief-80"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/cuba-guantanamo.jpg",
+                                      "caption":  "A historic view of a building at the US naval base at Guantánamo Bay (archive postcard).",
+                                      "credit":  "Unknown author, Public domain, via Wikimedia Commons",
+                                      "alt":  "Old black-and-white postcard of a building at Guantánamo Bay."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/cuba-guantanamo-2.jpg",
+                                       "caption":  "The Capitol building in Havana (file photo).",
+                                       "credit":  "Yasel90, CC0, via Wikimedia Commons",
+                                       "alt":  "The domed Capitol in Havana under a blue sky."
+                                   }
+                    },
+                    {
+                        "id":  "roman-scroll-test",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "herculaneum",
+                                     "ancient rome",
+                                     "ai"
+                                 ],
+                        "headline":  "Burned Model Scrolls Could Help Pick Which Herculaneum Papyri Can Be Read",
+                        "deck":  "Lead in ancient ink may let X-rays pick out writing in scrolls buried by Vesuvius in AD 79",
+                        "body":  [
+                                     "Researchers have created and burned model papyrus scrolls to test whether lead-based ink can be spotted by X-rays inside carbonised scrolls like those from Herculaneum. X-ray fluorescence detected lead at every concentration tested.",
+                                     "The PLOS One study proposes screening for lead to choose which real scrolls to unroll virtually. It tested model scrolls, not the actual papyri."
+                                 ],
+                        "article":  [
+                                        "A study in PLOS One proposes a way to decide which of the carbonised Herculaneum scrolls are worth virtually unrolling. The papyri were buried under 65 to 70 feet of volcanic material in AD 79 when Mount Vesuvius erupted, carbonised and left brittle. Ink and carbonised papyrus are both mostly carbon, which makes them hard to tell apart in X-ray scans.",
+                                        "The authors, including Douglas Seiler and Jacob LaManna of the US National Institute of Standards and Technology, note that some ancient inks contained lead, which X-rays detect more easily. They suggest screening scrolls for lead before choosing which to scan in detail.",
+                                        "To test the idea they wrote on fresh papyrus with inks of different lead concentrations and carbonised the scrolls in a furnace. X-ray fluorescence detected lead at every concentration, and X-ray tomography with custom software recovered some of the written words.",
+                                        "Because the text on the model scrolls is known, they can also be used to train and test algorithms for virtual unrolling. Seiler said it is amazing what you can get electrons to do.",
+                                        "The study is of model scrolls and not of an actual Herculaneum scroll, and the release does not quantify how well the method performs. The work used in-kind NIST equipment and staff."
+                                    ],
+                        "context":  "The Herculaneum library, found in the 18th century in a villa believed to have belonged to a relative of Julius Caesar, is the only intact library to survive from the classical world. Recent AI techniques have recovered passages from some scrolls.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (PLOS release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261214013834.htm"
+                                        },
+                                        {
+                                            "name":  "PLOS One",
+                                            "url":  "https://doi.org/10.1371/journal.pone.0353485"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/roman-scroll-test.jpg",
+                                      "caption":  "A carbonised Herculaneum papyrus scroll (file photo).",
+                                      "credit":  "Sara Stabile, Francesca Palermo, Inna Bukreeva, Daniela Mele, Vincenzo, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "A blackened carbonised papyrus scroll."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/roman-scroll-test-2.jpg",
+                                       "caption":  "Excavations at the Villa of the Papyri in Herculaneum (file photo).",
+                                       "credit":  "http://wiki.epicurus.info/User:Erik_Anderson, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Excavated walls of the Villa of the Papyri in a cut hillside."
+                                   }
+                    },
+                    {
+                        "id":  "banksy-newport",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "banksy",
+                                     "street art",
+                                     "wales",
+                                     "art"
+                                 ],
+                        "headline":  "Banksy Confirms Newport Mural of a Smiley Balloon Crashing Into Pylons",
+                        "deck":  "The artist captioned the work “The office party”; it appeared on a shop on Skinner Street",
+                        "body":  [
+                                     "Banksy has confirmed a new mural in Newport, south Wales, on Instagram, captioned “The office party”. It shows a yellow smiley-faced hot air balloon crashing into two electricity pylons.",
+                                     "The shop owner says it appeared on the night of 19–20 November."
+                                 ],
+                        "article":  [
+                                        "Banksy has confirmed that a mural on a shop wall in Newport is his work, in an Instagram post on Wednesday captioned “The office party”, according to ITV News. It shows a yellow smiley-faced hot air balloon crashing into two electricity pylons, with silhouettes of people fleeing a town square.",
+                                        "The work is on the side of Power Up, a mobile phone and e-cigarette shop on Skinner Street. Owner Javed Shafi, 71, who runs it with his brother Masood, told PA that it first appeared on the night of 19 and 20 November and that he is over the moon. He hopes nobody tries to destroy it and is unsure what happens next.",
+                                        "Fans have suggested it comments on false happiness and forced positivity. Banksy has not explained its meaning.",
+                                        "It follows a Banksy tribute to Sir Michael Caine in London earlier this month, reported after the actor died aged 93."
+                                    ],
+                        "context":  "Banksy is an anonymous street artist whose works often sell for large sums and attract crowds. Owners of walls bearing his art have sometimes protected or sold the pieces.",
+                        "sources":  [
+                                        {
+                                            "name":  "ITV News via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/banksy-unveils-mural-newport-141826893.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/banksy-newport.jpg",
+                                      "caption":  "Another Banksy work, a judo throw on a wall (file photo; not the Newport mural).",
+                                      "credit":  "Simon Höger, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Stencil-style mural of a person flipping another in a judo throw."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/banksy-newport-2.jpg",
+                                       "caption":  "A montage of views of Newport, south Wales (file photo).",
+                                       "credit":  "Owain, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Collage of landmarks in Newport."
+                                   }
+                    },
+                    {
+                        "id":  "le-pen-appeal",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "france",
+                                     "marine le pen",
+                                     "french politics",
+                                     "elections"
+                                 ],
+                        "headline":  "France’s Top Court Rejects Le Pen Challenge, Keeping March Appeal on Schedule",
+                        "deck":  "The embezzlement appeal will be heard on 4 March, with the first round of the presidential election on 18 April",
+                        "body":  [
+                                     "France’s Court of Cassation has declined to refer constitutional questions raised by Marine Le Pen to the Constitutional Council. Her embezzlement appeal remains set for 4 March.",
+                                     "A decision is expected about a month later, before the first round of the presidential election on 18 April."
+                                 ],
+                        "article":  [
+                                        "On Wednesday the Court of Cassation declined to send constitutional questions in Marine Le Pen’s embezzlement case to the Constitutional Council, according to France 24 and Al Jazeera, as summarised by 10 Things. The ruling keeps her appeal on its original timetable.",
+                                        "The appeal is due to be heard on 4 March, with a decision expected about a month later. The first round of France’s presidential election takes place on 18 April. Ms Le Pen has said she would campaign even if she had to wear an ankle monitor.",
+                                        "Ms Le Pen was convicted over the misuse of EU funds. Reports differ in detail on the status of her conviction and ban from public office, and this edition has not read the full court documents. Her party, the National Rally, is the largest opposition force in parliament and is widely seen as a contender in the election.",
+                                        "The party recently said it would spare the French government in budget votes. Opponents say the court timetable means voters may learn her legal fate only weeks before they vote."
+                                    ],
+                        "context":  "A first-instance court convicted Ms Le Pen in 2025 over a scheme to use EU funds to pay party staff. She has denied wrongdoing and appealed.",
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/le-pen-appeal.jpg",
+                                      "caption":  "Marine Le Pen (file photo).",
+                                      "credit":  "The Russian Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Marine Le Pen."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/le-pen-appeal-2.jpg",
+                                       "caption":  "The Palais de Justice in Paris, home of France’s Court of Cassation (file photo).",
+                                       "credit":  "Carlos Delgado, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "The Palais de Justice on the Île de la Cité, Paris."
+                                   }
+                    },
+                    {
+                        "id":  "tate-extradition",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "andrew tate",
+                                     "extradition",
+                                     "courts",
+                                     "uk crime"
+                                 ],
+                        "headline":  "Rubio Reportedly Has No Plan to Block Extradition of Andrew and Tristan Tate to the UK",
+                        "deck":  "Hearings are due in Florida on 14 and 15 January; both brothers deny the charges",
+                        "body":  [
+                                     "The Telegraph reports that US Secretary of State Marco Rubio has no current plans to block the extradition of Andrew and Tristan Tate to Britain. The brothers’ lawyer said he would appeal to Mr Rubio.",
+                                     "Extradition hearings are scheduled in Florida for 14 and 15 January. Both men deny the allegations."
+                                 ],
+                        "article":  [
+                                        "According to the Telegraph, US Secretary of State Marco Rubio has no current plans to block the UK’s extradition request for Andrew and Tristan Tate. The Tates’ lawyer, Joseph McBride, said on a podcast that he would appeal to Mr Rubio, because extradition needs the secretary of state’s signature.",
+                                        "The brothers have been held in a Florida federal detention centre since their arrest in July on British charges. Andrew Tate faces 46 charges, including 10 counts of rape and 12 counts of making or distributing images of a child. The Crown Prosecution Service added four charges this month relating to alleged sexual activity with a 15-year-old. Tristan Tate faces 17 counts, including rape and human trafficking. Both men deny the charges.",
+                                        "Extradition hearings are scheduled in Florida on 14 and 15 January. The US Department of Justice has said the extradition treaty requires extradition in this case. If a judge grants the request, Mr Rubio would have the final say.",
+                                        "The charges are allegations and have not been tested at trial."
+                                    ],
+                        "context":  "The Tates are British-American brothers who became prominent online. They have faced separate legal proceedings in Romania and the UK.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Telegraph via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/rubio-expected-ignore-andrew-tate-171246656.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/tate-extradition.jpg",
+                                      "caption":  "US Secretary of State Marco Rubio, who has the final say on extradition (official portrait).",
+                                      "credit":  "U.S. Department of State, Public domain, via Wikimedia Commons",
+                                      "alt":  "Official portrait of Marco Rubio in front of a US flag."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/tate-extradition-2.jpg",
+                                       "caption":  "A federal courthouse in Miami (file photo; the Florida venue for the hearings was not specified).",
+                                       "credit":  "Miami92, Public domain, via Wikimedia Commons",
+                                       "alt":  "Glass-and-concrete federal courthouse building in Miami."
+                                   }
+                    },
+                    {
+                        "id":  "canada-iran-shootings",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "canada",
+                                     "iran",
+                                     "security",
+                                     "antisemitism"
+                                 ],
+                        "headline":  "Canada’s Spy Chief Says Shootings Bore Hallmarks of Iranian Tradecraft",
+                        "deck":  "CSIS director Dan Rogers stopped short of blaming Tehran directly over attacks on synagogues and a US consulate",
+                        "body":  [
+                                     "Canada’s intelligence chief says attacks on Toronto synagogues, Jewish businesses and the US consulate bore the hallmarks of Iranian tradecraft. Dan Rogers did not blame Tehran directly.",
+                                     "Suspects have been charged over the consulate and a Jewish-owned bakery shooting."
+                                 ],
+                        "article":  [
+                                        "The director of the Canadian Security Intelligence Service, Dan Rogers, said the shootings at Toronto synagogues and Jewish businesses and at the US consulate bore the hallmarks of Iranian tradecraft, according to CBC and the Guardian. He stopped short of directly blaming Iran.",
+                                        "Suspects have been charged in connection with the consulate and Jewish-owned bakery shootings. Mr Rogers said Canada had also disrupted a suspected lethal operation for Iran’s intelligence ministry earlier this year and removed the individual involved. He said coordination between CSIS and the RCMP on Iran-related cases has risen by nearly 40%.",
+                                        "Prime Minister Mark Carney pledged to prosecute those responsible. The remarks come amid a wider confrontation between Iran and Western states, including attacks on shipping near the Strait of Hormuz. Iran has not been reported here as responding to the Canadian comments."
+                                    ],
+                        "context":  "Canada listed Iran’s Islamic Revolutionary Guard Corps as a terrorist entity in 2024. Several Western countries have accused Tehran of using criminal proxies for plots abroad, which Iran denies.",
+                        "sources":  [
+                                        {
+                                            "name":  "CBC News",
+                                            "url":  "https://www.cbc.ca/news/politics/iran-synagogue-consulate-shootings-9.7464235"
+                                        },
+                                        {
+                                            "name":  "BBC News",
+                                            "url":  "https://www.bbc.com/news/articles/c6lyw0ye0e1do"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/canada-iran-shootings.png",
+                                      "caption":  "The Canadian Security Intelligence Service headquarters in Ottawa (file photo).",
+                                      "credit":  "Flic Kr, CC0, via Wikimedia Commons",
+                                      "alt":  "Government office building behind trees."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/canada-iran-shootings-2.jpg",
+                                       "caption":  "Prime Minister Mark Carney (file photo).",
+                                       "credit":  "Policy Exchange, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Portrait of Mark Carney speaking at a podium."
+                                   }
+                    },
+                    {
+                        "id":  "bp-variability",
+                        "topic":  "Health",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "blood pressure",
+                                     "heart health",
+                                     "diabetes",
+                                     "uk biobank"
+                                 ],
+                        "headline":  "Swings in Blood Pressure Linked to Higher Risk of Death and Stroke, Study Finds",
+                        "deck":  "A UK Biobank analysis of 57,611 people found the link held after average blood pressure was accounted for",
+                        "body":  [
+                                     "Greater variation in a person’s blood pressure over time was linked to a higher risk of death and stroke, even after average blood pressure was taken into account, researchers told a diabetes conference. People with type 2 diabetes and large swings faced about 2.8 times the death risk.",
+                                     "The data are observational and were presented at a conference, so it does not show cause."
+                                 ],
+                        "article":  [
+                                        "Researchers from Amsterdam University Medical Center presented findings at the European Association for the Study of Diabetes annual meeting in Milan suggesting that fluctuating blood pressure may carry risks beyond the average level. The lead researcher was Dr Fariba Ahmadizar. The results were presented at a conference and have not been reported here as peer-reviewed.",
+                                        "The team analysed UK Biobank data on 57,611 participants, with an average age of 55.4 and 52% women, whose blood pressure was measured at baseline and at least once later. About 50,744 had normal blood sugar, 5,397 prediabetes and 1,470 type 2 diabetes. Over a median follow-up of 5.1 years there were 1,460 deaths, 571 strokes and 319 dementia cases.",
+                                        "Higher variability in all four measures was linked to higher all-cause mortality after adjusting for average blood pressure and blood sugar status. For each one standard deviation increase, systolic variability was linked to an 11% higher risk of death and diastolic variability to 8%. For stroke, diastolic variability was linked to 12% higher risk. There was no significant association with dementia.",
+                                        "People with type 2 diabetes and high systolic variability had 2.8 times the death risk of people with normal blood sugar and low variability, and people with prediabetes and high variability had 62% higher risk. Estimated 10-year mortality was about 1.0% for the lowest-risk group and about 2.9% for those with diabetes and high variability.",
+                                        "The authors stress the study is observational, so it cannot show that variability causes harm. Ahmadizar said more research is needed before blood pressure variability can be recommended for routine clinical use. It is not known whether reducing variability would help."
+                                    ],
+                        "context":  "Doctors normally focus on average blood pressure. Whether visit-to-visit variation should be tracked separately has been debated for years.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (EASD release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261214215242.htm"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/bp-variability.jpg",
+                                      "caption":  "A nurse checks a patient’s blood pressure (file photo).",
+                                      "credit":  "Pambelle12, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Nurse taking a woman’s blood pressure at a table."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/bp-variability-2.jpg",
+                                       "caption":  "Blood pressure being measured with a cuff and gauge (file photo).",
+                                       "credit":  "rawpixel.com, CC0, via Wikimedia Commons",
+                                       "alt":  "A cuff and dial gauge on a patient’s arm, with a stethoscope and clipboard."
+                                   }
+                    },
+                    {
+                        "id":  "vitamin-b3-naxd",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "rare disease",
+                                     "vitamin b3",
+                                     "genetics",
+                                     "children"
+                                 ],
+                        "headline":  "High-Dose Vitamin B3 Helped Children Survive a Rare Genetic Disease, Small Study Suggests",
+                        "deck":  "Four children with NAXD deficiency who received niacin survived fevers that could have been fatal",
+                        "body":  [
+                                     "Researchers say high-dose vitamin B3 may help children with NAXD deficiency, a rare inherited disease in which common infections can cause sudden decline in the brain and heart. Four treated children survived infection episodes.",
+                                     "The study of nine new cases is small and long-term effects are unknown."
+                                 ],
+                        "article":  [
+                                        "A study led by the Murdoch Children’s Research Institute in Melbourne reports that high-dose niacin, a form of vitamin B3, helped four children with NAXD deficiency through illnesses that might otherwise have caused severe complications or death. It appears in the Journal of Inherited Metabolic Disease.",
+                                        "NAXD deficiency, first identified in 2019, is a rare inherited disorder. Children look healthy at birth, but infections such as flu or COVID-19 can trigger a sudden decline of the brain and heart. The study describes nine previously unreported cases: four with neurological features such as seizures and developmental delay, four with cardiac features, and one case with nervous-system degeneration before birth and a stillbirth. Different regions of the gene were linked to different forms.",
+                                        "Four children given high-dose niacin survived fever and infection episodes, and in two the symptoms first appeared after COVID-19. Senior author Dr Nicole Van Bergen said the condition should now be considered a treatable disease, but that further research on long-term use of vitamin B3 is needed.",
+                                        "The sample is small, the study had no control group mentioned, and long-term safety and effectiveness are unknown. The team is also testing drugs that raise cellular energy levels. Co-authors included John Christodoulou and Carole Linster."
+                                    ],
+                        "context":  "Niacin helps cells make NAD, a molecule needed for energy. The gene affected in NAXD deficiency helps repair damaged forms of it.",
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (MCRI release)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261215075914.htm"
+                                        },
+                                        {
+                                            "name":  "Journal of Inherited Metabolic Disease",
+                                            "url":  "https://doi.org/10.1002/jimd.70217"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/vitamin-b3-naxd.jpg",
+                                      "caption":  "The Royal Children’s Hospital in Melbourne, beside which the Murdoch Children’s Research Institute is based (file photo).",
+                                      "credit":  "Whatmov, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Glass-fronted hospital building with a sign reading The Royal Children’s Hospital."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/vitamin-b3-naxd-2.jpg",
+                                       "caption":  "Capsules of nicotinamide, a form of vitamin B3 (file photo; the study used niacin).",
+                                       "credit":  "Mauro Cateb, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "White capsules spilled beside a supplement bottle."
+                                   }
+                    },
+                    {
+                        "id":  "bakerloo-extension",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "london",
+                                     "transport",
+                                     "bakerloo line",
+                                     "housing"
+                                 ],
+                        "headline":  "Bakerloo Line Extension ‘Within Reach’ as Consultation Planned for Early 2027",
+                        "deck":  "Four new stations in south-east London could support 107,000 homes, the minister said",
+                        "body":  [
+                                     "Energy Secretary Miatta Fahnbulleh said the Bakerloo line extension is “within reach”, with a Transport for London consultation expected in early 2027. Four new stations are proposed in south-east London.",
+                                     "Funding is still to be settled."
+                                 ],
+                        "article":  [
+                                        "The long-discussed extension of the Bakerloo line is “within reach”, Energy Secretary and Peckham MP Miatta Fahnbulleh said, according to the Evening Standard. She spoke at a Parliament event run by Central London Forward, which represents 12 boroughs. She added that the project was “not quite there yet”.",
+                                        "Transport for London is expected to launch a public consultation in early 2027. The plan is for four new Tube stations in south-east London, running from Elephant and Castle to Lewisham, with possible onward extension to Hayes and Beckenham Junction. The extension is said to support 107,000 homes, 150,000 jobs and up to £1.5bn a year for the economy.",
+                                        "Chancellor John Healey’s Autumn Budget named it as a project that new local tax and devolution powers for the Mayor could help deliver. James McAsh, chair of Central London Forward and Green leader of Southwark council, said work was still needed on funding and a route to delivery and asked the government to commit funding. TfL’s David Rowe said it is a key priority."
+                                    ],
+                        "context":  "The Bakerloo line currently ends at Elephant and Castle in the south. Extension proposals have been discussed for decades and have been held back by cost.",
+                        "sources":  [
+                                        {
+                                            "name":  "Evening Standard via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/bakerloo-line-extension-within-reach-172055096.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/bakerloo-extension.jpg",
+                                      "caption":  "The interior of a Bakerloo line train (file photo).",
+                                      "credit":  "TheFrog001, CC0, via Wikimedia Commons",
+                                      "alt":  "Inside a 1972-stock Tube carriage."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/bakerloo-extension-2.jpg",
+                                       "caption":  "Elephant and Castle Bakerloo line station, where the extension would start (file photo).",
+                                       "credit":  "Prioryman, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The red-brick, tiled Elephant and Castle Underground station."
+                                   }
+                    },
+                    {
+                        "id":  "vox-eppo-raid",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "spain",
+                                     "vox",
+                                     "far right",
+                                     "eu"
+                                 ],
+                        "headline":  "European Prosecutors Search Vox Headquarters in Madrid in EU Budget Fraud Probe",
+                        "deck":  "The far-right party is expected to join a coalition government as junior partner to the Popular Party",
+                        "body":  [
+                                     "European public prosecutors have searched the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud involving the EU budget, the Morning Star reports.",
+                                     "Vox is expected to join a coalition government as junior partner to the right-wing Popular Party."
+                                 ],
+                        "article":  [
+                                        "According to the Morning Star, European public prosecutors searched the headquarters of the far-right Vox party in Madrid in a probe of possible fraud involving the EU budget. The paper said National Police officers were seen next to the building.",
+                                        "Vox is expected to join a coalition government as junior partner to the right-wing Popular Party, which together won a parliamentary majority in last month’s general election, the paper reported. This edition has found no further sources on the search, including any response from Vox, and the details above rest on a single report.",
+                                        "A search is an investigative step and does not itself mean anyone has been charged or found guilty."
+                                    ],
+                        "context":  "The European Public Prosecutor’s Office investigates crimes against the EU’s financial interests. Its inquiries concern the use of EU money.",
+                        "sources":  [
+                                        {
+                                            "name":  "Morning Star",
+                                            "url":  "https://morningstaronline.co.uk/article/world-brief-80"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/vox-eppo-raid.jpg",
+                                      "caption":  "Vox leader Santiago Abascal (file photo).",
+                                      "credit":  "Elekes Andor, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Santiago Abascal speaking at a podium."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/vox-eppo-raid-2.jpg",
+                                       "caption":  "A Vox party office in Barcelona (file photo; the search was at the party’s Madrid headquarters).",
+                                       "credit":  "Aniol, CC0, via Wikimedia Commons",
+                                       "alt":  "A shop-front party office with a green Vox sign."
+                                   }
+                    },
+                    {
+                        "id":  "woolworths-cyberattack",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cybersecurity",
+                                     "woolworths",
+                                     "australia",
+                                     "data breach"
+                                 ],
+                        "headline":  "Cyberattack on Australia’s Woolworths Exposes Records of 14 Million People",
+                        "deck":  "Online shopping is cancelled into the new year and shelves may have gaps, chief executive says",
+                        "body":  [
+                                     "A cyberattack on Australia’s Woolworths has exposed records of 14 million people, including names, birth dates, addresses and contact details. Chief executive Amanda Bardwell said restoring services will take weeks.",
+                                     "Online shopping is cancelled into the new year and customers will see gaps on shelves, she told the ABC."
+                                 ],
+                        "article":  [
+                                        "Australia’s largest supermarket chain, Woolworths, is dealing with a cyberattack that exposed records of 14 million people, including names, birth dates, addresses and contact details, according to Democracy Now. Chief executive Amanda Bardwell told the ABC that restoring services would take weeks, with online shopping cancelled into the new year.",
+                                        "She said she expected, unfortunately, that in the coming days customers would continue to see gaps on shelves.",
+                                        "Democracy Now, citing The Economist, said the world recorded a record 1,500 cyberattacks in November, up 64% on the previous month, which experts dubbed Black October. It also said the chief executive of Principal Financial Group said AI tools may have played a role in an attack that locked customers out of retirement accounts for 12 days, with service restored on Tuesday.",
+                                        "This edition has not seen any statement on who is behind the Woolworths attack or on what remedies are being offered to affected customers."
+                                    ],
+                        "context":  "Large retailers hold detailed personal data on loyalty-card members, making them targets for criminals. Australia has seen several major data breaches in recent years.",
+                        "sources":  [
+                                        {
+                                            "name":  "Democracy Now!",
+                                            "url":  "https://www.democracynow.org/2026/12/17/headlines"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/woolworths-cyberattack.jpg",
+                                      "caption":  "A Woolworths supermarket in Chadstone, Melbourne (file photo).",
+                                      "credit":  "Alpha, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "The front of a Woolworths store in a shopping centre."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/woolworths-cyberattack-2.jpg",
+                                       "caption":  "A Woolworths Metro supermarket in Sydney (file photo).",
+                                       "credit":  "Nick-D, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The entrance of a Woolworths Metro store inside a Sydney building."
+                                   }
+                    },
+                    {
+                        "id":  "hormuz-tanker-attacks",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "strait of hormuz",
+                                     "oil",
+                                     "shipping"
+                                 ],
+                        "headline":  "Iran Widens Attacks on Shipping Near Hormuz as Tanker Mulberry Is Hit",
+                        "deck":  "Three crew are missing; the Revolutionary Guards claim four tankers are burning, which is unverified",
+                        "body":  [
+                                     "Iran is hitting tankers and support vessels around the Strait of Hormuz, from the Gulf of Oman to waters near Iraq. The Hong Kong-flagged Mulberry was struck on Wednesday, with an engine-room fire and three crew missing.",
+                                     "The Revolutionary Guards claimed four tankers were burning after naval-mine explosions; that claim is unverified."
+                                 ],
+                        "article":  [
+                                        "Iran has widened attacks on shipping around the Strait of Hormuz, reports the Wall Street Journal and Reuters as summarised by 10 Things. Tankers, transfer operations and support vessels have been hit from the Gulf of Oman to waters near Iraq.",
+                                        "On Wednesday the Hong Kong-flagged Mulberry was struck, causing an engine-room fire, and three crew are missing. The Revolutionary Guards claimed four tankers were burning after naval-mine explosions, which has not been verified. Attacks have averaged about one a day since October, and ship-to-ship oil transfers in the Gulf of Oman have almost doubled since October.",
+                                        "Regional oil exports reached about 73% of pre-war levels last week, and Brent crude is near $85 a barrel. A US blockade is curbing Iran’s crude exports.",
+                                        "Separately, the Morning Star carried a headline reporting that a Saudi-linked oil tanker was sunk in the Gulf of Aden with seven missing. This edition has not read that article.",
+                                        "The conflict in the Middle East began in February and has pushed up oil, energy and fuel prices, feeding into UK inflation, according to the Bank of England."
+                                    ],
+                        "context":  "About a fifth of the world’s oil passes through the Strait of Hormuz. Disruption there raises energy prices worldwide.",
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters",
+                                            "url":  "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
+                                        },
+                                        {
+                                            "name":  "The Wall Street Journal",
+                                            "url":  "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
+                                        },
+                                        {
+                                            "name":  "Morning Star",
+                                            "url":  "https://morningstaronline.co.uk/article/world-brief-80"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/hormuz-tanker-attacks.jpg",
+                                      "caption":  "The Strait of Hormuz seen from space (file photo).",
+                                      "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                      "alt":  "Satellite photograph of the Strait of Hormuz and the Persian Gulf coast."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/hormuz-tanker-attacks-2.jpg",
+                                       "caption":  "An oil tanker (file photo; not one of the ships attacked).",
+                                       "credit":  "Rangan Datta Wiki, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "A red-hulled oil tanker on calm water."
+                                   }
+                    },
+                    {
+                        "id":  "england-first-test",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket",
+                                     "south africa",
+                                     "test cricket"
+                                 ],
+                        "headline":  "England Bat First in Johannesburg as Asa Tribe Makes His Test Debut",
+                        "deck":  "Duckett and Gay put on 136 without loss by lunch; later scorecards differ on the close of play",
+                        "body":  [
+                                     "England won the toss and chose to bat in the first Test against South Africa at the Wanderers in Johannesburg. Asa Tribe made his debut after Jamie Smith was ruled out through illness.",
+                                     "An AP report had openers Ben Duckett and Emilio Gay on 136 without loss at lunch. One live report put England on 342 for 9 at the close, which this edition could not confirm."
+                                 ],
+                        "article":  [
+                                        "England won the toss and elected to bat in the first Test against South Africa at the Wanderers in Johannesburg on Thursday. Reports name Joe Root as the captain at the toss, and say South Africa’s Temba Bavuma has now lost five tosses in a row.",
+                                        "England handed a Test debut to Asa Tribe in a late change after wicketkeeper Jamie Smith was ruled out through illness. South Africa named Lhuan-dré Pretorius in their XI, and seamer Lungi Ngidi missed out with a viral illness.",
+                                        "According to an Associated Press report, openers Ben Duckett and Emilio Gay put on 136 without loss by lunch. A VAVEL live report later listed England on 342 for 9 after 87 overs at the close. The scores in the reports differ and were still being updated, so check a live scorecard.",
+                                        "The tour continues with a second Test at Centurion from 26 to 30 December and a third in Cape Town from 3 to 7 January. Before the series England bowled a CSA Invitation XI out for 52 in a warm-up in Durban."
+                                    ],
+                        "context":  "England are playing a three-Test series in South Africa. The Wanderers in Johannesburg is at altitude, which tends to help batters and fast bowlers.",
+                        "sources":  [
+                                        {
+                                            "name":  "AP via SFGate",
+                                            "url":  "https://www.sfgate.com/sports/article/england-wins-the-toss-elects-to-bat-in-the-1st-22585449.php"
+                                        },
+                                        {
+                                            "name":  "Headtopics (SABC report)",
+                                            "url":  "https://za.headtopics.com/news/england-win-toss-and-bat-first-against-south-africa-in-90817330"
+                                        },
+                                        {
+                                            "name":  "VAVEL",
+                                            "url":  "https://www.vavel.com/en/cricket/2026/12/17/1284050-south-africa-vs-england-1st-test-live-proteas-cricket-scorecard-wickets-and-johannesburg-update.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/england-first-test.jpg",
+                                      "caption":  "England’s Joe Root (file photo).",
+                                      "credit":  "Ben Sutherland, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "England batter in whites walking on a green outfield."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/england-first-test-2.jpg",
+                                       "caption":  "The Wanderers cricket ground in Johannesburg (file photo).",
+                                       "credit":  "TapticInfo, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "A wide view of a packed cricket stadium."
+                                   }
+                    },
+                    {
+                        "id":  "darts-seeds-fall",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "josh rock",
+                                     "alexandra palace"
+                                 ],
+                        "headline":  "Four Top-16 Seeds Out in Round One at Alexandra Palace After Rock Loses to Gawlas",
+                        "deck":  "Adam Gawlas beat the 13th seed 3–1 and now plays Charlie Manby",
+                        "body":  [
+                                     "Adam Gawlas beat 13th seed Josh Rock 3–1 in round one of the World Darts Championship on Wednesday. Rock is the fourth top-16 seed out in the first round, after Jonny Clayton, James Wade and Chris Dobey.",
+                                     "Dave.Sport said Rock hit a no-look maximum and a 140 checkout in the fourth set but missed doubles."
+                                 ],
+                        "article":  [
+                                        "Josh Rock, seeded 13th, was beaten 3–1 by Adam Gawlas in round one of the World Darts Championship at Alexandra Palace on Wednesday evening. Dave.Sport’s review said Rock hit a no-look maximum and a 140 checkout in the fourth set, but that missed doubles were a recurring problem.",
+                                        "Rock is the fourth top-16 seed out in round one, after Jonny Clayton (seed 5), James Wade (8) and Chris Dobey (16). Gawlas next plays Charlie Manby in round two. Scores for the other three seeds’ matches were not available to this edition.",
+                                        "Elsewhere on the night Luke Humphries beat Owen Bates 3–0, Raymond van Barneveld beat Gemma Hayter 3–1, and the 17-year-old Archie Self won on his debut. The quarter-finals are on 1 January, the semi-finals on 2 January and the final on 3 January. Gerwyn Price is scheduled to play on Thursday evening.",
+                                        "The Dave.Sport review describes itself as written by an AI desk, so figures were cross-checked where possible against other reports."
+                                    ],
+                        "context":  "The PDC World Championship is the sport’s biggest event, played at Alexandra Palace in north London between mid-December and early January. Luke Littler is the defending champion.",
+                        "sources":  [
+                                        {
+                                            "name":  "Dave.Sport",
+                                            "url":  "https://dave.sport/daily-talking-points/darts-talking-points-17-december-2026/"
+                                        },
+                                        {
+                                            "name":  "Yahoo Sports",
+                                            "url":  "https://ca.sports.yahoo.com/news/shock-exit-rock-doets-survives-170700871.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/darts-seeds-fall.png",
+                                      "caption":  "Josh Rock, the 13th seed knocked out in round one (file photo).",
+                                      "credit":  "DARTS NOW, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Josh Rock smiling in his playing shirt."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/darts-seeds-fall-2.jpg",
+                                       "caption":  "The East Court entrance of Alexandra Palace, home of the World Championship (file photo).",
+                                       "credit":  "The wub, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The ornate arched East Court entrance of Alexandra Palace."
+                                   }
+                    },
+                    {
+                        "id":  "darts-humphries",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "luke humphries",
+                                     "raymond van barneveld",
+                                     "world darts championship"
+                                 ],
+                        "headline":  "Humphries Reaches Round Two Without Dropping a Set as Van Barneveld Wins Again",
+                        "deck":  "The 2024 champion beat Owen Bates 3–0; the 55-year-old Dutchman beat Gemma Hayter 3–1",
+                        "body":  [
+                                     "Luke Humphries beat Owen Bates 3–0 on Wednesday to reach round two of the World Darts Championship. Bates hit four 180s to Humphries’ one but converted only two of 11 darts at a double.",
+                                     "Raymond van Barneveld beat Gemma Hayter 3–1 and said: “I’m still here and I won the first round!”"
+                                 ],
+                        "article":  [
+                                        "Luke Humphries beat Owen Bates 3–0 in the evening session at Alexandra Palace to reach round two without losing a set. One report noted that Bates hit four 180s to Humphries’ one and averaged 91.84, but only two of his 11 darts at a double went in.",
+                                        "Raymond van Barneveld beat Gemma Hayter 3–1, a match in which, according to one report, Hayter levelled before Van Barneveld took the last six legs. The five-time world champion said afterwards: “I’m still here and I won the first round!”",
+                                        "Other results from the day, according to Dave.Sport: Niko Springer beat Tom Bissell 3–2 in a tie-break, for his first Ally Pally win; Christian Perez beat Sebastian Bialecki 3–1; Rob Owen beat David Cameron 3–0 with a 104.01 average; Kevin Doets beat Dawid Herberg 3–0; and Karel Sedlacek beat David Munyua 3–0 with a 144 checkout.",
+                                        "Hayter was one of the women taking part in this year’s tournament."
+                                    ],
+                        "context":  "Raymond van Barneveld won five world titles before retiring in 2020 and has returned to the circuit. Humphries won the world title in 2024.",
+                        "sources":  [
+                                        {
+                                            "name":  "Dave.Sport",
+                                            "url":  "https://dave.sport/daily-talking-points/darts-talking-points-17-december-2026/"
+                                        },
+                                        {
+                                            "name":  "Flashscore",
+                                            "url":  "https://www.flashscoreusa.com/news/humphries-humbles-bates-as-barney-gets-past-hayter-at-alexandra-palace/xzDKwjee/"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/darts-humphries.jpg",
+                                      "caption":  "Luke Humphries (file photo).",
+                                      "credit":  "Darts Actueel on YouTube, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Luke Humphries standing in his playing shirt."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/darts-humphries-2.png",
+                                       "caption":  "Raymond van Barneveld (file photo).",
+                                       "credit":  "Darts Actueel on YouTube, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Raymond van Barneveld in an orange shirt at a press event."
+                                   }
+                    },
+                    {
+                        "id":  "london-foxes",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "foxes",
+                                     "urban wildlife",
+                                     "animal behaviour",
+                                     "london"
+                                 ],
+                        "headline":  "London’s Foxes Have Learned to Outfox Their Country Cousins, Study Finds",
+                        "deck":  "Foxes from older urban populations opened puzzle boxes far more often than those from newer colonies",
+                        "body":  [
+                                     "University of Hull researchers tested fox problem-solving at almost 300 UK locations. Foxes from older urban populations opened food puzzle boxes in 26% of cases, compared with 0% in newer colonies.",
+                                     "The 13 hotspots of skilful foxes were all in and around London."
+                                 ],
+                        "article":  [
+                                        "A study by researchers at the University of Hull suggests that urban foxes in older, denser populations are better at solving problems than those in newer ones. The Guardian reported that the team, led by Dr Blake Morton, tested foxes at almost 300 locations around the UK using food puzzle boxes.",
+                                        "Foxes from older urban populations opened the boxes far more often, in 26% of cases, than those from newer colonies, which managed it in 0%. All 13 hotspots of skilful foxes were in and around London. Leeds, Edinburgh and Sheffield foxes were also good at it, while foxes in Southampton, Bristol and Glasgow, where they arrived more recently, were not.",
+                                        "Morton said that how long a population has “marinated” in a city is what matters most. He said London’s dense fox population, estimated at 10 to 13 per square kilometre, allows social learning, and that feeding by people probably plays a part, though scientists do not encourage feeding.",
+                                        "Urban foxes were first reported in the 1930s, and the study suggests innovative behaviours may take decades to emerge. Morton, who began the research in 2021, was surprised that foxes elsewhere were very shy rather than bullish and brazen."
+                                    ],
+                        "context":  "Foxes colonised British towns from the 1930s, and cities now host large populations. Researchers are interested in how wild animals adapt cognitively to human environments.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/london-foxes-learned-outfox-country-181118605.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/london-foxes.jpg",
+                                      "caption":  "Two urban red foxes in London (file photo).",
+                                      "credit":  "Oleg Yunakov, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Two red foxes standing on a road."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/london-foxes-2.jpg",
+                                       "caption":  "An urban fox crossing a railway track (file photo).",
+                                       "credit":  "Thomas Nugent, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "A fox walking along railway lines."
+                                   }
+                    },
+                    {
+                        "id":  "bookish-christmas",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "tv",
+                                     "mark gatiss",
+                                     "christmas",
+                                     "bookish"
+                                 ],
+                        "headline":  "Gatiss’s Bookish Christmas Special Reworks an Unmade Doctor Who Idea",
+                        "deck":  "The Guardian’s Lucy Mangan calls ‘The Crown of Destiny’ a “thistledown thing” and perfect festive distraction",
+                        "body":  [
+                                     "Mark Gatiss’s Bookish Christmas special, The Crown of Destiny, is on U\u0026Alibi. The Guardian’s Lucy Mangan calls it “a grab bag of tried and tested treats” that barely hangs together but is perfect as a festive distraction.",
+                                     "The plot reworks an unmade Doctor Who episode by Gatiss, titled Suicide Exhibition."
+                                 ],
+                        "article":  [
+                                        "The Christmas special of the period mystery Bookish, created by and starring Mark Gatiss as bookseller and former spy Gabriel Book, is available on U\u0026Alibi. In a Guardian review, Lucy Mangan calls it “a grab bag of tried and tested treats” and says that it barely hangs together as a two-part mystery but is perfect as a festive distraction.",
+                                        "It opens in 1940 at the British Museum and then jumps to 1946. A masked man named Donald bursts into Book’s shop, shouts “You’re next, Book!” and dies of thallium poisoning. Donald is an old codebreaking rival who resented Book finishing the Times crossword first.",
+                                        "The plot reworks Gatiss’s unmade Doctor Who episode “Suicide Exhibition”, set around a British Museum display of expendable artefacts. The trail runs through a Caesar code, a clerihew, a disused Tube station, a crypt and the mythical crown of King Lud.",
+                                        "The cast includes Polly Walker as Book’s wife Trottie, Shobna Gulati as Miss Seth, Elliot Levey as Inspector Bliss, Paul Kaye, Michael Smiley, Buket Kömür and Rupert Graves as Colonel Reggie Winters. Mangan calls it “a thistledown thing”. A third series is due next year."
+                                    ],
+                        "context":  "Gatiss has a long record of Christmas ghost stories and mysteries on British television, and previously wrote for Doctor Who and co-created Sherlock.",
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/bookish-crown-destiny-review-silly-210554040.html"
+                                        }
+                                    ],
+                        "image":  {
+                                      "url":  "images/2026-12-17-evening/bookish-christmas.jpg",
+                                      "caption":  "Mark Gatiss (file photo).",
+                                      "credit":  "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Mark Gatiss speaking on a panel."
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-17-evening/bookish-christmas-2.jpg",
+                                       "caption":  "The Great Court of the British Museum, where the story begins (file photo).",
+                                       "credit":  "Diliff, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "The glass-roofed Great Court of the British Museum."
+                                   }
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Indian Mine Explosion Death Toll Reaches at Least 33",
+                       "text":  "The Morning Star reports the death toll from an explosion at a mine in India has reached at least 33. Details of the cause were not given in its summary.",
+                       "source":  {
+                                      "name":  "Morning Star",
+                                      "url":  "https://morningstaronline.co.uk/article/world-brief-80"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "China Says It Is Working to Extend US Trade Truce",
+                       "text":  "China said it is working towards extending a trade truce with the US that is due to expire in January. The truce continues a pause that began in June 2025.",
+                       "source":  {
+                                      "name":  "Morning Star",
+                                      "url":  "https://morningstaronline.co.uk/article/world-brief-80"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "House Backs Six-Month Extension of US Surveillance Powers",
+                       "text":  "The US House voted 333–88 to renew Section 702 of the surveillance law for six months. Senator Mike Lee has pledged to use every procedural tool to block it in the Senate.",
+                       "source":  {
+                                      "name":  "Democracy Now!",
+                                      "url":  "https://www.democracynow.org/2026/12/17/headlines"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "South Africa Says Kenya and Nigeria Stayed Silent on Its G20 Exclusion",
+                       "text":  "Foreign Minister Ronald Lamola said he was disappointed that Kenya’s William Ruto and Nigeria’s Bola Tinubu, the only other African leaders at the Florida G20, did not raise South Africa’s exclusion by the US.",
+                       "source":  {
+                                      "name":  "Morning Star",
+                                      "url":  "https://morningstaronline.co.uk/article/world-brief-80"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Trump Family Reported to Have Lost $4bn in Crypto Wipeout",
+                       "text":  "The Independent reports that the Trump family’s wealth has fallen by $4bn in the crypto slump. A researcher quoted said the family’s underlying companies are tanking.",
+                       "source":  {
+                                      "name":  "The Independent via Yahoo",
+                                      "url":  "https://uk.news.yahoo.com/trump-family-lost-4-billion-201915227.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "negative",
+                       "headline":  "Carnival Corporation Fined £7.8m Over Cruise-Ship Pollution",
+                       "text":  "Carnival Corporation has been fined £7.8m over water pollution violations on cruise ships, the Independent reports.",
+                       "source":  {
+                                      "name":  "The Independent via Yahoo",
+                                      "url":  "https://uk.news.yahoo.com/carnival-corporation-fined-7-8-171627147.html"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "positive",
+                       "headline":  "Snowplough Driver Clears 50 Miles for Ambulance Carrying Newborn",
+                       "text":  "A snowplough driver in the US cleared 50 miles of road to let an ambulance reach hospital, in a trip that saved a newborn, according to the Independent.",
+                       "source":  {
+                                      "name":  "The Independent via Yahoo",
+                                      "url":  "https://uk.news.yahoo.com/hero-snowplow-driver-saves-newborn-171245370.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Albanian Fisherman Jailed for Trying to Smuggle 17 People Into UK",
+                       "text":  "Eno Gajda was jailed for attempting to smuggle 17 people into the UK. He claimed a gang had blackmailed him, offering £10,000, the Guardian reports.",
+                       "source":  {
+                                      "name":  "The Guardian via Yahoo",
+                                      "url":  "https://uk.news.yahoo.com/albanian-fisher-jailed-trying-smuggle-184624045.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "2,800-Year-Old Drainage System Revealed Beneath Jerusalem",
+                       "text":  "Archaeologists have revealed a monumental drainage channel about 2,800 years old beneath Jerusalem, showing sophisticated urban planning in the First Temple period.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/2800-year-old-monumental-drainage-system-revealed-beneath-jerusalem/160402"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "One of Roman Gaul’s Largest Amphitheatres Found in Limoges",
+                       "text":  "The remains of the Roman amphitheatre of Augustoritum have been found well preserved beneath the Jardin d’Orsay in Limoges, France.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/remains-of-one-of-roman-gauls-largest-amphitheatres-revealed-in-limoges/160393"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Prehistoric Warrior Buried With Iron Spears Found in Czech Republic",
+                       "text":  "A cremation grave containing two iron spears and rich grave goods was found on the route of the future D35 motorway in the Czech Republic.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/grave-of-prehistoric-warrior-found-buried-with-iron-spears/160383"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Local Enthusiast Spots Possible 5,000-Year-Old Dolmen in Southern Spain",
+                       "text":  "A local history enthusiast has identified what appears to be a megalithic burial monument at Turre in southern Spain, possibly 5,000 years old.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/possible-5000-year-old-dolmen-identified-in-southern-spain/160387"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Fish Linked to 17% Lower Risk of Depression in Review",
+                       "text":  "A review of 22 studies found fish had the most consistent links to better mental health, with a 17% lower depression risk. The review shows association, not cause.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261215010427.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "neutral",
+                       "headline":  "Cats and Dogs Give Similar Stress Relief, but Effects May Differ",
+                       "text":  "Researchers say cats and dogs give similar emotional benefits to owners, but interactions with them may affect stressed owners differently.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "neutral",
+                       "headline":  "Less Protein, Not Fewer Calories, May Extend Lifespan",
+                       "text":  "Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response. The work is a proposal and not a trial result.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261214215244.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "neutral",
+                       "headline":  "Lutnick Faces Senate Questions Over Nvidia Chip Clearances",
+                       "text":  "Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee today over clearances for Chinese firms to buy advanced Nvidia chips, and over accusations of self-dealing involving Cantor Fitzgerald.",
+                       "source":  {
+                                      "name":  "Democracy Now!",
+                                      "url":  "https://www.democracynow.org/2026/12/17/headlines"
+                                  }
+                   }
+               ]
+}
