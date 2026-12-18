@@ -1,863 +1,855 @@
 {
-    "date":  "2026-12-17",
+    "date":  "2026-12-18",
     "facts":  [
                   {
-                      "id":  "emperor-norton",
+                      "id":  "semmelweis-handwashing",
                       "category":  "History",
-                      "title":  "A bankrupt man declared himself Emperor of the United States, and San Francisco played along",
-                      "fact":  "In 1859 Joshua Norton proclaimed himself Emperor of the United States. San Francisco\u0027s restaurants, theatres and newspapers humoured him for over twenty years, and tens of thousands attended his funeral.",
+                      "title":  "A doctor cut deaths by making colleagues wash their hands in 1847, and was ignored",
+                      "fact":  "In 1847 Ignaz Semmelweis showed that handwashing with chlorinated lime slashed deaths from childbed fever at a Vienna hospital, yet most of the medical establishment rejected his idea for years.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The mystery in the maternity ward",
+                                           "paragraphs":  [
+                                                              "Semmelweis worked in the maternity clinics of Vienna General Hospital. One clinic was staffed by doctors and medical students, the other by midwives. Women in the doctors\u0027 clinic died of puerperal (childbed) fever far more often, at times roughly 10 per cent against around 4 per cent. Women even begged to be admitted to the midwives\u0027 ward. Semmelweis noticed that the doctors often came straight from performing autopsies. When a colleague died after a scalpel cut during a post-mortem, showing symptoms like those of the mothers, he suspected that something from the corpses was being carried on the doctors\u0027 hands."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A simple fix, and a cold reception",
+                                           "paragraphs":  [
+                                                              "In May 1847 he ordered everyone to wash their hands in a chlorinated lime solution before examining patients. Deaths in the doctors\u0027 clinic fell sharply, to around 1 to 2 per cent in the following months. Yet he could not explain why it worked, because germ theory had not yet been established, and many doctors were offended at the suggestion that they were causing the deaths. He published late and struggled to win support, and he died in 1865 in an asylum in Vienna. Pasteur\u0027s and Lister\u0027s work later vindicated his central insight, and he is now remembered as a pioneer of infection control."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Ignaz Semmelweis",
+                                          "url":  "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Postpartum infections",
+                                          "url":  "https://en.wikipedia.org/wiki/Postpartum_infections"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "mercury-day-longer-than-year-half",
+                      "category":  "Space",
+                      "title":  "On Mercury, sunrise to sunrise takes twice as long as a year",
+                      "fact":  "Mercury orbits the Sun in 88 Earth days, but because of its slow spin one solar day, from one noon to the next, lasts about 176 Earth days.",
+                      "sections":  [
+                                       {
+                                           "heading":  "A strange rhythm",
+                                           "paragraphs":  [
+                                                              "Mercury spins on its axis once every 58.6 Earth days, and orbits the Sun once every 88. That is a 3:2 spin-orbit resonance: for every two trips round the Sun, it turns exactly three times. Because the planet is also moving along its orbit as it rotates, the Sun does not return to the same spot in the sky after one spin. The result is that a full day-night cycle, a solar day, takes about 176 Earth days, which is two Mercury years."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Mercury\u0027s orbit is also quite elongated, so the Sun appears to move strangely across its sky. At certain spots an observer could in theory see the Sun rise, stop, move back, then rise again. The planet has almost no atmosphere to spread heat, so daytime surface temperatures reach about 430 degrees Celsius while nights fall to around minus 180. Even so, permanently shadowed craters near its poles hold water ice. This is a good reminder that a planet\u0027s \u0027day\u0027 and \u0027year\u0027 depend on both its spin and its orbit."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Mercury (planet)",
+                                          "url":  "https://en.wikipedia.org/wiki/Mercury_(planet)"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Solar time",
+                                          "url":  "https://en.wikipedia.org/wiki/Solar_time"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "voyager-golden-record",
+                      "category":  "Space",
+                      "title":  "Two spacecraft carry a gold record with greetings in 55 languages and Chuck Berry",
+                      "fact":  "Each Voyager probe, launched in 1977, carries a gold-plated copper disc holding 115 images, sounds of Earth, music from Bach to Chuck Berry, and spoken greetings in 55 languages.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Joshua Norton was an English-born businessman who made a fortune in San Francisco during the Gold Rush, then lost it in 1853 after a failed bid to corner the rice market. He went bankrupt, vanished for a time, and in September 1859 reappeared with a letter to a local newspaper announcing that he was now \u0027Norton I, Emperor of the United States\u0027. He later added \u0027Protector of Mexico\u0027.",
-                                                              "He issued decrees, including orders to abolish Congress, and wore a blue military-style uniform with epaulettes and a feathered hat given to him by army officers."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why the city embraced him",
-                                           "paragraphs":  [
-                                                              "Rather than lock him up, the city adopted him. Restaurants displayed signs saying they were \u0027by appointment to Emperor Norton\u0027, theatres kept seats for him, and he printed his own banknotes, which some local businesses accepted. When a policeman once arrested him, the public outcry was so strong that the police chief apologised and officers were told to salute him.",
-                                                              "When he died in 1880, an estimated 10,000 people or more lined the streets for his funeral. His story endures as a reminder of how much eccentricity a community can tolerate, and even cherish."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Emperor Norton",
-                                          "url":  "https://en.wikipedia.org/wiki/Emperor_Norton"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "moonquakes-ring",
-                      "category":  "Space",
-                      "title":  "The Moon has quakes, and some of them keep shaking for ten minutes",
-                      "fact":  "Seismometers left by Apollo astronauts recorded thousands of moonquakes, including shallow ones that reached roughly magnitude 5 and rang on for up to ten minutes.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What the Apollo instruments found",
-                                           "paragraphs":  [
-                                                              "Between 1969 and 1977 seismometers placed on the Moon by the Apollo missions sent back data on several types of moonquake. Some are deep, happening around 700 kilometres below the surface and triggered by the pull of Earth\u0027s gravity as the Moon orbits. Others are thermal, caused by rock cracking as the surface swings from searing daylight to freezing night. The most surprising were the shallow moonquakes, the strongest of which reached a magnitude of around 5.",
-                                                              "Their biggest quirk was how long they lasted. Earthquakes fade within seconds or a minute, but moonquakes could keep ringing for ten minutes or more."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why they last so long",
-                                           "paragraphs":  [
-                                                              "The reason is the Moon\u0027s make-up. Earth\u0027s crust is wet and full of fluids, which soak up vibrations quickly. The Moon is extremely dry and its upper layers are shattered by billions of years of impacts, so seismic waves bounce around inside the broken rock like sound in a bell, with very little damping.",
-                                                              "This matters for future exploration. Any permanent base would have to cope with long, rattling shakes, and scientists are still working out which faults are active. The data also helped map the Moon\u0027s interior, revealing a small core and a layered mantle."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Moonquake",
-                                          "url":  "https://en.wikipedia.org/wiki/Moonquake"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "cows-best-friends",
-                      "category":  "Nature",
-                      "title":  "Cows have best friends, and being parted from them is stressful",
-                      "fact":  "Studies of dairy cattle found that cows form strong preferences for particular companions, and that heart rates drop when a cow is with a favoured partner and rise when she is with an unfamiliar one.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What the research shows",
-                                           "paragraphs":  [
-                                                              "Cattle are herd animals, and researchers have long observed that they don\u0027t mix evenly. Individual cows choose particular partners to graze, rest and groom beside. Studies by animal behaviour scientists, including a 2020 study from Northumbria University, found that cows paired with a preferred companion had lower heart rates and lower stress levels in mildly stressful situations than those paired with a cow they were not close to.",
-                                                              "Cows that are close often spend much of their time within a few metres of each other and lick one another, a behaviour called allogrooming."
+                                                              "NASA asked a committee chaired by astronomer Carl Sagan to design a message for any intelligent life that might one day find the Voyager spacecraft. The result was a 12-inch phonograph record in a protective aluminium cover, with engraved instructions for playing it, including a diagram of the needle and a map showing the Sun\u0027s position relative to pulsars. The record holds greetings in 55 languages, natural sounds such as thunder and whales, and music from many cultures, including Bach, Beethoven, Peruvian panpipes and Chuck Berry\u0027s \u0027Johnny B. Goode\u0027."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The findings suggest that cattle have rich social lives, and that the way farms group and move animals can affect their welfare. Splitting up bonded pairs, or constantly reshuffling herds, may add stress, which in turn can affect milk yield and health.",
-                                                              "It is also a good reminder that attachment is not a uniquely human trait. Many mammals, from elephants to sheep, show preferred partners. The more carefully we look at farm animals, the more complicated their emotional lives appear to be."
+                                                              "Voyager 1 and 2 have now left the Sun\u0027s immediate region and are in interstellar space, travelling at roughly 17 and 15 kilometres per second. They are not aimed at any particular star, and it will take tens of thousands of years even to pass near one. The records are a time capsule as much as a message: a snapshot of what a group of people in 1977 chose to say about humanity. Because the discs are in the cold, near-empty reaches of space, they are expected to last for billions of years."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Cattle",
-                                          "url":  "https://en.wikipedia.org/wiki/Cattle"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "vikings-no-horns",
-                      "category":  "History",
-                      "title":  "Vikings almost certainly never wore horned helmets",
-                      "fact":  "No horned helmet has ever been found from the Viking Age. The image comes largely from 19th-century art and opera costumes.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What archaeology says",
-                                           "paragraphs":  [
-                                                              "Only one reasonably complete Viking helmet survives: the Gjermundbu helmet, found in Norway in the 1940s and dated to the 10th century. It is a plain rounded iron cap with a spectacle-like guard around the eyes, and it has no horns. Iron helmets were expensive, so many Viking warriors probably wore leather caps or nothing at all.",
-                                                              "Horns would also have been impractical in battle, giving an enemy something to grab or a blade something to catch on."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Where the image came from",
-                                           "paragraphs":  [
-                                                              "The horned warrior owes a great deal to the 19th century. Scandinavian artists in the Romantic period, such as Gustav Malmström, illustrated Norse sagas with horned and winged helmets, and in 1876 costume designer Carl Emil Doepler gave horned helmets to the characters in Wagner\u0027s Ring Cycle opera in Bayreuth. The look stuck.",
-                                                              "There were real horned headdresses in Europe, but from the Bronze Age, centuries earlier, and they were probably ceremonial. The Vikings\u0027 reputation for raiding is well founded. Their fashion sense, as popularly imagined, is not."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Horned helmet",
-                                          "url":  "https://en.wikipedia.org/wiki/Horned_helmet"
+                                          "name":  "Wikipedia: Voyager Golden Record",
+                                          "url":  "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
                                       },
                                       {
-                                          "name":  "Wikipedia: Viking Age arms and armour",
-                                          "url":  "https://en.wikipedia.org/wiki/Viking_Age_arms_and_armour"
+                                          "name":  "Wikipedia: Voyager program",
+                                          "url":  "https://en.wikipedia.org/wiki/Voyager_program"
                                       }
                                   ]
                   },
                   {
-                      "id":  "gut-second-brain",
-                      "category":  "Body",
-                      "title":  "Your gut contains hundreds of millions of nerve cells of its own",
-                      "fact":  "The enteric nervous system lining your digestive tract contains an estimated 200 to 600 million neurons, enough to run much of digestion without instructions from your brain.",
+                      "id":  "tulip-mania-exaggerated",
+                      "category":  "History",
+                      "title":  "Tulip mania was probably far less of a disaster than the legend says",
+                      "fact":  "Dutch tulip prices did soar and collapse in 1636-37, but historians such as Anne Goldgar found little evidence of the widespread ruin, suicides and bankruptcies described in later retellings.",
                       "sections":  [
                                        {
-                                           "heading":  "A brain in the gut",
+                                           "heading":  "The legend",
                                            "paragraphs":  [
-                                                              "The enteric nervous system is a mesh of nerve cells embedded in the walls of the oesophagus, stomach and intestines. It is so extensive, with estimates of 200 to 600 million neurons, that it is often nicknamed the \u0027second brain\u0027. That is far fewer than the roughly 86 billion in the skull, but more than in the spinal cord.",
-                                                              "It controls the muscular waves that push food along, regulates secretions and blood flow, and can keep working even if the connection to the brain via the vagus nerve is cut."
+                                                              "The popular tale says that in the 1630s the Dutch lost their heads over tulips, trading bulbs for the price of houses until the bubble burst and the whole economy collapsed. It became the classic parable of financial madness, retold in the 1841 book Extraordinary Popular Delusions and the Madness of Crowds. Rare, striped varieties such as Semper Augustus did fetch very high prices, and in the winter of 1636-37 people traded futures-style contracts for bulbs still in the ground."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "What the records show",
                                            "paragraphs":  [
-                                                              "The gut and brain talk constantly. Most of the body\u0027s serotonin is made in the gut, although it does not cross into the brain, and this chatter helps explain why anxiety can upset your stomach and why digestive illness often goes with low mood. Researchers are also exploring links between gut bacteria and conditions ranging from irritable bowel syndrome to Parkinson\u0027s disease.",
-                                                              "The \u0027second brain\u0027 label is a metaphor: the gut does not think or form opinions. But it does show how much of what keeps us alive happens without conscious thought."
+                                                              "When historian Anne Goldgar searched Dutch archives, she found few people who had been ruined, and the trading was limited to a fairly small group of merchants and craftsmen. In February 1637 prices fell, and buyers refused to honour contracts. The authorities later let people off by cancelling or reducing them, which limited the damage. The legend still teaches something useful about speculation, but the real episode was probably a short, localised frenzy rather than a national catastrophe, and economists still argue about how far it was a true bubble."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Enteric nervous system",
-                                          "url":  "https://en.wikipedia.org/wiki/Enteric_nervous_system"
+                                          "name":  "Wikipedia: Tulip mania",
+                                          "url":  "https://en.wikipedia.org/wiki/Tulip_mania"
                                       }
                                   ]
                   },
                   {
-                      "id":  "lakes-freeze-top-down",
+                      "id":  "penicillin-took-years-to-become-medicine",
                       "category":  "Science",
-                      "title":  "Lakes freeze from the top because water is densest at 4 degrees Celsius",
-                      "fact":  "Almost every liquid keeps getting denser as it cools. Fresh water is densest at about 4°C, which is why ice floats and ponds freeze from the surface down.",
+                      "title":  "Penicillin was found by accident in 1928, but took until the 1940s to save lives",
+                      "fact":  "Alexander Fleming spotted that a mould killed bacteria in 1928, but it took Howard Florey, Ernst Chain and their Oxford team more than a decade to turn it into a usable drug.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The lucky mould",
+                                           "paragraphs":  [
+                                                              "In September 1928 Fleming returned to his laboratory at St Mary\u0027s Hospital in London and found a culture dish of Staphylococcus bacteria contaminated by a mould. Around the mould, the bacteria had died. He identified it as a Penicillium and named its active substance penicillin. He published his findings in 1929, but he found the substance hard to purify and unstable, and it did not attract much attention for years."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "From curiosity to medicine",
+                                           "paragraphs":  [
+                                                              "At Oxford in the late 1930s, Florey, Chain and Norman Heatley developed methods to extract and concentrate penicillin and showed it protected infected mice. In 1941 a police officer, Albert Alexander, was among the first patients treated; he improved dramatically, but supplies ran out and he died. Mass production, driven by wartime need and American companies, followed. By D-Day in 1944 there was enough to treat Allied casualties. Fleming, Florey and Chain shared the 1945 Nobel Prize in Physiology or Medicine. The story shows how much work lies between a discovery and a cure."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Penicillin",
+                                          "url":  "https://en.wikipedia.org/wiki/Penicillin"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Alexander Fleming",
+                                          "url":  "https://en.wikipedia.org/wiki/Alexander_Fleming"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "bamboo-flowers-once-a-century",
+                      "category":  "Nature",
+                      "title":  "Some bamboo flowers only about once a century, then dies, all at once",
+                      "fact":  "Certain bamboo species flower in synchrony across huge areas at intervals of decades, and in one species roughly every 120 years, after which the plants die.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "As water cools to about 4°C it contracts and becomes denser, so it sinks. Below that temperature the molecules begin to arrange themselves into the open, hexagonal pattern of ice, and the water expands slightly. Colder water therefore rises, and the coldest water sits at the surface, where it freezes first.",
-                                                              "Ice is about 9 per cent less dense than liquid water, so it floats and forms a lid on the lake."
+                                                              "Many bamboo species flower very rarely and in unison, a behaviour called gregarious flowering. Phyllostachys bambusoides, for example, has been recorded flowering about every 120 years, and plants of the same stock flower at the same time even when grown on different continents. The mechanism is still not fully understood, with some researchers suggesting an internal clock. After flowering and setting seed, the bamboo usually dies, and the forest has to regrow from the seeds."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "This oddity of water is one reason life survives winter. The ice lid insulates the water below, so even in a hard freeze the bottom of a deep lake stays near 4°C and fish, frogs and plants can survive.",
-                                                              "If water behaved like most substances, ice would sink and pile up on the bottom, and lakes could freeze solid from below, which would be catastrophic for freshwater ecosystems. It also has everyday consequences: pipes burst because freezing water expands, and frost cracks roads and splits rocks. Few materials are so well suited to making a planet habitable."
+                                                              "The vast seed crop is a feast. In Mizoram, north-east India, the bamboo Melocanna baccifera flowers about every 48 years. After the flowering of 1958-59, rat populations boomed, ate crops and caused a famine, known locally as mautam. A popular theory is that mass seeding overwhelms seed-eaters so some seeds survive, but it also means pandas and other animals that depend on bamboo can face food shortages when the bamboo dies back. The pattern shows how a plant\u0027s life cycle can ripple through an ecosystem."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Properties of water",
-                                          "url":  "https://en.wikipedia.org/wiki/Properties_of_water"
+                                          "name":  "Wikipedia: Bamboo",
+                                          "url":  "https://en.wikipedia.org/wiki/Bamboo"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Mautam",
+                                          "url":  "https://en.wikipedia.org/wiki/Mautam"
                                       }
                                   ]
                   },
                   {
-                      "id":  "hello-telephone",
-                      "category":  "Language",
-                      "title":  "\u0027Hello\u0027 only became a standard greeting because of the telephone",
-                      "fact":  "Before the 1870s people rarely said \u0027hello\u0027 to greet one another. Thomas Edison championed it for answering the telephone, while Alexander Graham Bell preferred \u0027ahoy\u0027.",
+                      "id":  "mantis-shrimp-punch",
+                      "category":  "Nature",
+                      "title":  "The mantis shrimp punches so fast it boils the water around its fist",
+                      "fact":  "The peacock mantis shrimp strikes at roughly 23 metres per second, and the collapse of vapour bubbles behind its club creates a second shockwave and brief extreme heat.",
                       "sections":  [
                                        {
-                                           "heading":  "Where the word came from",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Variants such as \u0027hallo\u0027, \u0027hullo\u0027 and \u0027holla\u0027 existed long before the telephone, but they were used mainly to attract attention or express surprise, rather than to say hello. People greeted each other with phrases like \u0027good day\u0027 or \u0027how do you do\u0027.",
-                                                              "When telephone exchanges began to spread in the late 1870s, a new problem arose: how to begin a conversation with someone you couldn\u0027t see. Bell suggested \u0027ahoy\u0027, a nautical call. Thomas Edison favoured \u0027hello\u0027, and it appears in his correspondence about telephone use from 1877."
+                                                              "A mantis shrimp is not a shrimp or a mantis but a crustacean. Its club-like limbs are held under tension, like a spring, then released by a latch. The club accelerates at around 10,000 times gravity and reaches speeds of about 23 metres per second, about 80 km/h, in water, which is a hard medium to move through. The speed is so great that it causes cavitation: low-pressure bubbles form behind the club and then collapse, delivering a second shockwave to the target, with brief bursts of intense heat."
                                                           ]
                                        },
                                        {
-                                           "heading":  "How it took over",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Hello won out, helped by telephone companies and by early exchange operators, who were nicknamed \u0027hello girls\u0027. The first dictionaries to list it as a greeting date from the 1880s. Within a generation it had spread from the telephone to everyday encounters, and from English into most of the world\u0027s languages.",
-                                                              "It is a nice example of technology changing manners: a new way of communicating needed a new ritual, and the one we inherited came from a few hurried choices in the 1870s."
+                                                              "The shock and bubbles allow the animal to smash snail shells and crab armour, and larger species have broken aquarium glass. The club itself resists damage thanks to a layered structure with helicoidal fibres that spread and absorb impact, which engineers are studying for tougher materials such as protective gear and aircraft panels. Mantis shrimps also have complex eyes with many types of colour receptor, though it turns out they are not necessarily better at telling colours apart than we are."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Hello",
-                                          "url":  "https://en.wikipedia.org/wiki/Hello"
+                                          "name":  "Wikipedia: Mantis shrimp",
+                                          "url":  "https://en.wikipedia.org/wiki/Mantis_shrimp"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Cavitation",
+                                          "url":  "https://en.wikipedia.org/wiki/Cavitation"
                                       }
                                   ]
                   },
                   {
-                      "id":  "saffron-flowers",
-                      "category":  "Food",
-                      "title":  "A kilo of saffron takes well over 100,000 hand-picked flowers",
-                      "fact":  "Saffron is the stigmas of one type of crocus. Each flower gives only three, so a kilogram needs on the order of 150,000 blooms, all picked by hand.",
+                      "id":  "triple-point-of-water",
+                      "category":  "Science",
+                      "title":  "At one precise temperature, water is ice, liquid and vapour all at once",
+                      "fact":  "At 0.01 degrees Celsius and a pressure of about 611.66 pascals, water\u0027s triple point, ice, liquid water and water vapour coexist in equilibrium.",
                       "sections":  [
                                        {
-                                           "heading":  "Why it is so costly",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Saffron comes from the autumn-flowering Crocus sativus. Each flower has three crimson threads, the stigmas, and these must be plucked by hand, usually within hours of the flower opening, because the blooms wilt quickly. The threads are then dried. Estimates vary, but roughly 150,000 flowers are needed for one kilogram of the spice.",
-                                                              "The harvest is short, a few weeks every autumn, and labour-intensive, which is why saffron can cost more by weight than silver."
+                                                              "Whether water is solid, liquid or gas depends on temperature and pressure. On a chart of the two, there is a single point where the three phases meet. For water it is 0.01 degrees Celsius at about 0.006 times normal atmospheric pressure. At that point, a sealed container can hold ice, liquid and vapour in balance, with no net change. Change either quantity slightly and one phase disappears."
                                                           ]
                                        },
                                        {
-                                           "heading":  "History and use",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The crop is thought to have been domesticated in the eastern Mediterranean or western Asia over 3,000 years ago. Today most of it comes from Iran, with smaller crops in Spain, Kashmir and Greece. Its flavour is honeyed and slightly bitter, and the colour is intense: a few threads will tint a whole pot of rice.",
-                                                              "Saffron is a classic target for fraud, as it can be bulked with dyed fibres or turmeric. Buying whole threads, rather than powder, and from a reliable seller, is the best defence. A little goes a very long way, so the cost per dish is more modest than the price suggests."
+                                                              "Because the triple point is so exact and can be reproduced in a laboratory cell, scientists used it for years to define the kelvin. From 1954 the kelvin was fixed by setting the triple point of water at exactly 273.16 K. Since 2019 the unit has instead been defined through the Boltzmann constant, but the triple point still serves as a precise reference for calibrating thermometers. It also explains why freeze-drying works: at pressures below the triple point, ice can turn straight into vapour without melting, a process called sublimation."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Saffron",
-                                          "url":  "https://en.wikipedia.org/wiki/Saffron"
+                                          "name":  "Wikipedia: Triple point",
+                                          "url":  "https://en.wikipedia.org/wiki/Triple_point"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Kelvin",
+                                          "url":  "https://en.wikipedia.org/wiki/Kelvin"
                                       }
                                   ]
                   },
                   {
-                      "id":  "penny-black-no-name",
-                      "category":  "Culture",
-                      "title":  "British stamps still have no country name on them, thanks to the Penny Black",
-                      "fact":  "The Penny Black of 1840 was the world\u0027s first adhesive postage stamp. Because Britain invented it, the UK is the only country that doesn\u0027t have to print its name on its stamps.",
+                      "id":  "diving-reflex-slows-heart",
+                      "category":  "Body",
+                      "title":  "Splashing cold water on your face can slow your heart rate",
+                      "fact":  "The mammalian diving reflex, triggered by cold water on the face, slows the heart, narrows blood vessels in the limbs and helps conserve oxygen.",
                       "sections":  [
                                        {
-                                           "heading":  "The first stamp",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Before 1840, postage was usually paid by the recipient, and charges depended on distance and the number of sheets. Rowland Hill, a reformer, argued for a cheap, uniform rate paid in advance by the sender. The Penny Black, bearing a profile of the young Queen Victoria, went on sale on 1 May 1840 and was valid from 6 May, for letters up to half an ounce anywhere in the country.",
-                                                              "It was a hit, and within months the number of letters sent soared. Other countries quickly copied the idea."
+                                                              "When cold water touches the face, particularly around the nose and cheeks, nerves signal the brain to trigger a set of responses shared by humans, seals, dolphins and other air-breathing animals. The heart rate drops (bradycardia), blood vessels in the arms and legs constrict, and blood is directed towards the heart and brain. The effect is stronger if you also hold your breath. In diving animals this allows long dives; in people the effect is smaller but real, and is often more pronounced in babies."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why there is no name",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "As the inventor, Britain didn\u0027t need to identify its stamps, and the early ones carried only the monarch\u0027s head. When the Universal Postal Union later required stamps to show the country of origin, the UK was granted an exemption that still applies.",
-                                                              "Today British stamps instead show a small silhouette of the monarch\u0027s head, a tradition that has continued through changes of reign. It is a quiet piece of national shorthand: the sovereign\u0027s face stands in for the country\u0027s name, and it is the only one in the world that can do so."
+                                                              "Doctors use the reflex in some medical settings, for instance applying cold to the face to help stop certain fast heart rhythms such as supraventricular tachycardia. It also helps explain why some people survive after being under very cold water for a surprisingly long time, though cold itself also protects the brain. It is not a safe party trick: people with heart conditions should not try it, and cold-water shock can be dangerous. If your heart races and you feel unwell, seek medical help."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Penny Black",
-                                          "url":  "https://en.wikipedia.org/wiki/Penny_Black"
+                                          "name":  "Wikipedia: Diving reflex",
+                                          "url":  "https://en.wikipedia.org/wiki/Diving_reflex"
                                       }
                                   ]
                   },
                   {
-                      "id":  "post-it-failed-glue",
-                      "category":  "Business",
-                      "title":  "The Post-it note grew out of a glue that was meant to be much stronger",
-                      "fact":  "In 1968 a 3M chemist, Spencer Silver, made an adhesive that barely stuck. Years later a colleague, Art Fry, realised it was perfect for a bookmark that wouldn\u0027t damage pages.",
+                      "id":  "skeleton-renews-itself",
+                      "category":  "Body",
+                      "title":  "Your skeleton is continually rebuilt, and is largely renewed roughly every decade",
+                      "fact":  "Bone is living tissue that is constantly broken down and rebuilt, and estimates suggest an adult\u0027s skeleton is largely replaced about every ten years.",
                       "sections":  [
                                        {
-                                           "heading":  "A glue with no obvious use",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Spencer Silver was trying to develop a very strong adhesive at 3M when he made one that was weak and reusable instead: it formed tiny spheres that stuck lightly and could be peeled off cleanly. He promoted it inside the company for years, but nobody could think what to do with it.",
-                                                              "In 1974 Art Fry, who sang in a church choir, grew annoyed that his paper bookmarks kept falling out of his hymn book. He remembered Silver\u0027s glue and tried coating a small piece of paper with it."
+                                                              "Bone looks inert, but it is alive. Cells called osteoclasts dissolve small patches of old bone, while osteoblasts then lay down new bone in the hollow. This process, bone remodelling, repairs tiny cracks, helps regulate calcium in the blood and lets bone adapt to the loads placed on it. In an adult, around 10 per cent of the skeleton is remodelled each year, which is why you will often see the statement that the skeleton renews itself about every decade."
                                                           ]
                                        },
                                        {
-                                           "heading":  "From experiment to office staple",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The bookmark stayed put and could be moved without tearing the page. 3M first tested the product in 1977 as \u0027Press \u0027n Peel\u0027, but it only took off after the company handed out free samples in Boise, Idaho, in 1978. By 1980 Post-it Notes were on sale across the United States.",
-                                                              "The story is often held up as a lesson in persistence and in giving staff time for side projects. 3M\u0027s well-known \u002715 per cent time\u0027 policy lets employees spend part of their working week on their own ideas. It also shows that an invention may sit for years waiting for the right problem."
+                                                              "The rate varies between bones and between people, so the \u0027ten years\u0027 figure is an estimate rather than an exact rule. The balance matters: after the menopause, or in older age, breakdown can outpace rebuilding, leading to osteoporosis and a higher risk of fractures. Weight-bearing exercise, enough calcium and vitamin D, and not smoking all help keep the balance healthy. That is why doctors recommend walking, running or resistance training for bones, not just for muscles."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Post-it Note",
-                                          "url":  "https://en.wikipedia.org/wiki/Post-it_Note"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "dead-sea-lowest",
-                      "category":  "Geography",
-                      "title":  "The shore of the Dead Sea is the lowest dry land on Earth, over 400 metres below sea level",
-                      "fact":  "The Dead Sea\u0027s surface lies more than 400 metres below sea level, and is falling by roughly a metre a year.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it is so low",
-                                           "paragraphs":  [
-                                                              "The Dead Sea sits in the Jordan Rift Valley, where the Arabian and African tectonic plates are slowly sliding past each other and pulling the crust apart. The lake has no outlet to the ocean, so water leaves only by evaporation in the fierce desert heat. This leaves behind salt, which is why the water is about ten times saltier than the sea, and you float easily on it.",
-                                                              "Its shoreline is the lowest exposed land on the planet, at more than 400 metres below sea level."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "A shrinking sea",
-                                           "paragraphs":  [
-                                                              "The Dead Sea is shrinking. Its main source, the River Jordan, has been heavily diverted for farming and drinking water, and mineral companies pump large quantities from the lake. The level has been dropping by roughly a metre a year in recent decades, exposing new shoreline.",
-                                                              "The retreating water has also caused thousands of sinkholes along the shore, as underground salt layers are dissolved by fresher groundwater. Plans to bring water from the Red Sea have been discussed for years, but remain controversial and expensive."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
+                                          "name":  "Wikipedia: Bone remodeling",
+                                          "url":  "https://en.wikipedia.org/wiki/Bone_remodeling"
+                                      },
                                       {
-                                          "name":  "Wikipedia: Dead Sea",
-                                          "url":  "https://en.wikipedia.org/wiki/Dead_Sea"
+                                          "name":  "NHS: Osteoporosis",
+                                          "url":  "https://www.nhs.uk/conditions/osteoporosis/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "canute-tide-myth",
-                      "category":  "History",
-                      "title":  "King Canute wasn\u0027t trying to turn back the tide: he was proving he couldn\u0027t",
-                      "fact":  "The popular story of a foolish king ordering the sea to retreat is a twist on the original, in which Canute staged the demonstration to show courtiers that even kings are powerless against nature.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The original story",
-                                           "paragraphs":  [
-                                                              "Canute, or Cnut, ruled England, Denmark and Norway in the early 11th century. The tale appears in the 12th-century chronicle of Henry of Huntingdon, written decades after his death. In it, flatterers tell Cnut that he is so great that even the sea would obey him. He has his throne set on the shore, commands the rising tide to stop, and is soaked.",
-                                                              "In this telling, the point was humility: he lectured his courtiers that only God held power over the waves."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How it got flipped",
-                                           "paragraphs":  [
-                                                              "Over the centuries the moral was lost, and Cnut came to be portrayed as an arrogant fool who believed he could command the tide. \u0027Canute-like\u0027 became shorthand for futile attempts to hold back the inevitable.",
-                                                              "Historians doubt the event happened at all, since it was recorded long after the king\u0027s death, but it fits with how he presented himself as a pious ruler. The real Cnut was a formidable political figure who held together a North Sea empire. The misreading shows how stories change in the retelling: a lesson about the limits of power became a joke about its excess."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Cnut the Great",
-                                          "url":  "https://en.wikipedia.org/wiki/Cnut_the_Great"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "cocktail-party-effect",
+                      "id":  "mozart-effect-myth",
                       "category":  "Mind",
-                      "title":  "You can hear your own name in a noisy room, even when you aren\u0027t listening",
-                      "fact":  "The \u0027cocktail party effect\u0027 is the brain\u0027s ability to tune into one voice among many, and to notice something important, like your own name, in a conversation you were ignoring.",
+                      "title":  "Playing Mozart to babies doesn\u0027t make them smarter",
+                      "fact":  "A 1993 study found a short, temporary boost in spatial reasoning after listening to Mozart, but later research found no lasting effect on intelligence, and the \u0027Mozart effect\u0027 became a myth.",
                       "sections":  [
                                        {
-                                           "heading":  "What the experiments found",
+                                           "heading":  "The original study",
                                            "paragraphs":  [
-                                                              "The phenomenon was named in 1953 by British scientist Colin Cherry, who studied how people follow one speaker among several. In later \u0027dichotic listening\u0027 experiments, people wearing headphones were told to repeat a message played into one ear while ignoring a different one in the other. Afterwards most could not say what the unattended message was about, but a significant minority, around a third in one classic study, noticed their own name when it was played there.",
-                                                              "The brain filters out irrelevant sound, but keeps checking it for anything personally important."
+                                                              "In 1993 Frances Rauscher, Gordon Shaw and Katherine Ky published a short paper in Nature. Thirty-six university students did slightly better on a spatial reasoning task after listening to ten minutes of a Mozart sonata than after silence or relaxation instructions. The boost lasted around 10 to 15 minutes. The press quickly turned this into the idea that classical music makes children brainier, and in 1998 the governor of Georgia, Zell Miller, even funded a scheme to give newborns classical music recordings."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "What later research showed",
                                            "paragraphs":  [
-                                                              "The effect shows that attention is not an on-off switch. Your auditory system uses cues such as the direction of a voice, its pitch and the sight of a speaker\u0027s lips to separate one voice from a crowd. It helps explain why it is so tiring to talk in noisy places, and why hearing loss often shows up first as trouble in restaurants.",
-                                                              "It also matters for technology. Hearing aids and speech-recognition systems struggle with exactly this task, and engineers are still trying to copy what a healthy human brain does almost effortlessly."
+                                                              "Many later studies failed to replicate the effect, and reviews concluded that any gain was small. A popular explanation is that enjoyable music, or anything that lifts mood and alertness, can slightly improve performance briefly, so Mozart is not special. Music lessons are a different matter, and some studies suggest they may be linked with better cognitive skills, though cause and effect is debated. Music is well worth enjoying, but it\u0027s not a shortcut to a higher IQ."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Cocktail party effect",
-                                          "url":  "https://en.wikipedia.org/wiki/Cocktail_party_effect"
+                                          "name":  "Wikipedia: Mozart effect",
+                                          "url":  "https://en.wikipedia.org/wiki/Mozart_effect"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tiger-skin-stripes",
-                      "category":  "Nature",
-                      "title":  "A tiger\u0027s stripes go right through to its skin",
-                      "fact":  "If you shaved a tiger, its skin would show the same stripe pattern as its fur. Like fingerprints, no two tigers have exactly the same stripes.",
+                      "id":  "sleep-after-learning",
+                      "category":  "Mind",
+                      "title":  "Sleeping soon after learning helps you remember more than staying awake",
+                      "fact":  "A 1924 experiment found people recalled more nonsense syllables after sleeping than after the same time awake, and later research links sleep to memory consolidation.",
                       "sections":  [
                                        {
-                                           "heading":  "The pattern beneath the fur",
+                                           "heading":  "The experiment",
                                            "paragraphs":  [
-                                                              "A tiger\u0027s stripes are not just surface decoration. The dark stripes on its coat correspond to darker pigmented skin beneath, so the pattern continues all the way down. The effect is thought to be linked to how pigment cells develop in the embryo, when the stripe pattern is laid down.",
-                                                              "Each tiger\u0027s pattern is unique, and researchers use the stripes on the face and flanks to identify individuals in camera-trap photographs, helping to estimate how many remain in the wild."
+                                                              "In 1924 psychologists John Jenkins and Karl Dallenbach had two students learn lists of nonsense syllables, then tested their recall after intervals of one, two, four or eight hours, either having slept or having stayed awake during the gap. After sleeping, recall was clearly better. The forgetting after hours of waking was greater, which they put down to interference from new experiences, rather than simple decay of memory."
                                                           ]
                                        },
                                        {
-                                           "heading":  "What the stripes are for",
+                                           "heading":  "What we know now",
                                            "paragraphs":  [
-                                                              "The main explanation is camouflage. Tigers hunt by stalking, and orange looks quite different to the prey they hunt: deer and wild pigs are dichromatic, so they cannot easily distinguish orange from the green of vegetation. Broken-up stripes then help the cat disappear into tall grass and shadow.",
-                                                              "Stripes are a good example of how a single feature can serve several purposes, from hiding in grass to helping individual cats recognise one another. They also help conservationists: tiger numbers, once as low as about 3,200 in the wild, have risen in recent years thanks in part to such camera-trap monitoring."
+                                                              "Modern work suggests that during sleep, especially deep slow-wave sleep, the brain replays recent experiences and helps transfer them from short-term storage in the hippocampus to longer-term storage in the cortex. This is called memory consolidation. Sleep may also help us extract the gist of what we learned. For students and anyone learning something new, the practical lesson is that sacrificing sleep to cram can backfire. Studying earlier in the evening and then sleeping well is likely to help more than one extra late-night hour."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Tiger",
-                                          "url":  "https://en.wikipedia.org/wiki/Tiger"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "astronauts-grow-taller",
-                      "category":  "Space",
-                      "title":  "Astronauts come back from space taller than they left",
-                      "fact":  "With no gravity squashing the spine, astronauts\u0027 backbones lengthen in orbit and they can grow by up to around 3 per cent, a few centimetres, before shrinking back after returning to Earth.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it happens",
-                                           "paragraphs":  [
-                                                              "On Earth, gravity compresses the discs of cartilage between the vertebrae, which is why you are slightly taller in the morning than in the evening. In orbit there is no such load, so the discs absorb fluid and swell, and the spine straightens out. NASA reports that astronauts can gain up to around 3 per cent in height, typically a few centimetres, within the first days of a mission.",
-                                                              "The change can cause back pain for some, as the spine and surrounding muscles adjust."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The growth is not permanent. Within a few weeks or months of coming home, gravity brings people back to their original height. But it matters in practice: spacesuits and the seats that hold astronauts during the return journey have to be fitted with the change in mind, as a snug fit at launch could be painful in orbit.",
-                                                              "It is part of a wider set of changes that long spaceflight causes, including bone and muscle loss and shifts in body fluids. Studying them is a big part of preparing for trips to Mars, which could take years."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
+                                          "name":  "Wikipedia: Sleep and memory",
+                                          "url":  "https://en.wikipedia.org/wiki/Sleep_and_memory"
+                                      },
                                       {
-                                          "name":  "Wikipedia: Effect of spaceflight on the human body",
-                                          "url":  "https://en.wikipedia.org/wiki/Effects_of_spaceflight_on_the_human_body"
+                                          "name":  "Wikipedia: Memory consolidation",
+                                          "url":  "https://en.wikipedia.org/wiki/Memory_consolidation"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pound-sign-libra",
+                      "id":  "daisy-days-eye",
                       "category":  "Language",
-                      "title":  "The £ sign is just a fancy letter L, for the Roman word \u0027libra\u0027",
-                      "fact":  "The pound sign is a stylised capital L, from \u0027libra\u0027, Latin for a pound\u0027s weight. It is also why the abbreviation for pounds in weight is \u0027lb\u0027.",
+                      "title":  "\u0027Daisy\u0027 began life as \u0027day\u0027s eye\u0027",
+                      "fact":  "The word daisy comes from the Old English dægesege, \u0027day\u0027s eye\u0027, named because the flower opens at dawn and closes at dusk, like an eye.",
                       "sections":  [
                                        {
-                                           "heading":  "Weight of silver",
+                                           "heading":  "The word\u0027s history",
                                            "paragraphs":  [
-                                                              "The British pound began as a literal weight: a pound of sterling silver. The Latin for a pound in weight was \u0027libra\u0027, which is also the name of the zodiac sign, the scales. The abbreviation \u0027lb\u0027 for the unit of weight comes from the same word, and the £ is a curly L with a crossbar, added to show it is an abbreviation.",
-                                                              "The currency\u0027s subunits also came from Latin. Before decimalisation in 1971, pounds, shillings and pence were written £sd, from \u0027librae, solidi, denarii\u0027."
+                                                              "In Old English the flower was called dægesēage, made of dæg (\u0027day\u0027) and ēage (\u0027eye\u0027). Over centuries the sound was worn down: the vowel changed, the middle of the word faded and the \u0027eye\u0027 became a mere ending, so the compound turned into the daisy we know. The common English daisy, Bellis perennis, really does close its petals at night and open them with the morning light, so the poetic name is accurate."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it endures",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The pound is the oldest currency still in continuous use, with a history stretching back more than 1,200 years to Anglo-Saxon silver pennies. The name \u0027sterling\u0027 is probably from an old word for the coin, though its exact origin is debated.",
-                                                              "The symbol has spread to other currencies that use the pound name, such as those of Egypt, Syria and Lebanon, though they have their own versions. For British readers, the next time you type £ on a keyboard, you are in effect typing a medieval Roman-era abbreviation for a weight of silver, a quiet link to ancient money."
+                                                              "Many everyday words hide older compounds that have been smoothed by use. \u0027Window\u0027 (from \u0027wind eye\u0027) and \u0027husband\u0027 are similar cases. \u0027Daisy\u0027 also gave us expressions like \u0027fresh as a daisy\u0027, which uses the flower\u0027s clean, bright look, and the name Daisy for people. The flower even pops up in the old idiom \u0027pushing up the daisies\u0027, meaning to be dead and buried. Looking at where a word came from shows how people once saw the natural world."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Pound sign",
-                                          "url":  "https://en.wikipedia.org/wiki/Pound_sign"
+                                          "name":  "Wikipedia: Bellis perennis",
+                                          "url":  "https://en.wikipedia.org/wiki/Bellis_perennis"
                                       },
                                       {
-                                          "name":  "Wikipedia: Pound sterling",
-                                          "url":  "https://en.wikipedia.org/wiki/Pound_sterling"
+                                          "name":  "Wiktionary: daisy",
+                                          "url":  "https://en.wiktionary.org/wiki/daisy"
                                       }
                                   ]
                   },
                   {
-                      "id":  "leap-year-1900",
-                      "category":  "Science",
-                      "title":  "Not every fourth year is a leap year: 1900 wasn\u0027t, and 2100 won\u0027t be",
-                      "fact":  "A year divisible by 4 is a leap year, unless it is divisible by 100, in which case it must also be divisible by 400. So 2000 was a leap year but 1900 and 2100 are not.",
+                      "id":  "papua-new-guinea-languages",
+                      "category":  "Language",
+                      "title":  "One country with about ten million people has around 840 languages",
+                      "fact":  "Papua New Guinea is the most linguistically diverse country on Earth, with roughly 840 living languages, around one in every ten of the world\u0027s languages.",
                       "sections":  [
                                        {
-                                           "heading":  "The problem being solved",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "The Earth takes about 365.2422 days to orbit the Sun, not exactly 365.25. Adding a leap day every four years, as the Julian calendar did, overcorrects slightly, by about 11 minutes a year. Over the centuries this built up: by the 1500s the calendar had drifted around ten days out of step with the seasons, which was a problem for working out the date of Easter.",
-                                                              "Pope Gregory XIII fixed it in 1582 with a reform that cut ten days from the calendar and introduced a new rule."
+                                                              "Papua New Guinea\u0027s mountains, valleys, rainforest and islands kept communities separated for tens of thousands of years, so each group developed its own speech. Many languages are spoken by only a few thousand people, some by far fewer. Linguists count around 840 living languages, though counts differ depending on where the line between a language and dialect is drawn. Papua New Guinea has three official languages besides sign language: Tok Pisin, English and Hiri Motu."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The Gregorian rule",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Century years are leap years only if they divide by 400. That removes three leap days every 400 years, giving an average year of 365.2425 days, close enough to reality that it drifts by about one day in 3,000 years.",
-                                                              "Britain only adopted the reform in 1752, by which time eleven days had to be skipped, leading to the myth of riots demanding them back. Software bugs have been caused by the rule, too: programmers who assumed every fourth year was a leap year caused errors in 1900-related dates, and Microsoft\u0027s spreadsheet software famously treats 1900 as a leap year for compatibility with an older program."
+                                                              "Tok Pisin, an English-based creole, acts as a common tongue that lets people from different language groups talk to one another. Languages also carry local knowledge, such as how to name plants, animals and landscapes, and many small languages are endangered as young people move to cities and use bigger languages. Researchers and community groups record them, and some schools teach children first in their home language. The country is a living laboratory for studying how languages arise and how they vanish."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Leap year",
-                                          "url":  "https://en.wikipedia.org/wiki/Leap_year"
+                                          "name":  "Wikipedia: Languages of Papua New Guinea",
+                                          "url":  "https://en.wikipedia.org/wiki/Languages_of_Papua_New_Guinea"
                                       },
                                       {
-                                          "name":  "Wikipedia: Gregorian calendar",
-                                          "url":  "https://en.wikipedia.org/wiki/Gregorian_calendar"
+                                          "name":  "Wikipedia: Tok Pisin",
+                                          "url":  "https://en.wikipedia.org/wiki/Tok_Pisin"
                                       }
                                   ]
                   },
                   {
-                      "id":  "swans-crown",
-                      "category":  "Culture",
-                      "title":  "The Crown has a claim to every unmarked mute swan in open water in England and Wales",
-                      "fact":  "By ancient custom the monarch can claim ownership of unmarked mute swans swimming in open water. Today the right is exercised mainly on stretches of the Thames during Swan Upping.",
-                      "sections":  [
-                                       {
-                                           "heading":  "An old royal right",
-                                           "paragraphs":  [
-                                                              "The Crown\u0027s claim to swans dates back at least to the 12th century, when swans were a prized delicacy at feasts. Owning them was a mark of status, and anyone else who wanted to keep swans needed a royal licence, with each owner\u0027s birds identified by marks on the beak.",
-                                                              "Today the claim is a ceremonial and conservation matter. The sovereign has the right to unmarked mute swans in open water, but in practice it is exercised only on certain parts of the Thames and its tributaries."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Swan Upping today",
-                                           "paragraphs":  [
-                                                              "Each July, during the week-long Swan Upping, the King\u0027s Swan Marker and the Swan Uppers travel by rowing skiff up the Thames, counting and checking cygnets. Two livery companies, the Vintners and the Dyers, also own swans on the river, a right granted centuries ago.",
-                                                              "The modern purpose is practical: the swans are weighed, measured and checked for injuries or the effects of litter and fishing tackle, providing data on the health of the river. It is a rare example of a medieval custom that still has a modern use. Killing a swan remains illegal under wildlife law."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Swan Upping",
-                                          "url":  "https://en.wikipedia.org/wiki/Swan_upping"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "wd40-fortieth-try",
-                      "category":  "Business",
-                      "title":  "WD-40 got its name because earlier formulas failed: it was the 40th attempt",
-                      "fact":  "WD-40 stands for \u0027Water Displacement, 40th attempt\u0027. A small San Diego firm created it in 1953 to protect missile parts from rust.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The 40th formula",
-                                           "paragraphs":  [
-                                                              "In 1953 the Rocket Chemical Company in San Diego was trying to create a substance to keep water off the outer skin of the Atlas missile and prevent rust and corrosion. According to the company, chemist Norm Larsen succeeded on his 40th attempt, and the lab book entry gave the product its name: Water Displacement, perfected on the 40th try.",
-                                                              "It was used by the aerospace industry, and workers began to sneak cans home for squeaky hinges and stuck locks."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "From missiles to the kitchen drawer",
-                                           "paragraphs":  [
-                                                              "The company spotted the demand and began selling the product in aerosol cans to consumers in 1958. It became a household staple, and the company later changed its name to WD-40 Company.",
-                                                              "The formula is a closely guarded trade secret, which is said to be so valuable that the company has never patented it, because a patent would require disclosure. It is mostly petroleum-based solvent and oil. It is good at displacing moisture and loosening stuck parts, but is not an ideal long-term lubricant, as it can attract dirt. For lasting lubrication, specialist greases and oils are better."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: WD-40",
-                                          "url":  "https://en.wikipedia.org/wiki/WD-40"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "great-wall-space-myth",
-                      "category":  "Geography",
-                      "title":  "You can\u0027t see the Great Wall of China from the Moon, and barely from orbit",
-                      "fact":  "The claim that the Great Wall is visible from space with the naked eye is a myth. It is very long but mostly narrow, and its colour blends into the surrounding land.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Where the myth began",
-                                           "paragraphs":  [
-                                                              "The idea predates spaceflight. As early as 1932, a Ripley\u0027s Believe It or Not cartoon claimed that the Great Wall would be visible from the Moon, and the claim was repeated in textbooks for decades. At the Moon\u0027s distance of roughly 384,000 kilometres, the wall is invisible, as are all individual human structures. Even the Earth looks like a small blue marble.",
-                                                              "China\u0027s first astronaut, Yang Liwei, said in 2003 that he could not see it from orbit."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What can be seen",
-                                           "paragraphs":  [
-                                                              "From low Earth orbit, around 400 kilometres up, astronauts have said it is extremely hard to spot, with long, thin lines the same colour as the ground. Its width, typically under ten metres, is tiny compared with its length, and it is made largely of earth and local stone. Under ideal lighting it can occasionally be glimpsed, and photographs taken with zoom lenses show it.",
-                                                              "Meanwhile, things that are easy to see from orbit include city lights at night, airports with their long runways, and big greenhouse developments such as those in Almería in Spain. Human presence from orbit is defined less by walls than by light."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Great Wall of China",
-                                          "url":  "https://en.wikipedia.org/wiki/Great_Wall_of_China"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "cats-cannot-taste-sweet",
-                      "category":  "Nature",
-                      "title":  "Cats can\u0027t taste sweetness, because a gene that detects it is broken",
-                      "fact":  "Domestic cats, and other cats such as tigers and lions, have a non-working gene for the sweet taste receptor, so sugar means nothing to them.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A missing taste",
-                                           "paragraphs":  [
-                                                              "Humans detect sweetness with a receptor made from two proteins, encoded by the genes Tas1r2 and Tas1r3. In 2005 researchers at the Monell Chemical Senses Center in Philadelphia found that in cats, Tas1r2 is a \u0027pseudogene\u0027: it has been damaged by mutations and does not produce a working protein. They found the same in other members of the cat family.",
-                                                              "As a result, cats don\u0027t taste sweetness the way we do, which explains why most are indifferent to sugary treats."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "An obligate carnivore",
-                                           "paragraphs":  [
-                                                              "The leading explanation is diet. Cats are obligate carnivores and have eaten almost only meat for millions of years, so there was no evolutionary pressure to keep a taste for sweet plant sugars. Many other meat-eating mammals have also lost certain taste receptors.",
-                                                              "Cats do, however, have taste receptors for bitter, sour and savoury \u0027umami\u0027 flavours, and umami is thought to be key in their food preferences. The finding has practical implications: pet food makers cannot rely on sweet flavours to tempt cats, and some cats that appear to enjoy ice cream are probably responding to fat or texture rather than sugar. It is worth remembering that sweet foods such as chocolate are still dangerous for pets."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Cat",
-                                          "url":  "https://en.wikipedia.org/wiki/Cat"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Taste receptor",
-                                          "url":  "https://en.wikipedia.org/wiki/Taste_receptor"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "chocolate-chip-cookie",
+                      "id":  "carrots-night-vision-wartime-story",
                       "category":  "Food",
-                      "title":  "The chocolate chip cookie was invented at a Massachusetts inn in the 1930s",
-                      "fact":  "Ruth Wakefield, who ran the Toll House Inn in Whitman, Massachusetts, is generally credited with creating the chocolate chip cookie around 1938.",
+                      "title":  "Carrots won\u0027t give you night vision, though wartime Britain loved the story",
+                      "fact":  "Carrots contain beta-carotene, which the body turns into vitamin A, but eating extra will not improve the night vision of a healthy person; the wartime tale helped to hide radar.",
                       "sections":  [
                                        {
-                                           "heading":  "The Toll House story",
+                                           "heading":  "How the story began",
                                            "paragraphs":  [
-                                                              "Ruth Graves Wakefield and her husband ran the Toll House Inn, a popular restaurant near Boston. According to the usual account, she added chopped semi-sweet chocolate to a butter cookie dough, expecting it to melt through and make chocolate cookies. Instead the pieces held their shape, giving a soft cookie dotted with chocolate.",
-                                                              "The recipe appeared in her cookbook and in the Boston press, and the cookies became a hit in the region."
+                                                              "During the Second World War, British newspapers and the Ministry of Food promoted the idea that carrots helped people see in the dark. One reason was to hide the fact that RAF night fighters were using airborne radar. The story was often linked to pilot John \u0027Cat\u0027s Eyes\u0027 Cunningham, who was said to owe his success to carrots. At the same time, carrots were plentiful and not rationed, so the government urged people to eat them, even inventing a cartoon character called Doctor Carrot."
                                                           ]
                                        },
                                        {
-                                           "heading":  "A business deal and a caveat",
+                                           "heading":  "What is true",
                                            "paragraphs":  [
-                                                              "Nestlé began printing the recipe on its chocolate bars, and later introduced the chocolate chip, called the morsel, to save people chopping bars. The popular story that Wakefield sold the recipe to Nestlé for one dollar is often repeated, but the details are disputed. She is said to have received a lifetime supply of chocolate.",
-                                                              "The idea that she created the cookie by accident, after running out of baker\u0027s chocolate, is also a legend. Wakefield, a trained dietitian and experienced cook, said in later interviews that it was deliberate. Either way, the Toll House recipe is the ancestor of the cookie found in practically every café and biscuit aisle today."
+                                                              "Vitamin A is needed for the light-sensitive pigment in the eye, and a severe deficiency causes night blindness. So carrots help if you are lacking vitamin A. But if you already get enough, which most people in the UK do, eating more will not improve your vision. Carrots are still a cheap, healthy vegetable, and the NHS notes that too much vitamin A over long periods can be harmful, though carrots alone will not cause that."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Chocolate chip cookie",
-                                          "url":  "https://en.wikipedia.org/wiki/Chocolate_chip_cookie"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "body-glow-faintly",
-                      "category":  "Body",
-                      "title":  "Humans give off a faint glow, about a thousand times too weak for our eyes",
-                      "fact":  "A 2009 Japanese study using extremely sensitive cameras found that the human body emits visible light, rising and falling over the day, but at roughly a thousand times below what our eyes can detect.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What the researchers saw",
-                                           "paragraphs":  [
-                                                              "Researchers in Japan photographed five healthy young men in complete darkness with cameras cooled to detect single photons. They found that the bodies emitted a very faint visible light, strongest from the cheeks, forehead and neck, and that it varied over the course of the day, peaking in the late afternoon.",
-                                                              "The glow is about a thousand times weaker than the sensitivity of the naked eye, so we can\u0027t see it, however dark the room is."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Where it comes from",
-                                           "paragraphs":  [
-                                                              "The light is called ultra-weak photon emission. It is thought to be a by-product of metabolism: chemical reactions in cells involving reactive oxygen molecules can leave molecules in an excited state, and as they relax they release a photon. Many living things, including plants and yeast, do this.",
-                                                              "It is different from the heat we radiate as infrared, which is far stronger. Researchers are interested because the intensity may reflect cell stress and could one day work as a non-invasive health signal. But this remains experimental, and claims of mystical \u0027auras\u0027 from the effect are not supported by evidence."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
+                                          "name":  "Wikipedia: John Cunningham (RAF officer)",
+                                          "url":  "https://en.wikipedia.org/wiki/John_Cunningham_(RAF_officer)"
+                                      },
                                       {
-                                          "name":  "Wikipedia: Biological ultra-weak photon emission",
-                                          "url":  "https://en.wikipedia.org/wiki/Biophoton"
+                                          "name":  "NHS: Vitamin A",
+                                          "url":  "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "rainbows-full-circles",
-                      "category":  "Science",
-                      "title":  "A rainbow is really a full circle, and you can see it from a plane",
-                      "fact":  "A rainbow appears as an arc only because the ground gets in the way. From an aircraft or a high hill, you can sometimes see the whole circle, centred on the shadow of your own head.",
+                      "id":  "birds-cannot-feel-chilli-heat",
+                      "category":  "Food",
+                      "title":  "Birds can\u0027t feel the heat of chillies, which is how the plants spread",
+                      "fact":  "Mammals feel capsaicin as burning, but birds do not, because their pain receptor responds differently, so birds eat chillies and spread their seeds unharmed.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Rainbows form when sunlight enters raindrops, bends, reflects off the back and bends again as it leaves, splitting into colours. Each colour exits at a slightly different angle, with red at about 42 degrees from the point directly opposite the Sun, called the antisolar point. Raindrops at that angle in any direction send you red light, which forms a circle around the antisolar point.",
-                                                              "From the ground you only see the part of the circle above the horizon."
+                                                              "Capsaicin, the molecule in chillies, activates a receptor called TRPV1 that normally detects painful heat. In mammals it triggers a burning sensation. In birds the same receptor is much less sensitive to capsaicin, so they feel no burn. A 2002 study by Sven-Eric Jordt and David Julius showed that the chicken version of the receptor does not respond to capsaicin, though it does react to heat."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Seeing the full circle",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "From a plane, a mountain or a tall building, with the Sun behind you and rain in front, the lower part of the circle can appear too. Pilots call it a \u0027glory\u0027 when it surrounds the shadow of the plane on cloud, a related but different effect.",
-                                                              "A further consequence is that every observer sees their own rainbow. The drops that make your rainbow are different from those that make your neighbour\u0027s. You can never reach the end of it, and there is no pot of gold, because the rainbow is not a physical object at a place but a pattern of light that depends on where you stand. Double rainbows form when light reflects twice inside the drops, which reverses the colours in the outer bow."
+                                                              "This is thought to be an evolutionary advantage. Mammals tend to chew and destroy seeds, whereas birds swallow them and pass them intact, often far away. Chillies may have evolved their heat to discourage mammals while still attracting birds. The fact is also used in practice: some bird seed is coated with capsaicin to put off squirrels without bothering the birds. We humans are the odd ones out, being one of few mammals to enjoy the burn deliberately."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Rainbow",
-                                          "url":  "https://en.wikipedia.org/wiki/Rainbow"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-best-before-use-by",
-                      "category":  "Life Pro Tip",
-                      "title":  "\u0027Best before\u0027 is about quality, \u0027use by\u0027 is about safety: don\u0027t bin food unnecessarily",
-                      "fact":  "Food past its \u0027best before\u0027 date is usually safe to eat, though it may be past its best. A \u0027use by\u0027 date is a safety deadline that should be respected.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why the two differ",
-                                           "paragraphs":  [
-                                                              "\u0027Use by\u0027 dates appear on foods that go off quickly and could cause food poisoning, such as fresh meat, fish, ready meals and bagged salads. After the date, even if the food looks and smells fine, harmful bacteria may be present, so the Food Standards Agency says not to eat it. The exception is if you freeze it before the date, in which case you can use it after defrosting, following the instructions.",
-                                                              "\u0027Best before\u0027 is about quality. After the date the food may lose flavour or texture, but it isn\u0027t dangerous."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How to use the tip",
-                                           "paragraphs":  [
-                                                              "Items such as tins, pasta, rice, biscuits and frozen food with a \u0027best before\u0027 date are normally fine for some time afterwards. Use your eyes, nose and judgement, but do not rely on smell for items with a \u0027use by\u0027 date. Eggs are a special case: they have a \u0027best before\u0027 date but should be eaten within it, especially if the dish won\u0027t be cooked thoroughly.",
-                                                              "The caveat is how you store things: fridge-chilled foods should be kept at 5°C or below, and \u0027use by\u0027 only applies if they are stored as directed on the pack. The payoff is real. A large share of household food waste is thrown away unused, and checking dates properly can save money."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Shelf life",
-                                          "url":  "https://en.wikipedia.org/wiki/Shelf_life"
+                                          "name":  "Wikipedia: Capsaicin",
+                                          "url":  "https://en.wikipedia.org/wiki/Capsaicin"
                                       },
                                       {
-                                          "name":  "Food Standards Agency",
-                                          "url":  "https://www.food.gov.uk/"
+                                          "name":  "Wikipedia: TRPV1",
+                                          "url":  "https://en.wikipedia.org/wiki/TRPV1"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-paste-no-formatting",
+                      "id":  "bayeux-tapestry-embroidery",
+                      "category":  "Culture",
+                      "title":  "The Bayeux Tapestry isn\u0027t a tapestry, and was probably stitched in England",
+                      "fact":  "The 70-metre Bayeux Tapestry is an embroidery, with wool thread stitched on linen, and most historians think it was made in England, not France, in the 1070s.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What it is",
+                                           "paragraphs":  [
+                                                              "A true tapestry is woven on a loom, with the image formed as the cloth is made. The Bayeux Tapestry is an embroidery: coloured wool yarns sewn onto linen. It is around 68 to 70 metres long and about half a metre high, and shows the events leading to the Norman conquest of England in 1066, including the Battle of Hastings. Latin captions label the scenes, and borders show animals, fables and the dead. Its final section is missing."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Where it came from",
+                                           "paragraphs":  [
+                                                              "It is generally thought to have been commissioned by Bishop Odo of Bayeux, half-brother of William the Conqueror, and made in England, perhaps by skilled Anglo-Saxon embroiderers at Canterbury. The style fits English art of the time. The work survived centuries in Bayeux Cathedral and narrowly escaped being cut up during the French Revolution, when it was almost used as a wagon cover. It now provides one of our best views of 11th-century life, from ships and armour to feasting."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Bayeux Tapestry",
+                                          "url":  "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "first-royal-christmas-broadcast-1932",
+                      "category":  "Culture",
+                      "title":  "The first royal Christmas message was on the radio in 1932, written by Kipling",
+                      "fact":  "George V broadcast the first royal Christmas message on 25 December 1932 from Sandringham, in words written by Rudyard Kipling.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The BBC\u0027s director-general, John Reith, had tried for years to persuade the king to broadcast at Christmas. In 1932 the BBC launched its Empire Service, which could reach listeners across the empire, and George V agreed. Speaking from Sandringham House in Norfolk, he addressed the listeners as \u0027to all my people\u0027, and the text was written by the author Rudyard Kipling. It lasted around two and a half minutes, and many people gathered around wireless sets to hear it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The tradition grows",
+                                           "paragraphs":  [
+                                                              "The message became an annual event. Elizabeth II first gave a televised version in 1957, and over her reign it became a fixture of British Christmas Day, drawing millions of viewers. King Charles III has continued the tradition. The broadcasts have often reflected the mood of the time, from wartime messages of hope to personal reflections. It is a good example of how a new technology, radio, created a ritual that now seems timeless."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Royal Christmas Message",
+                                          "url":  "https://en.wikipedia.org/wiki/Royal_Christmas_Message"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "kodak-invented-digital-camera",
+                      "category":  "Business",
+                      "title":  "Kodak built the first digital camera in 1975, yet went bankrupt in 2012",
+                      "fact":  "Kodak engineer Steven Sasson built a toaster-sized digital camera in 1975 that took 23 seconds to record a 0.01-megapixel image, but Kodak was slow to move away from film.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The prototype",
+                                           "paragraphs":  [
+                                                              "Steven Sasson, a young engineer at Eastman Kodak, built the prototype in 1975. It weighed about 3.6 kilograms, used a new type of image sensor, and recorded black-and-white images of 100 by 100 pixels (0.01 megapixels) onto a cassette tape. Each picture took 23 seconds to record, and you needed a special device to view it on a television screen. Kodak was granted a patent for the design in 1978."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Kodak made huge profits from film, and executives worried that digital photography would undermine them. The company did develop and sell digital cameras later, but it moved slowly while rivals and then smartphones took over. Kodak filed for bankruptcy protection in January 2012 and later emerged as a much smaller business. The story is a famous warning in business, though the full picture is more complicated than \u0027Kodak ignored digital\u0027: it was more that it could not shift its business fast enough."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Steven Sasson",
+                                          "url":  "https://en.wikipedia.org/wiki/Steven_Sasson"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Kodak",
+                                          "url":  "https://en.wikipedia.org/wiki/Kodak"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "lego-name-play-well",
+                      "category":  "Business",
+                      "title":  "\u0027Lego\u0027 is Danish for \u0027play well\u0027, and began with a carpenter\u0027s wooden toys",
+                      "fact":  "The name Lego comes from the Danish \u0027leg godt\u0027, meaning \u0027play well\u0027, coined in 1934 by carpenter Ole Kirk Christiansen in Billund.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Ole Kirk Christiansen, a carpenter in Billund, Denmark, started making wooden toys in the early 1930s after his furniture business suffered during the Depression. In 1934 he named his company Lego, from the Danish phrase \u0027leg godt\u0027. It was only later that people noticed that \u0027lego\u0027 in Latin can be read as \u0027I put together\u0027, which is a pleasing coincidence rather than the origin."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "From wood to bricks",
+                                           "paragraphs":  [
+                                                              "The company began making plastic toys in 1947 and launched its \u0027Automatic Binding Bricks\u0027 in 1949. The modern stud-and-tube design, which makes the bricks grip firmly, was patented in 1958, and bricks from that year still fit with those made today. Lego is still family-owned, and has grown into one of the world\u0027s largest toy makers, with the bricks now made with great precision, to tolerances of a few thousandths of a millimetre."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Lego",
+                                          "url":  "https://en.wikipedia.org/wiki/Lego"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "istanbul-two-continents",
+                      "category":  "Geography",
+                      "title":  "You can commute from Europe to Asia under the sea in Istanbul",
+                      "fact":  "Istanbul spans two continents, divided by the Bosphorus, and since 2013 the Marmaray rail tunnel has linked its European and Asian sides beneath the strait.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The Bosphorus is a narrow strait that runs through Istanbul and is conventionally taken as part of the boundary between Europe and Asia. The city has about 15 million residents, and roughly two-thirds of them live on the European side. Many commute across the water by ferry, bridge or tunnel every day. The Marmaray tunnel, opened in 2013, carries trains under the strait, and a second road tunnel, the Eurasia Tunnel, opened in 2016."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The location has made Istanbul important for thousands of years. Founded as Byzantium, it became Constantinople, capital of the Roman, Byzantine and then Ottoman empires, controlling trade and military routes between the Black Sea and the Mediterranean. Today it is still Turkey\u0027s largest city, and the strait is one of the world\u0027s busiest, with heavy shipping traffic that raises safety and environmental concerns. The \u0027two continents\u0027 idea is a convention, but it captures why the city is such a crossroads."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Istanbul",
+                                          "url":  "https://en.wikipedia.org/wiki/Istanbul"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Marmaray",
+                                          "url":  "https://en.wikipedia.org/wiki/Marmaray"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "great-barrier-reef-living-structure",
+                      "category":  "Geography",
+                      "title":  "The Great Barrier Reef is the biggest structure built by living things",
+                      "fact":  "The Great Barrier Reef stretches about 2,300 kilometres off Queensland and is made up of roughly 2,900 individual reefs and around 900 islands.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The reef is built by tiny animals called coral polyps, which build limestone skeletons. Over thousands of years, the skeletons of generations accumulate into reefs. The present reef structure is thought to have grown on older foundations, with the surface growth beginning about 8,000 years ago after the end of the last ice age as sea levels rose. It covers around 344,000 square kilometres and is home to thousands of species of fish, molluscs, corals and other animals."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "It was made a UNESCO World Heritage site in 1981. Corals depend on algae living inside them, and when seas get too warm the algae are expelled and the coral turns white, called bleaching. Mass bleaching has hit the reef in several recent years, including 2016, 2017, 2020, 2022 and 2024, although corals can recover if conditions improve. The reef supports tourism and jobs, so its health matters to people as well as wildlife."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Great Barrier Reef",
+                                          "url":  "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "why-the-sky-is-blue",
+                      "category":  "Science",
+                      "title":  "The sky is blue because air scatters short wavelengths of light the most",
+                      "fact":  "Sunlight is scattered by air molecules far more strongly at short wavelengths, so blue light is spread across the sky, which is why it looks blue, while sunsets turn red.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Sunlight contains all colours. When it enters the atmosphere, it bumps into molecules of nitrogen and oxygen, which scatter light in all directions. This is called Rayleigh scattering, and it is much stronger for short wavelengths: blue light is scattered about ten times more than red. So when you look away from the Sun, you see scattered blue light arriving from all directions. Violet is scattered even more, but the Sun emits less of it, some is absorbed high up, and our eyes are less sensitive to it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "At sunrise and sunset, sunlight takes a long path through the atmosphere, and most of the blue is scattered out of the direct beam, leaving red and orange. The Moon has almost no atmosphere, so its sky is black even in daytime. Clouds look white because their large water droplets scatter all colours roughly equally. The same physics is named after Lord Rayleigh, who worked out the relationship in the 1870s."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Rayleigh scattering",
+                                          "url":  "https://en.wikipedia.org/wiki/Rayleigh_scattering"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Diffuse sky radiation",
+                                          "url":  "https://en.wikipedia.org/wiki/Diffuse_sky_radiation"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "pony-express-lasted-eighteen-months",
+                      "category":  "History",
+                      "title":  "The Pony Express lasted only about 18 months, ended by the telegraph",
+                      "fact":  "The Pony Express began carrying mail between Missouri and California in April 1860, cutting delivery to about ten days, and closed in October 1861 after the transcontinental telegraph was completed.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "In 1860, mail between the eastern United States and California could take weeks by stagecoach or ship. The Pony Express, run by the firm Russell, Majors and Waddell, set up relay stations along a route from St Joseph, Missouri, to Sacramento, California. Riders changed horses every 10 to 15 miles or so and passed on the mail pouch, covering the route in about ten days. The service carried urgent letters, newspapers and news."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A brief legend",
+                                           "paragraphs":  [
+                                                              "On 24 October 1861 the transcontinental telegraph line was completed, and the Pony Express shut down days later. It had never made a profit and left its owners in debt. Yet its romance has endured, helped by stories about daring young riders, though many of the best-known tales, such as the famous advertisement for orphans, have been questioned by historians. It shows how quickly one technology can replace another."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Pony Express",
+                                          "url":  "https://en.wikipedia.org/wiki/Pony_Express"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "turn-on-two-step-verification",
                       "category":  "Life Pro Tip",
-                      "title":  "Press Ctrl+Shift+V to paste text without dragging its formatting along",
-                      "fact":  "On most Windows and Linux programs, Ctrl+Shift+V pastes plain text, stripping the odd fonts and colours that come with copied text. On a Mac, the shortcut is Option+Shift+Command+V.",
+                      "title":  "Turn on two-step verification, and a stolen password alone won\u0027t get criminals in",
+                      "fact":  "Two-step verification asks for a second proof, such as a code or app approval, so a thief with only your password is usually stopped.",
                       "sections":  [
                                        {
                                            "heading":  "Why it works",
                                            "paragraphs":  [
-                                                              "When you copy text from a web page or document, the clipboard stores more than the words: it holds fonts, sizes, colours, links and sometimes hidden styles. A normal paste tries to bring all of this into the new document, which is why pasted text often looks out of place.",
-                                                              "The \u0027paste as plain text\u0027 command tells the program to take only the characters and use the formatting already in your document."
+                                                              "Most account break-ins start with a stolen or guessed password, often taken from a data breach or a phishing email. With two-step verification (also called 2SV or two-factor authentication), logging in needs something else: a code from an app, a security key or an approval on your phone. A criminal who has only the password cannot get past that step. The UK\u0027s National Cyber Security Centre recommends turning it on, especially for your email, which can be used to reset your other accounts."
                                                           ]
                                        },
                                        {
                                            "heading":  "Tips and caveats",
                                            "paragraphs":  [
-                                                              "Ctrl+Shift+V works in many browsers, chat apps and editors. In Word, it may not behave the same way, but pressing Ctrl+V and then choosing \u0027Keep Text Only\u0027 from the small paste options box does the same job. In some apps, Ctrl+Shift+V instead means \u0027paste and match style\u0027, which is nearly the same thing.",
-                                                              "The main thing to remember is that plain-text pasting also removes bold, bullets, tables and links, so avoid it when you want these. Used on emails and spreadsheets, it can save a great deal of tidying, and it also protects against hidden formatting that sometimes causes odd behaviour in forms and web editors."
+                                                              "Start with email, banking and social media. An authenticator app or security key is generally safer than text messages, which can be intercepted in some scams, though text messages are still much better than nothing. Never read out a code to anyone who phones you, because that is a common scam. Save the backup codes somewhere safe, so that you will not be locked out if you lose your phone."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Cut, copy, and paste",
-                                          "url":  "https://en.wikipedia.org/wiki/Cut,_copy,_and_paste"
+                                          "name":  "Wikipedia: Multi-factor authentication",
+                                          "url":  "https://en.wikipedia.org/wiki/Multi-factor_authentication"
+                                      },
+                                      {
+                                          "name":  "National Cyber Security Centre",
+                                          "url":  "https://www.ncsc.gov.uk/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-bleed-radiators",
+                      "id":  "fridge-temperature-five-degrees",
                       "category":  "Life Pro Tip",
-                      "title":  "If your radiators are cold at the top but hot at the bottom, bleed them",
-                      "fact":  "Trapped air collects at the top of a radiator and stops hot water filling it. Releasing it with a radiator key often makes the whole radiator hot again and the heating more efficient.",
+                      "title":  "Check your fridge is at 5 degrees or colder, because many aren\u0027t",
+                      "fact":  "The Food Standards Agency advises keeping your fridge at 5 degrees Celsius or below, and a cheap fridge thermometer will tell you whether yours is.",
                       "sections":  [
                                        {
                                            "heading":  "Why it works",
                                            "paragraphs":  [
-                                                              "Central heating systems circulate hot water through radiators. Over time, air can get into the system, from small leaks, topping up the water or dissolved gas coming out as it heats up. Air is lighter than water, so it rises to the top of each radiator and forms a pocket, leaving a cold patch at the top.",
-                                                              "A radiator with a cold patch gives out less heat, so the boiler may work harder to warm the room."
+                                                              "Most food poisoning bacteria grow slowly in the cold but quicker as it warms. Keeping the fridge at 5 degrees or below slows their growth, so food stays safe for longer. Built-in dials and displays are often inaccurate, and many home fridges run warmer than people think, particularly if they are packed full or opened often. A small fridge thermometer costs a few pounds and takes the guesswork out."
                                                           ]
                                        },
                                        {
-                                           "heading":  "How to do it, and caveats",
+                                           "heading":  "Tips and caveats",
                                            "paragraphs":  [
-                                                              "Turn the heating off and let the system cool. Hold a cloth under the small valve at the top corner, and turn it gently anticlockwise with a radiator key until you hear a hiss. Close the valve when water starts to appear. Start with the radiator nearest the boiler and work upwards.",
-                                                              "Afterwards check the pressure gauge on your boiler, as bleeding can lower it. Many boilers need to be at around 1 to 1.5 bar, and you may need to top it up using the filling loop, following the manufacturer\u0027s instructions. If a radiator needs bleeding often, or the cold patch is at the bottom, which can mean sludge in the system, call a heating engineer. Be careful with the water: it may be dirty."
+                                                              "Put the thermometer on a middle shelf and check it after a day. If the reading is above 5, turn the dial slightly colder and recheck, but avoid freezing your lettuce. Don\u0027t overfill the fridge, so air can circulate, and let hot food cool before putting it in. Store raw meat on the bottom shelf, where it can\u0027t drip onto other food. Always follow the \u0027use by\u0027 dates on packets, since a safe temperature does not make old food safe."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Radiator (heating)",
-                                          "url":  "https://en.wikipedia.org/wiki/Radiator_(heating)"
+                                          "name":  "Food Standards Agency: Chilling",
+                                          "url":  "https://www.food.gov.uk/safety-hygiene/chilling"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Refrigerator",
+                                          "url":  "https://en.wikipedia.org/wiki/Refrigerator"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-cool-bedroom",
+                      "id":  "bedtime-to-do-list",
                       "category":  "Life Pro Tip",
-                      "title":  "A cool bedroom, around 16 to 18°C, helps most people sleep better",
-                      "fact":  "Your core body temperature drops as you fall asleep, and a bedroom that is too warm gets in the way. Sleep experts generally suggest a room temperature of about 16 to 18°C.",
+                      "title":  "Writing tomorrow\u0027s to-do list before bed may help you fall asleep faster",
+                      "fact":  "In a 2018 sleep-lab study, people who spent five minutes writing a to-do list at bedtime fell asleep about nine minutes sooner than people who wrote about tasks they had done.",
                       "sections":  [
                                        {
                                            "heading":  "Why it works",
                                            "paragraphs":  [
-                                                              "The body follows a daily temperature rhythm, with core temperature falling in the evening and reaching its lowest in the early morning. Heat is lost through the skin, particularly the hands and feet, and this helps trigger sleepiness. A cool room makes it easier to lose heat, while a hot, stuffy one makes it harder, and can cause more waking in the night.",
-                                                              "Recommendations from sleep charities, including the UK\u0027s Sleep Charity and the Sleep Foundation, usually fall in the range of 16 to 18°C."
+                                                              "Researchers at Baylor University, led by Michael Scullin, asked 57 healthy young adults to spend five minutes before bed either listing tomorrow\u0027s tasks or writing about what they had completed. Sleep was monitored in a lab. The to-do group fell asleep on average about nine minutes faster, and the more specific their list, the quicker they dropped off. The idea is that putting unfinished business on paper stops your mind rehearsing it."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Caveats and practical steps",
+                                           "heading":  "Tips and caveats",
                                            "paragraphs":  [
-                                                              "The best temperature varies from person to person, and babies, older people and anyone with a health condition may need different settings. For babies, the Lullaby Trust advises 16 to 20°C. You should never sacrifice warmth if it makes you uncomfortably cold, particularly in a cold snap when heating costs are a worry.",
-                                                              "A cooler room does not mean using less bedding. Layered covers that you can add or remove, breathable cotton sheets, and a warm bath an hour or two before bed all help. Opening a window slightly, and keeping the heating off in the bedroom overnight, can also help, and may save money."
+                                                              "It was a small study of young adults in a lab, so results may differ at home, and nine minutes is a modest gain. Still, it costs nothing to try: write your list on paper, not on a bright phone screen, and keep it short and specific. If you are still lying awake worrying, get up, do something calm in dim light, and go back to bed when sleepy. Persistent sleep problems are worth discussing with a GP."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Sleep hygiene",
-                                          "url":  "https://en.wikipedia.org/wiki/Sleep_hygiene"
+                                          "name":  "Scullin et al. (2018), Journal of Experimental Psychology: General",
+                                          "url":  "https://doi.org/10.1037/xge0000374"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-lithium-batteries",
+                      "id":  "check-your-tax-code",
                       "category":  "Life Pro Tip",
-                      "title":  "Never put batteries or vapes in your bin: they can start fires in bin lorries",
-                      "fact":  "Lithium-ion batteries, found in vapes, phones, toys and even greeting cards, can ignite if crushed. Take them to a battery recycling point instead of putting them in general waste or household recycling.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Lithium-ion batteries store a lot of energy in a small space. If one is crushed, punctured or short-circuited, as happens in a bin lorry or a recycling plant, it can overheat in a process called thermal runaway and catch fire. Waste industry bodies and fire services have reported thousands of fires every year in the UK linked to batteries put in the wrong bins.",
-                                                              "Many of these fires happen in lorries or at sorting depots, putting workers at risk."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What to do",
-                                           "paragraphs":  [
-                                                              "Most large supermarkets and many shops that sell batteries have collection points, and councils run recycling points at household waste centres. Since the law changed in 2024, shops that sell disposable vapes must also take them back. Before recycling a device, remove the battery if it is designed to come out, and tape over the terminals on larger batteries.",
-                                                              "At home, charge devices on a hard surface, use the right charger, and don\u0027t leave them charging overnight under pillows or on sofas. If a battery swells, gets hot or smells strange, stop using it. Check your council\u0027s website for local collection rules, which vary a little."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Lithium-ion battery",
-                                          "url":  "https://en.wikipedia.org/wiki/Lithium-ion_battery"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-frost-heating-away",
-                      "category":  "Life Pro Tip",
-                      "title":  "Going away in winter? Leave the heating on low to avoid burst pipes",
-                      "fact":  "Water expands by about 9 per cent when it freezes, which can split pipes. Setting your heating to come on at a low level, around 10 to 15°C, while you are away is a cheap insurance policy.",
+                      "title":  "Check your tax code, because a wrong one can cost you hundreds of pounds",
+                      "fact":  "If you are employed or get a pension, your tax code tells your employer how much tax-free pay to give you, and mistakes mean you can overpay or underpay.",
                       "sections":  [
                                        {
                                            "heading":  "Why it works",
                                            "paragraphs":  [
-                                                              "When water in a pipe freezes it expands, and the pressure can crack the pipe or a joint. The damage often appears only when the ice melts and water starts to flow, which is why burst pipes are often discovered after a thaw. Pipes in lofts, outbuildings and external walls are the most exposed.",
-                                                              "A modest background level of heat keeps the house, and the pipes within it, well above freezing, and is much cheaper than running the heating normally."
+                                                              "A tax code is made up of numbers and a letter. For most people with only one job, the standard code is 1257L, reflecting the usual tax-free Personal Allowance of £12,570. If HMRC has wrong information, such as an old company car, a second job or a benefit you no longer receive, the code could take too much or too little tax. You can check yours on your payslip or in your personal tax account on GOV.UK."
                                                           ]
                                        },
                                        {
-                                           "heading":  "What to do, and caveats",
+                                           "heading":  "Tips and caveats",
                                            "paragraphs":  [
-                                                              "Use a programmer or thermostat to set a low temperature, often called a frost setting, of around 10 to 15°C. Leave loft hatches open if pipes are in the loft, so warmth can reach them, and make sure you know where your stopcock is. For a long absence, ask someone to check the property, or turn the water off at the stopcock and drain the system, and check your insurance conditions, which may require the heating to be kept on.",
-                                                              "Lagging exposed pipes with foam insulation is cheap and effective. If a pipe does freeze, turn off the water at the stopcock and thaw it slowly with a hot water bottle or hairdryer on low, never with a naked flame."
+                                                              "If your code looks wrong, contact HMRC, and if you have overpaid, you may be able to claim a refund. A code ending in W1 or M1 or X is an emergency code, which often means you will be taxed more than needed until HMRC gets the right details. Beware of scam websites that charge to claim a refund: HMRC does not charge for this, and you can use the official GOV.UK service for free."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Plumbing",
-                                          "url":  "https://en.wikipedia.org/wiki/Plumbing"
+                                          "name":  "GOV.UK: Tax codes",
+                                          "url":  "https://www.gov.uk/tax-codes"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "clean-the-tumble-dryer-filter",
+                      "category":  "Life Pro Tip",
+                      "title":  "Clean your tumble dryer\u0027s fluff filter after every load to cut the fire risk",
+                      "fact":  "Lint builds up quickly in a tumble dryer and is flammable, so emptying the filter after each use cuts fire risk and helps the machine dry clothes faster.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "The filter catches fluff shed by clothes. If it clogs, hot air cannot flow freely, so the dryer takes longer, uses more energy and runs hotter. Lint is highly flammable, and fire services in the UK regularly attend tumble dryer fires. Clearing the filter after every load removes the fuel and keeps air moving, and it makes clothes dry faster, which saves money."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Tips and caveats",
+                                           "paragraphs":  [
+                                                              "Pull the fluff off by hand and occasionally rinse the filter in warm water, drying it fully before use. Also check the condenser or the vent hose, depending on the model. Do not run the dryer while you are asleep or out of the house, don\u0027t overload it, and never dry items soaked in flammable substances such as cooking oil. Register your appliance with the manufacturer so you hear of any safety recalls."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Clothes dryer",
+                                          "url":  "https://en.wikipedia.org/wiki/Clothes_dryer"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "hot-water-bottle-expiry",
+                      "category":  "Life Pro Tip",
+                      "title":  "Hot water bottles wear out, so check the date on yours before winter",
+                      "fact":  "Rubber hot water bottles degrade with age and can burst and scald, and manufacturers advise replacing them every couple of years; the year is marked on the neck.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Rubber hardens and cracks over time, particularly where it flexes, and a split under the weight of hot water can cause serious scalds. UK-standard bottles carry a daisy-wheel marking on the neck or shoulder showing the year and quarter of manufacture. Many manufacturers and safety organisations advise replacing the bottle after about two years, or sooner if it shows cracks, stiffness or leaks."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Tips and caveats",
+                                           "paragraphs":  [
+                                                              "Never fill with boiling water: let the kettle stand for a minute or so. Fill it only about two-thirds full, squeeze out the air and make sure the stopper is tight. Don\u0027t lie on it, and use a cover. Empty it after use and store it flat, with the neck open. If you can\u0027t read the date or it looks perished, replace it, as a new one costs only a few pounds."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Hot-water bottle",
+                                          "url":  "https://en.wikipedia.org/wiki/Hot-water_bottle"
                                       }
                                   ]
                   }
