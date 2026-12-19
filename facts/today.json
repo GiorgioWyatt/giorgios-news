@@ -1,855 +1,903 @@
 {
-    "date":  "2026-12-18",
+    "date":  "2026-12-19",
     "facts":  [
                   {
-                      "id":  "semmelweis-handwashing",
+                      "id":  "year-without-a-summer-frankenstein",
                       "category":  "History",
-                      "title":  "A doctor cut deaths by making colleagues wash their hands in 1847, and was ignored",
-                      "fact":  "In 1847 Ignaz Semmelweis showed that handwashing with chlorinated lime slashed deaths from childbed fever at a Vienna hospital, yet most of the medical establishment rejected his idea for years.",
+                      "title":  "A volcano\u0027s eruption in 1815 helped inspire Frankenstein",
+                      "fact":  "Mount Tambora\u0027s 1815 eruption cooled the planet so much that 1816 became \u0027the Year Without a Summer\u0027, and a gloomy holiday at Lake Geneva led to Mary Shelley writing Frankenstein.",
                       "sections":  [
                                        {
-                                           "heading":  "The mystery in the maternity ward",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Semmelweis worked in the maternity clinics of Vienna General Hospital. One clinic was staffed by doctors and medical students, the other by midwives. Women in the doctors\u0027 clinic died of puerperal (childbed) fever far more often, at times roughly 10 per cent against around 4 per cent. Women even begged to be admitted to the midwives\u0027 ward. Semmelweis noticed that the doctors often came straight from performing autopsies. When a colleague died after a scalpel cut during a post-mortem, showing symptoms like those of the mothers, he suspected that something from the corpses was being carried on the doctors\u0027 hands."
+                                                              "In April 1815 Mount Tambora, on the Indonesian island of Sumbawa, produced the largest volcanic eruption in recorded history. It threw vast quantities of sulphur-rich gas high into the stratosphere, where it formed a veil of tiny droplets that reflected sunlight back into space. The following year, average temperatures across the Northern Hemisphere fell noticeably. Europe and North America saw frosts in summer, ruined harvests, soaring bread prices and food riots. Parts of New England had snow in June."
                                                           ]
                                        },
                                        {
-                                           "heading":  "A simple fix, and a cold reception",
+                                           "heading":  "The ghost story contest",
                                            "paragraphs":  [
-                                                              "In May 1847 he ordered everyone to wash their hands in a chlorinated lime solution before examining patients. Deaths in the doctors\u0027 clinic fell sharply, to around 1 to 2 per cent in the following months. Yet he could not explain why it worked, because germ theory had not yet been established, and many doctors were offended at the suggestion that they were causing the deaths. He published late and struggled to win support, and he died in 1865 in an asylum in Vienna. Pasteur\u0027s and Lister\u0027s work later vindicated his central insight, and he is now remembered as a pioneer of infection control."
+                                                              "In June 1816 a group of friends, including Lord Byron, Percy Shelley and the 18-year-old Mary Godwin (later Mary Shelley), were stuck indoors by endless rain at Lake Geneva in Switzerland. To pass the time, Byron suggested they each write a ghost story. Mary\u0027s contribution grew into Frankenstein, published in 1818. Byron\u0027s physician, John Polidori, wrote The Vampyre, an early ancestor of vampire fiction. Historians are careful to say the weather did not cause the novels, but it plainly trapped them together with little else to do. It also shows how a single eruption half a world away can reshape lives, harvests and even literature."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Ignaz Semmelweis",
-                                          "url":  "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+                                          "name":  "Wikipedia: Year Without a Summer",
+                                          "url":  "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
                                       },
                                       {
-                                          "name":  "Wikipedia: Postpartum infections",
-                                          "url":  "https://en.wikipedia.org/wiki/Postpartum_infections"
+                                          "name":  "Wikipedia: Frankenstein",
+                                          "url":  "https://en.wikipedia.org/wiki/Frankenstein"
                                       }
                                   ]
                   },
                   {
-                      "id":  "mercury-day-longer-than-year-half",
+                      "id":  "carrington-event-telegraph-sparks",
+                      "category":  "History",
+                      "title":  "In 1859 a solar storm made telegraph machines spark and set paper alight",
+                      "fact":  "The Carrington Event of 1-2 September 1859 was the most intense geomagnetic storm on record, with auroras seen as far south as the Caribbean and telegraph systems failing across Europe and North America.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What happened",
+                                           "paragraphs":  [
+                                                              "On 1 September 1859 the British astronomer Richard Carrington saw an intense flash on the Sun, now recognised as a huge solar flare. About 17 hours later a vast cloud of charged particles struck Earth\u0027s magnetic field. Auroras lit the sky at tropical latitudes, and some people reportedly woke thinking it was dawn. Telegraph operators reported sparks leaping from equipment, shocks, and in some cases paper catching fire. Some operators found they could send messages for a time with the batteries disconnected, powered only by currents induced in the lines."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters today",
+                                           "paragraphs":  [
+                                                              "In 1859 the only electrical infrastructure was a few telegraph networks, so the disruption was modest. A storm of similar size today could induce damaging currents in power grids, interfere with satellites, radio and GPS, and cause widespread outages. Space-weather agencies take the risk seriously: a smaller storm in 1989 blacked out Quebec\u0027s grid for around nine hours. Scientists studying ice cores and historical records think storms of this scale happen perhaps once every century or two, which is why forecasters now monitor the Sun continuously."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Carrington Event",
+                                          "url":  "https://en.wikipedia.org/wiki/Solar_storm_of_1859"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: March 1989 geomagnetic storm",
+                                          "url":  "https://en.wikipedia.org/wiki/March_1989_geomagnetic_storm"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "milky-way-andromeda-coin-flip",
                       "category":  "Space",
-                      "title":  "On Mercury, sunrise to sunrise takes twice as long as a year",
-                      "fact":  "Mercury orbits the Sun in 88 Earth days, but because of its slow spin one solar day, from one noon to the next, lasts about 176 Earth days.",
+                      "title":  "The Milky Way\u0027s famous collision with Andromeda is now only a coin flip",
+                      "fact":  "For years astronomers said our galaxy would crash into Andromeda in about 4.5 billion years, but a 2025 study of Hubble and Gaia data put the odds of a merger within 10 billion years at roughly 50-50.",
                       "sections":  [
                                        {
-                                           "heading":  "A strange rhythm",
+                                           "heading":  "The old certainty",
                                            "paragraphs":  [
-                                                              "Mercury spins on its axis once every 58.6 Earth days, and orbits the Sun once every 88. That is a 3:2 spin-orbit resonance: for every two trips round the Sun, it turns exactly three times. Because the planet is also moving along its orbit as it rotates, the Sun does not return to the same spot in the sky after one spin. The result is that a full day-night cycle, a solar day, takes about 176 Earth days, which is two Mercury years."
+                                                              "Andromeda, about 2.5 million light years away, is heading towards the Milky Way at roughly 110 kilometres a second. Earlier Hubble measurements suggested its sideways motion was tiny, which implied a near-certain head-on merger in around 4.5 billion years. Many textbooks and articles repeated this as settled fact, sometimes with a name for the future combined galaxy: Milkomeda."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "What changed",
                                            "paragraphs":  [
-                                                              "Mercury\u0027s orbit is also quite elongated, so the Sun appears to move strangely across its sky. At certain spots an observer could in theory see the Sun rise, stop, move back, then rise again. The planet has almost no atmosphere to spread heat, so daytime surface temperatures reach about 430 degrees Celsius while nights fall to around minus 180. Even so, permanently shadowed craters near its poles hold water ice. This is a good reminder that a planet\u0027s \u0027day\u0027 and \u0027year\u0027 depend on both its spin and its orbit."
+                                                              "In June 2025 a team led by Till Sawala published a study in Nature Astronomy that re-ran the calculation using newer Hubble and Gaia data. Crucially, they included the gravitational pull of other nearby galaxies, including Andromeda\u0027s companion Triangulum and our own Large Magellanic Cloud, and ran 100,000 simulations to cover the uncertainties. The result: in roughly half the simulations the two galaxies merge within 10 billion years, and in roughly half they do not. It is a good reminder that science is a work in progress, and a headline certainty can quietly become a probability when better data arrives. Either way, the Sun itself will be dying long before anything dramatic happens."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Mercury (planet)",
-                                          "url":  "https://en.wikipedia.org/wiki/Mercury_(planet)"
+                                          "name":  "Nature Astronomy: No certainty of a Milky Way-Andromeda collision",
+                                          "url":  "https://www.nature.com/articles/s41550-025-02563-1"
                                       },
                                       {
-                                          "name":  "Wikipedia: Solar time",
-                                          "url":  "https://en.wikipedia.org/wiki/Solar_time"
+                                          "name":  "ESA/Hubble: Hubble casts doubt on certainty of galactic collision",
+                                          "url":  "https://esahubble.org/news/heic2508/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "voyager-golden-record",
+                      "id":  "christmas-truce-1914",
+                      "category":  "History",
+                      "title":  "In 1914, soldiers on the Western Front stopped fighting for Christmas",
+                      "fact":  "In December 1914, in many places along the Western Front, British and German troops stopped shooting, met in no man\u0027s land to swap gifts and bury their dead, and in some places kicked a ball about.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The Christmas Truce was never an official event. It began in the days before Christmas with carols drifting across the lines and small signs of goodwill, such as greetings shouted between trenches. On Christmas Eve and Day, soldiers climbed out of their trenches, shook hands, swapped cigarettes, food and buttons, and agreed to bury bodies that had lain in the open. Pope Benedict XV had proposed a Christmas ceasefire, but the generals refused it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How much happened",
+                                           "paragraphs":  [
+                                                              "Historians stress the truce was patchy: some sectors saw no pause at all, and in others fighting went on. The football matches that became legend are supported by several soldiers\u0027 letters, but they were probably casual kickabouts rather than organised games, and the famous match scores are not reliable. Commanders on both sides were furious and made sure it was not repeated: by Christmas 1915 orders were issued to prevent fraternising, and artillery was used to disrupt any attempt. The story endures because it shows ordinary men briefly recognising each other\u0027s humanity in the middle of a war."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Christmas truce",
+                                          "url":  "https://en.wikipedia.org/wiki/Christmas_truce"
+                                      },
+                                      {
+                                          "name":  "Imperial War Museums: The Christmas Truce",
+                                          "url":  "https://www.iwm.org.uk/history/the-christmas-truce-of-1914"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "a-christmas-carol-published-today",
+                      "category":  "Culture",
+                      "title":  "A Christmas Carol was published on this day in 1843, and sold out by Christmas Eve",
+                      "fact":  "Charles Dickens\u0027s A Christmas Carol came out on 19 December 1843, and the first print run of 6,000 copies had sold out by Christmas Eve.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Dickens wrote the short book in around six weeks in late 1843, partly because he needed money after his previous novel sold poorly. He was also moved by official reports on child poverty and by the grim conditions he saw in London. He insisted on a lavish production, with hand-coloured illustrations by John Leech and a gilt cover, which meant that despite strong sales his own profits were disappointing."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The story helped shape how Britain, and later the world, thinks about Christmas: generosity, family and goodwill towards those in need. Phrases such as \u0027Bah! Humbug!\u0027 have passed into everyday speech, and the tale has been adapted for stage, film and television countless times. Dickens did not invent Christmas, as is sometimes claimed, but historians agree his story fed a Victorian revival of the festival\u0027s spirit of charity. It is also one of the best-selling and most-adapted short works of English literature, still in print more than 180 years later."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: A Christmas Carol",
+                                          "url":  "https://en.wikipedia.org/wiki/A_Christmas_Carol"
+                                      },
+                                      {
+                                          "name":  "British Library: A Christmas Carol",
+                                          "url":  "https://www.bl.uk/collection-items/a-christmas-carol-by-charles-dickens"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "greenland-mercator-africa",
+                      "category":  "Geography",
+                      "title":  "Africa is around 14 times bigger than Greenland, even though maps make them look similar",
+                      "fact":  "On the standard Mercator world map, Greenland looks about as big as Africa, but Africa\u0027s area is roughly 14 times larger.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Gerardus Mercator designed his map projection in 1569 to help sailors. On it, a line of constant compass bearing appears as a straight line, which makes navigation simple. To achieve this, the map has to stretch the land more and more as you move away from the equator. Greenland, at high latitude, is drawn many times larger than it really is, while Africa, which straddles the equator, looks relatively small."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Greenland covers about 2.2 million square kilometres, while Africa covers about 30 million. Because Mercator-style maps are used on classroom walls and in web mapping services, they can quietly distort our sense of the world, making Europe, North America and Russia look more dominant than they are. Alternatives such as the Gall-Peters and Equal Earth projections preserve relative areas, though they distort shapes instead. No flat map can be perfect: you cannot flatten a sphere without some kind of distortion, so each projection chooses what to sacrifice. Tools that let you drag a country across a map show the effect instantly."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Mercator projection",
+                                          "url":  "https://en.wikipedia.org/wiki/Mercator_projection"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Greenland",
+                                          "url":  "https://en.wikipedia.org/wiki/Greenland"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "elephant-mirror-test",
+                      "category":  "Nature",
+                      "title":  "An elephant in the Bronx Zoo once recognised herself in a mirror",
+                      "fact":  "In a 2006 study, an Asian elephant named Happy passed the mirror self-recognition test by touching a mark on her head that she could only see in the mirror.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How the test works",
+                                           "paragraphs":  [
+                                                              "The mirror test was devised by psychologist Gordon Gallup in 1970. An animal is marked with a spot it cannot see directly, and researchers watch whether it uses a mirror to investigate the mark on its own body. Passing suggests some sense of self. Great apes, dolphins, magpies and cleaner wrasse fish have passed versions of it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The elephant result",
+                                           "paragraphs":  [
+                                                              "In 2006 Joshua Plotnik, Frans de Waal and Diana Reiss tested three Asian elephants at the Bronx Zoo with a large mirror. Only Happy passed, repeatedly touching a visible mark on her head with her trunk, but not a sham mark. The researchers noted that the other two elephants did not pass, so the evidence is limited, and some scientists argue the test favours vision-led animals, and that smell-driven species such as dogs might need a different kind of test. The result is nonetheless seen as evidence that elephants have a degree of self-awareness, alongside their known abilities to mourn, cooperate and remember."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "PNAS: Self-recognition in an Asian elephant (Plotnik, de Waal and Reiss, 2006)",
+                                          "url":  "https://www.pnas.org/doi/10.1073/pnas.0608062103"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Mirror test",
+                                          "url":  "https://en.wikipedia.org/wiki/Mirror_test"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "brain-feels-no-pain",
+                      "category":  "Body",
+                      "title":  "Your brain has no pain receptors, so surgeons can operate on it while you are awake",
+                      "fact":  "Brain tissue itself cannot feel pain, which is why some brain operations are carried out with the patient awake and talking.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Pain is detected by nerve endings called nociceptors, which send warning signals to the brain. The brain\u0027s own tissue has no such receptors. Headaches come instead from pain-sensitive structures around it: the lining called the meninges, blood vessels, muscles and nerves in the head and neck. That is why you can have a splitting headache even though the organ itself is insensitive."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why surgeons use it",
+                                           "paragraphs":  [
+                                                              "In an \u0027awake craniotomy\u0027, the scalp and skull are numbed with local anaesthetic, and the patient is woken once the brain is exposed. Surgeons can then ask them to speak, move a hand or name objects while they work, to make sure they avoid areas controlling vital abilities such as language or movement. It is used when removing certain tumours or treating epilepsy. Patients are usually well prepared and many describe it as calmer than they expected. The technique shows how mapping the brain function by function can protect a person\u0027s quality of life as well as their health."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Awake craniotomy",
+                                          "url":  "https://en.wikipedia.org/wiki/Awake_craniotomy"
+                                      },
+                                      {
+                                          "name":  "Cancer Research UK: Awake brain surgery",
+                                          "url":  "https://www.cancerresearchuk.org/about-cancer/brain-tumours/treatment/surgery/awake-brain-surgery"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "life-tip-icy-roads-stopping-distance",
+                      "category":  "Life Pro Tip",
+                      "title":  "On icy roads, leave up to ten times the usual gap to the car in front",
+                      "fact":  "The Highway Code says stopping distances are at least double in the wet and can be up to ten times greater on ice, so in freezing weather you need a much bigger gap.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why the tip works",
+                                           "paragraphs":  [
+                                                              "Stopping distance is made up of thinking distance, which stays the same, and braking distance, which depends on grip. On a dry road at 30mph the Highway Code gives a total of 23 metres. Ice can cut the grip between tyre and road so dramatically that your braking distance multiplies. Gentle driving also helps: pull away in a higher gear, brake early and lightly, and avoid sudden steering inputs that can break what grip remains."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Practical advice and caveats",
+                                           "paragraphs":  [
+                                                              "Slow down well before bends rather than in them. Remember that black ice is often invisible, and patches are most likely under bridges and in shade, especially at dawn. If the road noise suddenly goes quiet or the steering feels light, you may be on ice. If you do skid, ease off the accelerator and steer gently in the direction you want to go. Of course, if conditions are severe, the safest option is not to travel at all. Winter tyres are not commonly used in Britain, but they do shorten stopping distances in cold conditions."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "GOV.UK: The Highway Code, general rules (rules 103 to 158)",
+                                          "url":  "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+                                      },
+                                      {
+                                          "name":  "GOV.UK: Driving in winter weather",
+                                          "url":  "https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "ursid-meteors-22-december",
                       "category":  "Space",
-                      "title":  "Two spacecraft carry a gold record with greetings in 55 languages and Chuck Berry",
-                      "fact":  "Each Voyager probe, launched in 1977, carries a gold-plated copper disc holding 115 images, sounds of Earth, music from Bach to Chuck Berry, and spoken greetings in 55 languages.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "NASA asked a committee chaired by astronomer Carl Sagan to design a message for any intelligent life that might one day find the Voyager spacecraft. The result was a 12-inch phonograph record in a protective aluminium cover, with engraved instructions for playing it, including a diagram of the needle and a map showing the Sun\u0027s position relative to pulsars. The record holds greetings in 55 languages, natural sounds such as thunder and whales, and music from many cultures, including Bach, Beethoven, Peruvian panpipes and Chuck Berry\u0027s \u0027Johnny B. Goode\u0027."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Voyager 1 and 2 have now left the Sun\u0027s immediate region and are in interstellar space, travelling at roughly 17 and 15 kilometres per second. They are not aimed at any particular star, and it will take tens of thousands of years even to pass near one. The records are a time capsule as much as a message: a snapshot of what a group of people in 1977 chose to say about humanity. Because the discs are in the cold, near-empty reaches of space, they are expected to last for billions of years."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Voyager Golden Record",
-                                          "url":  "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Voyager program",
-                                          "url":  "https://en.wikipedia.org/wiki/Voyager_program"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tulip-mania-exaggerated",
-                      "category":  "History",
-                      "title":  "Tulip mania was probably far less of a disaster than the legend says",
-                      "fact":  "Dutch tulip prices did soar and collapse in 1636-37, but historians such as Anne Goldgar found little evidence of the widespread ruin, suicides and bankruptcies described in later retellings.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The legend",
-                                           "paragraphs":  [
-                                                              "The popular tale says that in the 1630s the Dutch lost their heads over tulips, trading bulbs for the price of houses until the bubble burst and the whole economy collapsed. It became the classic parable of financial madness, retold in the 1841 book Extraordinary Popular Delusions and the Madness of Crowds. Rare, striped varieties such as Semper Augustus did fetch very high prices, and in the winter of 1636-37 people traded futures-style contracts for bulbs still in the ground."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What the records show",
-                                           "paragraphs":  [
-                                                              "When historian Anne Goldgar searched Dutch archives, she found few people who had been ruined, and the trading was limited to a fairly small group of merchants and craftsmen. In February 1637 prices fell, and buyers refused to honour contracts. The authorities later let people off by cancelling or reducing them, which limited the damage. The legend still teaches something useful about speculation, but the real episode was probably a short, localised frenzy rather than a national catastrophe, and economists still argue about how far it was a true bubble."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Tulip mania",
-                                          "url":  "https://en.wikipedia.org/wiki/Tulip_mania"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "penicillin-took-years-to-become-medicine",
-                      "category":  "Science",
-                      "title":  "Penicillin was found by accident in 1928, but took until the 1940s to save lives",
-                      "fact":  "Alexander Fleming spotted that a mould killed bacteria in 1928, but it took Howard Florey, Ernst Chain and their Oxford team more than a decade to turn it into a usable drug.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The lucky mould",
-                                           "paragraphs":  [
-                                                              "In September 1928 Fleming returned to his laboratory at St Mary\u0027s Hospital in London and found a culture dish of Staphylococcus bacteria contaminated by a mould. Around the mould, the bacteria had died. He identified it as a Penicillium and named its active substance penicillin. He published his findings in 1929, but he found the substance hard to purify and unstable, and it did not attract much attention for years."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "From curiosity to medicine",
-                                           "paragraphs":  [
-                                                              "At Oxford in the late 1930s, Florey, Chain and Norman Heatley developed methods to extract and concentrate penicillin and showed it protected infected mice. In 1941 a police officer, Albert Alexander, was among the first patients treated; he improved dramatically, but supplies ran out and he died. Mass production, driven by wartime need and American companies, followed. By D-Day in 1944 there was enough to treat Allied casualties. Fleming, Florey and Chain shared the 1945 Nobel Prize in Physiology or Medicine. The story shows how much work lies between a discovery and a cure."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Penicillin",
-                                          "url":  "https://en.wikipedia.org/wiki/Penicillin"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Alexander Fleming",
-                                          "url":  "https://en.wikipedia.org/wiki/Alexander_Fleming"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "bamboo-flowers-once-a-century",
-                      "category":  "Nature",
-                      "title":  "Some bamboo flowers only about once a century, then dies, all at once",
-                      "fact":  "Certain bamboo species flower in synchrony across huge areas at intervals of decades, and in one species roughly every 120 years, after which the plants die.",
+                      "title":  "A small meteor shower peaks on 22 December, thanks to a comet that visits every 13.6 years",
+                      "fact":  "The Ursid meteor shower, caused by debris from comet 8P/Tuttle, peaks around 22 December 2026 at about 10 meteors an hour in ideal conditions, but a bright Moon will drown out many.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Many bamboo species flower very rarely and in unison, a behaviour called gregarious flowering. Phyllostachys bambusoides, for example, has been recorded flowering about every 120 years, and plants of the same stock flower at the same time even when grown on different continents. The mechanism is still not fully understood, with some researchers suggesting an internal clock. After flowering and setting seed, the bamboo usually dies, and the forest has to regrow from the seeds."
+                                                              "Meteor showers happen when Earth ploughs through a stream of dust and grit left behind by a comet. The Ursids come from 8P/Tuttle, a comet that orbits the Sun every 13.6 years. The tiny grains hit our atmosphere at around 33 kilometres per second and burn up as streaks of light. They seem to radiate from a point in Ursa Minor, the Little Bear constellation, which lies close to the Pole Star and so never sets from the UK."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "When and how to watch",
                                            "paragraphs":  [
-                                                              "The vast seed crop is a feast. In Mizoram, north-east India, the bamboo Melocanna baccifera flowers about every 48 years. After the flowering of 1958-59, rat populations boomed, ate crops and caused a famine, known locally as mautam. A popular theory is that mass seeding overwhelms seed-eaters so some seeds survive, but it also means pandas and other animals that depend on bamboo can face food shortages when the bamboo dies back. The pattern shows how a plant\u0027s life cycle can ripple through an ecosystem."
+                                                              "The International Meteor Organization expects the peak at around 22:00 UTC on 22 December, with roughly ten meteors an hour under perfect skies. This year the Moon is nearly full, so only the brightest will be easily seen. The best chance is usually the hours before dawn, when the radiant is highest. Dress warmly, give your eyes 20 minutes to adjust, and look at the dark parts of the sky rather than straight at the radiant. The Ursids occasionally surprise astronomers with outbursts of far higher rates, though that is rare."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Bamboo",
-                                          "url":  "https://en.wikipedia.org/wiki/Bamboo"
+                                          "name":  "Royal Museums Greenwich: Ursid meteor shower",
+                                          "url":  "https://www.rmg.co.uk/stories/space-astronomy/ursid-meteor-shower-when-where-see-it-uk"
                                       },
                                       {
-                                          "name":  "Wikipedia: Mautam",
-                                          "url":  "https://en.wikipedia.org/wiki/Mautam"
+                                          "name":  "Wikipedia: Ursids",
+                                          "url":  "https://en.wikipedia.org/wiki/Ursids"
                                       }
                                   ]
                   },
                   {
-                      "id":  "mantis-shrimp-punch",
-                      "category":  "Nature",
-                      "title":  "The mantis shrimp punches so fast it boils the water around its fist",
-                      "fact":  "The peacock mantis shrimp strikes at roughly 23 metres per second, and the collapse of vapour bubbles behind its club creates a second shockwave and brief extreme heat.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "A mantis shrimp is not a shrimp or a mantis but a crustacean. Its club-like limbs are held under tension, like a spring, then released by a latch. The club accelerates at around 10,000 times gravity and reaches speeds of about 23 metres per second, about 80 km/h, in water, which is a hard medium to move through. The speed is so great that it causes cavitation: low-pressure bubbles form behind the club and then collapse, delivering a second shockwave to the target, with brief bursts of intense heat."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The shock and bubbles allow the animal to smash snail shells and crab armour, and larger species have broken aquarium glass. The club itself resists damage thanks to a layered structure with helicoidal fibres that spread and absorb impact, which engineers are studying for tougher materials such as protective gear and aircraft panels. Mantis shrimps also have complex eyes with many types of colour receptor, though it turns out they are not necessarily better at telling colours apart than we are."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Mantis shrimp",
-                                          "url":  "https://en.wikipedia.org/wiki/Mantis_shrimp"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Cavitation",
-                                          "url":  "https://en.wikipedia.org/wiki/Cavitation"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "triple-point-of-water",
-                      "category":  "Science",
-                      "title":  "At one precise temperature, water is ice, liquid and vapour all at once",
-                      "fact":  "At 0.01 degrees Celsius and a pressure of about 611.66 pascals, water\u0027s triple point, ice, liquid water and water vapour coexist in equilibrium.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Whether water is solid, liquid or gas depends on temperature and pressure. On a chart of the two, there is a single point where the three phases meet. For water it is 0.01 degrees Celsius at about 0.006 times normal atmospheric pressure. At that point, a sealed container can hold ice, liquid and vapour in balance, with no net change. Change either quantity slightly and one phase disappears."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Because the triple point is so exact and can be reproduced in a laboratory cell, scientists used it for years to define the kelvin. From 1954 the kelvin was fixed by setting the triple point of water at exactly 273.16 K. Since 2019 the unit has instead been defined through the Boltzmann constant, but the triple point still serves as a precise reference for calibrating thermometers. It also explains why freeze-drying works: at pressures below the triple point, ice can turn straight into vapour without melting, a process called sublimation."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Triple point",
-                                          "url":  "https://en.wikipedia.org/wiki/Triple_point"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Kelvin",
-                                          "url":  "https://en.wikipedia.org/wiki/Kelvin"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "diving-reflex-slows-heart",
-                      "category":  "Body",
-                      "title":  "Splashing cold water on your face can slow your heart rate",
-                      "fact":  "The mammalian diving reflex, triggered by cold water on the face, slows the heart, narrows blood vessels in the limbs and helps conserve oxygen.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "When cold water touches the face, particularly around the nose and cheeks, nerves signal the brain to trigger a set of responses shared by humans, seals, dolphins and other air-breathing animals. The heart rate drops (bradycardia), blood vessels in the arms and legs constrict, and blood is directed towards the heart and brain. The effect is stronger if you also hold your breath. In diving animals this allows long dives; in people the effect is smaller but real, and is often more pronounced in babies."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Doctors use the reflex in some medical settings, for instance applying cold to the face to help stop certain fast heart rhythms such as supraventricular tachycardia. It also helps explain why some people survive after being under very cold water for a surprisingly long time, though cold itself also protects the brain. It is not a safe party trick: people with heart conditions should not try it, and cold-water shock can be dangerous. If your heart races and you feel unwell, seek medical help."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Diving reflex",
-                                          "url":  "https://en.wikipedia.org/wiki/Diving_reflex"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "skeleton-renews-itself",
-                      "category":  "Body",
-                      "title":  "Your skeleton is continually rebuilt, and is largely renewed roughly every decade",
-                      "fact":  "Bone is living tissue that is constantly broken down and rebuilt, and estimates suggest an adult\u0027s skeleton is largely replaced about every ten years.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Bone looks inert, but it is alive. Cells called osteoclasts dissolve small patches of old bone, while osteoblasts then lay down new bone in the hollow. This process, bone remodelling, repairs tiny cracks, helps regulate calcium in the blood and lets bone adapt to the loads placed on it. In an adult, around 10 per cent of the skeleton is remodelled each year, which is why you will often see the statement that the skeleton renews itself about every decade."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The rate varies between bones and between people, so the \u0027ten years\u0027 figure is an estimate rather than an exact rule. The balance matters: after the menopause, or in older age, breakdown can outpace rebuilding, leading to osteoporosis and a higher risk of fractures. Weight-bearing exercise, enough calcium and vitamin D, and not smoking all help keep the balance healthy. That is why doctors recommend walking, running or resistance training for bones, not just for muscles."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Bone remodeling",
-                                          "url":  "https://en.wikipedia.org/wiki/Bone_remodeling"
-                                      },
-                                      {
-                                          "name":  "NHS: Osteoporosis",
-                                          "url":  "https://www.nhs.uk/conditions/osteoporosis/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "mozart-effect-myth",
-                      "category":  "Mind",
-                      "title":  "Playing Mozart to babies doesn\u0027t make them smarter",
-                      "fact":  "A 1993 study found a short, temporary boost in spatial reasoning after listening to Mozart, but later research found no lasting effect on intelligence, and the \u0027Mozart effect\u0027 became a myth.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The original study",
-                                           "paragraphs":  [
-                                                              "In 1993 Frances Rauscher, Gordon Shaw and Katherine Ky published a short paper in Nature. Thirty-six university students did slightly better on a spatial reasoning task after listening to ten minutes of a Mozart sonata than after silence or relaxation instructions. The boost lasted around 10 to 15 minutes. The press quickly turned this into the idea that classical music makes children brainier, and in 1998 the governor of Georgia, Zell Miller, even funded a scheme to give newborns classical music recordings."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What later research showed",
-                                           "paragraphs":  [
-                                                              "Many later studies failed to replicate the effect, and reviews concluded that any gain was small. A popular explanation is that enjoyable music, or anything that lifts mood and alertness, can slightly improve performance briefly, so Mozart is not special. Music lessons are a different matter, and some studies suggest they may be linked with better cognitive skills, though cause and effect is debated. Music is well worth enjoying, but it\u0027s not a shortcut to a higher IQ."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Mozart effect",
-                                          "url":  "https://en.wikipedia.org/wiki/Mozart_effect"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "sleep-after-learning",
-                      "category":  "Mind",
-                      "title":  "Sleeping soon after learning helps you remember more than staying awake",
-                      "fact":  "A 1924 experiment found people recalled more nonsense syllables after sleeping than after the same time awake, and later research links sleep to memory consolidation.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The experiment",
-                                           "paragraphs":  [
-                                                              "In 1924 psychologists John Jenkins and Karl Dallenbach had two students learn lists of nonsense syllables, then tested their recall after intervals of one, two, four or eight hours, either having slept or having stayed awake during the gap. After sleeping, recall was clearly better. The forgetting after hours of waking was greater, which they put down to interference from new experiences, rather than simple decay of memory."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What we know now",
-                                           "paragraphs":  [
-                                                              "Modern work suggests that during sleep, especially deep slow-wave sleep, the brain replays recent experiences and helps transfer them from short-term storage in the hippocampus to longer-term storage in the cortex. This is called memory consolidation. Sleep may also help us extract the gist of what we learned. For students and anyone learning something new, the practical lesson is that sacrificing sleep to cram can backfire. Studying earlier in the evening and then sleeping well is likely to help more than one extra late-night hour."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Sleep and memory",
-                                          "url":  "https://en.wikipedia.org/wiki/Sleep_and_memory"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Memory consolidation",
-                                          "url":  "https://en.wikipedia.org/wiki/Memory_consolidation"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "daisy-days-eye",
-                      "category":  "Language",
-                      "title":  "\u0027Daisy\u0027 began life as \u0027day\u0027s eye\u0027",
-                      "fact":  "The word daisy comes from the Old English dægesege, \u0027day\u0027s eye\u0027, named because the flower opens at dawn and closes at dusk, like an eye.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The word\u0027s history",
-                                           "paragraphs":  [
-                                                              "In Old English the flower was called dægesēage, made of dæg (\u0027day\u0027) and ēage (\u0027eye\u0027). Over centuries the sound was worn down: the vowel changed, the middle of the word faded and the \u0027eye\u0027 became a mere ending, so the compound turned into the daisy we know. The common English daisy, Bellis perennis, really does close its petals at night and open them with the morning light, so the poetic name is accurate."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Many everyday words hide older compounds that have been smoothed by use. \u0027Window\u0027 (from \u0027wind eye\u0027) and \u0027husband\u0027 are similar cases. \u0027Daisy\u0027 also gave us expressions like \u0027fresh as a daisy\u0027, which uses the flower\u0027s clean, bright look, and the name Daisy for people. The flower even pops up in the old idiom \u0027pushing up the daisies\u0027, meaning to be dead and buried. Looking at where a word came from shows how people once saw the natural world."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Bellis perennis",
-                                          "url":  "https://en.wikipedia.org/wiki/Bellis_perennis"
-                                      },
-                                      {
-                                          "name":  "Wiktionary: daisy",
-                                          "url":  "https://en.wiktionary.org/wiki/daisy"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "papua-new-guinea-languages",
-                      "category":  "Language",
-                      "title":  "One country with about ten million people has around 840 languages",
-                      "fact":  "Papua New Guinea is the most linguistically diverse country on Earth, with roughly 840 living languages, around one in every ten of the world\u0027s languages.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Papua New Guinea\u0027s mountains, valleys, rainforest and islands kept communities separated for tens of thousands of years, so each group developed its own speech. Many languages are spoken by only a few thousand people, some by far fewer. Linguists count around 840 living languages, though counts differ depending on where the line between a language and dialect is drawn. Papua New Guinea has three official languages besides sign language: Tok Pisin, English and Hiri Motu."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Tok Pisin, an English-based creole, acts as a common tongue that lets people from different language groups talk to one another. Languages also carry local knowledge, such as how to name plants, animals and landscapes, and many small languages are endangered as young people move to cities and use bigger languages. Researchers and community groups record them, and some schools teach children first in their home language. The country is a living laboratory for studying how languages arise and how they vanish."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Languages of Papua New Guinea",
-                                          "url":  "https://en.wikipedia.org/wiki/Languages_of_Papua_New_Guinea"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Tok Pisin",
-                                          "url":  "https://en.wikipedia.org/wiki/Tok_Pisin"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "carrots-night-vision-wartime-story",
-                      "category":  "Food",
-                      "title":  "Carrots won\u0027t give you night vision, though wartime Britain loved the story",
-                      "fact":  "Carrots contain beta-carotene, which the body turns into vitamin A, but eating extra will not improve the night vision of a healthy person; the wartime tale helped to hide radar.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How the story began",
-                                           "paragraphs":  [
-                                                              "During the Second World War, British newspapers and the Ministry of Food promoted the idea that carrots helped people see in the dark. One reason was to hide the fact that RAF night fighters were using airborne radar. The story was often linked to pilot John \u0027Cat\u0027s Eyes\u0027 Cunningham, who was said to owe his success to carrots. At the same time, carrots were plentiful and not rationed, so the government urged people to eat them, even inventing a cartoon character called Doctor Carrot."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What is true",
-                                           "paragraphs":  [
-                                                              "Vitamin A is needed for the light-sensitive pigment in the eye, and a severe deficiency causes night blindness. So carrots help if you are lacking vitamin A. But if you already get enough, which most people in the UK do, eating more will not improve your vision. Carrots are still a cheap, healthy vegetable, and the NHS notes that too much vitamin A over long periods can be harmful, though carrots alone will not cause that."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: John Cunningham (RAF officer)",
-                                          "url":  "https://en.wikipedia.org/wiki/John_Cunningham_(RAF_officer)"
-                                      },
-                                      {
-                                          "name":  "NHS: Vitamin A",
-                                          "url":  "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "birds-cannot-feel-chilli-heat",
-                      "category":  "Food",
-                      "title":  "Birds can\u0027t feel the heat of chillies, which is how the plants spread",
-                      "fact":  "Mammals feel capsaicin as burning, but birds do not, because their pain receptor responds differently, so birds eat chillies and spread their seeds unharmed.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Capsaicin, the molecule in chillies, activates a receptor called TRPV1 that normally detects painful heat. In mammals it triggers a burning sensation. In birds the same receptor is much less sensitive to capsaicin, so they feel no burn. A 2002 study by Sven-Eric Jordt and David Julius showed that the chicken version of the receptor does not respond to capsaicin, though it does react to heat."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "This is thought to be an evolutionary advantage. Mammals tend to chew and destroy seeds, whereas birds swallow them and pass them intact, often far away. Chillies may have evolved their heat to discourage mammals while still attracting birds. The fact is also used in practice: some bird seed is coated with capsaicin to put off squirrels without bothering the birds. We humans are the odd ones out, being one of few mammals to enjoy the burn deliberately."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Capsaicin",
-                                          "url":  "https://en.wikipedia.org/wiki/Capsaicin"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: TRPV1",
-                                          "url":  "https://en.wikipedia.org/wiki/TRPV1"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "bayeux-tapestry-embroidery",
-                      "category":  "Culture",
-                      "title":  "The Bayeux Tapestry isn\u0027t a tapestry, and was probably stitched in England",
-                      "fact":  "The 70-metre Bayeux Tapestry is an embroidery, with wool thread stitched on linen, and most historians think it was made in England, not France, in the 1070s.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What it is",
-                                           "paragraphs":  [
-                                                              "A true tapestry is woven on a loom, with the image formed as the cloth is made. The Bayeux Tapestry is an embroidery: coloured wool yarns sewn onto linen. It is around 68 to 70 metres long and about half a metre high, and shows the events leading to the Norman conquest of England in 1066, including the Battle of Hastings. Latin captions label the scenes, and borders show animals, fables and the dead. Its final section is missing."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Where it came from",
-                                           "paragraphs":  [
-                                                              "It is generally thought to have been commissioned by Bishop Odo of Bayeux, half-brother of William the Conqueror, and made in England, perhaps by skilled Anglo-Saxon embroiderers at Canterbury. The style fits English art of the time. The work survived centuries in Bayeux Cathedral and narrowly escaped being cut up during the French Revolution, when it was almost used as a wagon cover. It now provides one of our best views of 11th-century life, from ships and armour to feasting."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Bayeux Tapestry",
-                                          "url":  "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "first-royal-christmas-broadcast-1932",
-                      "category":  "Culture",
-                      "title":  "The first royal Christmas message was on the radio in 1932, written by Kipling",
-                      "fact":  "George V broadcast the first royal Christmas message on 25 December 1932 from Sandringham, in words written by Rudyard Kipling.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "The BBC\u0027s director-general, John Reith, had tried for years to persuade the king to broadcast at Christmas. In 1932 the BBC launched its Empire Service, which could reach listeners across the empire, and George V agreed. Speaking from Sandringham House in Norfolk, he addressed the listeners as \u0027to all my people\u0027, and the text was written by the author Rudyard Kipling. It lasted around two and a half minutes, and many people gathered around wireless sets to hear it."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The tradition grows",
-                                           "paragraphs":  [
-                                                              "The message became an annual event. Elizabeth II first gave a televised version in 1957, and over her reign it became a fixture of British Christmas Day, drawing millions of viewers. King Charles III has continued the tradition. The broadcasts have often reflected the mood of the time, from wartime messages of hope to personal reflections. It is a good example of how a new technology, radio, created a ritual that now seems timeless."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Royal Christmas Message",
-                                          "url":  "https://en.wikipedia.org/wiki/Royal_Christmas_Message"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "kodak-invented-digital-camera",
-                      "category":  "Business",
-                      "title":  "Kodak built the first digital camera in 1975, yet went bankrupt in 2012",
-                      "fact":  "Kodak engineer Steven Sasson built a toaster-sized digital camera in 1975 that took 23 seconds to record a 0.01-megapixel image, but Kodak was slow to move away from film.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The prototype",
-                                           "paragraphs":  [
-                                                              "Steven Sasson, a young engineer at Eastman Kodak, built the prototype in 1975. It weighed about 3.6 kilograms, used a new type of image sensor, and recorded black-and-white images of 100 by 100 pixels (0.01 megapixels) onto a cassette tape. Each picture took 23 seconds to record, and you needed a special device to view it on a television screen. Kodak was granted a patent for the design in 1978."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Kodak made huge profits from film, and executives worried that digital photography would undermine them. The company did develop and sell digital cameras later, but it moved slowly while rivals and then smartphones took over. Kodak filed for bankruptcy protection in January 2012 and later emerged as a much smaller business. The story is a famous warning in business, though the full picture is more complicated than \u0027Kodak ignored digital\u0027: it was more that it could not shift its business fast enough."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Steven Sasson",
-                                          "url":  "https://en.wikipedia.org/wiki/Steven_Sasson"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Kodak",
-                                          "url":  "https://en.wikipedia.org/wiki/Kodak"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "lego-name-play-well",
-                      "category":  "Business",
-                      "title":  "\u0027Lego\u0027 is Danish for \u0027play well\u0027, and began with a carpenter\u0027s wooden toys",
-                      "fact":  "The name Lego comes from the Danish \u0027leg godt\u0027, meaning \u0027play well\u0027, coined in 1934 by carpenter Ole Kirk Christiansen in Billund.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Ole Kirk Christiansen, a carpenter in Billund, Denmark, started making wooden toys in the early 1930s after his furniture business suffered during the Depression. In 1934 he named his company Lego, from the Danish phrase \u0027leg godt\u0027. It was only later that people noticed that \u0027lego\u0027 in Latin can be read as \u0027I put together\u0027, which is a pleasing coincidence rather than the origin."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "From wood to bricks",
-                                           "paragraphs":  [
-                                                              "The company began making plastic toys in 1947 and launched its \u0027Automatic Binding Bricks\u0027 in 1949. The modern stud-and-tube design, which makes the bricks grip firmly, was patented in 1958, and bricks from that year still fit with those made today. Lego is still family-owned, and has grown into one of the world\u0027s largest toy makers, with the bricks now made with great precision, to tolerances of a few thousandths of a millimetre."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Lego",
-                                          "url":  "https://en.wikipedia.org/wiki/Lego"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "istanbul-two-continents",
+                      "id":  "vatican-city-smaller-than-a-park",
                       "category":  "Geography",
-                      "title":  "You can commute from Europe to Asia under the sea in Istanbul",
-                      "fact":  "Istanbul spans two continents, divided by the Bosphorus, and since 2013 the Marmaray rail tunnel has linked its European and Asian sides beneath the strait.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "The Bosphorus is a narrow strait that runs through Istanbul and is conventionally taken as part of the boundary between Europe and Asia. The city has about 15 million residents, and roughly two-thirds of them live on the European side. Many commute across the water by ferry, bridge or tunnel every day. The Marmaray tunnel, opened in 2013, carries trains under the strait, and a second road tunnel, the Eurasia Tunnel, opened in 2016."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The location has made Istanbul important for thousands of years. Founded as Byzantium, it became Constantinople, capital of the Roman, Byzantine and then Ottoman empires, controlling trade and military routes between the Black Sea and the Mediterranean. Today it is still Turkey\u0027s largest city, and the strait is one of the world\u0027s busiest, with heavy shipping traffic that raises safety and environmental concerns. The \u0027two continents\u0027 idea is a convention, but it captures why the city is such a crossroads."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Istanbul",
-                                          "url":  "https://en.wikipedia.org/wiki/Istanbul"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Marmaray",
-                                          "url":  "https://en.wikipedia.org/wiki/Marmaray"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "great-barrier-reef-living-structure",
-                      "category":  "Geography",
-                      "title":  "The Great Barrier Reef is the biggest structure built by living things",
-                      "fact":  "The Great Barrier Reef stretches about 2,300 kilometres off Queensland and is made up of roughly 2,900 individual reefs and around 900 islands.",
+                      "title":  "Vatican City is smaller than many city parks, yet it is a fully independent country",
+                      "fact":  "At about 0.44 square kilometres, the Vatican is the world\u0027s smallest sovereign state, with fewer than a thousand residents.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "The reef is built by tiny animals called coral polyps, which build limestone skeletons. Over thousands of years, the skeletons of generations accumulate into reefs. The present reef structure is thought to have grown on older foundations, with the surface growth beginning about 8,000 years ago after the end of the last ice age as sea levels rose. It covers around 344,000 square kilometres and is home to thousands of species of fish, molluscs, corals and other animals."
+                                                              "For centuries the popes ruled a large swathe of central Italy known as the Papal States. When Italy unified in the 19th century, these lands were absorbed, and the dispute between the papacy and the Italian state was not settled until the Lateran Treaty of 1929. That agreement created Vatican City State as an independent enclave inside Rome, giving the pope a secure and sovereign base."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "A country in miniature",
                                            "paragraphs":  [
-                                                              "It was made a UNESCO World Heritage site in 1981. Corals depend on algae living inside them, and when seas get too warm the algae are expelled and the coral turns white, called bleaching. Mass bleaching has hit the reef in several recent years, including 2016, 2017, 2020, 2022 and 2024, although corals can recover if conditions improve. The reef supports tourism and jobs, so its health matters to people as well as wildlife."
+                                                              "The Vatican is around 49 hectares, which is smaller than Hyde Park in London. It has its own postage stamps, radio station, newspaper, railway station, pharmacy and a tiny police force, as well as the Swiss Guard, which protects the pope. Its population is a few hundred people, mostly clergy and guards, and citizenship is generally tied to working for the Holy See rather than inherited. Since it has hardly any land, it gets income from museum tickets, stamps, coins and donations. It is also the only country with a cash machine whose instructions are offered in Latin."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Great Barrier Reef",
-                                          "url":  "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+                                          "name":  "Wikipedia: Vatican City",
+                                          "url":  "https://en.wikipedia.org/wiki/Vatican_City"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Lateran Treaty",
+                                          "url":  "https://en.wikipedia.org/wiki/Lateran_Treaty"
                                       }
                                   ]
                   },
                   {
-                      "id":  "why-the-sky-is-blue",
+                      "id":  "coriolis-sink-myth",
                       "category":  "Science",
-                      "title":  "The sky is blue because air scatters short wavelengths of light the most",
-                      "fact":  "Sunlight is scattered by air molecules far more strongly at short wavelengths, so blue light is spread across the sky, which is why it looks blue, while sunsets turn red.",
+                      "title":  "Water doesn\u0027t swirl differently in each hemisphere because of the Coriolis effect",
+                      "fact":  "The popular claim that your sink or toilet drains in opposite directions north and south of the equator is a myth: the Coriolis effect is far too weak to matter at that scale.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What the Coriolis effect really does",
+                                           "paragraphs":  [
+                                                              "Because Earth rotates, moving air and water on a large scale is deflected: to the right in the Northern Hemisphere and to the left in the Southern. This is the Coriolis effect, and it shapes hurricanes, ocean currents and weather systems that spin counter-clockwise in the north and clockwise in the south. Over distances of hundreds of kilometres and days of time, it is a powerful influence."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it doesn\u0027t govern your sink",
+                                           "paragraphs":  [
+                                                              "A basin of water is only tens of centimetres across and drains in seconds, so the Coriolis force on it is tiny compared with other influences: the shape of the basin, how the tap was turned off, and any residual movement in the water. In carefully controlled experiments, with a round tank left to settle for many hours, the effect can be seen. But in a typical bathroom, the direction of swirl is essentially random, and tourist demonstrations at the equator are tricks. Knowing where the real effect appears helps explain why hurricanes never cross the equator in the same way."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Coriolis force",
+                                          "url":  "https://en.wikipedia.org/wiki/Coriolis_force"
+                                      },
+                                      {
+                                          "name":  "Royal Observatory Greenwich / Wikipedia: Coriolis effect in bathtubs",
+                                          "url":  "https://en.wikipedia.org/wiki/Coriolis_force#Draining_in_bathtubs_and_toilets"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "life-tip-vitamin-d-winter",
+                      "category":  "Life Pro Tip",
+                      "title":  "NHS advice: consider taking vitamin D every day through autumn and winter",
+                      "fact":  "From about October to early spring the UK sun is too weak for your skin to make enough vitamin D, so the NHS says everyone should consider a daily 10 microgram supplement.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why the tip works",
+                                           "paragraphs":  [
+                                                              "Your skin makes vitamin D when exposed to ultraviolet B light from the sun. In Britain, between roughly October and March, the sun is too low for this to happen effectively, so we rely on stores built up in summer and on food. Few foods are rich in vitamin D: oily fish, egg yolks, red meat and fortified cereals or spreads contribute, but it is hard to get enough from diet alone. Vitamin D helps the body absorb calcium and keeps bones, teeth and muscles healthy."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats",
+                                           "paragraphs":  [
+                                                              "The NHS advises that 10 micrograms a day is enough for most adults and children over one year. Some people, including those with dark skin, who cover most of their skin outdoors, or who are housebound, are advised to take it all year round. Babies and young children have their own guidance. More is not better: very high doses over a long time can cause too much calcium in the body, which may harm the kidneys and bones. Supplements are cheap, and it is sensible to check with a pharmacist or GP if you have a medical condition or take other medication."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Vitamin D",
+                                          "url":  "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Vitamin D",
+                                          "url":  "https://en.wikipedia.org/wiki/Vitamin_D"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "avocado-nahuatl-word",
+                      "category":  "Language",
+                      "title":  "The word \u0027avocado\u0027 comes from an Aztec word that also meant \u0027testicle\u0027",
+                      "fact":  "\u0027Avocado\u0027 traces back to the Nahuatl word ahuacatl, which meant both the fruit and, in slang, a testicle.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history of the word",
+                                           "paragraphs":  [
+                                                              "Nahuatl was the language of the Aztecs, and ahuacatl was their name for the tree and its fruit. Spanish conquistadors adapted it to aguacate. In English, early writers rendered it in many odd ways, including \u0027avigato\u0027 and \u0027alligator pear\u0027, which survived in some places because it sounded like a familiar word. By the 19th century \u0027avocado\u0027 had taken over, probably influenced by the Spanish word abogado, meaning lawyer."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Fruit and folklore",
+                                           "paragraphs":  [
+                                                              "The double meaning is generally explained as a joke on the fruit\u0027s shape, hanging in pairs from the tree. Language historians accept it as likely, though not every detail is certain. The word is a reminder of how many everyday words entered English from the Americas, including chocolate, tomato, chilli and coyote, all of them originally Nahuatl. Today avocados are a huge global crop, and Mexico is the biggest producer by far. The fruit\u0027s name was also marketed afresh in the 1900s: growers in California pushed \u0027avocado\u0027 to replace \u0027alligator pear\u0027 because it sounded more appealing."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Avocado (etymology)",
+                                          "url":  "https://en.wikipedia.org/wiki/Avocado#Etymology"
+                                      },
+                                      {
+                                          "name":  "Online Etymology Dictionary: avocado",
+                                          "url":  "https://www.etymonline.com/word/avocado"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "hedgehogs-milk-and-bread",
+                      "category":  "Nature",
+                      "title":  "Please don\u0027t feed hedgehogs milk or bread: it can make them ill",
+                      "fact":  "Hedgehogs are lactose intolerant, and milk can give them diarrhoea; the better treats are meaty pet food and a shallow dish of fresh water.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The old myth",
+                                           "paragraphs":  [
+                                                              "Many people grew up believing a saucer of bread and milk was the ideal gift for hedgehogs. In fact, like most adult mammals, hedgehogs cannot digest the lactose in cow\u0027s milk properly. It can cause painful diarrhoea and dehydration, which can be dangerous for a small animal, especially one trying to put on weight for hibernation. Bread offers little nutrition."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How to help instead",
+                                           "paragraphs":  [
+                                                              "British hedgehogs eat mainly insects, worms and slugs. Wildlife charities suggest offering meaty cat or dog food (not fish-based), or specialist hedgehog food, along with a shallow bowl of fresh water. The bigger help is a garden hedgehogs can move through: a 13 by 13 centimetre gap in fences lets them roam, as they can travel a mile or more in a night. Leave a pile of leaves or a log pile for shelter, and check bonfires and compost heaps before lighting or turning them. Hedgehog numbers have fallen sharply in Britain, and they are classed as vulnerable to extinction on the national Red List."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "British Hedgehog Preservation Society: Feeding hedgehogs",
+                                          "url":  "https://www.britishhedgehogs.org.uk/leaflets/feeding-hedgehogs/"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: European hedgehog",
+                                          "url":  "https://en.wikipedia.org/wiki/European_hedgehog"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tomato-supreme-court-vegetable",
+                      "category":  "Food",
+                      "title":  "In 1893 the US Supreme Court ruled that the tomato is a vegetable",
+                      "fact":  "In Nix v. Hedden, the court unanimously said that for the purposes of import tariffs, tomatoes counted as vegetables, even though botanically they are fruits.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "In the 1880s the United States taxed imported vegetables but not fruit. A New York importer, John Nix, brought in tomatoes from the West Indies, and the port\u0027s tax collector, Edward Hedden, charged duty on them. Nix argued that botanically a tomato is a fruit, because it grows from the flower and carries the seeds. The case reached the Supreme Court, which decided in 1893."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The reasoning",
+                                           "paragraphs":  [
+                                                              "Justice Horace Gray agreed that, botanically, tomatoes are the fruit of a vine, as are cucumbers, squashes and peas. But the court held that the law used words in their everyday sense. In common speech, tomatoes are served with dinner rather than dessert, and so count as vegetables. The ruling did not change the science, and it applies only to the tariff law, but it is often quoted as a neat illustration of the gap between scientific and everyday categories. Culinary and botanical definitions overlap and diverge for many foods, including rhubarb, which is a stem and is treated as a fruit in the kitchen."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Nix v. Hedden",
+                                          "url":  "https://en.wikipedia.org/wiki/Nix_v._Hedden"
+                                      },
+                                      {
+                                          "name":  "Oyez / Justia: Nix v. Hedden, 149 U.S. 304 (1893)",
+                                          "url":  "https://supreme.justia.com/cases/federal/us/149/304/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "shell-oil-seashells",
+                      "category":  "Business",
+                      "title":  "Shell\u0027s name goes back to a London shop selling seashell curiosities",
+                      "fact":  "The oil giant Shell traces its name to the family business of Marcus Samuel, whose father sold decorated seashells and other curios in London in the 19th century.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Marcus Samuel senior ran a London trading business that imported and sold antiques and shell-decorated boxes from the Far East. His son, also called Marcus, expanded into trading in many goods, and in 1892 commissioned a tanker, the Murex, to carry oil from Russia\u0027s Caspian region to Asia through the new Suez Canal. Murex is the name of a sea snail, and the next ships also took the names of shells."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "From a shell to a logo",
+                                           "paragraphs":  [
+                                                              "The Samuel brothers formed the Shell Transport and Trading Company in 1897, and the name Shell stuck as the firm grew. In 1907 it merged its operations with the Dutch company Royal Dutch Petroleum to create what became Royal Dutch Shell. The scallop-shell logo, redrawn many times, has been used on petrol stations for over a century. The company dropped \u0027Royal Dutch\u0027 from its name in 2022 and moved its headquarters from The Hague to London. So the brand on forecourts today began with a family selling seashell goods."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Shell plc",
+                                          "url":  "https://en.wikipedia.org/wiki/Shell_plc"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Marcus Samuel, 1st Viscount Bearsted",
+                                          "url":  "https://en.wikipedia.org/wiki/Marcus_Samuel,_1st_Viscount_Bearsted"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "life-tip-cotton-buds-ears",
+                      "category":  "Life Pro Tip",
+                      "title":  "Don\u0027t clean your ears with cotton buds: the NHS says to leave earwax alone",
+                      "fact":  "Earwax protects and cleans your ears, and pushing cotton buds in can pack it down, irritate the canal or even damage your eardrum.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why the tip works",
+                                           "paragraphs":  [
+                                                              "Earwax is not dirt. It traps dust and bacteria and keeps the ear canal\u0027s skin lubricated, and old wax usually works its way out naturally, helped by jaw movements from chewing and talking. A cotton bud acts more like a ramrod than a broom, often pushing wax deeper, where it can build up and cause a blocked feeling, muffled hearing or earache. In rare cases, poking around can scratch the canal or perforate the eardrum."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What to do instead",
+                                           "paragraphs":  [
+                                                              "The NHS advises only wiping the outside of your ear with a damp cloth. If wax does block your ear, olive oil or specialist drops used for a few days can soften it, so it works its way out. Do not use ear candles, which the NHS says do not work and can cause burns. If symptoms continue, or you have pain, discharge or sudden hearing loss, see a GP or pharmacist: people with a perforated eardrum should not use drops. Irrigation or microsuction by a trained professional is an option for stubborn blockages."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Earwax build-up",
+                                          "url":  "https://www.nhs.uk/conditions/earwax-build-up/"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Cerumen",
+                                          "url":  "https://en.wikipedia.org/wiki/Earwax"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "ten-percent-brain-myth",
+                      "category":  "Mind",
+                      "title":  "We do not use only 10 per cent of our brains: the claim is a myth",
+                      "fact":  "Brain scans show that we use virtually all of our brain, and that even during sleep, activity continues in many regions.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Where the myth comes from",
+                                           "paragraphs":  [
+                                                              "The idea has been around for over a century. It has been loosely linked to early psychologists\u0027 remarks about people not reaching their full potential, and was later popularised by self-help books and films. The claim sounds hopeful, as it implies hidden mental powers waiting to be unlocked, which helps explain why it keeps returning."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What the evidence shows",
+                                           "paragraphs":  [
+                                                              "Imaging studies such as fMRI and PET scans show activity throughout the brain over the course of a day, and even different areas busy at different times. Damage to almost any region, however small, tends to cause some loss of function, which would not be the case if 90 per cent were idle. The brain is only about 2 per cent of body weight but uses around 20 per cent of the body\u0027s energy, so evolution would hardly have paid for an organ that was mostly unused. The real opportunity for improvement is not unlocking unused tissue, but learning, sleep, exercise and practice, which strengthen connections between brain cells."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Ten percent of brain myth",
+                                          "url":  "https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth"
+                                      },
+                                      {
+                                          "name":  "Scientific American: Do we really use only 10 percent of our brains?",
+                                          "url":  "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "coffee-beans-are-seeds",
+                      "category":  "Food",
+                      "title":  "A coffee bean isn\u0027t a bean: it\u0027s the seed of a small red fruit",
+                      "fact":  "Coffee beans are the seeds found inside coffee \u0027cherries\u0027, the fruit of the Coffea plant, and are roasted to bring out their flavour.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Sunlight contains all colours. When it enters the atmosphere, it bumps into molecules of nitrogen and oxygen, which scatter light in all directions. This is called Rayleigh scattering, and it is much stronger for short wavelengths: blue light is scattered about ten times more than red. So when you look away from the Sun, you see scattered blue light arriving from all directions. Violet is scattered even more, but the Sun emits less of it, some is absorbed high up, and our eyes are less sensitive to it."
+                                                              "The coffee plant is a tropical shrub or small tree. Its fruit, called a cherry, is typically red when ripe and usually contains two seeds sitting face to face. The \u0027bean\u0027 name comes from the seeds\u0027 resemblance to true beans, though they are not related to legumes. After harvesting, the flesh is removed, and the seeds are dried, then sold as green coffee."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "From seed to cup",
+                                           "paragraphs":  [
+                                                              "Roasting is where flavour is made. Heat triggers chemical reactions, including the Maillard reaction, that create hundreds of aroma compounds and turn the seeds brown. Contrary to what many people assume, darker roasts do not necessarily contain more caffeine: by volume, light roasts can contain slightly more because the beans are denser. The two main species grown are arabica, prized for flavour and grown at altitude, and robusta, which is hardier, higher in caffeine and often used in instant coffee and espresso blends. Ethiopia is widely considered the birthplace of coffee, and the cherries were once eaten as food before the drink was invented."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Coffee",
+                                          "url":  "https://en.wikipedia.org/wiki/Coffee"
+                                      },
+                                      {
+                                          "name":  "Britannica: Coffee",
+                                          "url":  "https://www.britannica.com/plant/coffee"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "lloyds-of-london-coffee-house",
+                      "category":  "Business",
+                      "title":  "Lloyd\u0027s of London began in a coffee house",
+                      "fact":  "The famous insurance market Lloyd\u0027s started around 1688 as a coffee house run by Edward Lloyd, where sailors, merchants and ship-owners met to swap news and arrange cover for voyages.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Coffee houses were the internet cafés of 17th-century London: places to read news sheets, hear gossip and do deals. Edward Lloyd\u0027s establishment, opened by the late 1680s near the Thames, attracted people connected to shipping. He supplied them with reliable news of arrivals, departures and shipwrecks, and later published it as Lloyd\u0027s List, which began in 1734."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "From coffee to a global market",
+                                           "paragraphs":  [
+                                                              "Merchants wanting to cover the risks of sea voyages would pass round a paper describing the ship and cargo. Individual underwriters wrote their names under the amount of risk they would accept, which is where the term \u0027underwriter\u0027 comes from. Over time the group formalised, and an Act of Parliament in 1871 incorporated Lloyd\u0027s as a society. Today Lloyd\u0027s is not an insurance company but a market where syndicates compete to cover everything from oil rigs to satellites. It still has a ceremonial bell, the Lutine Bell, which was once rung when a ship was lost."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Lloyd\u0027s of London",
+                                          "url":  "https://en.wikipedia.org/wiki/Lloyd%27s_of_London"
+                                      },
+                                      {
+                                          "name":  "Lloyd\u0027s: Our history",
+                                          "url":  "https://www.lloyds.com/about-lloyds/history"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "metal-feels-colder-than-wood",
+                      "category":  "Science",
+                      "title":  "A metal gate feels colder than a wooden one, even at the same temperature",
+                      "fact":  "Metal feels colder because it conducts heat away from your hand far faster than wood does, not because it is actually colder.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Our skin does not measure temperature directly: it senses how quickly heat is flowing in or out. Metals such as steel and aluminium are good thermal conductors, so when your warm hand touches them, heat rushes away from your skin and the surface of the metal does not warm up much. Wood, fabric and plastic conduct heat poorly, so the surface quickly warms to near your skin temperature and the flow slows."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Everyday consequences",
+                                           "paragraphs":  [
+                                                              "On a frosty morning, a car door handle, railings and a tiled floor feel biting while a rug or wooden bench in the same room feels mild, even though thermometers would read the same. It is why bathroom tiles seem icy underfoot, and why saucepan handles are made of plastic or wood. Reverse the situation and it explains why a hot metal tray burns faster than a hot wooden spoon at the same temperature. It also matters for safety: very cold metal can stick to damp skin, so avoid touching frozen railings with bare, wet hands."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Thermal conductivity",
+                                          "url":  "https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Thermal effusivity",
+                                          "url":  "https://en.wikipedia.org/wiki/Effusivity"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "dunning-kruger-misunderstood",
+                      "category":  "Mind",
+                      "title":  "The Dunning-Kruger effect is often misquoted, and the famous graph isn\u0027t from the original paper",
+                      "fact":  "The 1999 study found that people who scored lowest on tests tended to overestimate their ability, but it did not say stupid people think they are geniuses, and its statistical interpretation remains debated.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What the study actually found",
+                                           "paragraphs":  [
+                                                              "In 1999 Justin Kruger and David Dunning of Cornell University tested students on humour, grammar and logic, then asked them to estimate how well they had done. The lowest-scoring group placed themselves well above their real standing, though still below the top performers\u0027 self-ratings. Top scorers slightly underestimated themselves. The authors suggested that lacking skill also means lacking the ability to judge it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The myth and the debate",
+                                           "paragraphs":  [
+                                                              "The popular chart showing a \u0027peak of Mount Stupid\u0027 followed by a valley of despair does not appear in the paper. It is an internet creation. Some researchers also argue that much of the pattern is a statistical artefact: when everyone is bad at judging themselves and tends to rate themselves as above average, low scorers will always look the most overconfident. Others maintain the effect is real. The sensible takeaway is gentler: all of us misjudge ourselves sometimes, and feedback from others helps. Be wary of using the term as an insult."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Dunning-Kruger effect",
+                                          "url":  "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect"
+                                      },
+                                      {
+                                          "name":  "APA PsycNet: Unskilled and unaware of it (Kruger and Dunning, 1999)",
+                                          "url":  "https://psycnet.apa.org/record/1999-15054-002"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "life-tip-find-lost-bank-accounts",
+                      "category":  "Life Pro Tip",
+                      "title":  "There\u0027s a free way to track down old bank accounts you\u0027ve forgotten",
+                      "fact":  "My Lost Account is a free service, run by UK Finance, the Building Societies Association and NS\u0026I, that helps you trace old bank, building society and NS\u0026I accounts, including Premium Bonds.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "You complete one online form with your details and past addresses, and the service passes your search to the banks, building societies and NS\u0026I you choose. Those organisations check their records for dormant accounts and contact you within roughly three months, either to say they found nothing or to explain how to claim. It covers personal accounts held in the UK, and it also searches for accounts belonging to someone who has died, if you are the executor or administrator."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats and scams",
+                                           "paragraphs":  [
+                                                              "The service is free. Some claims firms charge a percentage of any money found, so beware paying for something you can do yourself. If you remember the provider\u0027s name, contact it directly first, as that is often quicker. For lost workplace pensions the equivalent is the government\u0027s Pension Tracing Service. As with any financial website, make sure you are on the official mylostaccount.org.uk address before typing in personal details, and be suspicious of unexpected calls or texts claiming to have found money for you."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "My Lost Account: About the service",
+                                          "url":  "https://www.mylostaccount.org.uk/about-service"
+                                      },
+                                      {
+                                          "name":  "Age UK: How to trace lost money",
+                                          "url":  "https://www.ageuk.org.uk/information-advice/money-legal/debt-savings/how-to-trace-lost-money/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "girl-once-meant-any-child",
+                      "category":  "Language",
+                      "title":  "The word \u0027girl\u0027 once meant a young person of either sex",
+                      "fact":  "In Middle English, around the 1300s, \u0027gyrle\u0027 or \u0027girle\u0027 could refer to a child or young person of any gender; it narrowed to mean a female child only later.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history of the word",
+                                           "paragraphs":  [
+                                                              "The word appears in English around the 13th and 14th centuries, and its exact origin is uncertain. Dictionaries link it to similar words in other Germanic languages meaning small child. In early uses it was generally plural, and it referred to children or young people in general, so a group of \u0027girles\u0027 could include boys. Where writers wished to be specific, they sometimes used phrases like \u0027knave girles\u0027 for boys and \u0027gay girles\u0027 for girls."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Words change meaning",
+                                           "paragraphs":  [
+                                                              "By the 16th century the word was settling on its modern meaning of a female child, and \u0027boy\u0027 took over for male ones. This is an example of semantic narrowing, in which a word\u0027s range of meaning shrinks over time. Others include \u0027meat\u0027, which once meant any food, and \u0027deer\u0027, which once meant any animal. The opposite, widening, happens too: \u0027dog\u0027 once denoted a specific breed. Word histories like this show that language is not fixed and that today\u0027s obvious meaning can be a recent development."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Online Etymology Dictionary: girl",
+                                          "url":  "https://www.etymonline.com/word/girl"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Girl",
+                                          "url":  "https://en.wikipedia.org/wiki/Girl"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "doubly-landlocked-countries",
+                      "category":  "Geography",
+                      "title":  "Only two countries are \u0027doubly landlocked\u0027: Liechtenstein and Uzbekistan",
+                      "fact":  "A doubly landlocked country is one entirely surrounded by landlocked countries, so you must cross at least two borders to reach the sea; only Liechtenstein and Uzbekistan qualify.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What it means",
+                                           "paragraphs":  [
+                                                              "Around 44 countries and territories have no coast. Most of them border at least one country with a coastline, so a ship\u0027s cargo needs only one border crossing to reach the sea. Liechtenstein is surrounded by Switzerland and Austria, both landlocked, so the nearest coasts are in Italy, France, Germany or beyond. Uzbekistan is bordered by Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan, none of which has an ocean coast."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "At sunrise and sunset, sunlight takes a long path through the atmosphere, and most of the blue is scattered out of the direct beam, leaving red and orange. The Moon has almost no atmosphere, so its sky is black even in daytime. Clouds look white because their large water droplets scatter all colours roughly equally. The same physics is named after Lord Rayleigh, who worked out the relationship in the 1870s."
+                                                              "Being landlocked is an economic handicap: goods travel through other countries, which means transit fees, delays and political dependence. Economists estimate that landlocked countries often have markedly higher trade costs than coastal ones. Uzbekistan\u0027s seaborne trade must cross at least two borders, which is why it has invested heavily in railways and road links through neighbours. Note that Kazakhstan borders the Caspian Sea, but that is a lake or sea without an outlet to the ocean, so it counts in some definitions and not in others. This is a good example of why simple geographic facts can hide quiet complications."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Rayleigh scattering",
-                                          "url":  "https://en.wikipedia.org/wiki/Rayleigh_scattering"
+                                          "name":  "Wikipedia: Doubly landlocked country",
+                                          "url":  "https://en.wikipedia.org/wiki/Landlocked_country#Doubly_landlocked_countries"
                                       },
                                       {
-                                          "name":  "Wikipedia: Diffuse sky radiation",
-                                          "url":  "https://en.wikipedia.org/wiki/Diffuse_sky_radiation"
+                                          "name":  "Britannica: Uzbekistan",
+                                          "url":  "https://www.britannica.com/place/Uzbekistan"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pony-express-lasted-eighteen-months",
-                      "category":  "History",
-                      "title":  "The Pony Express lasted only about 18 months, ended by the telegraph",
-                      "fact":  "The Pony Express began carrying mail between Missouri and California in April 1860, cutting delivery to about ten days, and closed in October 1861 after the transcontinental telegraph was completed.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "In 1860, mail between the eastern United States and California could take weeks by stagecoach or ship. The Pony Express, run by the firm Russell, Majors and Waddell, set up relay stations along a route from St Joseph, Missouri, to Sacramento, California. Riders changed horses every 10 to 15 miles or so and passed on the mail pouch, covering the route in about ten days. The service carried urgent letters, newspapers and news."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "A brief legend",
-                                           "paragraphs":  [
-                                                              "On 24 October 1861 the transcontinental telegraph line was completed, and the Pony Express shut down days later. It had never made a profit and left its owners in debt. Yet its romance has endured, helped by stories about daring young riders, though many of the best-known tales, such as the famous advertisement for orphans, have been questioned by historians. It shows how quickly one technology can replace another."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Pony Express",
-                                          "url":  "https://en.wikipedia.org/wiki/Pony_Express"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "turn-on-two-step-verification",
+                      "id":  "life-tip-isa-allowance-use-it-or-lose-it",
                       "category":  "Life Pro Tip",
-                      "title":  "Turn on two-step verification, and a stolen password alone won\u0027t get criminals in",
-                      "fact":  "Two-step verification asks for a second proof, such as a code or app approval, so a thief with only your password is usually stopped.",
+                      "title":  "Your £20,000 ISA allowance vanishes on 5 April if you don\u0027t use it",
+                      "fact":  "Each adult can put up to £20,000 a year into ISAs, and any unused allowance for the 2026/27 tax year can\u0027t be carried forward after 5 April 2027.",
                       "sections":  [
                                        {
-                                           "heading":  "Why it works",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Most account break-ins start with a stolen or guessed password, often taken from a data breach or a phishing email. With two-step verification (also called 2SV or two-factor authentication), logging in needs something else: a code from an app, a security key or an approval on your phone. A criminal who has only the password cannot get past that step. The UK\u0027s National Cyber Security Centre recommends turning it on, especially for your email, which can be used to reset your other accounts."
+                                                              "An Individual Savings Account lets you save or invest without paying UK tax on the interest, dividends or gains. The tax year runs from 6 April to 5 April, and the £20,000 limit can be split between different types, such as a cash ISA, a stocks and shares ISA or a Lifetime ISA (which has its own £4,000 cap that counts within the total). Unlike a pension allowance, an unused ISA allowance does not roll over, so £20,000 left unused in March is simply lost."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Tips and caveats",
+                                           "heading":  "Things to check",
                                            "paragraphs":  [
-                                                              "Start with email, banking and social media. An authenticator app or security key is generally safer than text messages, which can be intercepted in some scams, though text messages are still much better than nothing. Never read out a code to anyone who phones you, because that is a common scam. Save the backup codes somewhere safe, so that you will not be locked out if you lose your phone."
+                                                              "Whether you need an ISA depends on your situation: most basic-rate taxpayers have a personal savings allowance of £1,000 of tax-free interest a year, and a starting rate band for some on low incomes, so a cash ISA matters most for bigger savings or higher earners. Stocks and shares ISAs can fall as well as rise in value, so they suit money you will not need for several years. Rules, including cash ISA limits, can change, so check the current figures on GOV.UK before paying in, and beware of scams impersonating ISA providers."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Multi-factor authentication",
-                                          "url":  "https://en.wikipedia.org/wiki/Multi-factor_authentication"
+                                          "name":  "GOV.UK: Individual Savings Accounts (ISAs)",
+                                          "url":  "https://www.gov.uk/individual-savings-accounts"
                                       },
                                       {
-                                          "name":  "National Cyber Security Centre",
-                                          "url":  "https://www.ncsc.gov.uk/"
+                                          "name":  "MoneyHelper: Individual Savings Accounts explained",
+                                          "url":  "https://www.moneyhelper.org.uk/en/savings/types-of-savings/individual-savings-accounts-isas"
                                       }
                                   ]
                   },
                   {
-                      "id":  "fridge-temperature-five-degrees",
-                      "category":  "Life Pro Tip",
-                      "title":  "Check your fridge is at 5 degrees or colder, because many aren\u0027t",
-                      "fact":  "The Food Standards Agency advises keeping your fridge at 5 degrees Celsius or below, and a cheap fridge thermometer will tell you whether yours is.",
+                      "id":  "salmon-smell-home-river",
+                      "category":  "Nature",
+                      "title":  "Salmon find their way home to the river where they hatched partly by smell",
+                      "fact":  "After years at sea, many salmon return to the stream where they were born, and experiments suggest they do so by recognising the chemical \u0027scent\u0027 of that water.",
                       "sections":  [
                                        {
-                                           "heading":  "Why it works",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Most food poisoning bacteria grow slowly in the cold but quicker as it warms. Keeping the fridge at 5 degrees or below slows their growth, so food stays safe for longer. Built-in dials and displays are often inaccurate, and many home fridges run warmer than people think, particularly if they are packed full or opened often. A small fridge thermometer costs a few pounds and takes the guesswork out."
+                                                              "Young salmon, called smolts, imprint on the chemical signature of their home stream before swimming to sea. Every river carries a distinct mix of dissolved minerals, plants and soil compounds. Years later, adult salmon travelling from feeding grounds in the ocean are thought to use Earth\u0027s magnetic field to navigate roughly towards their home coast, then rely on smell to pick out the right river and tributary."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Tips and caveats",
+                                           "heading":  "The evidence",
                                            "paragraphs":  [
-                                                              "Put the thermometer on a middle shelf and check it after a day. If the reading is above 5, turn the dial slightly colder and recheck, but avoid freezing your lettuce. Don\u0027t overfill the fridge, so air can circulate, and let hot food cool before putting it in. Store raw meat on the bottom shelf, where it can\u0027t drip onto other food. Always follow the \u0027use by\u0027 dates on packets, since a safe temperature does not make old food safe."
+                                                              "In classic experiments in the 1950s and 1960s, Arthur Hasler and colleagues exposed young coho salmon to an artificial chemical, morpholine, and found that adults later chose streams scented with it. Salmon whose nostrils had been blocked failed to find their home stream. Not every fish gets it right: a small proportion stray into other rivers, which helps colonise new habitats. Homing explains why salmon populations in each river are genetically distinct and why damage to a single river, through dams or pollution, can wipe out a local run for good."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Food Standards Agency: Chilling",
-                                          "url":  "https://www.food.gov.uk/safety-hygiene/chilling"
+                                          "name":  "Wikipedia: Salmon run",
+                                          "url":  "https://en.wikipedia.org/wiki/Salmon_run"
                                       },
                                       {
-                                          "name":  "Wikipedia: Refrigerator",
-                                          "url":  "https://en.wikipedia.org/wiki/Refrigerator"
+                                          "name":  "Wikipedia: Arthur D. Hasler",
+                                          "url":  "https://en.wikipedia.org/wiki/Arthur_Hasler"
                                       }
                                   ]
                   },
                   {
-                      "id":  "bedtime-to-do-list",
-                      "category":  "Life Pro Tip",
-                      "title":  "Writing tomorrow\u0027s to-do list before bed may help you fall asleep faster",
-                      "fact":  "In a 2018 sleep-lab study, people who spent five minutes writing a to-do list at bedtime fell asleep about nine minutes sooner than people who wrote about tasks they had done.",
+                      "id":  "fingernails-grow-faster-than-toenails",
+                      "category":  "Body",
+                      "title":  "Fingernails grow about three times faster than toenails",
+                      "fact":  "Fingernails grow around 3 millimetres a month, while toenails manage only about 1 millimetre, so a lost toenail can take well over a year to grow back.",
                       "sections":  [
                                        {
-                                           "heading":  "Why it works",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Researchers at Baylor University, led by Michael Scullin, asked 57 healthy young adults to spend five minutes before bed either listing tomorrow\u0027s tasks or writing about what they had completed. Sleep was monitored in a lab. The to-do group fell asleep on average about nine minutes faster, and the more specific their list, the quicker they dropped off. The idea is that putting unfinished business on paper stops your mind rehearsing it."
+                                                              "Nails are made of keratin, the same protein as hair, produced by cells in the nail matrix beneath the skin at the base. New cells push older, hardened ones forward. Growth rate depends on blood supply, and fingers receive more circulation and are used and exposed more, which stimulates growth. Toes are further from the heart, wrapped in shoes and relatively cold, so their nails grow more slowly."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Tips and caveats",
+                                           "heading":  "What affects it",
                                            "paragraphs":  [
-                                                              "It was a small study of young adults in a lab, so results may differ at home, and nine minutes is a modest gain. Still, it costs nothing to try: write your list on paper, not on a bright phone screen, and keep it short and specific. If you are still lying awake worrying, get up, do something calm in dim light, and go back to bed when sleepy. Persistent sleep problems are worth discussing with a GP."
+                                                              "On average a fingernail takes around six months to grow out fully, while a toenail may take 12 to 18 months. Growth tends to be faster in summer, in younger adults, in pregnancy and in your dominant hand, and slower with age, cold weather or illness. Nails can also show signs of health problems: changes in colour, thickness or shape can be linked to fungal infection, injury or conditions such as psoriasis, so persistent changes are worth mentioning to a GP or pharmacist. A common belief is that nails keep growing after death, but this is a myth caused by the skin retracting."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Scullin et al. (2018), Journal of Experimental Psychology: General",
-                                          "url":  "https://doi.org/10.1037/xge0000374"
+                                          "name":  "Wikipedia: Nail (anatomy)",
+                                          "url":  "https://en.wikipedia.org/wiki/Nail_(anatomy)"
+                                      },
+                                      {
+                                          "name":  "NHS: Nail problems",
+                                          "url":  "https://www.nhs.uk/conditions/nail-problems/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "check-your-tax-code",
+                      "id":  "life-tip-morning-light-sleep",
                       "category":  "Life Pro Tip",
-                      "title":  "Check your tax code, because a wrong one can cost you hundreds of pounds",
-                      "fact":  "If you are employed or get a pension, your tax code tells your employer how much tax-free pay to give you, and mistakes mean you can overpay or underpay.",
+                      "title":  "Get outside in the morning, even on a grey day, to sleep better at night",
+                      "fact":  "Daylight helps set your body clock, and even an overcast winter morning is far brighter than typical indoor lighting.",
                       "sections":  [
                                        {
-                                           "heading":  "Why it works",
+                                           "heading":  "Why the tip works",
                                            "paragraphs":  [
-                                                              "A tax code is made up of numbers and a letter. For most people with only one job, the standard code is 1257L, reflecting the usual tax-free Personal Allowance of £12,570. If HMRC has wrong information, such as an old company car, a second job or a benefit you no longer receive, the code could take too much or too little tax. You can check yours on your payslip or in your personal tax account on GOV.UK."
+                                                              "Your body runs on a roughly 24-hour internal clock, the circadian rhythm, which is adjusted each day mainly by light reaching special cells in the eye. Bright light in the morning tells the brain it is day, which helps to time the release of the sleep hormone melatonin in the evening. Outdoors, even under thick cloud, light levels are typically thousands of lux, while a normal living room is around a hundred."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Tips and caveats",
+                                           "heading":  "How to use it",
                                            "paragraphs":  [
-                                                              "If your code looks wrong, contact HMRC, and if you have overpaid, you may be able to claim a refund. A code ending in W1 or M1 or X is an emergency code, which often means you will be taxed more than needed until HMRC gets the right details. Beware of scam websites that charge to claim a refund: HMRC does not charge for this, and you can use the official GOV.UK service for free."
+                                                              "Try to spend 10 to 30 minutes outside soon after getting up, perhaps walking to work or having your morning drink by a window or in the garden. In the dark months, this may be the only daylight you see on a working day. The NHS also suggests a regular sleep routine, a cool, dark bedroom and avoiding screens late in the evening. Caveats: it is not a cure for insomnia, and people with persistent sleep problems or low mood through winter should speak to a GP. Never look directly at the Sun."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "GOV.UK: Tax codes",
-                                          "url":  "https://www.gov.uk/tax-codes"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "clean-the-tumble-dryer-filter",
-                      "category":  "Life Pro Tip",
-                      "title":  "Clean your tumble dryer\u0027s fluff filter after every load to cut the fire risk",
-                      "fact":  "Lint builds up quickly in a tumble dryer and is flammable, so emptying the filter after each use cuts fire risk and helps the machine dry clothes faster.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "The filter catches fluff shed by clothes. If it clogs, hot air cannot flow freely, so the dryer takes longer, uses more energy and runs hotter. Lint is highly flammable, and fire services in the UK regularly attend tumble dryer fires. Clearing the filter after every load removes the fuel and keeps air moving, and it makes clothes dry faster, which saves money."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Tips and caveats",
-                                           "paragraphs":  [
-                                                              "Pull the fluff off by hand and occasionally rinse the filter in warm water, drying it fully before use. Also check the condenser or the vent hose, depending on the model. Do not run the dryer while you are asleep or out of the house, don\u0027t overload it, and never dry items soaked in flammable substances such as cooking oil. Register your appliance with the manufacturer so you hear of any safety recalls."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
+                                          "name":  "NHS Every Mind Matters: How to fall asleep faster and sleep better",
+                                          "url":  "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
+                                      },
                                       {
-                                          "name":  "Wikipedia: Clothes dryer",
-                                          "url":  "https://en.wikipedia.org/wiki/Clothes_dryer"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "hot-water-bottle-expiry",
-                      "category":  "Life Pro Tip",
-                      "title":  "Hot water bottles wear out, so check the date on yours before winter",
-                      "fact":  "Rubber hot water bottles degrade with age and can burst and scald, and manufacturers advise replacing them every couple of years; the year is marked on the neck.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "Rubber hardens and cracks over time, particularly where it flexes, and a split under the weight of hot water can cause serious scalds. UK-standard bottles carry a daisy-wheel marking on the neck or shoulder showing the year and quarter of manufacture. Many manufacturers and safety organisations advise replacing the bottle after about two years, or sooner if it shows cracks, stiffness or leaks."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Tips and caveats",
-                                           "paragraphs":  [
-                                                              "Never fill with boiling water: let the kettle stand for a minute or so. Fill it only about two-thirds full, squeeze out the air and make sure the stopper is tight. Don\u0027t lie on it, and use a cover. Empty it after use and store it flat, with the neck open. If you can\u0027t read the date or it looks perished, replace it, as a new one costs only a few pounds."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Hot-water bottle",
-                                          "url":  "https://en.wikipedia.org/wiki/Hot-water_bottle"
+                                          "name":  "Wikipedia: Circadian rhythm",
+                                          "url":  "https://en.wikipedia.org/wiki/Circadian_rhythm"
                                       }
                                   ]
                   }
