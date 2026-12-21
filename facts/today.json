@@ -1,807 +1,823 @@
 {
-    "date":  "2026-12-20",
+    "date":  "2026-12-21",
     "facts":  [
                   {
-                      "id":  "otzi-iceman-murder",
-                      "category":  "History",
-                      "title":  "Ötzi the Iceman was murdered about 5,300 years ago, and his last meal survives",
-                      "fact":  "A body found frozen in the Alps in 1991 turned out to be a man shot in the back with an arrow around 3300 BC. Scientists have even identified what he ate before he died.",
+                      "id":  "apollo-8-anniversary",
+                      "category":  "Space",
+                      "title":  "On this day in 1968, humans first set off for the Moon",
+                      "fact":  "Apollo 8 lifted off on 21 December 1968. Its crew of three became the first people to reach the Moon and orbit it.",
                       "sections":  [
                                        {
-                                           "heading":  "The discovery",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "In September 1991 two hikers spotted a corpse poking out of the ice in the Ötztal Alps, on the border between Italy and Austria. At first police assumed it was a modern mountaineer. It was in fact a man who had died roughly 5,300 years ago, and the glacier hollow had sealed him in so well that his skin, clothes, bow, copper-headed axe and tools were all preserved. He is now displayed in a chilled room at the South Tyrol Museum of Archaeology in Bolzano."
+                                                              "Frank Borman, Jim Lovell and Bill Anders were launched on 21 December 1968 and made ten orbits of the Moon before coming home, splashing down on 27 December. Nobody landed: that came with Apollo 11 the following July. What Apollo 8 proved was that people could be sent out of Earth\u0027s immediate neighbourhood, put into orbit around another world and brought safely back again, navigating across a distance no human had travelled before."
                                                           ]
                                        },
                                        {
-                                           "heading":  "What we learnt",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "A CT scan later revealed an arrowhead lodged near his left shoulder, and a blow to the head, so he was almost certainly killed rather than lost to exposure. His stomach held ibex meat and einkorn wheat, and his teeth, tattoos and gut bacteria have told researchers about his health, travels and diet. He was about 46 and perhaps 1.6 metres tall. Few finds give such an intimate snapshot of a single day in prehistory, and he is often called Europe\u0027s oldest natural mummy."
+                                                              "The most lasting product of the flight may be a photograph. On 24 December Anders took Earthrise, showing our small blue planet coming up over the bare grey lunar horizon. That evening the astronauts made a television broadcast from lunar orbit, reading the first ten verses of the Book of Genesis. The picture has since become one of the best-known images of the space age, and is often linked with the growth of the environmental movement. Today marks another anniversary of that departure, a good excuse to look up at the Moon tonight."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Ötzi",
-                                          "url":  "https://en.wikipedia.org/wiki/%C3%96tzi"
+                                          "name":  "Wikipedia: Apollo 8",
+                                          "url":  "https://en.wikipedia.org/wiki/Apollo_8"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pistol-shrimp-flash",
-                      "category":  "Nature",
-                      "title":  "A pistol shrimp\u0027s claw snaps so fast it makes a flash of light",
-                      "fact":  "The tiny pistol shrimp closes a specialised claw so quickly that the water jet creates a collapsing bubble, with a loud bang that can reach about 218 decibels and a brief flash of light.",
+                      "id":  "newgrange-solstice",
+                      "category":  "History",
+                      "title":  "An Irish tomb older than the pyramids lights up at midwinter sunrise",
+                      "fact":  "At Newgrange in Ireland, the rising sun around the winter solstice shines through a slot above the door and lights the inner chamber for about 17 minutes.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Pistol shrimp, also called snapping shrimp, have one oversized claw with a socket-and-plunger design. When it clicks shut, it fires a jet of water at around 97 kilometres an hour. The jet is so fast that pressure drops and a cavitation bubble forms, then collapses violently. The bang from this has been measured at up to about 218 decibels at close range, and the shock wave can stun or kill small prey."
+                                                              "Newgrange is a great mound in County Meath, built around 3100 BC, roughly five centuries before the Great Pyramid of Giza. A long stone passage leads to a chamber at its heart. Above the entrance is a small opening called the roof box. For a few mornings around midwinter, when the sun rises low in the south-east, its light slips through that opening and creeps along the floor of the passage into the darkness within."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The light and the sonar problem",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "In 2001 researchers reported that each snap also gives off a short flash of light, which they named shrimpoluminescence because it resembles sonoluminescence, where collapsing bubbles emit light. The effect is far too brief and faint to see by eye. Dense colonies create a constant crackle that is one of the loudest natural sounds in shallow seas, and during the Second World War it reportedly interfered with sonar and hydrophone listening."
+                                                              "The archaeologist Michael O\u0027Kelly became the first person in modern times to watch and record the event, on 21 December 1967, although local caretakers had already spoken of a shaft of sunlight at the solstice. Because Earth\u0027s tilt has shifted slightly over 5,000 years, the beam no longer reaches the back wall as it once did. Demand to see it is so high that places inside are allocated by lottery: a few dozen winners, chosen from tens of thousands of entries, each bring one guest. Cloud permitting, of course."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Pistol shrimp",
-                                          "url":  "https://en.wikipedia.org/wiki/Pistol_shrimp"
-                                      },
-                                      {
-                                          "name":  "Nature (2001): Snapping shrimp make flashing bubbles, via PubMed",
-                                          "url":  "https://pubmed.ncbi.nlm.nih.gov/11586346/"
+                                          "name":  "Wikipedia: Newgrange",
+                                          "url":  "https://en.wikipedia.org/wiki/Newgrange"
                                       }
                                   ]
                   },
                   {
-                      "id":  "venus-rotates-backwards",
-                      "category":  "Space",
-                      "title":  "On Venus the Sun rises in the west, because the planet spins backwards",
-                      "fact":  "Venus rotates in the opposite direction to most planets, so its Sun rises in the west and sets in the east, once every 117 Earth days.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A backwards world",
-                                           "paragraphs":  [
-                                                              "Most planets in our solar system spin in the same anticlockwise direction, viewed from above, that they orbit the Sun. Venus does the opposite. It turns incredibly slowly, taking about 243 Earth days to rotate once, and it does so retrograde. Standing on its surface, if you could see through the thick clouds, the Sun would rise in the west and set in the east. Because the planet also orbits in about 225 days, one sunrise to the next takes roughly 117 Earth days."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why nobody is sure",
-                                           "paragraphs":  [
-                                                              "Scientists do not agree on why Venus spins this way. One idea is that a huge early collision knocked it into reverse. Another is that the enormous tides in its dense atmosphere, pulled by the Sun, gradually slowed and then reversed its rotation over billions of years. Whatever the cause, the slow spin means the planet has no real magnetic field of the Earth-like kind, which affects how its atmosphere has evolved."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Venus",
-                                          "url":  "https://en.wikipedia.org/wiki/Venus"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "magna-carta-annulled",
-                      "category":  "History",
-                      "title":  "Magna Carta was declared void by the Pope within ten weeks",
-                      "fact":  "King John sealed Magna Carta in June 1215, but Pope Innocent III annulled it in August that year, and the country slid into civil war.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A peace deal that failed",
-                                           "paragraphs":  [
-                                                              "Rebel barons forced King John to agree to Magna Carta at Runnymede on 15 June 1215. It was meant as a peace treaty, limiting the king\u0027s power and promising protection from arbitrary punishment. John had no intention of keeping it. He appealed to the Pope, his feudal overlord, who declared the charter illegal and void in a papal bull dated 24 August 1215. Fighting resumed in what is called the First Barons\u0027 War."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it survived anyway",
-                                           "paragraphs":  [
-                                                              "John died in 1216, and the regents of his young son Henry III reissued a revised charter to win support. Further versions followed in 1217 and 1225, and the 1225 text became the one entered into the statute books. Its real importance came later, when lawyers and parliaments invoked its principle that even a king is under the law. Only a handful of its clauses remain in English law today, including those on the freedom of the Church and the right to justice."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Magna Carta",
-                                          "url":  "https://en.wikipedia.org/wiki/Magna_Carta"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "sweden-30-february",
-                      "category":  "History",
-                      "title":  "In 1712, Sweden had a 30 February",
-                      "fact":  "A botched calendar switch left Sweden out of step with everyone else, and the fix was to add an extra day, giving 30 February 1712.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The muddle",
-                                           "paragraphs":  [
-                                                              "In 1699 Sweden decided to move from the Julian to the Gregorian calendar gradually, by skipping leap days over 40 years instead of dropping eleven days at once. It dropped the leap days in 1700, then war distracted the government and the plan was neglected. Sweden\u0027s calendar was now neither Julian nor Gregorian, one day ahead of the old system and ten behind the new one."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The fix",
-                                           "paragraphs":  [
-                                                              "In 1712 King Charles XII, then away at war, ordered a return to the Julian calendar. To do this Sweden had to put the day back. It did so by giving February two leap days in a row, adding 29 February and then 30 February that year. Sweden finally adopted the Gregorian calendar properly in 1753, by dropping eleven days from February. It is the only known real use of a 30 February in a national calendar."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: February 30",
-                                          "url":  "https://en.wikipedia.org/wiki/February_30"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "vampire-bats-share-blood",
-                      "category":  "Nature",
-                      "title":  "Vampire bats share blood meals with hungry roost-mates",
-                      "fact":  "Common vampire bats regurgitate blood to feed roost-mates that failed to feed, and they are more likely to help those who have helped them before.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why sharing matters",
-                                           "paragraphs":  [
-                                                              "A vampire bat can only survive about two or three nights without a blood meal. A hungry bat, though, can be rescued by a roost-mate that vomits up a little blood for it. The behaviour was documented in 1984 by the biologist Gerald Wilkinson in Costa Rica. Sharing costs the donor some hours of stored energy, but the recipient gains far more, a trade that makes sense for animals with such a harsh margin between full and starving."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Not just family",
-                                           "paragraphs":  [
-                                                              "Sharing happens between relatives, but also between unrelated bats. Later experiments found that bats were more likely to feed those that had fed them earlier, suggesting something close to reciprocal friendship, with bonds built up through grooming. It is a rare example of cooperation among unrelated animals, and one of the best studied."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Common vampire bat",
-                                          "url":  "https://en.wikipedia.org/wiki/Common_vampire_bat"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "sahara-was-green",
-                      "category":  "Geography",
-                      "title":  "The Sahara was green, with lakes and grassland, only 6,000 years ago",
-                      "fact":  "Between roughly 11,000 and 5,000 years ago, a wetter climate turned much of North Africa into savannah dotted with lakes, in what is called the African Humid Period.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The green Sahara",
-                                           "paragraphs":  [
-                                                              "For several thousand years after the last Ice Age, rainfall across North Africa was far higher than today. Lakes filled, grassland spread, and rock art in what is now bone-dry desert shows cattle, giraffes and people apparently swimming. Hunters, then herders, lived across a landscape that would now be impossible to cross without water."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What switched it off",
-                                           "paragraphs":  [
-                                                              "The cause was a slow wobble in Earth\u0027s orbit and tilt, which strengthened the African monsoon when the northern summer sun was strongest. As the wobble shifted, monsoon rains weakened, and plants and soils fed back on the change. Vegetation loss reduced local rainfall further. Within a few centuries to a thousand years, around 5,000 years ago, the region dried to desert. Some researchers link the move of people towards the Nile valley to the rise of early Egyptian civilisation."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: African humid period",
-                                          "url":  "https://en.wikipedia.org/wiki/African_humid_period"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tuatara-third-eye",
-                      "category":  "Nature",
-                      "title":  "The tuatara has a third eye on top of its head",
-                      "fact":  "New Zealand\u0027s tuatara has a light-sensing \u0027parietal eye\u0027 on its skull, and belongs to a reptile lineage that split from lizards around 250 million years ago.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The third eye",
-                                           "paragraphs":  [
-                                                              "The tuatara looks like a lizard, but it is the last survivor of a separate group of reptiles, the Rhynchocephalia, that split from lizards and snakes roughly 250 million years ago. On top of its skull lies a parietal eye with its own lens and retina. In young animals it is visible as a pale spot, but it becomes covered by scales within months of hatching."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What it does",
-                                           "paragraphs":  [
-                                                              "The eye cannot form images. It detects light and probably helps set the daily body clock and regulate temperature and seasonal behaviour. The tuatara has other unusual features: slow growth, a very low body temperature preference, and a lifespan that can exceed 60 years. Once widespread on New Zealand\u0027s mainland, it was almost wiped out by introduced rats, and now survives on islands and in protected sanctuaries."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Tuatara",
-                                          "url":  "https://en.wikipedia.org/wiki/Tuatara"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "iss-recycles-urine",
-                      "category":  "Space",
-                      "title":  "Astronauts on the ISS drink recycled urine, and recover about 98% of their water",
-                      "fact":  "The International Space Station reclaims urine, sweat and breath moisture and turns it back into drinking water, recovering about 98% of the water on board.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Closing the loop",
-                                           "paragraphs":  [
-                                                              "Launching water into orbit is hugely expensive, so the station\u0027s life-support system treats almost everything as reusable. Urine is distilled, and humidity from crew breath and sweat is condensed from the cabin air. The water then passes through filters and treatment before being drunk. NASA announced in 2023 that the system had reached a 98% recovery rate, with the crew joking that yesterday\u0027s coffee is tomorrow\u0027s coffee."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Missions to the Moon and Mars cannot be resupplied easily, so recycling is essential. The same technology also has uses on Earth, in places that lack clean water. The remaining few percent is lost as waste brine, which is why researchers are still working on recovering even that last portion."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: ISS ECLSS",
-                                          "url":  "https://en.wikipedia.org/wiki/ISS_ECLSS"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "nightmare-not-a-horse",
-                      "category":  "Language",
-                      "title":  "A \u0027nightmare\u0027 has nothing to do with a horse",
-                      "fact":  "The \u0027mare\u0027 in \u0027nightmare\u0027 was an evil spirit in folklore that sat on sleepers\u0027 chests, not a female horse.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The spirit on your chest",
-                                           "paragraphs":  [
-                                                              "In Old English, a mare was a goblin or spirit believed to torment sleeping people by sitting on their chests and causing suffocating dreams. The word is related to similar terms in other Germanic languages, and to French cauchemar. So a nightmare was originally a night visit from a malevolent spirit, which may have been how people explained sleep paralysis, a real condition in which a person wakes unable to move, sometimes with a sense of pressure or presence."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The horse confusion",
-                                           "paragraphs":  [
-                                                              "The horse association probably grew because the modern word mare also means a female horse, and artists were happy to blur the two. Henry Fuseli\u0027s famous 1781 painting The Nightmare shows a sleeping woman with a demon perched on her chest and a horse\u0027s head looming behind. The two meanings of \u0027mare\u0027 are unrelated; they just ended up spelt the same."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Nightmare",
-                                          "url":  "https://en.wikipedia.org/wiki/Nightmare"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "gros-michel-banana",
+                      "id":  "stilton-not-stilton",
                       "category":  "Food",
-                      "title":  "The banana you eat is not the one your grandparents ate",
-                      "fact":  "Until the 1950s the world\u0027s export banana was the Gros Michel, until a fungus wiped it out and the Cavendish took its place.",
+                      "title":  "You cannot legally make Stilton cheese in the village of Stilton",
+                      "fact":  "Stilton has protected status that limits its production to Derbyshire, Leicestershire and Nottinghamshire. The village of Stilton is in Cambridgeshire.",
                       "sections":  [
                                        {
-                                           "heading":  "The first banana",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "For the first half of the twentieth century, the banana sold across the world was the Gros Michel, or Big Mike. It was large, sweet and tough enough to ship. Then Panama disease, a soil fungus, swept through plantations, and because every plant was a clone of the next, none had any defence. By the 1950s the trade was in crisis."
+                                                              "The cheese takes its name from the village because that is where it was famously sold. Stilton stood on a busy road north from London, and travellers stopping at inns, traditionally the Bell under the landlord Cooper Thornhill, ate the blue cheese and spread word of it. Much of the supply came from further north, although there is some evidence that cheese was also made locally in the early days."
                                                           ]
                                        },
                                        {
-                                           "heading":  "A fragile replacement",
+                                           "heading":  "The rules",
                                            "paragraphs":  [
-                                                              "Growers switched to the Cavendish, a variety resistant to the fungus strain then spreading. Cavendish dominates supermarket shelves today, but it too is a clone, and a new strain of the fungus, called TR4, has been spreading since the 1990s and reached Latin America in 2019. Scientists are racing to breed or engineer resistant varieties. The lesson is that growing one genetically identical crop on a huge scale is a risk."
+                                                              "Stilton has had protected designation of origin status since 1996, and it is still protected under both UK and EU law. To carry the name it must be made with pasteurised milk in one of the three approved counties, following a set method. Campaigners have argued that the village deserves a place on the list, but a bid to change the rules was rejected in 2013. So a cheesemaker in Stilton can make a very similar blue cheese, but must call it something else."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Gros Michel banana",
-                                          "url":  "https://en.wikipedia.org/wiki/Gros_Michel_banana"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Panama disease",
-                                          "url":  "https://en.wikipedia.org/wiki/Panama_disease"
+                                          "name":  "Wikipedia: Stilton cheese",
+                                          "url":  "https://en.wikipedia.org/wiki/Stilton_cheese"
                                       }
                                   ]
                   },
                   {
-                      "id":  "webb-ellis-rugby-myth",
-                      "category":  "Culture",
-                      "title":  "William Webb Ellis probably did not invent rugby",
-                      "fact":  "The story that a schoolboy picked up the ball and ran with it in 1823 appeared only after Ellis\u0027s death, and historians doubt it.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The legend",
-                                           "paragraphs":  [
-                                                              "The popular tale says that in 1823 a pupil at Rugby School, William Webb Ellis, caught a football, ignored the rules and ran with it, so inventing rugby. A plaque at the school repeats it, and the Rugby World Cup trophy is named after him. The story was first told by an old boy, Matthew Bloxam, in 1876, four years after Ellis died and over fifty years after the supposed event."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What the evidence says",
-                                           "paragraphs":  [
-                                                              "An investigation by the school\u0027s Old Rugbeian Society in 1897 found no firm evidence. Handling the ball was already part of various old forms of football played at Rugby and elsewhere, and the sport developed gradually through the 1830s to 1840s, as different schools wrote down their own rules. The Football Association split from the handling games in 1863. Ellis was a real pupil, but the credit for the moment of invention is almost certainly legend."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: William Webb Ellis",
-                                          "url":  "https://en.wikipedia.org/wiki/William_Webb_Ellis"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "nike-swoosh-35-dollars",
-                      "category":  "Business",
-                      "title":  "The Nike Swoosh was designed by a student who was paid just $35",
-                      "fact":  "In 1971 Portland State student Carolyn Davidson was paid $35 for the Swoosh logo; she was later given Nike shares as thanks.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A student\u0027s invoice",
-                                           "paragraphs":  [
-                                                              "Nike\u0027s co-founder Phil Knight taught accounting at Portland State University and met Carolyn Davidson, a graphic design student, in 1971. He asked for a logo, and she charged $35 for her hours of work. The Swoosh was meant to suggest wings and motion, and Nike took its name from the Greek goddess of victory."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The thank-you",
-                                           "paragraphs":  [
-                                                              "Knight reportedly was not entirely enthusiastic at first, but the logo stuck. In 1983 the company gave Davidson a gold Swoosh ring and an envelope of Nike stock as thanks. The stock\u0027s value has never been officially disclosed, but the story is often used to illustrate how little early design work is sometimes valued."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Nike, Inc.",
-                                          "url":  "https://en.wikipedia.org/wiki/Nike,_Inc."
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Carolyn Davidson",
-                                          "url":  "https://en.wikipedia.org/wiki/Carolyn_Davidson"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "greenwich-meridian-1884",
-                      "category":  "Geography",
-                      "title":  "The world\u0027s zero line runs through Greenwich thanks to a vote in 1884",
-                      "fact":  "In 1884, delegates from 25 nations voted at a conference in Washington to make Greenwich the prime meridian, with France abstaining.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The vote",
-                                           "paragraphs":  [
-                                                              "By the 1880s dozens of different prime meridians were in use, which confused navigation and railway timetables. The International Meridian Conference met in Washington in October 1884, with delegates from 25 nations. They voted to adopt the meridian passing through Greenwich Observatory, in part because most of the world\u0027s shipping already used charts based on it. Twenty-two nations voted in favour, San Domingo against, and France and Brazil abstained."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The holdouts",
-                                           "paragraphs":  [
-                                                              "France continued to use its own Paris meridian for some purposes, and only adopted a Greenwich-based time in 1911. Today the line is marked in the observatory courtyard, where visitors straddle two hemispheres. Modern GPS actually uses a reference meridian that sits about 100 metres to the east of the brass line, a result of the way satellites measure position."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: International Meridian Conference",
-                                          "url":  "https://en.wikipedia.org/wiki/International_Meridian_Conference"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Prime meridian",
-                                          "url":  "https://en.wikipedia.org/wiki/Prime_meridian"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "prince-rupert-drop",
-                      "category":  "Science",
-                      "title":  "A glass teardrop can survive a hammer blow, yet explodes if you snap its tail",
-                      "fact":  "A Prince Rupert\u0027s drop, made by dripping molten glass into cold water, has a head that resists hammer blows, while snipping the thin tail shatters the whole thing.",
+                      "id":  "parrotfish-sand",
+                      "category":  "Nature",
+                      "title":  "Some tropical beach sand has passed through a parrotfish",
+                      "fact":  "Parrotfish scrape algae off coral and rock with beak-like teeth, grind it up and excrete sand. A large humphead parrotfish can produce about 90 kg a year.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "When molten glass hits cold water, the outside cools and hardens first, while the inside is still shrinking. As the interior cools, it pulls the outer skin into extreme compression. The skin is so strongly squeezed that cracks cannot easily start, making the bulbous head extraordinarily strong, able to survive blows that would shatter normal glass."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The weak spot",
-                                           "paragraphs":  [
-                                                              "The tail is different. Snap it, and the stored stress releases and a crack races through the glass at well over a kilometre a second, so the drop disintegrates into powder in a flash that has to be filmed in slow motion. The drops were brought to England in the 1660s and presented to Charles II by Prince Rupert of the Rhine, and they helped inspire the later development of toughened glass."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Prince Rupert\u0027s drop",
-                                          "url":  "https://en.wikipedia.org/wiki/Prince_Rupert%27s_drop"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "second-defined-by-caesium",
-                      "category":  "Science",
-                      "title":  "A second is officially 9,192,631,770 vibrations of a caesium atom",
-                      "fact":  "Since 1967 the international definition of a second has been based on the radiation from caesium-133 atoms, not on the rotation of the Earth.",
-                      "sections":  [
-                                       {
-                                           "heading":  "From planet to atom",
-                                           "paragraphs":  [
-                                                              "The second was once defined as a fraction of the day, but the Earth\u0027s rotation is slightly irregular. In 1967 the definition changed to the duration of 9,192,631,770 cycles of radiation from a particular transition in the caesium-133 atom. Every caesium atom behaves identically, so atomic clocks around the world can agree to extraordinary precision."
+                                                              "A parrotfish\u0027s teeth are fused into a tough beak, which it uses to bite and scrape at reef surfaces. It is mainly after the algae, but plenty of rock and coral skeleton comes away too. That material is ground down as it passes through the fish and comes out the other end as fine pale sediment. Over time, currents and waves carry it away, and some of it ends up on beaches."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "This accuracy underpins GPS, financial trading timestamps and internet networks. Because the Earth\u0027s spin is gradually slowing, the atomic time and the astronomical time drift apart, which is why leap seconds have occasionally been added. Newer optical clocks, based on elements like strontium, are even more accurate, and metrologists are preparing to redefine the second again."
+                                                              "This is part of a process called bioerosion, the wearing down of hard material by living things. It may sound destructive, but grazing parrotfish also stop algae from smothering reefs, giving corals space to grow. Not all beach sand is made this way: much of the world\u0027s sand is weathered rock, especially quartz. But on some tropical shores, the soft white grains between your toes owe something to a brightly coloured fish with a very good set of teeth."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Second",
-                                          "url":  "https://en.wikipedia.org/wiki/Second"
+                                          "name":  "Wikipedia: Parrotfish",
+                                          "url":  "https://en.wikipedia.org/wiki/Parrotfish"
                                       }
                                   ]
                   },
                   {
-                      "id":  "babies-kneecaps-cartilage",
-                      "category":  "Body",
-                      "title":  "Babies are born without proper kneecaps",
-                      "fact":  "A newborn\u0027s kneecap is mostly soft cartilage, and it only starts hardening into bone in early childhood.",
+                      "id":  "maine-closest-africa",
+                      "category":  "Geography",
+                      "title":  "The closest US state to Africa is Maine, not Florida",
+                      "fact":  "Quoddy Head in Maine, near the Canadian border, is the nearest point in the United States to Africa.",
                       "sections":  [
                                        {
-                                           "heading":  "Soft at birth",
+                                           "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "At birth the patella, the kneecap, is a small piece of cartilage rather than bone. Bone begins to form inside it in early childhood, typically from around the age of three to six, and the process continues until the cartilage has been largely replaced by bone in the teenage years."
+                                                              "Most people guess Florida, because it is so far south. But two things work against that instinct. West Africa bulges a long way out into the Atlantic, and Maine juts a long way east, much farther than Florida does. Flat maps also mislead: the shortest route between two places on a globe is a great circle, which often curves in ways that look odd on paper."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "Where to stand",
                                            "paragraphs":  [
-                                                              "Cartilage is more flexible, which helps a baby cope with being squeezed through the birth canal and with falls as they learn to walk. Many other bones in a baby\u0027s body work in a similar way. A baby has around 300 bones and cartilage structures, and as they fuse and harden these reduce to the 206 in an adult. A late-forming kneecap is also why some children\u0027s knee injuries are different from adults\u0027."
+                                                              "West Quoddy Head, by the town of Lubec, is the easternmost point of the US mainland, marked by a red-and-white striped lighthouse. It sits right on the border, looking across the water to Canada. It is a nice illustration of how poorly our mental map of the world matches the real one, along with the fact that Reno is farther west than Los Angeles. If in doubt, stretch a piece of string across a globe. The answer tends to start a lively argument, which makes it ideal for the Christmas table."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Patella",
-                                          "url":  "https://en.wikipedia.org/wiki/Patella"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "stroop-effect",
-                      "category":  "Mind",
-                      "title":  "Your brain cannot help reading words, which is why the Stroop test is so hard",
-                      "fact":  "Naming the ink colour of a word is slower when the word spells a different colour, such as the word \u0027red\u0027 printed in blue.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The test",
-                                           "paragraphs":  [
-                                                              "In 1935 the psychologist John Ridley Stroop showed that people take noticeably longer to name the colour of ink when the word itself spells a different colour. If the word \u0027green\u0027 is printed in red ink, you have to override your urge to read it. Most people slow down and make more mistakes."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it happens",
-                                           "paragraphs":  [
-                                                              "Reading is so practised that it is automatic, while naming a colour takes more deliberate effort. When the two conflict, your brain must suppress the automatic response. Psychologists use versions of the test to study attention and self-control, and it is still part of some clinical assessments. It shows how much of what we do is done on autopilot, and how hard it can be to switch it off."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Stroop effect",
-                                          "url":  "https://en.wikipedia.org/wiki/Stroop_effect"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "kitty-genovese-myth",
-                      "category":  "Mind",
-                      "title":  "The famous \u0027bystander effect\u0027 story of 38 silent witnesses was largely wrong",
-                      "fact":  "The 1964 newspaper account of 38 neighbours ignoring the murder of Kitty Genovese was inaccurate, though the bystander effect itself has been studied extensively.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The story",
-                                           "paragraphs":  [
-                                                              "In March 1964 Kitty Genovese was attacked and killed in New York. The New York Times reported that 38 neighbours watched and did nothing. The story became a symbol of urban apathy and spurred research by Bibb Latané and John Darley, who found that people were often less likely to help when others were present."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What really happened",
-                                           "paragraphs":  [
-                                                              "Later investigations showed the account was exaggerated. Not 38 people saw the attack, many heard only fragments, some thought it a quarrel, at least one called the police, and a neighbour held Genovese as she died. The bystander effect has been demonstrated in laboratory studies, but a review of real emergencies has found that people often do step in, especially when danger is obvious. The takeaway is to be the person who acts and tells others what to do."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Murder of Kitty Genovese",
-                                          "url":  "https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese"
+                                          "name":  "Wikipedia: Quoddy Head State Park",
+                                          "url":  "https://en.wikipedia.org/wiki/Quoddy_Head_State_Park"
                                       },
                                       {
-                                          "name":  "Wikipedia: Bystander effect",
-                                          "url":  "https://en.wikipedia.org/wiki/Bystander_effect"
+                                          "name":  "Wikipedia: Lubec, Maine",
+                                          "url":  "https://en.wikipedia.org/wiki/Lubec,_Maine"
                                       }
                                   ]
                   },
                   {
-                      "id":  "hippo-river-horse-whale",
-                      "category":  "Language",
-                      "title":  "\u0027Hippopotamus\u0027 means \u0027river horse\u0027, but its closest living relatives are whales",
-                      "fact":  "The Greek name means river horse, yet genetic evidence shows hippos are more closely related to whales and dolphins than to horses or pigs.",
+                      "id":  "chocolate-dogs",
+                      "category":  "Life Pro Tip",
+                      "title":  "Keep Christmas chocolate well out of the dog\u0027s reach",
+                      "fact":  "Chocolate can poison dogs. If yours eats some, ring a vet straight away rather than waiting to see what happens.",
                       "sections":  [
-                                       {
-                                           "heading":  "A misleading name",
-                                           "paragraphs":  [
-                                                              "The word comes from the ancient Greek hippos, horse, and potamos, river. It was a natural guess for a large animal that spent its days in rivers, but a hippo is no kind of horse. For a long time it was grouped with pigs."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The whale connection",
-                                           "paragraphs":  [
-                                                              "DNA studies show that the closest living relatives of hippos are the cetaceans: whales, dolphins and porpoises. Their shared ancestor lived around 55 million years ago, and the lines diverged afterwards, with one returning fully to the sea and the other staying semi-aquatic. The discovery changed how scientists draw the mammal family tree, and is a reminder that appearance can be misleading."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Hippopotamus",
-                                          "url":  "https://en.wikipedia.org/wiki/Hippopotamus"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "starbucks-moby-dick",
-                      "category":  "Business",
-                      "title":  "Starbucks is named after a character in Moby-Dick, and first sold only beans",
-                      "fact":  "The founders named the 1971 Seattle shop after Starbuck, the first mate in Moby-Dick, and it sold roasted beans rather than coffee drinks.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The name",
-                                           "paragraphs":  [
-                                                              "Starbucks was founded in 1971 in Seattle by Jerry Baldwin, Zev Siegl and Gordon Bowker. They wanted a name that evoked the romance of the old sea-trading ports. They considered Pequod, the ship in Herman Melville\u0027s novel, before settling on Starbuck, the ship\u0027s first mate, which became Starbucks."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Beans, not lattes",
-                                           "paragraphs":  [
-                                                              "The first shop sold whole roasted beans and equipment, not drinks. Howard Schultz joined in 1982 and, after a trip to Milan in 1983, became convinced that Italian-style espresso bars could work in America. He left to start his own, then bought Starbucks in 1987. Within decades it had turned from one shop into tens of thousands around the world."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Starbucks",
-                                          "url":  "https://en.wikipedia.org/wiki/Starbucks"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "sushi-fermented-fish",
-                      "category":  "Food",
-                      "title":  "Sushi began as a way to preserve fish, and the rice was thrown away",
-                      "fact":  "The earliest sushi, narezushi, packed fish in fermented rice for months, and only the fish was eaten.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Preserving fish",
-                                           "paragraphs":  [
-                                                              "The roots of sushi lie in narezushi, a method of preserving fish in salted, fermented rice that is thought to have originated in Southeast Asia and reached Japan centuries ago. The rice fermented and kept the fish edible for months, and was discarded. The result tasted sharp and tangy, and a few descendants, such as funazushi from Lake Biwa, are still made today."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Becoming fast food",
-                                           "paragraphs":  [
-                                                              "Over time Japanese cooks shortened the fermentation, then began adding vinegar, so the rice became part of the dish. In Edo, now Tokyo, in the early nineteenth century, the nigiri form of fresh fish on pressed rice appeared as a quick street snack, with the chef Hanaya Yohei traditionally credited. What the world calls sushi today began as fast food."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Sushi",
-                                          "url":  "https://en.wikipedia.org/wiki/Sushi"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "red-blood-cells-two-million",
-                      "category":  "Body",
-                      "title":  "Your bone marrow makes about two million red blood cells every second",
-                      "fact":  "Red blood cells live for about 120 days, so the body must constantly replace them, at a rate of roughly two million per second.",
-                      "sections":  [
-                                       {
-                                           "heading":  "A constant supply",
-                                           "paragraphs":  [
-                                                              "Red blood cells carry oxygen around the body. They have no nucleus, which leaves more room for haemoglobin but means they cannot repair themselves. After about 120 days they wear out and are removed by the spleen and liver, so the bone marrow makes new ones at the astonishing rate of roughly two million a second."
-                                                          ]
-                                       },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The production rate rises if you move to high altitude, where there is less oxygen, which is why altitude training works. The kidneys sense oxygen levels and release a hormone, erythropoietin, which tells the marrow to speed up. Giving blood is safe because the body quickly replaces the lost cells, though iron levels need to keep up."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Red blood cell",
-                                          "url":  "https://en.wikipedia.org/wiki/Red_blood_cell"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "lewis-chessmen",
-                      "category":  "Culture",
-                      "title":  "A hoard of 800-year-old walrus-ivory chess pieces turned up on a Scottish beach",
-                      "fact":  "In 1831 a hoard of 93 carved chess pieces, probably made in Norway, was found on the Isle of Lewis.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The find",
-                                           "paragraphs":  [
-                                                              "In 1831 a hoard of 93 intricately carved gaming pieces was found buried in sand at Uig on the Isle of Lewis. They are made mostly of walrus ivory, with some whale teeth, and date to around the twelfth or thirteenth century. They were probably made in Norway, possibly in Trondheim, at a time when the Hebrides were under Norwegian rule."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Faces and legacy",
-                                           "paragraphs":  [
-                                                              "The kings, queens, bishops, knights and warders have wonderfully expressive faces, with the berserker warders biting their shields. Most are in the British Museum, with others in National Museums Scotland, and their style is thought to have influenced the wizard\u0027s chess in the first Harry Potter film. How and why they were buried on Lewis remains a mystery, though a merchant or pedlar is a popular theory."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Lewis chessmen",
-                                          "url":  "https://en.wikipedia.org/wiki/Lewis_chessmen"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-get-up-if-awake",
-                      "category":  "Life Pro Tip",
-                      "title":  "Can\u0027t sleep? After about 20 minutes, get out of bed",
-                      "fact":  "NHS advice says that if you are still awake after around 20 minutes, get up, do something calm, and go back only when sleepy.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "Lying in bed frustrated teaches your brain to link the bed with being awake and anxious, which makes insomnia worse. Getting up breaks that link. The NHS suggests going to another room, doing a relaxing activity such as reading, gentle stretching or listening to quiet music, and returning only when you feel sleepy."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Caveats",
-                                           "paragraphs":  [
-                                                              "Keep the lights dim and avoid screens, news and work, which wake you up. Do not keep checking the clock, and keep your wake-up time the same each day. If poor sleep goes on for weeks, see a GP, because therapy for insomnia works well and is usually better than relying on sleeping tablets."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "NHS Every Mind Matters: How to fall asleep faster and sleep better",
-                                          "url":  "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
-                                      },
-                                      {
-                                          "name":  "NHS: Insomnia treatment",
-                                          "url":  "https://www.nhs.uk/conditions/insomnia/treatment/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-close-doors-at-night",
-                      "category":  "Life Pro Tip",
-                      "title":  "Closing your bedroom door at night can slow a house fire and save your life",
-                      "fact":  "UK fire services advise closing internal doors at night, because a shut door can hold back flames and toxic smoke and buy you vital time.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "In a house fire, smoke and heat kill faster than flames. A closed door acts as a barrier, slowing the spread of fire and smoke and keeping conditions on the other side far more survivable. Fire services often cite a figure of up to 20 minutes of extra protection. Smoke alarms still wake you, but a closed door gives you more time to react."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The bedtime checks",
-                                           "paragraphs":  [
-                                                              "London Fire Brigade and others suggest a bedtime routine: close internal doors, switch off and unplug appliances that do not need to stay on, put out candles, turn off the cooker and keep escape routes clear. Do not charge e-bikes or scooters while you sleep. Test your alarms weekly, and if a fire starts, stay low, get out and call 999."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "London Fire Brigade: Bedtime checks",
-                                          "url":  "https://london-fire.gov.uk/safety/the-home/bedtime-checks"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-freeze-milk",
-                      "category":  "Life Pro Tip",
-                      "title":  "You can freeze milk, which stops a spare pint from going to waste",
-                      "fact":  "Love Food Hate Waste says milk can be frozen for up to a month, ideally in a plastic container with room to expand.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How to do it",
-                                           "paragraphs":  [
-                                                              "Milk freezes well. Use plastic bottles or freezer-safe containers, because glass can crack as the liquid expands, and leave a gap at the top. For convenience, freeze it in smaller portions, or in ice cube trays for tea and cooking. Label it with the date and use it within a month."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Defrosting and caveats",
-                                           "paragraphs":  [
-                                                              "Defrost in the fridge, ideally in a bowl or on a plate, and use within 24 hours. Shake it, because the fat can separate and the milk may look grainy or slightly thin, though it is safe if it has been handled properly. It is best for tea, coffee, cooking and cereal. Never refreeze milk that has fully thawed, and freeze it before its use-by date, not after."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Love Food Hate Waste: Milk",
-                                          "url":  "https://lovefoodhatewaste.com/foods-and-recipes/milk"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-check-state-pension",
-                      "category":  "Life Pro Tip",
-                      "title":  "Check your State Pension forecast online, because gaps can often be filled",
-                      "fact":  "The free government service shows your forecast and how many National Insurance years you have, and you can often pay to fill gaps.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What to check",
-                                           "paragraphs":  [
-                                                              "The GOV.UK State Pension forecast service shows how much you are on track to receive and when you can claim it. For the full new State Pension you generally need 35 qualifying years of National Insurance contributions or credits, and at least 10 to get anything. Years can be missing because of time abroad, self-employment or career breaks."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Filling gaps",
-                                           "paragraphs":  [
-                                                              "In many cases you can pay voluntary contributions to fill missing years, usually going back six years. The rules and deadlines change, so check the details on GOV.UK before paying, and consider asking the Pension Service whether it is worthwhile. Be wary of anyone who contacts you offering to do it for a fee, because the official service is free."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "GOV.UK: Check your State Pension forecast",
-                                          "url":  "https://www.gov.uk/check-state-pension"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-paracetamol-hidden-in-cold-remedies",
-                      "category":  "Life Pro Tip",
-                      "title":  "Cold and flu remedies often contain paracetamol, so don\u0027t double up",
-                      "fact":  "Many cold and flu products contain paracetamol, and taking them alongside plain paracetamol can push you over the safe daily limit.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The risk",
-                                           "paragraphs":  [
-                                                              "Paracetamol is safe at the recommended dose, but too much can seriously damage the liver. The danger is accidental double dosing, because many powders, hot drinks and combined cold and flu tablets contain it. For most adults the NHS limit is no more than 4 grams, or eight 500mg tablets, in 24 hours, with at least four hours between doses."
+                                                              "Chocolate contains theobromine, a stimulant that dogs break down far more slowly than we do. Dark chocolate, baking chocolate and cocoa are the most dangerous because they contain much more of it. Warning signs include vomiting, diarrhoea, restlessness, a racing or irregular heartbeat and tremors. Festive hazards are easy to overlook: a selection box under the tree or chocolate decorations on low branches are very tempting to a curious nose."
                                                           ]
                                        },
                                        {
                                            "heading":  "What to do",
                                            "paragraphs":  [
-                                                              "Read the active ingredients, and add up everything you take. Pharmacists can suggest a single product, and it is worth asking if you take other medicines. People with low body weight or liver problems, and those who drink heavily, may need lower doses, so check with a pharmacist or GP. If you think you have taken too much, seek medical help straight away, even if you feel fine."
+                                                              "Contact a vet immediately, even if your dog seems fine, and say what was eaten, roughly how much and when. Take the wrapper with you if you can. Do not try to make the dog sick yourself, as this can do more harm. How serious it is depends on the dog\u0027s size and the type and amount of chocolate, which the vet can work out. Ask visitors and children not to share treats. It is worth saving your vet\u0027s out-of-hours number before the holiday, when the surgery may be closed."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NHS: Paracetamol for adults",
-                                          "url":  "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+                                          "name":  "RSPCA: Common poisons for dogs",
+                                          "url":  "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/poisoning/common"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Theobromine poisoning",
+                                          "url":  "https://en.wikipedia.org/wiki/Theobromine_poisoning"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-nhs-health-check",
-                      "category":  "Life Pro Tip",
-                      "title":  "If you are 40 to 74 in England, you can get a free NHS Health Check every five years",
-                      "fact":  "The NHS Health Check looks at risks of heart disease, stroke, kidney disease, type 2 diabetes and dementia, and is offered free to eligible adults in England.",
+                      "id":  "curie-radioactive-papers",
+                      "category":  "Science",
+                      "title":  "Marie Curie\u0027s notebooks are still too radioactive to handle casually",
+                      "fact":  "Some of Marie Curie\u0027s papers from the 1890s are so contaminated that they are kept in lead-lined boxes, and readers must wear protective clothing.",
                       "sections":  [
                                        {
-                                           "heading":  "What it covers",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Adults in England aged 40 to 74 without a pre-existing condition of this kind can be invited for a check every five years. It usually includes your blood pressure, cholesterol, weight and height, and questions about your family history and lifestyle. The aim is to catch early warning signs of conditions such as heart disease, stroke, type 2 diabetes, kidney disease and, for older people, dementia."
+                                                              "Curie and her husband Pierre worked with radioactive material before anyone understood the danger. In 1898 they announced the discovery of radium, and Curie handled such substances for decades with little protection. Traces settled on her belongings: even her cookbooks are reported to be highly radioactive. The most common form of radium has a half-life of about 1,600 years, so the contamination will not fade away on any human timescale."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Making use of it",
+                                           "heading":  "The legacy",
                                            "paragraphs":  [
-                                                              "The check takes about 20 to 30 minutes and gives you a personal risk score and advice. If you are eligible but have not been invited, ask your GP surgery or look at the NHS website, as local arrangements vary. People in Scotland, Wales and Northern Ireland have different health screening arrangements."
+                                                              "Curie won Nobel Prizes in both physics and chemistry, and her research opened the way to radiotherapy for cancer. She died in 1934 of a blood disorder linked to radiation. A later French investigation concluded that radium she swallowed was unlikely to have been enough to kill her, and pointed instead to her exposure to X-rays while running mobile radiography units in the First World War. Either way, today\u0027s strict safety rules owe much to such hard lessons. Her papers are a strikingly physical reminder of the risks early researchers ran."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NHS: NHS Health Check",
-                                          "url":  "https://www.nhs.uk/conditions/nhs-health-check/"
+                                          "name":  "Wikipedia: Marie Curie",
+                                          "url":  "https://en.wikipedia.org/wiki/Marie_Curie"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "peter-pan-gosh",
+                      "category":  "Culture",
+                      "title":  "A children\u0027s hospital earns royalties from Peter Pan, potentially for ever",
+                      "fact":  "J. M. Barrie gave the rights to Peter Pan to Great Ormond Street Hospital in 1929, and a 1988 law lets it collect royalties in perpetuity in the UK.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Barrie was a supporter of the London children\u0027s hospital, and in 1929 he handed it all his rights in Peter Pan, the boy who never grew up. That meant money from performances and publications went to the care of sick children. He asked that the amount the gift raised should never be revealed, and the hospital says it has always honoured that wish."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it is unusual",
+                                           "paragraphs":  [
+                                                              "Copyright normally runs out a set number of years after an author dies, after which anyone can publish or stage the work for free. Parliament made a special exception in the Copyright, Designs and Patents Act 1988. It is not quite a perpetual copyright: the hospital cannot block people from using the story in the way an owner could. Instead it has a continuing right to be paid royalties when the work is performed, published or broadcast in the UK. The result is a gift that can keep giving long after most books of its age have become free to all."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Great Ormond Street Hospital Charity: Peter Pan",
+                                          "url":  "https://www.gosh.org/about-us/peter-pan/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tawdry-st-audrey",
+                      "category":  "Language",
+                      "title":  "\u0027Tawdry\u0027 comes from the name of a saint",
+                      "fact":  "The word is a squashed version of \u0027St Audrey lace\u0027, sold at a fair in Ely held in honour of an Anglo-Saxon abbess.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "St Audrey is the familiar form of Etheldreda, a seventh-century East Anglian princess who founded a religious house at Ely. An annual fair held in her name became a place where visitors bought lace neckties and ribbons, known as St Audrey\u0027s lace. Say that quickly and often enough and the final t of \u0027Saint\u0027 attaches itself to \u0027Audrey\u0027, giving \u0027tawdry lace\u0027."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How the meaning slid",
+                                           "paragraphs":  [
+                                                              "At first there was nothing insulting about it. Over time, though, the goods came to be thought of as old-fashioned or cheap, especially by the seventeenth century, and \u0027tawdry\u0027 broke free from the lace altogether. Today it describes anything showy but poor in quality, or behaviour that is sordid. It belongs to a small family of English words formed when the boundary between two words slipped, much as \u0027an eke name\u0027 turned into \u0027a nickname\u0027. It is a sorry fate for a word that began in honour of a much-venerated holy woman, and Ely Cathedral still remembers her today."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wiktionary: tawdry",
+                                          "url":  "https://en.wiktionary.org/wiki/tawdry"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Æthelthryth",
+                                          "url":  "https://en.wikipedia.org/wiki/%C3%86thelthryth"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "shortest-day-mornings",
+                      "category":  "Science",
+                      "title":  "After today\u0027s solstice, UK mornings still get darker for a while",
+                      "fact":  "The December solstice falls today, 21 December, at 20:50 GMT. Yet sunrise in Britain keeps creeping later until around the new year.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The solstice is the moment when the northern half of Earth is tipped furthest away from the Sun, giving us the least daylight of the year. From tomorrow the days slowly lengthen. The extra light does not arrive evenly, though. Evenings have already been getting lighter since before the middle of December, while mornings carry on getting slightly darker for a little while longer. The gain in the afternoon outweighs the loss in the morning."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it happens",
+                                           "paragraphs":  [
+                                                              "Our clocks assume every day lasts exactly 24 hours, but the time from one solar noon to the next does not. Around this solstice it is a little longer than 24 hours, because of the tilt of Earth\u0027s axis and its slightly oval orbit. As a result, solar noon drifts later by the clock each day, carrying sunrise and sunset with it. Astronomers call the mismatch between sundial time and clock time the equation of time."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: December solstice",
+                                          "url":  "https://en.wikipedia.org/wiki/December_solstice"
+                                      },
+                                      {
+                                          "name":  "timeanddate: The equation of time",
+                                          "url":  "https://www.timeanddate.com/astronomy/equation-of-time.html"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "emperor-dad-fast",
+                      "category":  "Nature",
+                      "title":  "Emperor penguin dads go months without food while guarding one egg",
+                      "fact":  "The male emperor penguin alone incubates the egg through the Antarctic winter, fasting for more than two months and losing around 12 kg.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "After laying a single egg, the female passes it carefully to her partner and goes off to sea to feed. He balances it on his feet, covered by a warm fold of skin, and waits. Temperatures can fall to minus 40 degrees Celsius with fierce winds. When the female returns, around hatching time, she takes over the chick and the thin, hungry male finally sets off for the sea."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Huddling to survive",
+                                           "paragraphs":  [
+                                                              "No single bird could easily cope alone, so the males crowd tightly together in huddles. Those on the cold outer edge gradually work their way inwards, while others take a turn on the outside, so the warmth is shared. Counting the journey to the colony and courtship before the egg arrives, a male may go around four months without a meal. The species is now listed as endangered, with the loss of sea ice a major concern. It is one of the most demanding stretches of fatherhood known anywhere in the animal kingdom."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Emperor penguin",
+                                          "url":  "https://en.wikipedia.org/wiki/Emperor_penguin"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "samsung-dried-fish",
+                      "category":  "Business",
+                      "title":  "Samsung began by trading dried fish and noodles",
+                      "fact":  "The electronics giant was founded in 1938 by Lee Byung-chul as a small trading company in Daegu, Korea, dealing in dried fish, local groceries and noodles.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "When Lee Byung-chul set up his business on 1 March 1938, there was no hint of phones or televisions. It was a modest trading firm that moved food around. Over the following decades the group branched out into a wide range of activities, as many large Korean family conglomerates did. It did not enter electronics until the late 1960s, about thirty years after it began, and its first product was a black-and-white television."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Samsung is a reminder that companies often end up far from where they started. Its story sits alongside Nokia\u0027s paper mill and Nintendo\u0027s playing cards: the original trade provides cash, contacts and experience, and the firm then follows the opportunities of the day. In South Korea, the big family-controlled groups are known as chaebol, and Samsung became the best known of them, with interests reaching well beyond the gadgets most of us associate with the name. It is a long way from a crate of fish to a folding phone."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Samsung",
+                                          "url":  "https://en.wikipedia.org/wiki/Samsung"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "choice-blindness",
+                      "category":  "Mind",
+                      "title":  "Many people will defend a choice they never actually made",
+                      "fact":  "In a Swedish experiment, people picked the more attractive of two faces, were secretly handed the other, and mostly failed to notice.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The experiment",
+                                           "paragraphs":  [
+                                                              "Petter Johansson, Lars Hall and colleagues showed volunteers two photographs and asked which face they preferred. Then, using sleight of hand, the researchers sometimes passed them the rejected picture and asked them to explain their decision. A majority did not spot the swap, and many happily gave reasons for a choice they had not made. The work was published in the journal Science in 2005, and the effect was named choice blindness."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "A similar study had supermarket shoppers explaining why they liked a jam while actually tasting the one they had turned down. The findings suggest that our explanations for our own preferences are sometimes invented on the spot, without our realising. There are limits to what this shows: the laboratory tasks involved quick, low-stakes choices, and people may be far harder to fool about decisions they care deeply about. Still, it is a healthy dose of humility. It is worth remembering the next time you are certain exactly why you chose something."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Choice blindness",
+                                          "url":  "https://en.wikipedia.org/wiki/Choice_blindness"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "venus-hotter-mercury",
+                      "category":  "Space",
+                      "title":  "The hottest planet is not the one closest to the Sun",
+                      "fact":  "Venus, with a surface of about 467°C, is hotter than Mercury, even though it orbits much farther from the Sun.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Venus is wrapped in a very thick atmosphere made mostly of carbon dioxide. Sunlight that gets through warms the ground, but the heat struggles to escape back into space. This is the greenhouse effect, pushed to an extreme that scientists describe as a runaway greenhouse. Mercury, by contrast, has almost no atmosphere to hold warmth in, so although its sunny side gets very hot, its night side becomes bitterly cold."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The surface of Venus is hot enough to melt lead, and the handful of probes that have landed there survived only briefly. Venus is similar to Earth in size and is sometimes called our twin, which makes the difference between the two striking. Studying it helps scientists understand how a planet\u0027s atmosphere controls its climate, and how two rocky worlds that started out as neighbours could end up with such very different conditions. In short, what a planet wears can matter more than where it sits in relation to its star."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NASA: Venus facts",
+                                          "url":  "https://science.nasa.gov/venus/venus-facts/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "unwanted-gift-returns",
+                      "category":  "Life Pro Tip",
+                      "title":  "Shops need not take back an unwanted present, so ask before buying",
+                      "fact":  "If something bought in a shop is not faulty, you have no automatic legal right to return it. Check the shop\u0027s policy and keep the receipt.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Many retailers offer exchanges or refunds as a goodwill gesture, and often extend the window over Christmas. If a shop has a returns policy, it must stick to it. A gift receipt can make things much easier for the person receiving the present, but it is shop practice and not a separate legal right: a trader is only obliged to deal with the buyer."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The caveats",
+                                           "paragraphs":  [
+                                                              "Online, phone and mail-order purchases are different. You generally have 14 days from receiving the goods to cancel, then another 14 to send them back, though personalised items, perishables and some unsealed goods are excluded. Faulty goods are different again: you can usually reject them for a full refund within 30 days. After that, the retailer generally gets one chance to repair or replace. So check the date before leaving that broken gadget in a drawer until February. Keeping receipts together in one envelope through December will save a lot of rummaging in January."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "GOV.UK: Accepting returns and giving refunds",
+                                          "url":  "https://www.gov.uk/accepting-returns-and-giving-refunds"
+                                      },
+                                      {
+                                          "name":  "Which?: Returning goods",
+                                          "url":  "https://www.which.co.uk/consumer-rights/advice/i-want-to-return-my-goods-what-are-my-rights-ams3G2z9V7lW"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "first-crossword",
+                      "category":  "Culture",
+                      "title":  "The first crossword appeared on this day in 1913",
+                      "fact":  "Arthur Wynne, a journalist born in Liverpool, published a \u0027word-cross\u0027 puzzle in the New York World on 21 December 1913. It is usually cited as the first crossword.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Wynne had emigrated to the United States and was working on the Sunday entertainment pages of the New York World when he devised a diamond-shaped grid with numbered clues, and called it a word-cross. Word squares and similar pastimes already existed, which is why historians tend to say his is frequently cited as the first crossword rather than the undisputed first. The name soon flipped round to \u0027cross-word\u0027, and the puzzle became a regular feature."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Crossing the Atlantic",
+                                           "paragraphs":  [
+                                                              "Britain was slower to catch on. A puzzle of this kind appeared in Pearson\u0027s Magazine in February 1922, and the Sunday Express printed the first British newspaper crossword on 2 November 1924. From there it spread across the national press, and the British went on to develop their own speciality: the cryptic crossword, in which each clue is a small riddle built from wordplay such as anagrams, hidden words and double meanings. Over a century later, the daily puzzle remains a fixture."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Crossword",
+                                          "url":  "https://en.wikipedia.org/wiki/Crossword"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "only-primate-chin",
+                      "category":  "Body",
+                      "title":  "Humans are the only primates with a chin, and nobody knows why",
+                      "fact":  "Our jutting chin sets us apart from other primates and even from Neanderthals. Scientists still disagree about what it is for.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What makes it odd",
+                                           "paragraphs":  [
+                                                              "A chin, in the anatomical sense, is a forward projection at the bottom of the lower jaw. Chimpanzees and gorillas have jaws that slope backwards instead, and a well-developed chin is considered a distinguishing feature of Homo sapiens. Earlier human relatives, including Neanderthals, largely lacked it. That makes it a handy clue for researchers trying to work out whether a fossil jaw belonged to one of our own species."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The competing ideas",
+                                           "paragraphs":  [
+                                                              "One suggestion is that it strengthens the jaw against the stresses of chewing, though this is disputed. Another is that our faces and teeth shrank over time, leaving the lower edge of the jaw sticking out. Others link it to speech, to mate choice or to changing hormone levels as humans became more sociable. It may even be an accidental by-product of other changes. A 2016 review concluded that every proposal so far falls short. So the next time you rest your chin on your hand in thought, you are propping up a genuine scientific puzzle."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Chin",
+                                          "url":  "https://en.wikipedia.org/wiki/Chin"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "arctic-tern-miles",
+                      "category":  "Nature",
+                      "title":  "The Arctic tern flies about 70,000 km in a single year",
+                      "fact":  "Tracked Arctic terns from Greenland and Iceland averaged about 70,900 km a year, commuting between the far north and the Antarctic.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How we know",
+                                           "paragraphs":  [
+                                                              "For a long time the length of the tern\u0027s journey could only be estimated from a map. Then researchers fitted tiny tracking devices to birds. In a study published in 2010, 11 terns from Greenland or Iceland averaged 70,900 km in a year, and one managed 81,600 km. The routes were not straight lines: the birds meandered, making use of prevailing winds and stopping to feed on the way."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why they do it",
+                                           "paragraphs":  [
+                                                              "By breeding in the northern summer and then heading south for the southern summer, the Arctic tern enjoys two summers a year and probably sees more daylight than any other animal. It is a small, light bird, usually weighing around 100 grams, yet it is long-lived: many reach 15 to 30 years. Distances vary between populations. A study of Dutch terns found an average of about 48,700 km, which is still more than once round the world. Few travellers, human or otherwise, put in anything like that mileage every single year of their adult lives."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Arctic tern",
+                                          "url":  "https://en.wikipedia.org/wiki/Arctic_tern"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tug-of-war-olympics",
+                      "category":  "History",
+                      "title":  "Police officers won Olympic gold for Britain at tug of war",
+                      "fact":  "Tug of war was an Olympic sport from 1900 to 1920, and teams from the City of London Police won gold in both 1908 and 1920.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The event featured at every Games held during those two decades. At the 1908 London Olympics, teams could come from clubs and workplaces, and police forces supplied some formidable heavyweights. The City of London Police beat their colleagues from the Liverpool Police 2-0 in the final. When the sport made its last Olympic appearance, at Antwerp in 1920, the victorious British team was again made up entirely of City of London officers."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The boot row",
+                                           "paragraphs":  [
+                                                              "The 1908 contest caused a transatlantic quarrel. The United States team complained that the Liverpool men were wearing heavy service boots that gave them an unfair grip. The protest was rejected, and the Americans withdrew. Tug of war was dropped after 1920 as organisers trimmed the programme, which means that, on the Olympic record, the City of London Police remain the reigning champions more than a century later. It remains a popular sport at village fetes, and enthusiasts still campaign for its return to the Games."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Tug of war at the Summer Olympics",
+                                          "url":  "https://en.wikipedia.org/wiki/Tug_of_war_at_the_Summer_Olympics"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Tug of war at the 1908 Summer Olympics",
+                                          "url":  "https://en.wikipedia.org/wiki/Tug_of_war_at_the_1908_Summer_Olympics"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "turkey-leftovers",
+                      "category":  "Life Pro Tip",
+                      "title":  "Get leftover turkey into the fridge within two hours",
+                      "fact":  "Cool leftovers and refrigerate them within one to two hours, eat them within two days, and reheat only once until steaming hot.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Bacteria that cause food poisoning multiply quickly in warm food, so a turkey left on the table through the afternoon gives them a head start. Chilling promptly slows them down. Carving the meat off the bird and spreading leftovers in shallow containers helps them cool faster. Reheating thoroughly, until it is steaming hot all the way through, kills many bugs, but it is no excuse for leaving food out in the first place."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The freezer option",
+                                           "paragraphs":  [
+                                                              "If you will not get through it within two days, freeze it. Cooked turkey freezes well, and quality is best if you use it within a few months. Defrost it in the fridge or with a microwave\u0027s defrost setting, not on the worktop, then eat it within 24 hours and do not refreeze it. Portioning before freezing means you only thaw what you need, which makes a January curry very easy. A label with the date on each tub takes the guesswork out later."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "GOV.UK (Food Standards Agency): Christmas food hygiene",
+                                          "url":  "https://www.gov.uk/government/publications/christmas-food-hygiene/christmas-food-hygiene"
+                                      },
+                                      {
+                                          "name":  "GOV.UK (Food Standards Agency): Chilling, freezing and defrosting",
+                                          "url":  "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "france-time-zones",
+                      "category":  "Geography",
+                      "title":  "France has more time zones than any other country",
+                      "fact":  "Thanks to its overseas territories, France uses 12 time zones, or 13 counting its claim in Antarctica. Russia and the USA have 11.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Mainland France keeps a single time. The impressive total comes from scattered islands and territories that are part of France or belong to it, spread across the Pacific, the Indian Ocean, the Atlantic, the Caribbean and South America. When it is lunchtime in one part of the French world, people in another are fast asleep. The count ignores daylight saving changes, which would shift some clocks during the year."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A surprise for Britain",
+                                           "paragraphs":  [
+                                                              "Russia looks as if it should win easily, since it stretches unbroken across two continents. It does have the widest spread on a single landmass, but it comes joint second overall with the United States. The United Kingdom does remarkably well too, with nine time zones, again because of its overseas territories. So on a pub quiz, the thing to check is whether the question includes far-flung territories or only the mainland. It also means the French state is quite literally never entirely asleep."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: List of time zones by country",
+                                          "url":  "https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "uranus-on-its-side",
+                      "category":  "Space",
+                      "title":  "Uranus is tipped over so far that it orbits on its side",
+                      "fact":  "Uranus is tilted by 97.77 degrees, so each pole spends part of its 84-year orbit in a dark winter lasting about 21 years.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Earth is tilted by about 23 degrees, which is enough to give us our seasons. Uranus is tipped more than a right angle from upright, so it rolls round the Sun almost like a ball. For parts of its long orbit one pole points nearly straight at the Sun while the other faces away. According to NASA, the Sun shines directly over each pole for close to a quarter of the Uranian year, leaving the opposite side in prolonged darkness."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Nobody knows for certain why the planet lies this way. The leading idea is that something roughly the size of Earth smashed into it long ago and knocked it over, but that remains a theory rather than an established fact. Only one spacecraft, Voyager 2, has ever visited, flying past in 1986. Many planetary scientists would like to send a dedicated mission to find out more about this odd, cold, sideways world."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NASA: Uranus facts",
+                                          "url":  "https://science.nasa.gov/uranus/facts/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "white-christmas-flake",
+                      "category":  "Culture",
+                      "title":  "It takes just one snowflake to make an official white Christmas",
+                      "fact":  "For the Met Office, a white Christmas means a single snowflake seen falling at any time on 25 December, even if it melts before it lands.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The snowflake can be spotted by an official weather observer or picked up by an automated station anywhere in the country. That is a much lower bar than the Christmas card scene most of us imagine. By this definition white Christmases are not rare at all: since 1960, around half of years have had at least 5 per cent of the Met Office\u0027s stations recording snow falling on the day."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The deep and crisp version",
+                                           "paragraphs":  [
+                                                              "A proper blanket of snow is another matter. Widespread lying snow, meaning more than 40 per cent of stations reporting it on the ground at 9am, has happened only in 1981, 1995, 2009 and 2010. The last of those was remarkable, with snow lying at 83 per cent of stations. So if a few stray flakes drift past a single weather station this Friday, it will technically count, even if your own garden stays stubbornly green and soggy. That gap between the official definition and the picture in our heads causes plenty of festive arguments."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Met Office: White Christmas",
+                                          "url":  "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "dashboard-mud",
+                      "category":  "Language",
+                      "title":  "A car\u0027s dashboard is named after a mud guard for horses",
+                      "fact":  "A dashboard was originally a board of wood or leather on a horse-drawn carriage that stopped mud and water being flung up at the driver.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Here \u0027dash\u0027 means to splash or strike. A horse trotting along a wet, unpaved road throws up plenty of mud, water and debris with its hooves, and the driver sat right in the firing line. A screen at the front of the carriage or sleigh took the worst of it. The word is recorded in writing from the 1840s, long before anyone had thought of fitting a speedometer."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The long journey",
+                                           "paragraphs":  [
+                                                              "When motor cars arrived, they inherited a great deal of carriage vocabulary. The panel in front of the driver kept its name even though the engine had replaced the horse, and it gradually filled with dials and switches. From there the word jumped again, to computer screens that gather key figures in one place, so that a company\u0027s sales \u0027dashboard\u0027 now owes its name, at several removes, to flying mud. So next time you glance at your speed, spare a thought for the mud-spattered coachman who came first."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wiktionary: dashboard",
+                                          "url":  "https://en.wiktionary.org/wiki/dashboard"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Dashboard",
+                                          "url":  "https://en.wikipedia.org/wiki/Dashboard"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "marriage-allowance",
+                      "category":  "Life Pro Tip",
+                      "title":  "Married? A two-part tax perk could be worth up to £252 a year",
+                      "fact":  "If one partner earns under the personal allowance and the other pays basic rate, Marriage Allowance can cut your tax by up to £252 a year.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "The lower earner, normally with income below £12,570, transfers £1,260 of their tax-free allowance to their husband, wife or civil partner. The recipient must usually be a basic-rate taxpayer, with income between £12,571 and £50,270. In Scotland they must pay the starter, basic or intermediate rate, which usually means income up to £43,662. Couples who simply live together do not qualify."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Don\u0027t miss the backdating",
+                                           "paragraphs":  [
+                                                              "You can claim for earlier years in which you were eligible, currently back to 6 April 2022. Because of the four-year limit, the 2022-23 year should drop out of reach after 5 April 2027, so it is worth checking before spring. Applying is free on GOV.UK, so there is no need to pay a company to do it. Run the numbers if the lower earner is close to the threshold, as transferring can leave them with a small bill. The change then usually carries on automatically each year until you cancel it or your circumstances change."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "GOV.UK: Marriage Allowance",
+                                          "url":  "https://www.gov.uk/marriage-allowance"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "enamel-cannot-regrow",
+                      "category":  "Body",
+                      "title":  "The hardest substance in your body cannot grow back",
+                      "fact":  "Tooth enamel is about 96 per cent mineral and harder than bone, but the cells that make it are lost before the tooth even appears.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Enamel is built by specialised cells called ameloblasts while a tooth is still developing inside the jaw. Once the job is done, those cells break down before the tooth pushes through the gum. That means an adult has no way of growing a new layer. Saliva can put some minerals back into weakened patches, a process called remineralisation, but it cannot rebuild enamel that has been worn or dissolved away."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Acids are the main enemy. Bacteria turn sugar into acid, and acidic drinks attack the surface directly, so how often you sip or snack matters as well as how much. Fluoride toothpaste helps, because fluoride encourages remineralisation and makes the surface more resistant to acid. Given that your adult set has to last a lifetime, twice-daily brushing and going easy on sugary and fizzy drinks are a sensible investment, particularly over the Christmas season. Waiting a while after eating acidic food before you brush can also help protect the softened surface."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Tooth enamel",
+                                          "url":  "https://en.wikipedia.org/wiki/Tooth_enamel"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "semantic-satiation",
+                      "category":  "Mind",
+                      "title":  "Say a word over and over and it briefly stops meaning anything",
+                      "fact":  "Repeating a word many times can make it sound like meaningless noise. Psychologists call this semantic satiation.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Try saying \u0027spoon\u0027 aloud thirty times. After a while it may start to feel strange, as if it were just a sound with no link to the thing in your drawer. The usual explanation is a kind of mental fatigue: the brain\u0027s response linking that word to its meaning weakens when it is triggered again and again in quick succession. The effect is temporary, and the meaning soon returns."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "People had noticed the oddity, and given it other names, well before it got its modern label. The term \u0027semantic satiation\u0027 was coined by Leon Jakobovits James in his doctoral dissertation at McGill University in Montreal in 1962. Researchers have since explored whether deliberately wearing out a word might have practical uses, for instance in taking some of the sting out of words that provoke anxiety. For most of us it is simply a good party experiment. Songs and chants with endlessly repeated lines can produce much the same curious sensation."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Semantic satiation",
+                                          "url":  "https://en.wikipedia.org/wiki/Semantic_satiation"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "morning-after-driving",
+                      "category":  "Life Pro Tip",
+                      "title":  "You can still be over the drink-drive limit the next morning",
+                      "fact":  "The body clears roughly one unit of alcohol an hour, varying between people, and sleep, coffee or a cold shower will not speed it up.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "A unit is 10ml of pure alcohol, and a big evening can easily add up to far more units than you would guess. Someone who stops drinking after midnight may still have plenty of alcohol in their system at breakfast, even after a full night\u0027s sleep. Feeling fine is not a reliable guide, and the hour-per-unit figure is only an average, so it should not be used to calculate the earliest moment you can drive."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What to do",
+                                           "paragraphs":  [
+                                                              "Only time gets rid of alcohol. If you have had a heavy night, plan not to drive the next day until well into it, or at all. Book a lift, check holiday public transport in advance, which is especially sparse around Christmas Day, or agree a designated driver who sticks to soft drinks. Legal limits differ within the UK, with Scotland\u0027s lower than England\u0027s, so the safest rule is not to mix drinking with driving."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Calculating alcohol units",
+                                          "url":  "https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/"
+                                      },
+                                      {
+                                          "name":  "nidirect: Drink driving",
+                                          "url":  "https://www.nidirect.gov.uk/articles/drink-driving"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "pedigree-cranes-foot",
+                      "category":  "Language",
+                      "title":  "A \u0027pedigree\u0027 is literally a crane\u0027s foot",
+                      "fact":  "The word comes from the Old French for \u0027foot of a crane\u0027, probably because the branching lines of a family tree looked like a bird\u0027s footprint.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "English borrowed the word in the Middle Ages from Anglo-Norman \u0027pé de grue\u0027, related to Old French \u0027pié de gru\u0027, meaning foot of a crane. The most familiar explanation is visual. When descent was drawn out on parchment, a mark of three lines spreading from a single point could be used to show the children of a couple, and it looked rather like the print of a long-toed bird."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it stuck",
+                                           "paragraphs":  [
+                                                              "The crane\u0027s foot is one of two explanations offered by dictionaries, so it is best treated as likely rather than certain for the reason behind the image, while the French origin of the word is well established. Over centuries the spelling was worn down until the bird vanished from view. Now a pedigree can belong to a spaniel, a racehorse or an aristocrat, and few people picture a tall grey wading bird when they hear it. It is a nice example of a picture hiding inside an everyday word."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wiktionary: pedigree",
+                                          "url":  "https://en.wiktionary.org/wiki/pedigree"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "alcohol-false-warmth",
+                      "category":  "Life Pro Tip",
+                      "title":  "Skip the tot to \u0027warm up\u0027: alcohol makes you lose heat",
+                      "fact":  "A drink can make you feel warm while your body actually cools, so do not rely on it before a cold walk home.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Alcohol widens the blood vessels near the skin. Warm blood rushes to the surface, which gives that pleasant glow, but the heat then escapes into the cold air. Alcohol also interferes with the body\u0027s temperature control, including shivering, and it can blunt your judgement, so you may not notice how chilled you are or bother to put your coat on. That combination raises the risk of hypothermia."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What to do instead",
+                                           "paragraphs":  [
+                                                              "Wear several layers, with a hat and something windproof, and eat a proper meal before heading out. Arrange your lift or route home before the first drink, and keep an eye on friends who have had a lot, especially on freezing nights. If someone is very cold, confused or shivering badly, treat it as an emergency and ring 999. The NHS advises against giving alcohol to anyone with hypothermia. The same caution applies to the flask passed round at a winter walk or an outdoor match: a hot soft drink is the better choice."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Hypothermia",
+                                          "url":  "https://en.wikipedia.org/wiki/Hypothermia"
+                                      },
+                                      {
+                                          "name":  "NHS: Hypothermia",
+                                          "url":  "https://www.nhs.uk/conditions/hypothermia/"
                                       }
                                   ]
                   }
