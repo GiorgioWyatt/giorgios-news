@@ -1,0 +1,1726 @@
+{
+    "label":  "Morning Edition",
+    "number":  20,
+    "publishedAt":  "2026-12-21T08:17:17+00:00",
+    "stories":  [
+                    {
+                        "id":  "webb-first-stars",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "james webb",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Webb Telescope May Have Glimpsed the Very First Stars",
+                        "deck":  "A tiny primordial galaxy, seen 440 million years after the Big Bang, could be home to stars unlike any alive today.",
+                        "body":  [
+                                     "Astronomers using NASA\u0027s James Webb Space Telescope say they may have seen some of the first generation of stars ever to shine, in a small galaxy nicknamed Hebe.",
+                                     "The galaxy is seen as it was 440 million years after the Big Bang. The stars there may average more than 100 times the mass of our Sun."
+                                 ],
+                        "article":  [
+                                        "The first stars are one of astronomy\u0027s great missing pieces. Theory says they must have existed, made only of the hydrogen and helium produced by the Big Bang, but nobody had direct sight of them. NASA says evidence from the James Webb Space Telescope is now stacking up that some have been found.",
+                                        "The target is Hebe, a primordial galaxy that sits near a brighter, better-known galaxy called GN-z11. We see Hebe as it was 440 million years after the Big Bang, when the Universe was only a few per cent of its present age. Roberto Maiolino, one of the astronomers involved, said: \"Hebe was completely undetectable before Webb.\"",
+                                        "Astronomers call these earliest objects Population III stars. They are thought to have been enormous, and in Hebe\u0027s case the estimate is that they may average more than 100 times the mass of the Sun. NASA says two star clusters in the galaxy appear to be made at least half of such stars.",
+                                        "The reason they matter goes well beyond record-breaking. Every heavier element, including the carbon in our bodies and the iron in our blood, was made inside stars or in their deaths. The first generation started that process, seeding space with the raw material for later stars, planets and, eventually, life.",
+                                        "The findings are set out in three separate research papers, led by Hannah Übler, Roberto Maiolino and Elka Rusta, in the journals Astronomy and Astrophysics Letters, Monthly Notices of the Royal Astronomical Society and the Astrophysical Journal Letters.",
+                                        "Webb can do this because it observes infrared light. As the Universe expands, light from the most distant objects is stretched, so that what left a young star as ultraviolet arrives as infrared. Its large gold-coated mirror, made of 18 hexagonal segments, and its sunshield, which keeps the instruments extremely cold, allow it to pick up signals far too faint for earlier observatories.",
+                                        "Astronomers identify what a distant object is made of by splitting its light into a spectrum, where each element leaves its own fingerprint. A galaxy that shows hydrogen and helium but no sign of heavier elements is exactly what a home of first-generation stars would look like.",
+                                        "The wording remains careful: these are stars Webb may have seen, and astronomers will want further observations before the case is considered settled. Until now the first stars were known only from theory and computer simulations, so even a strong candidate is a significant step."
+                                    ],
+                        "context":  "Webb was launched in December 2021 to look further back in time than any previous telescope. Looking for the first stars was one of the main reasons it was built.",
+                        "image":  {
+                                      "caption":  "A model of the James Webb Space Telescope (file photo).",
+                                      "alt":  "Model of the James Webb Space Telescope",
+                                      "url":  "images/2026-12-21-morning/webb-first-stars.png",
+                                      "credit":  "NASA, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The distant galaxy GN-z11, Hebe\u0027s neighbour, imaged by the Hubble Space Telescope.",
+                                       "alt":  "Distant galaxy GN-z11 among other galaxies",
+                                       "url":  "images/2026-12-21-morning/webb-first-stars-2.jpg",
+                                       "credit":  "NASA, ESA, P. Oesch (Yale University), G. Brammer (STScI), P. van Dokkum (Yale University), and G. Illingworth (University of California, Santa Cruz), Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "NASA",
+                                            "url":  "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "king-lords-row",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "monarchy",
+                                     "house of lords"
+                                 ],
+                        "headline":  "Burnham Says Briefings Against the King Must Stop",
+                        "deck":  "Downing Street moves to contain a row after the Palace intervened over plans to replace the House of Lords.",
+                        "body":  [
+                                     "The Prime Minister has said unauthorised briefings against the King must stop immediately, as a dispute over plans to abolish the House of Lords spilled into the open.",
+                                     "Conservative leader Kemi Badenoch wants a leak inquiry. The Palace says it is in close contact with Number 10."
+                                 ],
+                        "article":  [
+                                        "Andy Burnham has sought to calm an unusual public dispute involving the monarchy. A Downing Street spokesperson said on Saturday: \"The Prime Minister condemns any negative unauthorised briefings\", adding that they did not reflect his views or the culture he wants to build within government. According to the PA news agency, the government is understood to be trying to identify the source of anonymous comments.",
+                                        "The row follows Buckingham Palace\u0027s intervention over Mr Burnham\u0027s plan, announced on Thursday, to replace the Lords with a Senate of the Nations and Regions. In its statement the Palace said it was discussing practicalities with the government, including how the Lords\u0027 existing strengths, such as experience and legislative scrutiny, would be safeguarded.",
+                                        "The Times, as reported by PA, quoted a senior government source questioning the King\u0027s intervention. Another source appeared to blame the King\u0027s private secretary, Sir Clive Alderton, who is due to step down next year and whose expected peerage could be affected by the reform.",
+                                        "The plan would create an indirectly elected chamber of about 400 seats, roughly half the size of the Lords, with party seats linked to the result of the next general election. Mr Burnham has said he wants to keep some crossbench expertise and that some current members could stay. He said: \"I have a manifesto commitment to a democratic second chamber\", and that Britain should not be a \"museum state\". Labour\u0027s 2024 manifesto promised to consult on proposals for a replacement.",
+                                        "Mrs Badenoch demanded a leak inquiry, saying any minister of hers who behaved in this way would be sacked, and argued the government should not be picking a fight with the Palace. Ministers deny there is a rift with the King, and a senior Palace aide said the Palace was grateful for the Prime Minister\u0027s strong support on the briefings.",
+                                        "The House of Lords is the second chamber of Parliament. Its members are mostly life peers appointed for their careers in politics, public service, science, business and the arts, along with bishops. It can revise and delay legislation but cannot ultimately overrule the elected Commons. Its defenders point to the expertise of its members; its critics say lawmakers should owe their seats to voters.",
+                                        "The monarch opens Parliament and formally approves every Act, but by convention does so on the advice of ministers. That is why any sign of the Palace questioning a government policy attracts close attention.",
+                                        "Mr Burnham says he sent the plan to the Palace before announcing it and will work to address its legitimate points. Legislation is expected in this Parliament."
+                                    ],
+                        "context":  "The monarch is expected to stay out of party politics, so any public disagreement between Palace and Downing Street is rare. Lords reform has been proposed many times over more than a century.",
+                        "perspectives":  "The government says an unelected chamber should be replaced with a democratic one. The Palace has raised how scrutiny and expertise would be preserved. The Conservatives object to the briefings and to what they call a fight with the Palace.",
+                        "image":  {
+                                      "caption":  "King Charles III (file photo).",
+                                      "alt":  "King Charles III",
+                                      "url":  "images/2026-12-21-morning/king-lords-row.jpg",
+                                      "credit":  "White House, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Palace of Westminster, home of the House of Lords (file photo).",
+                                       "alt":  "Palace of Westminster from across the Thames",
+                                       "url":  "images/2026-12-21-morning/king-lords-row-2.jpg",
+                                       "credit":  "ThatsTheBoss, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PA via Yahoo News",
+                                            "url":  "https://uk.news.yahoo.com/pm-condemns-unauthorised-briefings-against-000124041.html"
+                                        },
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/rebuildingindustrial-strength-tech-defence-and-skilled-jobs-for-northern-ireland-at-the-heart-of-pms-10-year-plan"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rough-sleepers-christmas",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "homelessness",
+                                     "uk politics",
+                                     "christmas"
+                                 ],
+                        "headline":  "5,800 Rough Sleepers Offered a Way Off the Streets",
+                        "deck":  "Offers rose by three quarters in a month as the government pushes a Christmas pledge.",
+                        "body":  [
+                                     "About 5,800 people sleeping rough in England were offered at least one route off the streets in November, up 75 per cent on October, the government says.",
+                                     "It expects almost 6,400 funded beds to be available by Christmas Day."
+                                 ],
+                        "article":  [
+                                        "The government has published figures showing a sharp rise in help offered to people sleeping rough as winter sets in. In November, 5,800 received at least one offer of a way off the streets, compared with 3,306 in October. Across the two months there were 12,992 offers in total.",
+                                        "Some 4,181 beds were funded at the end of November, and ministers expect almost 6,400 by Christmas Day. The Prime Minister is visiting a London homelessness charity today.",
+                                        "Andy Burnham said: \"Not everyone will feel ready to accept, but the offer must always be there.\" He also said that \"Everyone In\" would be the permanent policy of his government. The phrase recalls the emergency drive during the 2020 pandemic, when councils were asked to bring rough sleepers into hotels and other accommodation.",
+                                        "Housing Secretary Angela Rayner described the figures as \"an important milestone\", adding: \"we\u0027re not stopping there.\" The government says every area is confident of meeting the pledge.",
+                                        "Funding announced includes an extra £382 million for councils and mayors over two years, within more than £4.4 billion for homelessness over three years.",
+                                        "Rough sleeping is the most visible and dangerous form of homelessness, and the risks rise sharply in winter. It is distinct from the much larger number of households living in temporary accommodation, who have a roof but no settled home.",
+                                        "Homelessness policy is largely devolved, so these figures cover England only. Scotland, Wales and Northern Ireland set their own approaches.",
+                                        "The figures count offers made, rather than the number of people who moved into accommodation and stayed there. December\u0027s data, due in January, will show whether the Christmas pledge was met."
+                                    ],
+                        "context":  "Rough sleeping rose for several years after the pandemic drop. Charities have long argued that emergency beds need to be followed by settled housing and support.",
+                        "image":  {
+                                      "caption":  "Prime Minister Andy Burnham (file photo).",
+                                      "alt":  "Andy Burnham",
+                                      "url":  "images/2026-12-21-morning/rough-sleepers-christmas.jpg",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Housing Secretary Angela Rayner (file photo).",
+                                       "alt":  "Angela Rayner",
+                                       "url":  "images/2026-12-21-morning/rough-sleepers-christmas-2.jpg",
+                                       "credit":  "Simon Dawson / No10 Downing Street, OGL 3, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ice-warning-christmas",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "weather",
+                                     "christmas"
+                                 ],
+                        "headline":  "Ice Warning Today, but a Mild Christmas Is Likely",
+                        "deck":  "Scotland and northern England face slippery roads this morning, while forecasters see little chance of snow on the 25th.",
+                        "body":  [
+                                     "A yellow warning for ice is in force until midday across much of Scotland and into northern England, with sleet and snow possible on high ground.",
+                                     "The Met Office says Christmas week starts wet before turning drier, and a milder than average festive period looks increasingly likely."
+                                 ],
+                        "article":  [
+                                        "Anyone travelling in the north of Britain this morning is being told to take care. A yellow ice warning runs from 5am to midday today, covering much of Scotland and reaching into northern England, including parts of the North West. Rain falling on to frozen surfaces after a cold night is expected to create icy patches.",
+                                        "The warning says journeys by road, bus and rail could take longer, and that sleet and snow are possible on higher ground.",
+                                        "Mike Silverstone, the Met Office\u0027s deputy chief forecaster, said Christmas week would begin on a wet note, with some snow in northern England and especially Scotland, mainly over hills. His modelling then suggests increasingly dry weather, although the far north-west could see more rain and wind.",
+                                        "He said Christmas Day itself was still somewhat uncertain, but there was an emerging signal for a milder than average Christmas for many. Forecasters quoted in other reports put the chance of a white Christmas at close to nil.",
+                                        "In North Wales, for example, the forecast is for colder, drier conditions from Tuesday, with lows of about 3C.",
+                                        "The Met Office chooses the colour of a warning by weighing how likely bad weather is against how much disruption it could cause. Ice is often more hazardous than a heavy snowfall because it can be hard to see, particularly on untreated side roads, pavements and cycle paths.",
+                                        "Older people are especially at risk from falls in icy conditions, so it is worth checking on neighbours. Gritting teams usually treat main routes first.",
+                                        "The timing matters because this week is one of the busiest of the year on the roads. Drivers should check the latest warnings before setting out, as forecasts for later in the week may change."
+                                    ],
+                        "context":  "A yellow warning is the lowest of the Met Office\u0027s three levels. It means some disruption is possible and people should be prepared.",
+                        "image":  {
+                                      "caption":  "A snow plough clearing a road (file photo, not from the UK).",
+                                      "alt":  "Snow plough on an icy road",
+                                      "url":  "images/2026-12-21-morning/ice-warning-christmas.jpg",
+                                      "credit":  "Jeroen Kransen, Netherlands, CC BY-SA 2.5, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Met Office headquarters in Exeter (file photo).",
+                                       "alt":  "Met Office building",
+                                       "url":  "images/2026-12-21-morning/ice-warning-christmas-2.jpg",
+                                       "credit":  "William M. Connolley at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "North Wales Live via Yahoo News",
+                                            "url":  "https://uk.news.yahoo.com/met-office-says-change-way-121803666.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "christmas-getaway",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "transport",
+                                     "christmas",
+                                     "roads"
+                                 ],
+                        "headline":  "Roadworks Lifted for What Could Be a Near-Record Getaway",
+                        "deck":  "National Highways expects 3.53 billion vehicle miles on its roads over the holidays.",
+                        "body":  [
+                                     "Almost all motorways and major A roads in England will be free of roadworks over the festive period, the government says.",
+                                     "The RAC says this could be the second busiest Christmas getaway on record."
+                                 ],
+                        "article":  [
+                                        "Drivers heading home for Christmas should meet far fewer cones than usual. The Department for Transport says roadworks have been lifted or paused across thousands of miles of motorways and major A roads.",
+                                        "National Highways estimates that 3.53 billion vehicle miles will be driven on its network between 18 December and 3 January. Its roads carry the heaviest long-distance traffic, so even small incidents can quickly produce long queues at this time of year.",
+                                        "Transport Secretary Heidi Alexander said: \"Roadworks can be a scourge for drivers.\" National Highways\u0027 Nick Joyce said some work would nevertheless continue, so drivers may still find restrictions in places.",
+                                        "The RAC\u0027s Rod Dennis said the period \"could be the second busiest festive getaway on record\".",
+                                        "The announcement also pointed to £7.3 billion of road maintenance funding over four years. It covered roads only, and gave no detail about rail or air travel.",
+                                        "Holiday traffic tends to peak when commuters finishing work mix with people setting off on long journeys, typically on the afternoons just before Christmas. Travelling early in the day or later in the evening usually helps.",
+                                        "The strategic road network run by National Highways covers England\u0027s motorways and major trunk roads. Local roads are the responsibility of councils, and Scotland, Wales and Northern Ireland manage their own networks, so conditions can differ along a long journey.",
+                                        "The weather adds a further complication today, with a yellow ice warning across much of Scotland and parts of northern England until midday. Motoring organisations usually advise checking tyres, lights and fluid levels, carrying warm clothing and allowing extra time."
+                                    ],
+                        "context":  "Highway authorities routinely pause roadworks around holidays to add capacity when demand is highest.",
+                        "image":  {
+                                      "caption":  "The M6 at Spaghetti Junction, Birmingham (file photo).",
+                                      "alt":  "Aerial view of Spaghetti Junction",
+                                      "url":  "images/2026-12-21-morning/christmas-getaway.jpg",
+                                      "credit":  "Original - Highways Agency photo on flickr, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Transport Secretary Heidi Alexander (file photo).",
+                                       "alt":  "Heidi Alexander",
+                                       "url":  "images/2026-12-21-morning/christmas-getaway-2.jpg",
+                                       "credit":  "Department for Transport, OGL 3, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "antisocial-crackdown",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "crime",
+                                     "policing",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Extra Police Surges Planned to Tackle Antisocial Behaviour",
+                        "deck":  "Ministers also raise the prospect of live facial recognition on some public transport.",
+                        "body":  [
+                                     "The government plans to send extra police into areas where crime reaches unacceptable levels, and to give mayors, councils and police chiefs new powers.",
+                                     "Offenders could be made to clean graffiti or fill potholes."
+                                 ],
+                        "article":  [
+                                        "Ministers have set out a package aimed at town centres, high streets and public transport in England and Wales. At its heart is what the government calls a surge response: additional police triggered when crime in an area reaches unacceptable levels.",
+                                        "Mayors, councils and police chiefs are to get new powers. Offenders will be made to carry out visible work such as cleaning graffiti and filling potholes, and abusive passengers could be banned from services.",
+                                        "The government also said live facial recognition \"could\" be rolled out on some public transport. The technology compares faces seen by cameras with a watchlist. It is already used by some police forces, and civil liberties groups have argued that it risks misidentification and intrudes on the privacy of people who have done nothing wrong. Supporters say it helps police find wanted suspects quickly.",
+                                        "Prime Minister Andy Burnham said of town centres: \"we will not allow them to be taken over by appalling antisocial behaviour\".",
+                                        "The government pointed to results from earlier targeted work. In Rochdale, it said, town-centre antisocial behaviour and neighbourhood crime fell by more than 30 per cent, while Ipswich recorded 111 arrests.",
+                                        "Antisocial behaviour covers a wide range of conduct, from noise and vandalism to intimidation and drug use in public places. Much of it falls short of serious crime, which is one reason victims often say reporting it leads nowhere.",
+                                        "Policing is devolved in Scotland and Northern Ireland, so the main measures apply to England and Wales. Police numbers, court capacity and youth services are likely to shape how far new powers can be used in practice.",
+                                        "Alongside the measures, a £1.5 million pilot targeting illegal working will run in Edinburgh, Northampton and Newport. Much will depend on how the surge threshold is defined and on how many officers are available."
+                                    ],
+                        "context":  "Antisocial behaviour is one of the issues residents raise most often with police and councillors, and successive governments have promised to tackle it.",
+                        "perspectives":  "The government says visible policing and tougher consequences will restore pride in town centres. Privacy campaigners have long raised concerns about facial recognition in public places.",
+                        "image":  {
+                                      "caption":  "Rochdale Town Hall. The town is cited by ministers as an example (file photo).",
+                                      "alt":  "Rochdale Town Hall",
+                                      "url":  "images/2026-12-21-morning/antisocial-crackdown.jpg",
+                                      "credit":  "scillystuff, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A sign warning of police live facial recognition in London, April 2026.",
+                                       "alt":  "Police facial recognition sign",
+                                       "url":  "images/2026-12-21-morning/antisocial-crackdown-2.jpg",
+                                       "credit":  "gruntzooki, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "energy-public-control",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "energy bills",
+                                     "cost of living",
+                                     "energy"
+                                 ],
+                        "headline":  "Public Ownership to Play Bigger Role in Energy Plans",
+                        "deck":  "The Energy Secretary sets out a mixed model, with a state-backed grid company aiming to own networks.",
+                        "body":  [
+                                     "The government has outlined energy reforms it says will restore more public control and help bring bills down.",
+                                     "Great British Grid would aim to own network infrastructure, while private firms could build their own grid connections from 2027."
+                                 ],
+                        "article":  [
+                                        "Energy Secretary Miatta Fahnbulleh has set out what she calls a mixed model of public and private ownership for Britain\u0027s energy system. She said: \"we will put British people before profit\".",
+                                        "The proposals give Great British Grid the ambition of owning network infrastructure, the pylons, cables and substations that move electricity around the country. Ministers are also exploring rules to stop gas power stations charging excessive amounts, and ways to move more renewable generators on to fixed-price contracts, which would reduce the link between household bills and volatile gas prices.",
+                                        "The queue of projects waiting to connect to the grid is to be reset. The government says earlier reforms have already cut it from more than 700 gigawatts to under 400. From 2027 private firms will be able to build their own connections.",
+                                        "For households, the government pointed to measures already announced: a cut in VAT on electricity and a £100 Household Energy Payment.",
+                                        "Ministers argue that 40 years of privatisation and underinvestment have left consumers paying more than they should. The material released did not include a response from energy companies or investors, who have in the past warned that changes to ownership or contracts can raise the cost of financing new projects.",
+                                        "The electricity network is mostly run by regulated private companies, whose charges are set by the energy regulator, Ofgem, and passed on through bills. Building new lines is central to moving power from wind farms, many of them off Scotland and in the North Sea, to the places that use it.",
+                                        "Contracts at a fixed price give generators certainty and protect customers when wholesale prices spike, though they can cost more than the market when prices are low.",
+                                        "The fuller detail is due in an Energy White Paper in the new year."
+                                    ],
+                        "context":  "Britain\u0027s electricity price is often set by gas-fired plants, which is why international gas shocks feed through to bills even when much power comes from wind.",
+                        "perspectives":  "The government says more public ownership and control will lower bills. Industry has previously cautioned that uncertainty for private investors can slow building and raise costs.",
+                        "image":  {
+                                      "caption":  "Energy Secretary Miatta Fahnbulleh (file photo).",
+                                      "alt":  "Miatta Fahnbulleh",
+                                      "url":  "images/2026-12-21-morning/energy-public-control.jpg",
+                                      "credit":  "UK Government, OGL 3, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A high-voltage electricity pylon (file photo).",
+                                       "alt":  "Electricity transmission tower",
+                                       "url":  "images/2026-12-21-morning/energy-public-control-2.jpg",
+                                       "credit":  "Novoklimov, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "school-repair-cartel",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "competition",
+                                     "schools",
+                                     "construction"
+                                 ],
+                        "headline":  "Thirteen Builders Accused of Rigging School Repair Bids",
+                        "deck":  "The competition watchdog provisionally finds more than 1,100 tenders may have been affected.",
+                        "body":  [
+                                     "The Competition and Markets Authority has provisionally found that 13 businesses took part in an illegal construction cartel.",
+                                     "More than 800 of the affected tenders were for school repairs. The findings are not final."
+                                 ],
+                        "article":  [
+                                        "The Competition and Markets Authority says it has evidence that construction firms arranged among themselves who would win work, leaving clients, many of them schools, without genuine competition.",
+                                        "The regulator says more than 1,100 tenders may have been affected, over 800 of them for school repairs. Individual contracts were worth up to £3.5 million, and they included £2.9 million of works at St Mary\u0027s Hospital in London.",
+                                        "The alleged methods include so-called cover prices, where a company submits a deliberately uncompetitive bid to make a rival\u0027s offer look reasonable. The CMA also describes the use of burner phones and staged site visits.",
+                                        "Firms named include AMR Consult, Blue Cube Contracting, Russell Trew and M\u0026J Group, among others. Juliette Enser of the CMA said: \"Our evidence suggests these businesses rigged bids on a massive scale.\"",
+                                        "It is important to note that these are provisional findings. No company should be assumed to have broken the law at this stage, and the announcement did not include responses from the businesses.",
+                                        "Schools and hospitals often ask several firms to quote for repair work precisely to make sure they pay a fair price. When bidders secretly coordinate, that safeguard disappears while the paperwork still looks competitive.",
+                                        "The CMA encourages people with inside knowledge of bid-rigging to come forward, and companies that report their own involvement early can receive reduced penalties or immunity. Directors can also face disqualification.",
+                                        "The firms can now answer the case before the CMA reaches a final decision. If it concludes that competition law was broken, it can fine companies up to 10 per cent of their turnover."
+                                    ],
+                        "context":  "Bid-rigging is illegal because it inflates prices. Where public bodies are the customers, the extra cost ultimately falls on taxpayers.",
+                        "image":  {
+                                      "caption":  "St Mary\u0027s Hospital in Paddington, where some of the works were tendered (file photo).",
+                                      "alt":  "St Mary\u0027s Hospital London",
+                                      "url":  "images/2026-12-21-morning/school-repair-cartel.jpg",
+                                      "credit":  "Enric likes Funk ;), CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Scaffolding on a Cambridge street (file photo, not one of the works in question).",
+                                       "alt":  "Street with scaffolding",
+                                       "url":  "images/2026-12-21-morning/school-repair-cartel-2.jpg",
+                                       "credit":  "John Sutton, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "asthma-medicine-recall",
+                        "topic":  "Health",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "nhs",
+                                     "medicines",
+                                     "asthma"
+                                 ],
+                        "headline":  "Asthma Medicine Recall Raised to Most Urgent Level",
+                        "deck":  "Patients on two batches of Uniphyllin are told to seek advice but not to stop suddenly.",
+                        "body":  [
+                                     "Two batches of Uniphyllin 200 mg tablets are being recalled because they release the drug faster than intended.",
+                                     "The regulator says patients should not stop taking their medicine abruptly."
+                                 ],
+                        "article":  [
+                                        "The Medicines and Healthcare products Regulatory Agency has upgraded a recall of two batches of Uniphyllin 200 mg to Class 1, its most serious category, and issued a National Patient Safety Alert.",
+                                        "The affected batch numbers are 10029464 and 10029465. Tests showed the tablets release their active ingredient, theophylline, faster than expected. Theophylline is used to open the airways in asthma and other lung conditions, and the right dose sits within a fairly narrow range.",
+                                        "The agency first issued a Class 2 recall on 14 December. On 17 December it received five reports through its Yellow Card scheme about patients taking theophylline, two of them involving deaths. It says there is not enough evidence to link those cases to this medicine or to the defect.",
+                                        "About 17,236 packs went from wholesalers to pharmacies. The product\u0027s maker is named as Ennogen IP Ltd.",
+                                        "Dr Stephanie Millican of the MHRA said it was important that patients \"don\u0027t stop taking your medicine abruptly\", since doing so could leave a breathing condition untreated.",
+                                        "Theophylline is an older medicine that is generally used alongside inhalers, or when other treatments have not been enough. Too much can cause nausea, a racing heart or seizures, which is why release at the wrong speed matters and why doctors sometimes check levels with a blood test.",
+                                        "Asthma and other long-term lung conditions are very common in the UK, and winter infections often make them worse. Patients should keep following their action plan while arranging any replacement.",
+                                        "Anyone taking Uniphyllin 200 mg should check the batch number on the pack and speak to a pharmacist or doctor about a replacement. Anyone who feels unwell should seek medical help, and suspected side effects can be reported through the Yellow Card website."
+                                    ],
+                        "context":  "A Class 1 recall is used when a defect could pose a risk to life or serious harm.",
+                        "image":  {
+                                      "caption":  "Tablets (file photo, not the recalled medicine).",
+                                      "alt":  "White tablets",
+                                      "url":  "images/2026-12-21-morning/asthma-medicine-recall.jpg",
+                                      "credit":  "David Richfield, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Medicines on pharmacy shelves (file photo).",
+                                       "alt":  "Pharmacy shelves",
+                                       "url":  "images/2026-12-21-morning/asthma-medicine-recall-2.jpg",
+                                       "credit":  "Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "fishing-quotas-2027",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "fishing",
+                                     "environment",
+                                     "brexit"
+                                 ],
+                        "headline":  "Fishing Deals Worth £1.2bn Agreed for 2027",
+                        "deck":  "Talks secure 591,000 tonnes of catch, but several stocks remain under pressure.",
+                        "body":  [
+                                     "The UK has secured fishing opportunities worth an estimated £1.2 billion for next year through talks with the EU, Norway and others.",
+                                     "Anglers will face a limit of three pollack a day."
+                                 ],
+                        "article":  [
+                                        "Annual negotiations over who may catch what in the seas around Britain have concluded with more than 591,000 tonnes of fishing opportunities for the UK fleet, which the government values at about £1.2 billion.",
+                                        "Talks between the UK and the EU account for 152,000 tonnes, worth about £492 million. Three-way talks including Norway cover 236,000 tonnes, worth up to £298 million, while separate arrangements on mackerel, blue whiting and herring are estimated at £318 million.",
+                                        "Not every change favours the fleet. Access under the bilateral deal with Norway is reduced for 2027.",
+                                        "The government also says cod, whiting, haddock, sole and plaice remain under significant pressure in some areas. From 2027, recreational anglers will be limited to three pollack each per day, a measure aimed at helping that species recover.",
+                                        "Fisheries Minister Stephen Morgan said: \"the UK has secured a strong deal for fishermen\". The government argues the outcome balances the needs of the industry with the recovery of fish stocks. The announcement did not include reaction from fishing organisations or conservation groups, who often differ over whether quotas are set high or low enough.",
+                                        "Quotas are informed by scientific advice on how many fish can be taken while leaving enough to breed. Governments sometimes set limits above that advice to protect fishing businesses, which conservation groups criticise.",
+                                        "Fishing is a small part of the national economy but matters greatly to some coastal towns, particularly in north-east Scotland and south-west England, where boats, processors and harbours depend on each year\u0027s settlement.",
+                                        "The new limits take effect through 2027."
+                                    ],
+                        "context":  "Since leaving the EU, the UK negotiates as an independent coastal state. Many fish stocks move across national waters, so catches have to be agreed jointly.",
+                        "image":  {
+                                      "caption":  "A fishing vessel in Skagen harbour, Denmark (file photo).",
+                                      "alt":  "Fishing vessel",
+                                      "url":  "images/2026-12-21-morning/fishing-quotas-2027.jpg",
+                                      "credit":  "skagman, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Atlantic mackerel, one of the species covered (file photo).",
+                                       "alt":  "Atlantic mackerel",
+                                       "url":  "images/2026-12-21-morning/fishing-quotas-2027-2.jpg",
+                                       "credit":  "Mikael Nyman, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wildlife-seizures",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "wildlife",
+                                     "crime",
+                                     "conservation"
+                                 ],
+                        "headline":  "Bush Babies and Cacti Among Record Wildlife Haul",
+                        "deck":  "Border Force made more than 430 seizures in a month, up 73 per cent on last year\u0027s operation.",
+                        "body":  [
+                                     "Officers seized live bush babies, a stuffed wolf\u0027s head, a bull shark jaw and more than 4,300 live cacti during an international crackdown on wildlife smuggling.",
+                                     "The operation was co-led by Interpol and the World Customs Organization."
+                                 ],
+                        "article":  [
+                                        "Britain\u0027s Border Force says it made more than 430 seizures in a single month as part of Operation Thunder 2026, a global effort against the illegal trade in plants and animals.",
+                                        "The haul included live bush babies, small nocturnal primates from Africa, as well as a stuffed wolf\u0027s head and the jaw of a bull shark. Officers also intercepted more than 4,300 live cacti and over 50 items made of ivory.",
+                                        "The total number of seizures was 73 per cent higher than in last year\u0027s operation. A rise in seizures can reflect better detection, more trafficking, or both.",
+                                        "Wildlife crime is estimated to be worth about £17 billion a year worldwide. Migration minister Jo White said: \"Wildlife crime is serious and organised crime.\"",
+                                        "Many species are protected under an international treaty known as CITES, which controls or bans trade across borders. Cacti are among the most heavily trafficked plants because collectors prize rare forms, which can take decades to grow in the wild.",
+                                        "Live animals taken from the wild often suffer badly in transit, hidden in luggage or parcels without food, water or air. Those that are seized usually need specialist care, and returning them to the wild is not always possible.",
+                                        "Trade in ivory is tightly restricted in the UK under the Ivory Act, with only narrow exemptions, for example for some antiques. Members of the public who suspect smuggling can report it to the authorities.",
+                                        "Travellers are advised to check the rules before bringing home souvenirs made from animals or plants, as items bought openly abroad can still be illegal to import."
+                                    ],
+                        "context":  "Operation Thunder is an annual coordinated action by police and customs agencies in many countries.",
+                        "image":  {
+                                      "caption":  "A galago, or bush baby (file photo).",
+                                      "alt":  "Bush baby",
+                                      "url":  "images/2026-12-21-morning/wildlife-seizures.jpg",
+                                      "credit":  "Jacobmacmillan, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A Border Force patrol vessel off Broadstairs (file photo).",
+                                       "alt":  "Border Force boat at sea",
+                                       "url":  "images/2026-12-21-morning/wildlife-seizures-2.jpg",
+                                       "credit":  "Acabashi, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/border-force-seizes-endangered-species-in-wildlife-crime-crackdown"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tel-aviv-riot",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "israel",
+                                     "middle east"
+                                 ],
+                        "headline":  "Netanyahu Supporters Clash With Police in Tel Aviv",
+                        "deck":  "Dozens of officers are hurt a week after a new government took office.",
+                        "body":  [
+                                     "Supporters of former Prime Minister Benjamin Netanyahu rioted in Tel Aviv on Saturday against the new government of Gadi Eisenkot.",
+                                     "Police reported 43 officers hurt and more than 45 people arrested."
+                                 ],
+                        "article":  [
+                                        "Israel\u0027s political transition turned violent over the weekend. Crowds backing Benjamin Netanyahu, who was ousted a week ago by a left-to-right coalition under Gadi Eisenkot, blocked the Ayalon Highway, threw rocks and fireworks and lit fires. Rail services in central Israel were suspended.",
+                                        "AFP estimated that 7,000 to 8,000 people attended at the start. Police said 43 officers were wounded and more than 45 rioters arrested. The Magen David Adom ambulance service separately reported taking away 34 injured people, nine of them police.",
+                                        "In a video message Mr Netanyahu said: \"We will fight in the Knesset, in the streets, and everywhere\". He argues the government lacks a \"Jewish majority\", a reference to its reliance on Raam, an Arab party led by Mansour Abbas. He has also said that attacks on Arabs are unacceptable.",
+                                        "Mr Eisenkot said \"we will not surrender to violence\" and urged the opposition to act responsibly. Security Minister Yair Golan accused Mr Netanyahu of inciting hatred against police officers and endangering them.",
+                                        "Arab citizens make up about a fifth of Israel\u0027s population, and rioters at recent protests have assaulted Arab motorists. A video released by Mr Netanyahu\u0027s Likud party showed former minister Itamar Ben-Gvir being knocked down by a water cannon.",
+                                        "Israel is governed by coalitions because no single party usually wins a majority of the 120 seats in the Knesset. That gives smaller parties considerable influence, and governments can fall if partners withdraw.",
+                                        "Arab parties have rarely been part of a ruling coalition. Raam\u0027s support for a government in 2021 was widely described as a first for an independent Arab party, and the question has remained divisive since.",
+                                        "Mr Netanyahu has called for nationwide demonstrations to bring down the government."
+                                    ],
+                        "context":  "Mr Netanyahu dominated Israeli politics for most of the past two decades before this change of government.",
+                        "perspectives":  "Mr Netanyahu and his supporters say the coalition does not reflect a Jewish majority. The government says it is legitimate and accuses him of stoking violence.",
+                        "image":  {
+                                      "caption":  "Prime Minister Gadi Eisenkot (file photo).",
+                                      "alt":  "Gadi Eisenkot",
+                                      "url":  "images/2026-12-21-morning/tel-aviv-riot.jpg",
+                                      "credit":  "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Former Prime Minister Benjamin Netanyahu (file photo).",
+                                       "alt":  "Benjamin Netanyahu",
+                                       "url":  "images/2026-12-21-morning/tel-aviv-riot-2.jpg",
+                                       "credit":  "Avi Ohayon, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured"
+                                        },
+                                        {
+                                            "name":  "AP",
+                                            "url":  "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "lebanon-power-struggle",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "lebanon",
+                                     "middle east",
+                                     "hezbollah"
+                                 ],
+                        "headline":  "Lebanon\u0027s President Hits Back as Hezbollah Rallies",
+                        "deck":  "A huge protest near government headquarters ends with a fatal shooting.",
+                        "body":  [
+                                     "Hezbollah held a mass rally near Lebanon\u0027s government headquarters and threatened to escalate unless decisions against it are reversed.",
+                                     "President Joseph Aoun rejected claims that he is acting on foreign orders."
+                                 ],
+                        "article":  [
+                                        "Lebanon\u0027s power struggle deepened on Sunday as Hezbollah brought large crowds on to the streets of Beirut. Estimates of attendance differ widely: Al Jazeera cited 75,000 in one place, while a security source told AFP it was about 200,000.",
+                                        "As supporters left, a shooting in the Kola district killed one person and injured 23. The army arrested a suspect.",
+                                        "Hezbollah leader Naim Qassem told followers that \"betting on America is a losing proposition\" and said there were \"no limits or ceilings\" to the protests, which he said would remain peaceful. The group wants the US ambassador, Michel Issa, expelled, suspects freed and a ban on its military activities lifted. That ban dates from March, after Hezbollah fired on Israel at the start of the US-Israeli war on Iran.",
+                                        "President Aoun denied taking orders from the United States or Saudi Arabia and said the state \"alone holds the decision over war and peace\". Prime Minister Nawaf Salam ruled out reversing the decisions, challenged Mr Qassem to seek a referendum and asked government supporters to stay at home.",
+                                        "Protests have blocked roads, including the route to the airport, and halted rubbish collection. More than 150 soldiers and security personnel have been hurt.",
+                                        "Lebanon shares power among its religious communities: by convention the president is a Maronite Christian, the prime minister a Sunni Muslim and the speaker of parliament a Shia Muslim. That arrangement, together with memories of the 1975 to 1990 civil war, makes open confrontation between factions especially sensitive.",
+                                        "Hezbollah was the main armed group to keep its weapons after that war, arguing they were needed against Israel. Its opponents say this undermines the authority of the state.",
+                                        "French President Emmanuel Macron was reported to be due to visit French peacekeepers in Lebanon today, though AFP\u0027s sources said this had not been formally announced."
+                                    ],
+                        "context":  "Hezbollah is both a political party and an armed group backed by Iran. The question of its weapons has divided Lebanon for decades.",
+                        "perspectives":  "The government says only the state may hold arms and decide on war. Hezbollah says the government is bending to US and Saudi pressure and that the measures against it must be reversed.",
+                        "image":  {
+                                      "caption":  "President Joseph Aoun (official portrait).",
+                                      "alt":  "Joseph Aoun",
+                                      "url":  "images/2026-12-21-morning/lebanon-power-struggle.jpg",
+                                      "credit":  "Republic of Lebanon, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Hezbollah leader Naim Qassem (file photo).",
+                                       "alt":  "Naim Qassem",
+                                       "url":  "images/2026-12-21-morning/lebanon-power-struggle-2.jpg",
+                                       "credit":  "Hamed Malekpour, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "black-sea-ships-struck",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "black sea"
+                                 ],
+                        "headline":  "Drones Hit Three Merchant Ships off Romania",
+                        "deck":  "Bucharest blames Russia as one captain is reported missing.",
+                        "body":  [
+                                     "Three commercial vessels were struck near the Romanian port of Sulina on Friday, setting one ablaze.",
+                                     "Romania\u0027s president called it Russian aggression. Russia has repeatedly denied targeting NATO states."
+                                 ],
+                        "article":  [
+                                        "Unidentified drones hit three merchant ships off Romania\u0027s Black Sea coast in two waves on Friday, close to the border with Ukraine. One caught fire and its captain was reported missing.",
+                                        "The Oris Sofi, a Panama-flagged tanker sailing empty from Turkey to the Ukrainian port of Izmail, was struck about 13 kilometres south-east of Sulina. All its crew except the captain were rescued. The Togo-flagged GMA Sultan, carrying steel wire, and the Cyprus-flagged container ship Queen B II, with Russian and Azerbaijani crew, were also hit.",
+                                        "Romania sent rescue vessels, a Black Hawk helicopter and two F-16 jets. Its defence minister said seven aerial targets had been logged.",
+                                        "President Nicușor Dan said there was \"absolutely no doubt: this is Russian aggression against commercial vessels\", citing evidence from drone debris. European Council President António Costa called the attacks reckless. Russia had not directly answered the accusation; it has repeatedly denied targeting NATO countries and on Friday accused Kyiv of raising tensions in the Black Sea.",
+                                        "More than a dozen merchant ships were struck off Romania and Bulgaria in October and November. The latest attacks came a day after Romania said it had foiled sabotage plots it linked to Russia.",
+                                        "The Black Sea is a major route for grain and other goods from Ukraine, Romania and Bulgaria. Attacks on merchant shipping can raise insurance costs and discourage owners from calling at ports in the area, with effects on food exporters.",
+                                        "Under NATO\u0027s treaty, an armed attack on a member is treated as an attack on all. Ships flying other flags in nearby waters are a greyer area, though Romania can ask allies for consultations and extra air defence.",
+                                        "Separately, Russia says US-brokered holiday truces are due to begin on 24 December."
+                                    ],
+                        "context":  "Romania is a member of NATO and the EU. The waters off Sulina sit at the mouth of the Danube, a key route for Ukrainian trade.",
+                        "image":  {
+                                      "caption":  "The port town of Sulina (file photo).",
+                                      "alt":  "Sulina on the Danube",
+                                      "url":  "images/2026-12-21-morning/black-sea-ships-struck.jpg",
+                                      "credit":  "Cazaresulina, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Romanian President Nicușor Dan (file photo).",
+                                       "alt":  "Nicusor Dan",
+                                       "url":  "images/2026-12-21-morning/black-sea-ships-struck-2.jpg",
+                                       "credit":  "U.S. Embassy Romania, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "france-protests",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "france",
+                                     "cost of living",
+                                     "protests"
+                                 ],
+                        "headline":  "France Makes 662 Arrests as Cost-of-Living Protests Continue",
+                        "deck":  "Turnout falls sharply under marching bans and a heavy police presence.",
+                        "body":  [
+                                     "Some 73,000 people protested across France on Saturday, according to the Interior Ministry, facing 70,000 police.",
+                                     "Marches were banned in several city centres and tear gas was used."
+                                 ],
+                        "article":  [
+                                        "France deployed about 70,000 police on Saturday as demonstrations over living costs returned in the run-up to Christmas. The Interior Ministry counted 73,000 protesters, including 5,500 in Paris, and reported 662 arrests.",
+                                        "Marches were banned in central areas of several cities and about 20 Paris Metro stations were closed. Turnout was much lower than at earlier protests. Police used tear gas in Paris, Marseille, Lyon, Bordeaux, Rennes and Montpellier.",
+                                        "Interior Minister Laurent Nuñez, who had warned of calls for looting and attacks on officers, called the day extremely complicated and said the security measures had \"worked perfectly\".",
+                                        "The CGT trade union, which wants more spending on public services, jobs, wages and pensions, said: \"The money is there!\" The student union UNEF said the government\u0027s concessions so far were not enough. One student activist questioned whether limiting people to a restricted rally area was democratic. The CGT, student groups and some Yellow Vest protesters had rejected an offer of a static rally.",
+                                        "The movement began with high school students in September. The most violent day, 17 October, saw almost 2,500 businesses damaged. The government has since changed the university admissions platform and pledged up to €4 billion in loans for school renovation.",
+                                        "Students and unions have been central to many of France\u0027s biggest movements, and governments have sometimes retreated in the face of them. Christmas week adds pressure, as shopkeepers rely heavily on December trade and city centres are crowded.",
+                                        "French law requires organisers to notify authorities of demonstrations, and officials can ban them on public order grounds. Such bans can be challenged in the courts.",
+                                        "UNEF says it will continue the campaign, but no new date has been announced."
+                                    ],
+                        "context":  "France has a long history of large street movements, including the Yellow Vest protests that began in 2018 over fuel taxes.",
+                        "perspectives":  "Ministers say restrictions prevented serious violence. Unions and students say they curb the right to protest and that their demands remain unmet.",
+                        "image":  {
+                                      "caption":  "Interior Minister Laurent Nuñez (file photo).",
+                                      "alt":  "Laurent Nunez",
+                                      "url":  "images/2026-12-21-morning/france-protests.jpg",
+                                      "credit":  "Ministère de l\u0027Intérieur, Licence Ouverte, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Place de la République in Paris, a traditional rallying point (file photo).",
+                                       "alt":  "Place de la Republique monument",
+                                       "url":  "images/2026-12-21-morning/france-protests-2.jpg",
+                                       "credit":  "Britchi Mirela, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence"
+                                        },
+                                        {
+                                            "name":  "Reuters",
+                                            "url":  "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "malaysia-coalition",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "malaysia",
+                                     "asia politics"
+                                 ],
+                        "headline":  "Key Ally Deserts Malaysia\u0027s Prime Minister",
+                        "deck":  "Anwar Ibrahim keeps a slim majority after Barisan Nasional pulls its ministers.",
+                        "body":  [
+                                     "Malaysia\u0027s Barisan Nasional alliance is withdrawing all its ministers from Prime Minister Anwar Ibrahim\u0027s government.",
+                                     "The move raises the prospect of an early election."
+                                 ],
+                        "article":  [
+                                        "Malaysia\u0027s governing arrangement has been shaken by the decision of Barisan Nasional, a key partner, to pull its ministers out of the cabinet.",
+                                        "Its chairman, Ahmad Zahid Hamidi, who has served as deputy prime minister, announced the move and said Mr Anwar had been planning to replace him. The prime minister\u0027s office had not commented at the time of reporting.",
+                                        "According to Al Jazeera, Mr Anwar retains a slim majority in parliament but loses the two-thirds needed to change the constitution. That limits what his government can attempt, even if it remains in office.",
+                                        "Barisan Nasional wants parliament dissolved now. A general election is not required until February 2028, but the prime minister can call one earlier.",
+                                        "The alliance is led by the United Malays National Organisation, which dominated Malaysian politics for decades after independence before losing power in 2018. It joined Mr Anwar\u0027s government after the 2022 election produced no outright winner, an alliance between former rivals that was always closely watched.",
+                                        "Malaysia is a federation with an elected lower house of 222 seats, so 112 are needed for a majority. Its governments since 2018 have depended on shifting alliances between parties that had previously opposed one another.",
+                                        "Mr Anwar, a former deputy prime minister who spent years in prison on charges he said were politically motivated, finally became prime minister in November 2022 after more than two decades in the political wilderness.",
+                                        "What happens next will depend on whether other parties stay with Mr Anwar, and whether he chooses to seek a fresh mandate."
+                                    ],
+                        "context":  "Malaysia has had several changes of government since 2018, after six decades of rule by one coalition.",
+                        "perspectives":  "Barisan Nasional says the prime minister planned to sideline its leader. Mr Anwar\u0027s side had not yet responded.",
+                        "image":  {
+                                      "caption":  "Prime Minister Anwar Ibrahim (file photo).",
+                                      "alt":  "Anwar Ibrahim",
+                                      "url":  "images/2026-12-21-morning/malaysia-coalition.jpg",
+                                      "credit":  "Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Barisan Nasional chairman Ahmad Zahid Hamidi (file photo).",
+                                       "alt":  "Ahmad Zahid Hamidi",
+                                       "url":  "images/2026-12-21-morning/malaysia-coalition-2.jpg",
+                                       "credit":  "Taufik, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "senate-chip-controls",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "chips",
+                                     "us politics"
+                                 ],
+                        "headline":  "US Senate Passes Curbs on AI Chip Exports",
+                        "deck":  "Bills include location tracking for advanced chips and tighter limits on sales to China.",
+                        "body":  [
+                                     "The US Senate has passed three bills aimed at keeping powerful computer chips out of the wrong hands.",
+                                     "The House of Representatives is expected to vote on similar measures today."
+                                 ],
+                        "article":  [
+                                        "The United States Senate approved a set of export-control measures without objection in the early hours of Sunday, a sign of broad agreement across the two main parties.",
+                                        "The Chip Security Act would require location tracking for certain advanced chips, so that shipments diverted from their declared destination could be spotted. The AI Overwatch Act would tighten limits on exports to China, and the MATCH Act seeks to coordinate controls with allies.",
+                                        "Senator Elizabeth Warren called the vote \"a critical step forward\". Senate Democratic leader Chuck Schumer said the measures were aimed in particular at Nvidia, the company whose processors power much of the current boom in artificial intelligence. Al Jazeera reports that the move comes amid a scandal involving the firm.",
+                                        "Chips of this kind are used to train and run AI systems, and Washington regards them as strategically important. Critics of tighter controls, including some in the industry, have previously argued that they cost American firms sales and encourage China to develop its own alternatives. The report did not include a company response to these bills.",
+                                        "The most advanced processors are designed by only a few companies and mostly manufactured in Taiwan using specialised equipment from the United States, the Netherlands and Japan. That concentration is why export rules, especially when allies apply them together, can have a large effect.",
+                                        "Enforcement has proved difficult, since chips are small, valuable and can pass through several countries before reaching a final user. Location tracking is intended to address that gap.",
+                                        "The House is expected to approve similar legislation on Monday. Differences between the two versions would need to be resolved before anything goes to the President."
+                                    ],
+                        "context":  "The US has restricted sales of advanced chips to China since 2022, with rules repeatedly revised since then.",
+                        "perspectives":  "Supporters say controls protect national security. Opponents have argued they harm US businesses and may spur rival technology.",
+                        "image":  {
+                                      "caption":  "Senator Elizabeth Warren (file photo).",
+                                      "alt":  "Elizabeth Warren",
+                                      "url":  "images/2026-12-21-morning/senate-chip-controls.jpg",
+                                      "credit":  "Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Nvidia\u0027s headquarters in Santa Clara, California (file photo).",
+                                       "alt":  "Nvidia headquarters",
+                                       "url":  "images/2026-12-21-morning/senate-chip-controls-2.jpg",
+                                       "credit":  "Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mangione-sentence",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "us crime",
+                                     "courts"
+                                 ],
+                        "headline":  "Mangione Sentenced to 35 Years for Insurance Chief\u0027s Killing",
+                        "deck":  "The sentence exceeds federal guidelines, and the defendant apologises to the family.",
+                        "body":  [
+                                     "Luigi Mangione has been sentenced to 35 years and four months in federal prison over the 2024 killing of UnitedHealthcare chief executive Brian Thompson.",
+                                     "He apologised to Mr Thompson\u0027s family and rejected the idea that he was a hero."
+                                 ],
+                        "article":  [
+                                        "A federal court in New York sentenced Luigi Mangione on Friday to 35 years and four months, above the maximum suggested by federal sentencing guidelines. Mr Mangione, 28, had pleaded guilty in August to federal stalking charges connected to the killing.",
+                                        "Brian Thompson, 50, chief executive of UnitedHealthcare, was shot dead on a Manhattan street on 4 December 2024. The killing drew worldwide attention and released a wave of public anger about the way American health insurers handle claims.",
+                                        "In court Mr Mangione apologised to the family. He linked some of his actions to chronic pain and to anger at the insurance industry, but said: \"The narrative that I could be the hero and Brian Thompson the villain is completely backwards\".",
+                                        "Mr Thompson\u0027s family told the court that he was not a symbol of corporate greed, but a person whose loss they continue to live with.",
+                                        "The case became unusual because some members of the public expressed sympathy for the accused, something victims\u0027 relatives and many political leaders condemned.",
+                                        "Federal sentencing guidelines give judges a recommended range based on the offence and the defendant\u0027s history, but they are advisory. A judge who goes above or below must explain why.",
+                                        "There is no parole in the US federal system, so prisoners generally serve most of their sentence, with limited reductions for good conduct. Victims and relatives have the right to address the court before a sentence is passed.",
+                                        "The report of the sentencing did not say whether an appeal would follow."
+                                    ],
+                        "context":  "Disputes over refused claims are a long-running source of frustration in the US health system, which relies heavily on private insurance.",
+                        "image":  {
+                                      "caption":  "The federal courthouse in Manhattan (file photo).",
+                                      "alt":  "Federal courthouse in Manhattan",
+                                      "url":  "images/2026-12-21-morning/mangione-sentence.jpg",
+                                      "credit":  "ajay_suresh, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "UnitedHealthcare\u0027s headquarters in Minnesota, photographed in December 2024.",
+                                       "alt":  "UnitedHealthcare headquarters",
+                                       "url":  "images/2026-12-21-morning/mangione-sentence-2.jpg",
+                                       "credit":  "Chad Davis, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
+                                        },
+                                        {
+                                            "name":  "Reuters",
+                                            "url":  "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "macedonia-gold-mask",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "history",
+                                     "ancient greece"
+                                 ],
+                        "headline":  "Faceless Gold Mask Found in Ancient Warrior\u0027s Grave",
+                        "deck":  "The 2,600-year-old funeral mask from near Lake Ohrid is unlike any found before.",
+                        "body":  [
+                                     "Archaeologists in North Macedonia have uncovered a gold funeral mask dating to the middle of the sixth century BC.",
+                                     "It was buried with a warrior\u0027s helmet, shield and sword, and carries decoration instead of a face."
+                                 ],
+                        "article":  [
+                                        "A grave near the village of Koroshishta, close to Lake Ohrid, has produced one of the most striking finds of the year: a thin gold mask laid with the dead about 2,600 years ago.",
+                                        "What sets it apart is what it lacks. Where other funeral masks show eyes, a nose and a mouth, this one carries decorative motifs. Excavation director Pero Ardžanliev said: \"It is not anthropomorphic\", meaning it is not shaped like a human face.",
+                                        "The same burial, known as Grave No. 3, held a bronze helmet, a shield, a sword, spears and a gold ring, equipment that points to a person of standing with a warrior\u0027s identity. The age and sex of the person are not yet known, and DNA analysis is planned.",
+                                        "The mask is dated to the mid-sixth century BC, about half a century before the celebrated golden masks of Trebenište, found in the same region. Researchers think it may therefore show an earlier stage of the local tradition of covering the face of the dead in gold.",
+                                        "The find was shown to the public for a single day, on 17 December, at the National Archaeological Museum in Skopje.",
+                                        "The Trebenište cemetery came to light in 1918, when soldiers came across rich graves during the First World War. Later excavations produced gold masks, gold sandals and bronze vessels, some now held in museums in Skopje, Belgrade and Sofia.",
+                                        "Those finds have long puzzled scholars over who the buried were and how they obtained such wealth. The region lay on routes linking the Adriatic with the interior, which may have brought goods and ideas from the Greek world.",
+                                        "A permanent display is planned for 2027, after further study and conservation."
+                                    ],
+                        "context":  "The Ohrid region was home to wealthy communities in the Iron Age, with links to the Greek world and the wider Balkans.",
+                        "image":  {
+                                      "caption":  "Struga, on Lake Ohrid, near where the grave was found (file photo).",
+                                      "alt":  "Aerial view of Struga",
+                                      "url":  "images/2026-12-21-morning/macedonia-gold-mask.jpg",
+                                      "credit":  "Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Finds from the nearby Trebenište necropolis, displayed in Belgrade. These are not the new mask.",
+                                       "alt":  "Ancient finds including gold in a museum case",
+                                       "url":  "images/2026-12-21-morning/macedonia-gold-mask-2.jpg",
+                                       "credit":  "Gmihail at Serbian Wikipedia, CC BY-SA 3.0 rs, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/2600-year-old-gold-funerary-mask-unlike-any-previously-found-discovered-in-a-warriors-grave/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "amazon-face-vessels",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "amazon",
+                                     "history"
+                                 ],
+                        "headline":  "Cassava Harvest Leads to Lost Amazon Pottery With Faces",
+                        "deck":  "Two farmers found the first fragment; researchers have since recovered hundreds more.",
+                        "body":  [
+                                     "A frog-decorated sherd spotted by farmers in Brazil has led archaeologists to a trove of ancient pottery, including vessels bearing human faces.",
+                                     "The style is provisionally dated to between 1000 and 1600."
+                                 ],
+                        "article":  [
+                                        "Jairo Mota da Silva and Nelma Rodrigues da Silva were harvesting cassava in Monte Alegre, in the Brazilian state of Pará, when they came across a piece of pottery decorated with a frog.",
+                                        "Their discovery led to the identification of a site called Cem por Um, confirmed in May 2024. An expedition in August this year recovered hundreds more fragments, and the Emílio Goeldi Museum in Belém announced the finds on 17 December.",
+                                        "The pottery belongs to a tradition known as Koriabo, found across a huge part of the Amazon and the Guianas. Related ceramics documented in 2021 were spread over about 1.5 million square kilometres. Some Koriabo dishes have hollow rims that make a sound like falling rain when turned, though it is not clear that any of the new pieces do.",
+                                        "The archaeologist Cristiana Barreto has provisionally dated the material to between 1000 and 1600. It has not yet been scientifically dated, so the range could be refined.",
+                                        "One idea researchers are exploring is that women potters who married into distant communities carried the style with them, which would help explain how similar designs appear so far apart.",
+                                        "For much of the 20th century many scholars thought the Amazon\u0027s soils were too poor to support large or lasting communities. That view has changed with discoveries of earthworks, road networks, enriched dark soils and abundant ceramics.",
+                                        "Monte Alegre is already known for rock paintings many thousands of years old, among the earliest evidence of people in the region. Chance finds by farmers and residents have often led archaeologists to sites hidden by forest or crops.",
+                                        "Finds like this add to growing evidence that the Amazon supported connected, creative societies long before Europeans arrived, rather than being an untouched wilderness."
+                                    ],
+                        "context":  "Much of the Amazon\u0027s ancient past survives in pottery and earthworks, because wood and other materials rot quickly in the tropics.",
+                        "image":  {
+                                      "caption":  "Monte Alegre in Pará, the municipality where the site lies (file photo).",
+                                      "alt":  "Monte Alegre, Brazil",
+                                      "url":  "images/2026-12-21-morning/amazon-face-vessels.jpg",
+                                      "credit":  "Jan Ludewig, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Goeldi Museum\u0027s park in Belém (file photo).",
+                                       "alt":  "Museu Goeldi grounds",
+                                       "url":  "images/2026-12-21-morning/amazon-face-vessels-2.jpg",
+                                       "credit":  "JLPizzol, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/ancient-vessels-with-human-faces-and-the-sound-of-rain-discovered-in-the-brazilian-amazon/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "airborne-flu-test",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "health research",
+                                     "flu",
+                                     "inventions"
+                                 ],
+                        "headline":  "Lab Accident Leads to Flu Test That Sniffs the Air",
+                        "deck":  "A glow visible to a smartphone signals the virus, without the sample touching the sensor.",
+                        "body":  [
+                                     "A researcher in Denmark noticed control samples lighting up when they should not have, and found a new way to detect flu.",
+                                     "The virus releases a gas that drifts to a neighbouring well and triggers a glow."
+                                 ],
+                        "article":  [
+                                        "Some discoveries begin with an experiment going wrong. At Aarhus University, Dante Guldbrandsen Andersen noticed that control samples, which should have stayed dark, were reacting.",
+                                        "The explanation was that the influenza virus was releasing a volatile molecule, a chemical that evaporates easily. It crossed through the air into a neighbouring well and set off a light-producing reaction based on the enzyme that makes fireflies glow.",
+                                        "The team turned the effect into a test. The glow can be picked up by an ordinary smartphone. According to the researchers it is more sensitive than standard home tests, though less sensitive than the PCR tests used in laboratories.",
+                                        "Because the signal travels through air, one possibility is a monitor fitted to a ceiling in a school, a hospital ward or a barn, giving early warning that flu is circulating. Bird and animal flu make the farm use especially interesting.",
+                                        "There are important caveats. The assumption that the signal reflects how infectious someone is has not been verified, and the technology is not close to being sold. A patent application has been filed.",
+                                        "Current rapid tests look for viral proteins in a swab taken from the nose or throat, while PCR tests copy the virus\u0027s genetic material in a laboratory until there is enough to detect. PCR is highly sensitive but takes equipment and time.",
+                                        "A sensor that watches the air would work differently, flagging that virus is present in a room rather than diagnosing one person. It would need to prove reliable outside the laboratory, where other chemicals and changing airflow could interfere.",
+                                        "The work is published in the journal Advanced Functional Materials."
+                                    ],
+                        "context":  "Flu returns every winter and can be serious for older people, young children and those with other illnesses. Quick detection helps limit its spread.",
+                        "image":  {
+                                      "caption":  "A firefly. The new test borrows the kind of enzyme that makes fireflies glow.",
+                                      "alt":  "Firefly on a leaf",
+                                      "url":  "images/2026-12-21-morning/airborne-flu-test.jpg",
+                                      "credit":  "Bruce Marlin, CC BY-SA 2.5, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A microscope image of the H3N2 influenza virus (file image).",
+                                       "alt":  "Influenza virus particles",
+                                       "url":  "images/2026-12-21-morning/airborne-flu-test-2.jpg",
+                                       "credit":  "NIAID, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "bee-semen-defence",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "bees",
+                                     "nature",
+                                     "science research"
+                                 ],
+                        "headline":  "Male Bees Carry a Hidden Weapon Against a Deadly Parasite",
+                        "deck":  "Acids found in drones\u0027 seminal fluid cut infection by about 73 per cent in the lab.",
+                        "body":  [
+                                     "Scientists have found that acids in the seminal fluid of male honeybees help fight a gut parasite that harms colonies.",
+                                     "Bees fed extra amounts in sugar water had far lower infection, though hive trials are still to come."
+                                 ],
+                        "article":  [
+                                        "Beekeepers have long struggled with Nosema ceranae, a microscopic fungus that attacks the gut of honeybees and weakens colonies.",
+                                        "Researchers at the University of California, Riverside, led by Boris Baer, looked at the seminal fluid of drones, the male bees. They found that benzoic, citric and oxalic acids in the fluid help fight the parasite.",
+                                        "The team then tested whether the same compounds could protect bees more widely. Laboratory bees given extra amounts of the acids in sugar water had about 73 per cent less infection than those without.",
+                                        "The idea is appealing because these are substances bees already produce. Professor Baer cautioned, however, that extra acids should be used only during significant outbreaks, rather than as a routine additive.",
+                                        "The crucial next step is testing in working hives, where bees face weather, other diseases and pesticides at once. Results in the lab do not always carry over.",
+                                        "Honeybee queens mate early in life with several drones and store the sperm for years. Seminal fluid does more than carry it: it helps keep sperm alive and contains compounds that protect against infection, which is what drew researchers to it.",
+                                        "Beekeepers already use some organic acids, notably oxalic acid, against the varroa mite, another serious threat to colonies. That familiarity could help if field trials show a benefit against Nosema, though doses and safety would need checking.",
+                                        "The study appears in the Proceedings of the National Academy of Sciences. Bees pollinate many fruit, vegetable and seed crops, so anything that helps colonies survive could matter well beyond the apiary."
+                                    ],
+                        "context":  "Honeybee colonies face several pressures together, including parasites, disease, poor forage and chemicals.",
+                        "image":  {
+                                      "caption":  "A western honeybee (file photo).",
+                                      "alt":  "Honeybee on a flower",
+                                      "url":  "images/2026-12-21-morning/bee-semen-defence.jpg",
+                                      "credit":  "Andreas Trepte, CC BY-SA 2.5, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The University of California, Riverside (file photo).",
+                                       "alt":  "UC Riverside bell tower",
+                                       "url":  "images/2026-12-21-morning/bee-semen-defence-2.jpg",
+                                       "credit":  "Americanist, CC BY 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tardigrades-mars",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "space",
+                                     "mars",
+                                     "nature"
+                                 ],
+                        "headline":  "Water Bears Could Endure on Mars for 1,000 Years",
+                        "deck":  "Dried tardigrades shrugged off a simulated Martian atmosphere, though ultraviolet light is another matter.",
+                        "body":  [
+                                     "Tiny animals known as tardigrades survived four weeks in simulated Martian conditions, a study has found.",
+                                     "A model suggests dormant ones shielded from ultraviolet light could last more than a thousand years."
+                                 ],
+                        "article":  [
+                                        "Tardigrades, often called water bears, are microscopic eight-legged animals famous for surviving things that would kill almost anything else. When dried out they curl into a dormant state called a tun.",
+                                        "A team including Corien Bakermans at Penn State exposed nearly 6,000 dried tardigrades to simulated Martian soil, atmosphere and ultraviolet radiation for 28 days.",
+                                        "The thin, carbon dioxide-rich atmosphere made no significant difference to their survival. \"We saw no decrease in survival over four weeks,\" Dr Bakermans said.",
+                                        "Radiation and the simulated soil did reduce survival, and the researchers say reviving animals from unwashed Martian-style soil would be difficult. Using a model, they estimate that dormant tardigrades sheltered from ultraviolet light might persist for more than 1,000 years.",
+                                        "That does not mean tardigrades could live normal lives on Mars. They need liquid water to feed and reproduce, and survival while dormant is a different thing.",
+                                        "Tardigrades live in mosses, lichens, soils, fresh water and the sea, and there are more than a thousand known species. In the dried tun state their metabolism slows almost to a standstill, and they can revive when water returns.",
+                                        "They have been exposed to open space before: in a 2007 European experiment, some dried tardigrades survived the vacuum and went on to reproduce. Mars is colder and drier than any desert on Earth, and its thin atmosphere lets through much more ultraviolet light.",
+                                        "The findings, published in the journal Astrobiology, matter for two reasons. They help define the limits of life, and they inform how careful space agencies need to be about carrying Earth organisms to other worlds."
+                                    ],
+                        "context":  "International planetary protection rules aim to stop spacecraft contaminating places where life might exist or once existed.",
+                        "image":  {
+                                      "caption":  "A tardigrade seen through a scanning electron microscope.",
+                                      "alt":  "Microscope image of a tardigrade",
+                                      "url":  "images/2026-12-21-morning/tardigrades-mars.png",
+                                      "credit":  "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012), CC BY 2.5, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Mars, seen from orbit imagery.",
+                                       "alt":  "The planet Mars",
+                                       "url":  "images/2026-12-21-morning/tardigrades-mars-2.png",
+                                       "credit":  "Kevin Gill from Los Angeles, CA, United States, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "syracuse-sea-slug",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "nature",
+                                     "oceans"
+                                 ],
+                        "headline":  "New Sea Slug Turns Up in a Busy Sicilian Port",
+                        "deck":  "A survey in shallow water at Syracuse also found a species unrecorded for about 160 years.",
+                        "body":  [
+                                     "Researchers working in water just half a metre deep in the port of Syracuse have described a new species of sea slug.",
+                                     "They named it Phidiana viatrix, the second word meaning a female traveller."
+                                 ],
+                        "article":  [
+                                        "You do not need a deep-sea submersible to find something new. Andrea Toso, Egidio Trainito and Giulia Furfaro surveyed the harbour of Syracuse, in Sicily, between November 2024 and January 2025, searching to a depth of only 50 centimetres.",
+                                        "They collected 89 specimens belonging to 34 species of sea slug. Among them was one previously unknown to science, now named Phidiana viatrix.",
+                                        "The name, Latin for a traveller, reflects a puzzle: nobody yet knows where the animal originally came from. Ships carry organisms on their hulls and in ballast water, so ports are common first landing places for species from elsewhere.",
+                                        "The survey found three further species that may also be new, and recorded Alderella comosa for the first time since it was described about 160 years ago.",
+                                        "The results, published in the journal ZooKeys, suggest that harbours, often dismissed as polluted and uninteresting, may hold overlooked biodiversity.",
+                                        "Sea slugs are molluscs that have lost, or nearly lost, the shell their snail relatives carry. Many defend themselves with chemicals taken from their food, and some even reuse stinging cells from the animals they eat.",
+                                        "The Mediterranean receives many newcomers from other seas, carried by shipping or arriving through the Suez Canal. Regular surveys give scientists a baseline, without which it is hard to tell a new arrival from a resident nobody had noticed.",
+                                        "They could also serve as early warning points, where non-native arrivals are spotted before they spread along the coast."
+                                    ],
+                        "context":  "Sea slugs, or nudibranchs, are soft-bodied molluscs known for their vivid colours. Many species are only a few centimetres long.",
+                        "image":  {
+                                      "caption":  "Syracuse\u0027s harbour, Sicily (file photo).",
+                                      "alt":  "Harbour at Syracuse",
+                                      "url":  "images/2026-12-21-morning/syracuse-sea-slug.jpg",
+                                      "credit":  "Salvo Cannizzaro, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A related sea slug, Phidiana hiltoni. This is not the new species.",
+                                       "alt":  "Sea slug in a tide pool",
+                                       "url":  "images/2026-12-21-morning/syracuse-sea-slug-2.jpg",
+                                       "credit":  "Brocken Inaglory, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "iberian-bone-toulouse",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "language",
+                                     "history"
+                                 ],
+                        "headline":  "Ancient Name on a Bone Written in Little-Understood Script",
+                        "deck":  "A 2,100-year-old inscription found in Toulouse is the first of its kind in France.",
+                        "body":  [
+                                     "A sheep bone carrying seven characters in the ancient Iberian script has been found during excavations in Toulouse.",
+                                     "A tentative reading suggests it says the object belonged to someone called Belès."
+                                 ],
+                        "article":  [
+                                        "It is only about 13 centimetres long and survives in two joining pieces, but a sheep bone unearthed in Toulouse carries something rare: seven characters in the Iberian script.",
+                                        "The bone was found during excavations ahead of building work, led by Nora Hounieu. The archaeology firm Éveha announced the results of the analysis on 18 December.",
+                                        "Coline Ruiz Darasse, a specialist at the French research agency CNRS, reads the letters as ending in \"nbelesar\". One tentative translation is that it means the object belongs to someone called Belès.",
+                                        "There are holes at both ends, suggesting it may have been worn or attached to something, perhaps as a label of ownership.",
+                                        "The Iberian language is still largely undeciphered. Scholars can sound out many of its letters but understand relatively little of what the words mean, so every new example helps.",
+                                        "The Iberians lived along the eastern and southern coasts of what is now Spain and into southern France before the Roman conquest. They traded with Greeks and Phoenicians and left inscriptions on lead sheets, pottery, coins and stone.",
+                                        "Scholars can read much of the north-eastern Iberian script because of work in the 20th century that established the sound values of its signs. The language itself is unrelated to Latin, and no long bilingual text has been found to unlock it.",
+                                        "Only three other bones with Iberian inscriptions are known, all from north-eastern Spain. Finding one in Toulouse points to people, or at least their writing, moving across the Pyrenees about 2,100 years ago."
+                                    ],
+                        "context":  "Iberian was spoken along Spain\u0027s Mediterranean side before Latin replaced it under Roman rule.",
+                        "image":  {
+                                      "caption":  "A map of the ancient scripts of the Iberian peninsula.",
+                                      "alt":  "Map of ancient Iberian writing systems",
+                                      "url":  "images/2026-12-21-morning/iberian-bone-toulouse.jpg",
+                                      "credit":  "Tautintanes, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Toulouse, where the bone was found (file photo).",
+                                       "alt":  "View of old Toulouse",
+                                       "url":  "images/2026-12-21-morning/iberian-bone-toulouse-2.jpg",
+                                       "credit":  "Frédéric Neupont, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Arkeonews",
+                                            "url":  "https://arkeonews.net/2100-year-old-bone-with-a-rare-iberian-inscription-discovered-in-france-the-first-of-its-kind/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "salt-pot-microplastics",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "microplastics",
+                                     "environment",
+                                     "inventions"
+                                 ],
+                        "headline":  "Coconut Shell Salt Pot May Trap Microplastics",
+                        "deck":  "A traditional Sri Lankan kitchen item cut particles in stored salt by about 73 per cent.",
+                        "body":  [
+                                     "Salt kept in a traditional coconut shell container ended up with far fewer microplastic particles after three months, a study found.",
+                                     "Salt stored in glass showed no change, but the researchers say much remains to be tested."
+                                 ],
+                        "article":  [
+                                        "In many Sri Lankan kitchens, salt has traditionally been kept in a lunu polkatta, a container made from a coconut shell. New research suggests it may do something unexpected.",
+                                        "Researchers led by Pabasara Abeywickrama of the University of Peradeniya stored salt for three months and counted the microplastic particles in it. In salt held in the coconut shell, the number inside fell by about 73 per cent. Glass containers used for comparison showed no change.",
+                                        "The particles appear to have moved into a crust that forms on the outside of the shell, which is not eaten.",
+                                        "The team does not yet know why this happens. Nor has it tested whether the method is safe for food over long periods, or whether it could work on a larger scale.",
+                                        "Microplastics are fragments smaller than five millimetres, and they have been found in seawater, drinking water and food. Salt made by evaporating seawater can carry them into the diet. Their effects on human health are still being studied.",
+                                        "Microplastics come from larger items breaking down, from tyre wear, from synthetic clothing fibres and from some manufactured products. Once in the sea they are very hard to remove, which is why they turn up in products made from seawater.",
+                                        "Coconut shell is porous and plentiful in Sri Lanka, where much of it is a by-product of food and oil production. Understanding why particles move outwards will be key to knowing whether other materials could do the same.",
+                                        "Dr Abeywickrama said the approach \"should complement, not replace\" efforts to stop plastic pollution at its source. The study appears in the Ceylon Journal of Science."
+                                    ],
+                        "context":  "Simple traditional materials are increasingly being examined for modern environmental uses, though promising early results often need much more testing.",
+                        "image":  {
+                                      "caption":  "A coconut shell (file photo).",
+                                      "alt":  "Coconut shell",
+                                      "url":  "images/2026-12-21-morning/salt-pot-microplastics.jpg",
+                                      "credit":  "Ashwini Sukhdeve, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Salt being harvested in Thailand (file photo).",
+                                       "alt":  "Workers among piles of salt",
+                                       "url":  "images/2026-12-21-morning/salt-pot-microplastics-2.jpg",
+                                       "credit":  "JJ Harrison (jjharrison89@facebook.com) (tilt correction)., CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Mongabay",
+                                            "url":  "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "england-johannesburg-win",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket"
+                                 ],
+                        "headline":  "Root Century Powers England to 218-Run Test Win",
+                        "deck":  "South Africa are bowled out on day four in Johannesburg.",
+                        "body":  [
+                                     "England beat South Africa by 218 runs to take a 1-0 lead in the three-match series.",
+                                     "Captain Joe Root made an unbeaten 148, his 42nd Test century."
+                                 ],
+                        "article":  [
+                                        "England wrapped up a commanding victory in the first Test at Johannesburg on Sunday, winning by 218 runs with a day to spare.",
+                                        "They made 372 in their first innings, with Ben Duckett scoring 94 and Emilio Gay 84, despite six wickets for 96 from Anrich Nortje. South Africa were then bowled out for 150, with Sonny Baker taking three for 18.",
+                                        "England declared their second innings on 328 for eight, built around Root\u0027s 148 not out. That left the home side needing 551.",
+                                        "South Africa resisted through Colin Ackerman, who hit 124 from 122 balls, and Temba Bavuma, who made 81. But they lost their last five wickets for 31 runs and finished on 332. Gus Atkinson took four for 51 and Ollie Robinson three for 69.",
+                                        "Root was named player of the match. It was also Stephen Fleming\u0027s first Test as England head coach. South Africa captain Bavuma said: \"Over the four days, we were simply outplayed.\" His side may also be without Dewald Pretorius for the rest of the series because of a broken thumb.",
+                                        "The Wanderers is known for pace and bounce, and matches there often move quickly. Winning with a day to spare gives England\u0027s bowlers extra rest before the Boxing Day Test.",
+                                        "A three-match series means England now need one more win to take it, while a single draw and no defeats would also be enough. South Africa must win at least once to level. Victory also completes a promising start for the new coaching set-up.",
+                                        "The second Test starts at Centurion on 26 December, with the third in Cape Town from 3 January."
+                                    ],
+                        "context":  "South Africa is one of the hardest places for visiting sides to win, which makes a first-Test victory there especially valuable.",
+                        "image":  {
+                                      "caption":  "Joe Root raises his bat after an earlier century (file photo).",
+                                      "alt":  "Joe Root celebrating",
+                                      "url":  "images/2026-12-21-morning/england-johannesburg-win.jpg",
+                                      "credit":  "Dave Morton, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Wanderers Stadium in Johannesburg (file photo).",
+                                       "alt":  "Wanderers cricket ground",
+                                       "url":  "images/2026-12-21-morning/england-johannesburg-win-2.jpg",
+                                       "credit":  "TapticInfo, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/cricket/news/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "greaves-darts-comeback",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "women\u0027s sport"
+                                 ],
+                        "headline":  "Greaves Wins Nine Legs in a Row in Stunning Comeback",
+                        "deck":  "She recovers from two sets down to reach the third round at Alexandra Palace.",
+                        "body":  [
+                                     "Beau Greaves came from two sets behind to beat Gabriel Clemens 3-2 at the World Darts Championship.",
+                                     "She is only the second woman to reach the third round. Luke Littler also went through."
+                                 ],
+                        "article":  [
+                                        "Alexandra Palace witnessed one of the matches of the tournament on Sunday night. Beau Greaves was two sets down to Germany\u0027s Gabriel Clemens and in danger of going out. She then won nine legs in a row to take the match 3-2.",
+                                        "The victory makes her only the second woman to reach the third round of the PDC World Championship, and lifts her into the world\u0027s top 64 for the first time. Greaves said: \"that is the best feeling I have ever had playing darts.\"",
+                                        "Attention also fell on Luke Littler, who beat Adam Sevada 3-0 after walking on in a Jamie O\u0027Hara mask. He admitted he \"got a bit cocky\" at one point, and next faces Scott Williams.",
+                                        "Elsewhere Kevin Doets beat Connor Scutt 3-1 with 13 maximum scores of 180, a second-round record, while Jermaine Wattimena beat Ricky Evans after a row over a spectator.",
+                                        "Today\u0027s matches include Luke Humphries against Stephen Brooks, Rob Cross against Ricardo Pietreczko, and Nathan Aspinall against Callan Rydz.",
+                                        "The championship is played in sets, each the best of five legs, which means a player can trail badly and still have time to recover. Winning nine legs without reply at this level is rare.",
+                                        "Alexandra Palace\u0027s festive tournament has become one of the biggest events in the winter sporting calendar, known for fancy dress and noise. Darts is also one of the few professional sports in which women and men can meet on equal terms.",
+                                        "The championship runs until 3 January, and the winner receives £1 million."
+                                    ],
+                        "context":  "Women and men compete in the same draw at the PDC World Championship, and places for women are still relatively few.",
+                        "image":  {
+                                      "caption":  "Beau Greaves (file photo).",
+                                      "alt":  "Beau Greaves",
+                                      "url":  "images/2026-12-21-morning/greaves-darts-comeback.jpg",
+                                      "credit":  "Oche180, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Alexandra Palace in north London (file photo).",
+                                       "alt":  "Alexandra Palace",
+                                       "url":  "images/2026-12-21-morning/greaves-darts-comeback-2.jpg",
+                                       "credit":  "Jack Rose, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
+                                        },
+                                        {
+                                            "name":  "Wikipedia",
+                                            "url":  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cacace-beats-ball",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "boxing"
+                                 ],
+                        "headline":  "Cacace Keeps World Title in Belfast Thriller",
+                        "deck":  "The home favourite beats Nick Ball on all three scorecards.",
+                        "body":  [
+                                     "Anthony Cacace retained his WBA super-featherweight title with a unanimous points win over Liverpool\u0027s Nick Ball.",
+                                     "Lewis Crocker also won on the Belfast card."
+                                 ],
+                        "article":  [
+                                        "Belfast\u0027s Anthony Cacace gave his home crowd the result they wanted on Saturday night, outpointing Nick Ball over twelve rounds at the SSE Arena.",
+                                        "All three judges scored it for the champion, by 116-114, 116-112 and 115-113. The margins show how hard Ball, from Liverpool, made him work.",
+                                        "The victory keeps Cacace in possession of the WBA super-featherweight title.",
+                                        "There was more local success on the undercard. Lewis Crocker, who lost his IBF welterweight title to Liam Paro in June, returned with a third-round stoppage of Owen Cooper.",
+                                        "The night also marked the end of a career. Tyrone McKenna confirmed his retirement after losing on points to Henry Turner.",
+                                        "Super-featherweight is the division with a limit of 130 pounds, or just over nine stone. The WBA is one of four main organisations that award world titles, alongside the WBC, IBF and WBO, which is why a weight class can have several champions at once.",
+                                        "A unanimous decision means all three ringside judges scored the fight for the same boxer. Ball came to Belfast with a reputation for relentless pressure, and the close cards reflect a contest that was competitive throughout.",
+                                        "It was a busy weekend in the ring elsewhere. In San Francisco, Devin Haney beat Paro on points to unify the WBO and IBF welterweight titles, and in Accra, Jarrell Miller climbed off the canvas to stop Tony Yoka in the fourth round."
+                                    ],
+                        "context":  "Belfast has a strong boxing tradition and its arena nights are known for their atmosphere.",
+                        "image":  {
+                                      "caption":  "The Belfast arena where the fight was held (file photo).",
+                                      "alt":  "Belfast arena",
+                                      "url":  "images/2026-12-21-morning/cacace-beats-ball.jpg",
+                                      "credit":  "Ross, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A boxing ring (file photo).",
+                                       "alt":  "Boxing ring",
+                                       "url":  "images/2026-12-21-morning/cacace-beats-ball-2.jpg",
+                                       "credit":  "Slr722x, CC BY 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/boxing/news/13625752/anthony-cacace-retains-wba-super-featherweight-title-with-hard-fought-points-win-over-nick-ball-in-belfast"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wu-scottish-open",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "snooker"
+                                 ],
+                        "headline":  "Wu Yize Takes Scottish Open With 9-3 Victory",
+                        "deck":  "An all-Chinese final in Edinburgh ends with a commanding win.",
+                        "body":  [
+                                     "Wu Yize beat Zhou Yuelong 9-3 to win the Scottish Open in Edinburgh on Sunday.",
+                                     "The title is worth £100,000."
+                                 ],
+                        "article":  [
+                                        "China\u0027s Wu Yize claimed the Scottish Open with a 9-3 win over his compatriot Zhou Yuelong in the best-of-17-frames final.",
+                                        "Wu took control early, leading 6-2 after the afternoon session, and closed out the match in the evening.",
+                                        "His route included a tight semi-final in which he edged John Higgins, one of Scotland\u0027s greatest players, 6-5. Zhou reached the final by beating Pang Junxu 6-4.",
+                                        "Wu receives £100,000, and Zhou £45,000 as runner-up.",
+                                        "The week produced plenty of heavy scoring, with 82 century breaks including qualifying. The highest was a 142 by Lyu Haotian. The defending champion, Chris Wakelin, went out in the last 32, beaten 4-3 by Tom Ford.",
+                                        "In snooker a century break means scoring 100 points or more in one visit to the table, usually by repeatedly potting reds and high-value colours. The highest possible break without a foul by the opponent is 147.",
+                                        "China\u0027s rise in the game gathered pace after Ding Junhui\u0027s early triumphs in the mid-2000s inspired a generation of young players. Many now base themselves in Britain, where most ranking events are still held.",
+                                        "A final between two Chinese players underlines how strongly the country now features at the top of the sport, the result of years of growth in its clubs and academies."
+                                    ],
+                        "context":  "The Scottish Open is one of the Home Nations ranking events on the World Snooker Tour.",
+                        "image":  {
+                                      "caption":  "Wu Yize (file photo).",
+                                      "alt":  "Wu Yize",
+                                      "url":  "images/2026-12-21-morning/wu-scottish-open.jpg",
+                                      "credit":  "Daniel King, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Meadowbank Sports Centre in Edinburgh, which hosted the tournament (file photo).",
+                                       "alt":  "Meadowbank Sports Centre",
+                                       "url":  "images/2026-12-21-morning/wu-scottish-open-2.jpg",
+                                       "credit":  "Richard Webb, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Wikipedia",
+                                            "url":  "https://en.wikipedia.org/wiki/2026_Scottish_Open_(snooker)"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "elton-cmat-number-one",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "music",
+                                     "christmas",
+                                     "charts"
+                                 ],
+                        "headline":  "Elton John and CMAT Hit Number One After 53 Years",
+                        "deck":  "Step Into Christmas completes the longest climb to the top in UK chart history.",
+                        "body":  [
+                                     "A new version of Elton John\u0027s Step Into Christmas, with Irish singer CMAT, has topped the UK singles chart.",
+                                     "It now faces Wham! and Mariah Carey in the race for Christmas number one."
+                                 ],
+                        "article":  [
+                                        "More than half a century after it was first released, Step Into Christmas has finally reached number one. The Official Charts Company says its 53-year journey is the longest in UK chart history, beating the 37 years taken by Kate Bush\u0027s Running Up That Hill.",
+                                        "It is Elton John\u0027s eleventh UK number one and CMAT\u0027s first. Sir Elton said: \"I’m so thrilled to be Number 1 and am even more thrilled for CMAT\".",
+                                        "The margin was narrow enough to keep things interesting: it finished 712 chart units ahead of Wham!\u0027s Last Christmas. Seasonal songs made up 28 of the Top 40.",
+                                        "Now comes the big one. The race for the Christmas number one runs until 11.59pm on Christmas Eve, and the winner, the 75th, will be announced on Radio 1 on Christmas Day.",
+                                        "Current leaders also include Mariah Carey, Ashe and Brenda Lee, with Sam Fender\u0027s John Lewis cover among the challengers. Novelty and charity entries range from Mr Blobby to the Hawkstone Farmers Choir.",
+                                        "Streaming has changed the festive chart. Older Christmas songs are added to playlists every December and climb together, making it harder for brand new releases to break through.",
+                                        "Charity singles have often challenged the established favourites, and several past Christmas number ones raised money for good causes. CMAT, from County Meath, has built a large following in Britain and Ireland with witty, country-tinged pop.",
+                                        "Wham! could make history of their own: a win for Last Christmas would give them a remarkable place in the festive record books."
+                                    ],
+                        "context":  "The Christmas number one has been a British pop tradition since the charts began in the 1950s.",
+                        "image":  {
+                                      "caption":  "Sir Elton John (file photo).",
+                                      "alt":  "Elton John",
+                                      "url":  "images/2026-12-21-morning/elton-cmat-number-one.jpg",
+                                      "credit":  "Raph_PH, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "CMAT (file photo).",
+                                       "alt":  "CMAT",
+                                       "url":  "images/2026-12-21-morning/elton-cmat-number-one-2.jpg",
+                                       "credit":  "Raph_PH, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Official Charts",
+                                            "url":  "https://www.officialcharts.com/chart-news/elton-john-cmat-step-into-christmas-number-1/"
+                                        },
+                                        {
+                                            "name":  "Official Charts",
+                                            "url":  "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "avengers-dune-record",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "film",
+                                     "box office"
+                                 ],
+                        "headline":  "Avengers Breaks Opening Record as Dune Joins the Rush",
+                        "deck":  "Two blockbusters released together give cinemas a bumper pre-Christmas weekend.",
+                        "body":  [
+                                     "Avengers: Doomsday opened to an estimated $365 million in North America, the biggest debut on record.",
+                                     "Dune: Part Three, released the same day, took $78 million."
+                                 ],
+                        "article":  [
+                                        "Cinemas have had the weekend they were hoping for. Two of the year\u0027s biggest films arrived together, a clash that British exhibitors nicknamed Dunesday.",
+                                        "According to early estimates reported by Screen, Avengers: Doomsday took $365 million on its opening weekend in North America, beating the $360.1 million of Spider-Man: Brand New Day. Its worldwide total was about $975 million.",
+                                        "Dune: Part Three opened to $78 million. Together with everything else on release, the session reached $443 million.",
+                                        "Critics and audiences did not entirely agree with the ticket sales. Avengers received mixed reviews and a B rating from the audience survey CinemaScore, while Dune scored A-.",
+                                        "In Britain and Ireland, Avengers took £12 million from previews on 16 December. Dune showed on all Imax screens, while Avengers had none. Full UK weekend figures had not been published when this edition went to press.",
+                                        "The North American figure covers the United States and Canada, the largest single market reported by studios. Opening estimates are published on Sunday and can be revised when final counts arrive.",
+                                        "Big releases matter beyond ticket sales: cinemas earn much of their profit from food and drink, and a busy Christmas can carry a venue through quieter months. Family films and word of mouth will determine how long both titles keep drawing crowds.",
+                                        "The strong start matters for cinema owners, who have struggled to draw audiences back to pre-pandemic levels and depend heavily on big releases over the holidays."
+                                    ],
+                        "context":  "Releasing two large films on one day can split audiences, but the success of Barbie and Oppenheimer in 2023 showed it can also create an event.",
+                        "image":  {
+                                      "caption":  "Robert Downey Jr, who returns in the Avengers series (file photo).",
+                                      "alt":  "Robert Downey Jr",
+                                      "url":  "images/2026-12-21-morning/avengers-dune-record.jpg",
+                                      "credit":  "PhilipRomano, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Timothée Chalamet, star of Dune (file photo).",
+                                       "alt":  "Timothee Chalamet",
+                                       "url":  "images/2026-12-21-morning/avengers-dune-record-2.jpg",
+                                       "credit":  "Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Screen Daily",
+                                            "url":  "https://www.screendaily.com/news/avengers-doomsday-scores-365m-record-us-box-office-launch-dune-part-three-drives-dunesday-session-to-443m/5223572.article"
+                                        },
+                                        {
+                                            "name":  "Screen Daily",
+                                            "url":  "https://www.screendaily.com/news/uk-ireland-box-office-preview-dunesday-arrives-as-cinemas-prepare-for-record-breaking-weekend/5223509.article"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "strictly-final-stoecker",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "television",
+                                     "strictly"
+                                 ],
+                        "headline":  "Skeleton Racer Tabby Stoecker Wins Strictly",
+                        "deck":  "The Olympian and professional partner Mark Karmalita lift the glitterball.",
+                        "body":  [
+                                     "Olympic skeleton racer Tabby Stoecker won Saturday\u0027s Strictly Come Dancing final with Mark Karmalita.",
+                                     "It was the first series under new hosts."
+                                 ],
+                        "article":  [
+                                        "An athlete better known for hurtling head first down an ice track is the new Strictly champion. Tabby Stoecker and her professional partner Mark Karmalita won the final on Saturday night.",
+                                        "The runners-up were the singer Delta Goodrem with Kai Widdrington, and John Nellis with Katya Jones.",
+                                        "It could hardly have been closer on the judges\u0027 side: all three couples are shown as scoring 118 points in the final, leaving the public vote to separate them.",
+                                        "The series was the first presented by Emma Willis, Josh Widdicombe and Johannes Radebe, marking a new era for one of the BBC\u0027s biggest entertainment shows.",
+                                        "There was disappointment along the way, with the actress Lacey Turner withdrawing through injury before the semi-final. The professional dancer Neil Jones is leaving the programme.",
+                                        "Skeleton is a winter sport in which competitors ride a small sled head first and face down at speeds well over 70 miles an hour. Britain has a strong record in it, winning women\u0027s Olympic gold with Amy Williams in 2010 and Lizzy Yarnold in 2014 and 2018.",
+                                        "The Strictly trophy is decided in the final by viewers, so a contestant\u0027s journey over the series and their connection with the audience can count as much as any single dance.",
+                                        "Sporting contestants have often done well on the show, where the discipline of training several hours a day tends to pay off."
+                                    ],
+                        "context":  "Strictly Come Dancing has been a fixture of British autumn and winter Saturday nights since 2004.",
+                        "image":  {
+                                      "caption":  "Elstree Studios, where Strictly is made (file photo).",
+                                      "alt":  "Elstree Studios",
+                                      "url":  "images/2026-12-21-morning/strictly-final-stoecker.jpg",
+                                      "credit":  "Steve Daniels, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A skeleton racer on an ice track (file photo).",
+                                       "alt":  "Skeleton racing",
+                                       "url":  "images/2026-12-21-morning/strictly-final-stoecker-2.jpg",
+                                       "credit":  "jonwick04, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Wikipedia",
+                                            "url":  "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "sweerts-export-bar",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "art",
+                                     "museums"
+                                 ],
+                        "headline":  "Rare Self-Portrait With Skull Barred From Leaving UK",
+                        "deck":  "A British buyer has until March to show interest in the £5 million painting by Michael Sweerts.",
+                        "body":  [
+                                     "The government has temporarily blocked the export of a 17th-century self-portrait by the Flemish painter Michael Sweerts.",
+                                     "Fewer than 20 surviving paintings are attributed to him."
+                                 ],
+                        "article":  [
+                                        "A haunting Baroque self-portrait could stay in Britain if a buyer comes forward. Ministers have placed an export bar on A Portrait of the Artist with a Skull, painted by Michael Sweerts around 1660.",
+                                        "The painting shows the artist alongside a skull, a traditional reminder of the shortness of life. Heritage Minister Baroness Twycross said the portrait \"is undeniably dramatic.\" Helen Jacobsen, a member of the committee that advises on exports, called it \"An enigmatic and haunting painting\".",
+                                        "Its rarity is a large part of the case for keeping it: fewer than 20 surviving works are attributed to Sweerts.",
+                                        "The recommended price is £5 million, plus £80,000 in VAT. The first deferral period runs until 17 March 2027, during which a British institution or buyer can signal a serious intention to raise the money.",
+                                        "If nobody does, an export licence may be granted and the painting could leave the country.",
+                                        "The export system does not force an owner to sell to a British buyer at any price. It pauses the licence while institutions try to match a fair market figure, set on expert advice. Galleries often rely on a mix of their own funds, public grants and public appeals.",
+                                        "Sweerts was long overlooked but is now admired for quiet, closely observed figures that feel unusually modern. His best-known works hang in major European and American museums.",
+                                        "Sweerts was born in Brussels and worked in Rome. He later travelled east with a missionary group and died in India, a life story as unusual as his pictures."
+                                    ],
+                        "context":  "Export bars give UK galleries a chance to acquire works judged nationally important before they are sold abroad.",
+                        "image":  {
+                                      "caption":  "Michael Sweerts\u0027 self-portrait with a skull, about 1660.",
+                                      "alt":  "Painting of the artist holding a skull",
+                                      "url":  "images/2026-12-21-morning/sweerts-export-bar.jpg",
+                                      "credit":  "Michiel Sweerts, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Sweerts\u0027 The Draughts Players of 1652, in The Hague.",
+                                       "alt":  "Painting of men playing draughts",
+                                       "url":  "images/2026-12-21-morning/sweerts-export-bar-2.jpg",
+                                       "credit":  "Michiel Sweerts, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/rare-self-portrait-of-baroque-painter-placed-under-export-bar-by-minister"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Arsenal Go Six Points Clear",
+                       "text":  "Arsenal beat Manchester United 3-2 on Sunday, leaving United in the bottom three at Christmas.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Deadly Clashes in Bangladesh",
+                       "text":  "Security forces have been deployed after eight people died in clashes with supporters of the banned Awami League. Former Prime Minister Sheikh Hasina has vowed to return from India this month.",
+                       "source":  {
+                                      "name":  "France 24",
+                                      "url":  "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "US Intelligence Suspects Russia in Serbia Blast",
+                       "text":  "US intelligence suspects Russian military spies were behind the 12 December factory explosion that killed at least 16, the New York Times reports. Russia has dismissed such speculation and Serbia has announced no cause.",
+                       "source":  {
+                                      "name":  "France 24",
+                                      "url":  "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Houthis Claim Strikes on Saudi Power Stations",
+                       "text":  "Yemen\u0027s Houthis say they hit three power stations in Jazan. Houthi-run media say Saudi air strikes on Sanaa killed seven.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Chilean Firefighters Jailed for Deadly Arson",
+                       "text":  "Seven firefighters and forestry workers were given 21 to 38 years over 2024 fires near Vina del Mar that killed 138.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "UN Still Without a New Secretary-General",
+                       "text":  "With Antonio Guterres\u0027s term ending on 31 December, the Security Council has failed to agree a successor and is weighing an interim chief.",
+                       "source":  {
+                                      "name":  "France 24",
+                                      "url":  "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Japan Raises Rates to 31-Year High",
+                       "text":  "The Bank of Japan voted 7-2 to lift its interest rate from 1.25 to 1.5 per cent, the highest since 1995.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "OpenAI Pauses Experimental Model",
+                       "text":  "OpenAI says it paused use of an experimental AI model after it began training what the company called a daughter model.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "DWP Services Mostly Restored After Cyber Attack",
+                       "text":  "The vast majority of public-facing services are back after November\u0027s attack, which the department says was enabled by AI tools. Benefit and pension payments were not affected.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "negative",
+                       "headline":  "Water Company Fined for Over-Pumping",
+                       "text":  "South Staffordshire Water was fined 100,000 pounds for taking about 665 million litres too much groundwater in Cambridgeshire in 2022-23.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/100000-fine-for-south-staffordshire-water"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Lower Food Tariffs Agreed With Morocco",
+                       "text":  "An agreement in principle would widen tariff-free access for Moroccan tomatoes, cucumbers and clementines, and open quotas for some British produce.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "NASA Sends Quantum Signals From a Plane",
+                       "text":  "Single photons have been exchanged between an aircraft and a ground station in Ohio, a first for US researchers and a step towards secure quantum networks.",
+                       "source":  {
+                                      "name":  "NASA",
+                                      "url":  "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "negative",
+                       "headline":  "Ipswich Sack Gary O\u0027Neil",
+                       "text":  "The Premier League club dismissed their manager after a 4-0 defeat at Brighton made it 10 games without a win.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football/news/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Sale Stun Leicester",
+                       "text":  "Sale won 31-24 at league leaders Leicester, with George Ford kicking 16 points. Bath scored 11 tries in a 77-17 win at Newcastle.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/rugby-union/news/13625751/prem-rugby-george-ford-guides-sale-sharks-to-huge-upset-win-over-leicester-tigers-as-saracens-make-up-ground-on-league-leaders"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "negative",
+                       "headline":  "Frankie Valli Dies at 92",
+                       "text":  "The singer of the Four Seasons, known for one of pop\u0027s most distinctive falsettos, has died.",
+                       "source":  {
+                                      "name":  "Wikipedia",
+                                      "url":  "https://en.wikipedia.org/wiki/Deaths_in_December_2026"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Banksy Confirms Newport Mural",
+                       "text":  "The artist has claimed a Newport artwork showing a balloon crashing into electricity pylons. The council is talking to the building\u0027s owners about what happens next.",
+                       "source":  {
+                                      "name":  "The Art Newspaper",
+                                      "url":  "https://www.theartnewspaper.com/2026/12/17/banksy-street-artists-latest-confirmed-south-wales-newport"
+                                  }
+                   }
+               ]
+}
