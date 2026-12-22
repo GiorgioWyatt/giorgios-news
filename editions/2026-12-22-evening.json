@@ -1,0 +1,1693 @@
+{
+    "label":  "Evening Edition",
+    "number":  22,
+    "publishedAt":  "2026-12-22T21:10:50+00:00",
+    "stories":  [
+                    {
+                        "id":  "starship-double-catch",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "spacex",
+                                     "starship"
+                                 ],
+                        "headline":  "SpaceX Catches Both Starship Stages in a First for Rocketry",
+                        "deck":  "The upper stage landed in the launch tower\u0027s arms a day after the booster, completing the first full recovery of an orbital system",
+                        "body":  [
+                                     "SpaceX\u0027s Starship upper stage came back to its Texas launch pad on Tuesday and was caught by the tower\u0027s arms, about 22 hours after the Super Heavy booster was caught following Monday\u0027s liftoff.",
+                                     "France 24, citing AFP and AP, described it as the first time every major part of an orbital launch system has been recovered. The ship had made 14 laps of Earth."
+                                 ],
+                        "article":  [
+                                        "SpaceX completed what it called a double catch of Starship on Tuesday 22 December, when the upper stage returned to its launch site at Starbase, Texas, and was caught by the arms of the launch tower. The Super Heavy booster had been caught in the same way about 22 hours earlier, after Monday\u0027s liftoff, flying back at nearly the speed of sound, according to France 24, which drew on AFP and AP reports.",
+                                        "The outlet described the result as the first time every major part of an orbital launch system has been recovered. Before landing, the ship made 14 laps of Earth. It was the 16th Starship test flight, all of them launched from Starbase. The previous flight, Flight 15, caught the spacecraft but the booster broke up in the Gulf of Mexico. Both recent flights delivered the latest model of Starlink satellites.",
+                                        "SpaceX\u0027s Dan Huot, wearing a Santa cap during the broadcast, said: \"All I wanted for Christmas this year was full reusability... And delivered!\" Colleague Kate Tice said: \"It could not have been more perfect.\" NASA Administrator Jared Isaacman attended the launch and praised what he called \"undeniable progress\". Gene Kranz, the 93-year-old Apollo flight director, said: \"The current generation has the opportunity to do the impossible.\"",
+                                        "The result matters for NASA, which needs Starship and Blue Origin\u0027s Blue Moon lander for Artemis III. That mission, planned for next summer, is a two-week test in Earth orbit with a crew of four in Orion, and it sets up a lunar landing as soon as 2028. Artemis II flew around the Moon in April.",
+                                        "SpaceX\u0027s next steps are to move launches to Florida. The first booster reached Kennedy Space Center in mid-December and the company is aiming for a Florida launch around the end of January. A base in Louisiana is also in development.",
+                                        "Reusing both stages is intended to cut the cost of reaching orbit sharply, though SpaceX has not yet published figures showing how much refurbishment each recovered vehicle needs."
+                                    ],
+                        "context":  "Rockets have traditionally been discarded after one flight. SpaceX has landed Falcon boosters for years, but catching a vehicle as large as Starship in tower arms is a far harder task.",
+                        "image":  {
+                                      "caption":  "A Starship ignites at launch during an earlier test flight (file photo).",
+                                      "alt":  "Starship igniting at launch",
+                                      "url":  "images/2026-12-22-evening/starship-double-catch.jpg",
+                                      "credit":  "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Starbase in Texas, where Starship is launched and caught (file photo).",
+                                       "alt":  "Starbase launch site in Texas",
+                                       "url":  "images/2026-12-22-evening/starship-double-catch-2.jpg",
+                                       "credit":  "Jenny Hautmann, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
+                                        },
+                                        {
+                                            "name":  "France 24 (launch)",
+                                            "url":  "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "apollo17-sulfur",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "moon",
+                                     "apollo",
+                                     "geology"
+                                 ],
+                        "headline":  "Moon Rocks Sealed Since 1972 Reveal a Chemical Signature Unlike Earth\u0027s",
+                        "deck":  "Brown University researchers used a technique unavailable in the Apollo era to analyse Apollo 17 samples saved for the future",
+                        "body":  [
+                                     "Apollo 17 soil sealed in a tube in 1972 has been reanalysed by Brown University researchers, who found volcanic fragments from the lunar mantle with unusually low levels of sulfur-33.",
+                                     "The signature differs sharply from Earth, even though the two bodies match on oxygen isotopes. The researchers offer two possible explanations and the study does not decide between them."
+                                 ],
+                        "article":  [
+                                        "Researchers at Brown University have found a chemical signature in Moon rock that has no match on Earth, using samples that were deliberately sealed away more than 50 years ago. ScienceDaily published the findings on 22 December. The underlying paper appeared in the Journal of Geophysical Research: Planets in 2025.",
+                                        "The samples come from a double drive tube pushed about 60 centimetres into the soil at Taurus-Littrow, where Apollo 17 astronauts Eugene Cernan and Harrison Schmitt worked in 1972. NASA sealed such material so that future scientists could apply methods that did not yet exist. James Dottin of Brown University used secondary ion mass spectrometry, which was not available then.",
+                                        "He found volcanic fragments from the lunar mantle carrying unusually low sulfur-33. That differs sharply from Earth, even though the Earth and Moon match closely on oxygen isotopes, the evidence that has long supported the idea that the Moon formed from debris after a giant impact.",
+                                        "Dottin offers two explanations. One is ultraviolet chemistry in a thin early lunar atmosphere, which would imply material was exchanged between the surface and the mantle even without plate tectonics. The other is that the signature is leftover chemistry from Theia, the Mars-sized body thought to have struck the early Earth. The study does not decide between them.",
+                                        "Co-authors include S. B. Simon, C. K. Shearer and B. Monteleone. Support came from NASA\u0027s Apollo Next Generation Sample Analysis programme and Brown\u0027s LunaSCOPE consortium.",
+                                        "ScienceDaily notes the research dates from 2025 and is being published on its site now. Further analysis of other sealed Apollo samples could test which explanation holds."
+                                    ],
+                        "context":  "Apollo astronauts brought back 382 kilograms of lunar material. NASA kept some of it sealed for decades so that later generations could study it with better instruments.",
+                        "image":  {
+                                      "caption":  "Apollo 17 astronaut Eugene Cernan at the lunar module in 1972 (NASA file photo).",
+                                      "alt":  "Astronaut beside lunar module",
+                                      "url":  "images/2026-12-22-evening/apollo17-sulfur.jpg",
+                                      "credit":  "Harrison Schmitt / Apollo 17, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Taurus-Littrow valley, where the samples were collected in 1972 (NASA file photo).",
+                                       "alt":  "Taurus-Littrow valley on the Moon",
+                                       "url":  "images/2026-12-22-evening/apollo17-sulfur-2.jpg",
+                                       "credit":  "National Aeronautics and Space Administration, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "black-holes-recoil",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "black holes",
+                                     "quasars",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Supermassive Black Holes May Be Hurtling Through Galaxies at Millions of Miles an Hour",
+                        "deck":  "A study of about 100,000 quasars suggests newly merged black holes are kicked by gravitational waves",
+                        "body":  [
+                                     "Researchers led by Bence Bécsy of the University of Birmingham analysed about 100,000 quasars and found that those with faster-moving black holes appear redder.",
+                                     "They say this fits a 2016 prediction that merged black holes recoil at several million kilometres an hour. The team calls its estimate that half of quasars may host merged black holes uncertain."
+                                 ],
+                        "article":  [
+                                        "Supermassive black holes may be racing through their host galaxies at millions of miles an hour, according to a study published in the Monthly Notices of the Royal Astronomical Society and reported by ScienceDaily on 22 December.",
+                                        "Bence Bécsy of the University of Birmingham and colleagues analysed about 100,000 quasars from the Sloan Digital Sky Survey. They were testing a 2016 prediction by Peter Raffai and Zsolt Frei of Eötvös Loránd University and Zoltán Haiman. It holds that when two black holes merge, uneven emission of gravitational waves can kick the new black hole at several million kilometres an hour. It then swings through the galaxy like a pendulum.",
+                                        "The team found that quasars with faster-moving black holes appear redder, which would be expected if the black hole passes through dust-rich galactic centres. Heavily dust-obscured quasars were three times as common in the fastest-moving group as in the slowest.",
+                                        "If recoil is the cause, roughly half of all quasars may host recently merged black holes. The researchers describe that estimate as uncertain, and other explanations for the colour difference have not been excluded in the summary available.",
+                                        "The finding matters for the European Space Agency\u0027s LISA mission, planned for 2035. It will use three spacecraft 2.5 million kilometres apart to detect gravitational waves from merging supermassive black holes directly, which would test the picture.",
+                                        "The paper is in Monthly Notices of the Royal Astronomical Society, 2026, volume 550."
+                                    ],
+                        "context":  "Quasars are extremely bright centres of distant galaxies powered by matter falling onto a supermassive black hole. Astronomers have long wondered how often such black holes merge.",
+                        "image":  {
+                                      "caption":  "The supermassive black hole at the centre of the galaxy Messier 87, imaged by the Event Horizon Telescope (file photo).",
+                                      "alt":  "Black hole in Messier 87",
+                                      "url":  "images/2026-12-22-evening/black-holes-recoil.jpg",
+                                      "credit":  "Event Horizon Telescope, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "An artist\u0027s impression of a distant quasar powered by a black hole (file illustration).",
+                                       "alt":  "Artist\u0027s impression of a quasar",
+                                       "url":  "images/2026-12-22-evening/black-holes-recoil-2.jpg",
+                                       "credit":  "ESO/M. Kornmesser, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261213035426.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "peat-reefs-bazaruto",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "nature",
+                                     "oceans",
+                                     "mozambique",
+                                     "climate"
+                                 ],
+                        "headline":  "Ancient Forests Swallowed by the Sea Have Become Thriving Underwater Reefs",
+                        "deck":  "Scientists in Mozambique carried out what they describe as the first biodiversity study of tropical peat reefs",
+                        "body":  [
+                                     "Submerged peat reefs off Mozambique\u0027s Bazaruto Archipelago support 26 to 36 species of small fish each, comparable to a nearby coral reef, according to a study in Scientific Reports.",
+                                     "The reefs, made of organic material from ancient forests, have no living coral. How much carbon they store is not yet known."
+                                 ],
+                        "article":  [
+                                        "Peat deposits from ancient forests that were swallowed by the rising ocean have turned into thriving reefs off Mozambique, scientists report. The Bazaruto Center for Scientific Studies Ocean Observatory, led by Dr Mario Lebrato, says it is the first biodiversity study of tropical peat reefs. It appears in Scientific Reports and was summarised by ScienceDaily on 22 December.",
+                                        "Radiocarbon dating puts the peat at roughly 300 to 5,000 years old. Organic carbon makes up as much as 40 per cent of the dry weight of some samples. The reefs lie 2 to 4 metres deep and have no living coral.",
+                                        "Despite that, each reef supports 26 to 36 species of small fish, a diversity the researchers describe as comparable to a neighbouring coral reef. The daily water temperature swings from 24.5 to 28.6 degrees Celsius.",
+                                        "The researchers do not yet know how much carbon the reefs store, or whether they are gaining or losing it. That matters because peat is a large carbon store on land, and its fate when submerged is poorly understood. Similar reefs may exist in Southeast Asia, the Caribbean and West Africa, the team says.",
+                                        "The observatory, which dates from 2017, has made more than 22 million measurements at 14 stations. Collaborators came from the UK, US and Canada.",
+                                        "The authors call for more surveys to find out how widespread such reefs are and whether they deserve protection alongside coral reefs."
+                                    ],
+                        "context":  "Sea levels have risen by more than 100 metres since the last ice age, drowning coastal forests and wetlands. Peat that was once above water can survive for millennia when submerged.",
+                        "image":  {
+                                      "caption":  "Peat, the partly decayed plant material that forms the submerged reefs (file photo).",
+                                      "alt":  "Peat deposit",
+                                      "url":  "images/2026-12-22-evening/peat-reefs-bazaruto.jpg",
+                                      "credit":  "David Stanley from Nanaimo, Canada, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Mozambique\u0027s coast, including the Bazaruto area, seen from the International Space Station (NASA file photo).",
+                                       "alt":  "Mozambique coast from space",
+                                       "url":  "images/2026-12-22-evening/peat-reefs-bazaruto-2.jpg",
+                                       "credit":  "Earth Science and Remote Sensing Unit, NASA Johnson Space Center, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "sox9-alzheimers",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "alzheimer\u0027s",
+                                     "dementia",
+                                     "neuroscience",
+                                     "health"
+                                 ],
+                        "headline":  "Boosting One Protein Helps Mouse Brains Clear Alzheimer\u0027s Plaques",
+                        "deck":  "Baylor researchers raised Sox9 in astrocytes, which then engulfed existing plaques over six months",
+                        "body":  [
+                                     "Raising levels of the protein Sox9 in star-shaped brain cells called astrocytes helped mice clear amyloid plaques and keep their cognitive function, researchers at Baylor College of Medicine report.",
+                                     "The effect has not been shown in humans, and the pathway involved also prunes synapses, so the team urges caution."
+                                 ],
+                        "article":  [
+                                        "Researchers at Baylor College of Medicine say boosting a single protein helped mouse brains clear the plaques linked with Alzheimer\u0027s disease. The work, led by Dr Benjamin Deneen with first author Dr Dong-Joo Choi, was published in Nature Neuroscience and summarised by ScienceDaily on 21 December.",
+                                        "The team raised levels of Sox9, a transcription factor, in astrocytes, the star-shaped cells that support neurons. The mice already had plaques and memory deficits. Over six months, the boosted astrocytes engulfed existing amyloid plaques and the animals kept their cognitive function. Deleting Sox9 had the opposite effect.",
+                                        "The mechanism runs through a receptor called MEGF10, which lets cells swallow debris. The researchers add a caution: MEGF10 also prunes synapses, the connections between neurons, so enhancing it could cause harm. The effect has not been shown in humans.",
+                                        "ScienceDaily\u0027s article also points to other 2026 work, on CXCL14 and PAD2, in the search for ways to help the brain clear amyloid. It notes it is a rewrite of a story it ran in May 2026, and the paper was first published in November 2025.",
+                                        "Alzheimer\u0027s drugs that remove amyloid from the brain have been approved in some countries, but their benefits are modest and they carry risks. Approaches that use the brain\u0027s own cells are at an early stage."
+                                    ],
+                        "context":  "Amyloid plaques are sticky protein clumps found in the brains of people with Alzheimer\u0027s disease. Whether clearing them can halt the disease is still debated.",
+                        "image":  {
+                                      "caption":  "An astrocyte, the type of brain cell the researchers modified (file photo).",
+                                      "alt":  "Astrocyte cell",
+                                      "url":  "images/2026-12-22-evening/sox9-alzheimers.jpg",
+                                      "credit":  "GerryShaw, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Illustration comparing a healthy brain with one affected by Alzheimer\u0027s disease (file illustration).",
+                                       "alt":  "Healthy and Alzheimer\u0027s brain illustration",
+                                       "url":  "images/2026-12-22-evening/sox9-alzheimers-2.jpg",
+                                       "credit":  "Vertenflow, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mieza-mosaic",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient greece",
+                                     "mosaics",
+                                     "alexander the great"
+                                 ],
+                        "headline":  "Monumental Mosaic Found Where Aristotle Taught Alexander the Great",
+                        "deck":  "A 150-square-metre floor of flowers and nymphs has emerged at the Royal Gymnasium of Mieza",
+                        "body":  [
+                                     "Archaeologists at the Royal Gymnasium of Mieza in northern Greece have uncovered a mosaic of about 150 square metres, dated to the mid-4th century BC.",
+                                     "Greece\u0027s culture minister Lina Mendoni called it the largest of its type by a considerable margin, and among the finest of the rare survivors."
+                                 ],
+                        "article":  [
+                                        "A monumental mosaic has been uncovered at the Royal Gymnasium of Mieza in Greece, the site traditionally linked with the teaching of Alexander the Great by Aristotle. HeritageDaily reported the find on 21 December, citing Finestresullarte and the Greek Ministry of Culture.",
+                                        "The mosaic covers about 150 square metres, in a hall of about 240 square metres, and is dated to the mid-4th century BC. The complex was commissioned under Philip II, Alexander\u0027s father. The excavation was led by archaeologist Angeliki Kottaridi, former head of the local antiquities authority.",
+                                        "The design has a double meander enclosing a circle. At the centre is a white flower on a golden-yellow calyx, surrounded by lilies, roses, crocuses, irises and daffodils. Four female figures in the corners merge into vegetation and are read as nymphs. A similar design in the palace vestibule at Aigai is about one third the size, and the two may come from the same artist but were laid by different teams.",
+                                        "A raised platform around the edge of the hall held 24 couches for symposia, the drinking gatherings of the Macedonian elite. The hall faces the three-room Didaskaleion, or school, which has pebble mosaics.",
+                                        "Culture Minister Lina Mendoni said it is the largest by a considerable margin, and among the finest, of the rare surviving mosaics of its type. Conservators have removed an ash and salt crust from about half the surface, and work will continue in the next campaign. The programme was agreed in August 2024 between the Ministry and the municipality of Naoussa.",
+                                        "Alexander was born in 356 BC and became king in 336 BC. Philip II had become king in 359 BC."
+                                    ],
+                        "context":  "Ancient writers say Philip II brought Aristotle to Macedon to tutor his son. Mieza has long been identified as the setting.",
+                        "image":  {
+                                      "caption":  "A Roman copy of a portrait of Aristotle (file photo).",
+                                      "alt":  "Bust of Aristotle",
+                                      "url":  "images/2026-12-22-evening/mieza-mosaic.jpg",
+                                      "credit":  "After Lysippos, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A Roman copy of a portrait of Philip II of Macedon, who commissioned the complex (file photo).",
+                                       "alt":  "Bust of Philip II of Macedon",
+                                       "url":  "images/2026-12-22-evening/mieza-mosaic-2.jpg",
+                                       "credit":  "Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "lushanmao-settlement",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "archaeology",
+                                     "china",
+                                     "bronze age",
+                                     "human sacrifice"
+                                 ],
+                        "headline":  "4,300-Year-Old Settlement With Elite Tombs and Human Sacrifice Found in China",
+                        "deck":  "The Lushanmao site in Shaanxi has hilltop buildings, cave dwellings and the largest sacrificial tomb yet found on the Loess Plateau",
+                        "body":  [
+                                     "Archaeologists have described a settlement of about 4,300 years ago at Lushanmao, in Yan\u0027an, Shaanxi, with monumental hilltop buildings, cave dwellings and elite tombs.",
+                                     "One tomb held an adult male with four other individuals interpreted as sacrificial victims, and is described as the largest tomb with sacrifice evidence found on the Loess Plateau."
+                                 ],
+                        "article":  [
+                                        "Chinese archaeologists have reported a 4,300-year-old settlement at Lushanmao, in the Baota District of Yan\u0027an, Shaanxi province, on the Loess Plateau. HeritageDaily summarised the findings on 21 December.",
+                                        "The Shaanxi Provincial Institute of Archaeology and the Yan\u0027an Cultural Heritage Research Institute excavated about 3,800 square metres in the Xiaoying Panliang area between 2019 and 2021. They recorded nine settlement features, two tombs and three ash pits, all from the Miaodigou Phase II period.",
+                                        "A building on the hilltop, labelled F1, covered about 600 square metres and had two levels. It was demolished and replaced by a smaller building of about 240 square metres. A southern building of about 210 square metres had a lime-plastered floor. Six cave dwellings were cut into the western slopes. The archaeologists note that F1 resembles a building at Nanta in Gansu and that some pottery resembles that from Taosi in Shanxi.",
+                                        "Tomb M1 was a vertical pit grave of about 6.5 square metres with a wooden coffin holding an adult male. Four other individuals were buried with him and are interpreted as human sacrifice. Jade was also found. Radiocarbon dating by Peking University gave a date of about 2344 to 2196 BC. It is described as the largest tomb with sacrifice evidence found on the Loess Plateau.",
+                                        "Tomb M2 held an adult male buried with two jade ornaments and a bowl made from a human skull, which shows wear marks.",
+                                        "The researchers conclude that large buildings on the hilltops and small dwellings on the slopes suggest a growing social hierarchy and elite funerary ritual in the late third millennium BC."
+                                    ],
+                        "context":  "The Loess Plateau was home to several early complex societies. Sites such as Shimao and Taosi are used by archaeologists to study how early states developed in northern China.",
+                        "image":  {
+                                      "caption":  "Baota Mountain in Yan\u0027an, the city where the site lies (file photo).",
+                                      "alt":  "Baota Mountain, Yan\u0027an",
+                                      "url":  "images/2026-12-22-evening/lushanmao-settlement.jpg",
+                                      "credit":  "H2v5o68z, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Loess landscape in northern China (file photo).",
+                                       "alt":  "Loess landscape in China",
+                                       "url":  "images/2026-12-22-evening/lushanmao-settlement-2.jpg",
+                                       "credit":  "Till Niermann (User:Till.niermann), CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/4300-year-old-settlement-with-elite-tombs-and-human-sacrifices-uncovered-in-china/160447"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "vesuvius-necropolis",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "italy",
+                                     "vesuvius",
+                                     "ancient history"
+                                 ],
+                        "headline":  "2,600-Year-Old Necropolis With 63 Graves Uncovered Near Vesuvius",
+                        "deck":  "Egyptian-style scarabs and Greek pottery point to trade links in the Sarno Valley",
+                        "body":  [
+                                     "Archaeologists have found a cemetery of 63 graves dated from the 7th to the mid-6th century BC at San Marzano sul Sarno, near Vesuvius, during work ahead of development.",
+                                     "Finds include a miniature bronze cart, Greek pottery and three Egyptian-style scarabs bearing stylised hieroglyphs."
+                                 ],
+                        "article":  [
+                                        "Archaeologists have uncovered a necropolis of about 2,600 years ago at San Marzano sul Sarno, in the Sarno Valley near Vesuvius, Italy. HeritageDaily reported the find on 21 December. It was made in preventive excavation ahead of industrial and residential development by the Superintendency of Archaeology, Fine Arts and Landscape for the provinces of Salerno and Avellino.",
+                                        "The team found 63 graves used from the 7th to the mid-6th century BC, many in horseshoe-shaped limestone enclosures. They were sealed beneath volcanic deposits from Vesuvius, which provide dating markers. High groundwater meant pumps ran continuously, and some skeletons are poorly preserved.",
+                                        "Early burials were modest, with a few pots and bronze fibulae, or brooches. Tomb 2270 held a miniature bronze cart. Later burials were richer, with Greek imported and local pottery, bronze and amber ornaments, bracelets and iron weapons.",
+                                        "Three Egyptian-style scarabs carry stylised hieroglyphs including the sun disc of Ra, the feather of Ma\u0027at and the uraeus, and are read as an invocation for the protection of Amun-Ra.",
+                                        "About two centuries after the cemetery was abandoned, a double-carriageway earth road with cart ruts was built over it in the 4th century BC.",
+                                        "The excavators say the graves show trade links and changing funerary practice in the Sarno Valley during the period."
+                                    ],
+                        "context":  "The area is best known for the eruption of Vesuvius in AD 79 that buried Pompeii. Earlier burial grounds show how people lived centuries before Rome dominated the region.",
+                        "image":  {
+                                      "caption":  "The crater of Vesuvius, the volcano whose deposits sealed the graves (file photo).",
+                                      "alt":  "Crater of Mount Vesuvius",
+                                      "url":  "images/2026-12-22-evening/vesuvius-necropolis.jpg",
+                                      "credit":  "pietro scerrato, CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "An Egyptian scarab seal of the type found in the graves (file photo of an object in the Metropolitan Museum of Art).",
+                                       "alt":  "Egyptian scarab seal",
+                                       "url":  "images/2026-12-22-evening/vesuvius-necropolis-2.jpg",
+                                       "credit":  "Unknown author, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/2600-year-old-necropolis-containing-63-graves-uncovered-near-vesuvius/160440"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "lewisuchus",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "dinosaurs",
+                                     "palaeontology",
+                                     "evolution",
+                                     "fossils"
+                                 ],
+                        "headline":  "236-Million-Year-Old Reptile Shows the Dinosaur Body Plan Began Evolving Early",
+                        "deck":  "New fossils of Lewisuchus admixtus from Argentina suggest dinosaur traits appeared gradually, not in a sudden burst",
+                        "body":  [
+                                     "A near-complete skeleton of Lewisuchus admixtus, a 236-million-year-old reptile from northwestern Argentina, is the closest known relative of the dinosaurs, according to a study in Nature Ecology \u0026 Evolution.",
+                                     "It had an open hip socket and a narrow heel bone, traits once thought unique to dinosaurs, which the authors say challenges the idea of a sudden burst of change."
+                                 ],
+                        "article":  [
+                                        "A 236-million-year-old reptile from northwestern Argentina is the closest known relative of the dinosaurs, and its anatomy suggests the dinosaur body plan began evolving before dinosaurs themselves existed. The study, led by Martín Ezcurra of the Argentine Museum of Natural Sciences, was published in Nature Ecology \u0026 Evolution and reported by Phys.org on 22 December.",
+                                        "The animal, Lewisuchus admixtus, was known from earlier specimens. New fossils combined with older ones gave the team a near-complete skeleton. They analysed 1,237 anatomical characters across 268 specimens or species. The paper describes it as the closest relative to Dinosauria.",
+                                        "Lewisuchus had an open hip socket, reduced outer fingers and a narrow heel bone, features once thought unique to dinosaurs. It was about one metre long, a curved-toothed carnivore and a fast runner. A bony ring in the eye suggests it was nocturnal.",
+                                        "The authors say this supports the idea that the ancestor of dinosaurs was a predator. It also challenges the view that there was a sudden burst of anatomical change at the origin of dinosaurs, since the traits appear to have built up step by step in their relatives.",
+                                        "Dinosaurs first appear in the fossil record about 230 million years ago, so Lewisuchus lived shortly before them."
+                                    ],
+                        "context":  "Where dinosaurs came from, and why they came to dominate, is one of palaeontology\u0027s open questions. Argentina\u0027s Triassic rocks have yielded many of the earliest known relatives.",
+                        "image":  {
+                                      "caption":  "Skeleton of Herrerasaurus, an early dinosaur from Argentina (file photo; not Lewisuchus).",
+                                      "alt":  "Herrerasaurus skeleton",
+                                      "url":  "images/2026-12-22-evening/lewisuchus.jpg",
+                                      "credit":  "★Kumiko★, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Ischigualasto Provincial Park in Argentina, a Triassic fossil region (file photo; not the exact find site).",
+                                       "alt":  "Ischigualasto Provincial Park",
+                                       "url":  "images/2026-12-22-evening/lewisuchus-2.jpg",
+                                       "credit":  "The original uploader was As578 at English Wikipedia., CC BY-SA 2.5, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "euclid-streams",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "euclid",
+                                     "milky way",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Euclid Spots 10 Possible New Streams of Stars in the Milky Way\u0027s Halo",
+                        "deck":  "The European telescope separated faint stars from galaxies better than the survey that covered the area before",
+                        "body":  [
+                                     "Astronomers led by Matthieu Pélissier at Grenoble Alpes University report 10 candidate stellar streams in the Milky Way\u0027s halo, found in Euclid data covering about 1,400 square degrees of sky.",
+                                     "The streams lie 36,000 to 120,000 light-years away. The work is a preprint and has not been peer reviewed."
+                                 ],
+                        "article":  [
+                                        "Europe\u0027s Euclid space telescope has revealed 10 possible new stellar streams in the halo of the Milky Way, according to a preprint reported by Phys.org on 22 December. It was posted on arXiv on 8 December and has not been peer reviewed.",
+                                        "A team led by Matthieu Pélissier of Grenoble Alpes University searched about 1,400 square degrees of southern sky in Euclid\u0027s first data release for old stellar populations. The method recovered known streams, which validated it, and found 10 new candidates between 36,000 and 120,000 light-years away.",
+                                        "Seven of the streams are thin, 84 to 520 light-years wide, which suggests they come from globular clusters that were torn apart. Three are wider, 650 to 765 light-years, hinting at dwarf galaxies. The paper cautions that width alone does not determine the nature of the progenitor.",
+                                        "Two streams have kinks, which could be caused by the Large Magellanic Cloud or by clumps of dark matter. The Dark Energy Survey covered the same area but missed the streams. Euclid separates faint stars from galaxies better.",
+                                        "Only about a tenth of Euclid\u0027s planned area has been surveyed so far. Follow-up needs measurements of the stars\u0027 chemical composition and velocities, plus data from Gaia and the Roman Space Telescope."
+                                    ],
+                        "context":  "Stellar streams are the remains of small star clusters and galaxies pulled apart by the Milky Way. Their shapes can reveal how dark matter is distributed.",
+                        "image":  {
+                                      "caption":  "An artist\u0027s impression of Euclid looking into the Universe (ESA).",
+                                      "alt":  "Euclid space telescope illustration",
+                                      "url":  "images/2026-12-22-evening/euclid-streams.jpg",
+                                      "credit":  "European Space Agency, CC BY-SA 3.0 igo, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Large Magellanic Cloud, a neighbouring galaxy that may distort some streams (file photo).",
+                                       "alt":  "Large Magellanic Cloud",
+                                       "url":  "images/2026-12-22-evening/euclid-streams-2.jpg",
+                                       "credit":  "Robert Gendler/ESO, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "iraq-drone-strike",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran war",
+                                     "iraq",
+                                     "middle east",
+                                     "kuwait"
+                                 ],
+                        "headline":  "Drone Strike in Southern Iraq Kills Four as Iran Blames the US",
+                        "deck":  "Axios cites US officials saying Washington carried out the attack; the Pentagon declined to comment",
+                        "body":  [
+                                     "A drone strike on a highway in Iraq\u0027s Dhi Qar province on Monday killed one Iraqi fighter and three Iranians. No one has claimed it. Axios, citing US officials, said the US carried it out.",
+                                     "Iran called it a terrorist attack and vowed to defend its nationals. Iraq\u0027s prime minister called it a flagrant violation of international law and ordered an investigation."
+                                 ],
+                        "article":  [
+                                        "A drone strike on Monday 21 December hit a vehicle on a highway in Dhi Qar province in southern Iraq, killing four people: one Iraqi fighter and three Iranians. No one has claimed it. Axios cited US officials saying Washington carried it out and killed three Islamic Revolutionary Guard Corps officers and an Iraqi militia commander. CENTCOM and the Pentagon declined to comment, according to Al Jazeera and AP.",
+                                        "Iran blamed the US. Its Foreign Ministry called the strike a terrorist attack by American criminals and a blatant violation of Iraq\u0027s sovereignty, and said it would use all its capabilities to defend its nationals. Mohsen Rezaei of the Supreme National Security Council said enemies resort to hasty assassinations. An Iranian chemistry researcher was also killed in a car bombing in Tehran on Monday, which no one has claimed.",
+                                        "Kataib Hezbollah named the dead as its fighters and called the attack treacherous. Iraqi officials told AP the dead were a Kataib Hezbollah commander and three IRGC-linked advisers. Prime Minister Ali al-Zaidi\u0027s office called the strike a flagrant violation of international law and ordered an investigation.",
+                                        "The attack comes as al-Zaidi pushes to disarm Iran-backed groups. This month he ordered three Kataib Hezbollah brigades to disband and leave Jurf al-Sakhar and Anbar. The group formally rejected the order but urged restraint. US forces completed their withdrawal from Iraq in September, and there were no known US retaliatory strikes on the groups since July.",
+                                        "On Tuesday, Iran\u0027s IRGC said it fired missiles at a Patriot system at Kuwait\u0027s Ali Al-Salem Airbase, which Kuwait did not confirm; Kuwait\u0027s army said it was intercepting hostile drone and missile threats without naming who launched them, CNBC reported.",
+                                        "Al Jazeera\u0027s Mahmoud Abdelwahed said the strike could strengthen the groups\u0027 argument that the Iraqi government cannot protect the country\u0027s sovereignty."
+                                    ],
+                        "context":  "The US and Israel have been at war with Iran since 28 February. Iraq has tried to stay neutral while Iran-backed armed groups remain a power inside its security forces.",
+                        "perspectives":  "Iran says the US carried out an illegal attack and has promised a response. The US has not confirmed involvement; Axios cites unnamed US officials. Iraq\u0027s government says its sovereignty was violated and has opened an investigation. Kataib Hezbollah says its fighters were killed.",
+                        "image":  {
+                                      "caption":  "The city of Nasiriyah, capital of Dhi Qar province, where the strike took place (file photo).",
+                                      "alt":  "Nasiriyah city",
+                                      "url":  "images/2026-12-22-evening/iraq-drone-strike.jpg",
+                                      "credit":  "Ahmed R.D, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Iraqi Prime Minister Ali al-Zaidi at a meeting with US President Donald Trump (file photo).",
+                                       "alt":  "Ali al-Zaidi with Donald Trump",
+                                       "url":  "images/2026-12-22-evening/iraq-drone-strike-2.jpg",
+                                       "credit":  "White House https://x.com/WhiteHouse%7CThe White House, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ndaa-senate",
+                        "topic":  "Politics",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "us politics",
+                                     "iran war",
+                                     "trump",
+                                     "congress"
+                                 ],
+                        "headline":  "US Senate Falls Four Votes Short on Defence Bill Over Limits on Iran Strikes",
+                        "deck":  "Trump says the move \u0027will cost us time and lives\u0027; Congress\u0027s 65-year run of passing the annual bill is at risk",
+                        "body":  [
+                                     "The US Senate voted 56 to 42 on the National Defense Authorization Act, four short of the 60 needed. Democrats had sought limits on further offensive strikes against Iran.",
+                                     "President Donald Trump said the move would cost time and lives. Secretary of State Marco Rubio told Fox News that Washington was no closer to a resolution with Iran."
+                                 ],
+                        "article":  [
+                                        "The US Senate failed on Monday to advance the National Defense Authorization Act, the annual defence policy bill, voting 56 to 42, four short of the 60 votes needed. CNBC reported that the outcome puts at risk Congress\u0027s 65-year streak of passing the bill.",
+                                        "Democrats had sought limits on further offensive strikes against Iran. President Donald Trump wrote on Truth Social that the move would \"cost us time and lives\", that the US would \"WIN regardless\", and that Iran was \"losing badly\". He also claimed Democrats had given Iran a \"Hope Certificate\".",
+                                        "His comments appear to contradict Secretary of State Marco Rubio, who told Fox News that Washington was no closer to a resolution of the conflict, CNBC noted.",
+                                        "Meanwhile, Kuwait\u0027s army said it was intercepting hostile drone and missile threats without naming who launched them. Iran\u0027s IRGC said it fired missiles at a Patriot system at Kuwait\u0027s Ali Al-Salem Airbase, which Kuwait did not confirm. The Washington Post, cited by CNBC, reported a US strike on Iran-backed militia in southern Iraq on Monday, the first such action acknowledged in nearly a year.",
+                                        "Senator Jack Reed has summoned Defense Secretary Pete Hegseth to testify on the Iran war on 12 January, according to France 24.",
+                                        "The vote does not end the bill: lawmakers can try again, and Democrats take control of the House in January, which will change the negotiating position."
+                                    ],
+                        "context":  "The NDAA sets policy and authorises spending for the US military each year. It has passed Congress every year for 65 years, often with changes negotiated at the last minute.",
+                        "perspectives":  "Democrats wanted limits on further offensive action against Iran written into the bill. Trump and Republican supporters say such limits would hamper the military and benefit Iran.",
+                        "image":  {
+                                      "caption":  "President Donald Trump (official portrait).",
+                                      "alt":  "Official portrait of Donald Trump",
+                                      "url":  "images/2026-12-22-evening/ndaa-senate.jpg",
+                                      "credit":  "Daniel Torok, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The US Capitol in Washington (file photo).",
+                                       "alt":  "US Capitol building",
+                                       "url":  "images/2026-12-22-evening/ndaa-senate-2.jpg",
+                                       "credit":  "Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "serbia-vucevic",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "serbia",
+                                     "corruption",
+                                     "europe",
+                                     "politics"
+                                 ],
+                        "headline":  "Serbia\u0027s Former Prime Minister Arrested as Belgrade\u0027s Mayor Is Detained",
+                        "deck":  "Police arrested Miloš Vučević and eight others; Aleksandar Šapić was held over an undeclared villa in Italy",
+                        "body":  [
+                                     "Police in Serbia arrested former prime minister Miloš Vučević and eight others on Monday on suspicion of abuse of office. Belgrade\u0027s mayor, Aleksandar Šapić, was detained on Tuesday over undeclared assets.",
+                                     "President Aleksandar Vučić\u0027s critics see a change of climate after October\u0027s election. He calls the arrests political persecution."
+                                 ],
+                        "article":  [
+                                        "Serbian police arrested former prime minister Miloš Vučević and eight others on Monday, and detained Belgrade mayor Aleksandar Šapić on Tuesday for up to 48 hours, according to Al Jazeera and Euronews.",
+                                        "Vučević, a close ally of former President Aleksandar Vučić, is suspected of abuse of office as mayor of Novi Sad between 2012 and 2022. The alleged scheme had the city overpay for land meant for a service road that was never built, giving a private firm 38 million dinars, about $343,000. The suspected offences include influence peddling, money laundering and tax evasion. His lawyer Dragan Palibrk says there is no evidence; prosecutors will seek detention. Šapić was detained over an undeclared villa in Trieste, Italy.",
+                                        "The arrests follow October\u0027s election, which Vučić\u0027s SNS lost to the student-led Student List. Vučić conceded on 25 October. A caretaker government remains in place, and the Student List is expected to name its prime ministerial candidate on Wednesday.",
+                                        "Others arrested in recent weeks include the criminal police chief and the commander of the anti-terror unit. Vučić calls the arrests \"political abuse and political persecution\" and says he could be arrested within hours. Prosecutors are examining 49 pardons he issued on 27 September; the Supreme Public Prosecutor\u0027s Office is challenging at least two in court. He denies exceeding his powers. As an MP he has immunity, but the Student List is reported to have the votes to lift it.",
+                                        "Giorgio Fruscione of the ISPI institute said SNS cadres are \"no longer above the law\". Vuk Vuksanovic of King\u0027s College London said the \"real deal\" comes once a new government is formed.",
+                                        "Separately, the death toll from this month\u0027s explosives factory blasts near Belgrade has risen to 20, and Russia denies involvement, Al Jazeera reported."
+                                    ],
+                        "context":  "Serbia has been shaken by protests since the 2024 collapse of a railway station canopy in Novi Sad. The October election was the first time Vučić\u0027s party lost power in more than a decade.",
+                        "perspectives":  "Prosecutors and the new political majority say no one is above the law. Vučić and his allies say the arrests are politically motivated. The suspects have not been convicted.",
+                        "image":  {
+                                      "caption":  "Miloš Vučević (file photo).",
+                                      "alt":  "Miloš Vučević",
+                                      "url":  "images/2026-12-22-evening/serbia-vucevic.jpg",
+                                      "credit":  "Bor Slana, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Novi Sad, where Vučević was mayor from 2012 to 2022 (file photo).",
+                                       "alt":  "Street scene in Novi Sad",
+                                       "url":  "images/2026-12-22-evening/serbia-vucevic-2.jpg",
+                                       "credit":  "Bybbisch94, Christian Gebhardt, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/22/belgrade-mayor-aleksandar-sapic-detained-over-undeclared-assets-prosecutors-say"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "india-coal-mine",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "india",
+                                     "mining",
+                                     "disaster",
+                                     "west bengal"
+                                 ],
+                        "headline":  "India Coal Mine Disaster: 58 Still Missing as Families Clash With Police",
+                        "deck":  "A gas explosion at the Chinakuri mine on 13 December could become India\u0027s deadliest coal accident since 1995",
+                        "body":  [
+                                     "The government says 58 miners are missing and 36 bodies have been recovered after an explosion at the Chinakuri mine near Asansol, West Bengal, on 13 December.",
+                                     "Families have clashed with police over the pace of recovery. Nine people have been arrested and safety audits have been ordered."
+                                 ],
+                        "article":  [
+                                        "An explosion at the Chinakuri coal mine near Asansol in West Bengal on 13 December has left 58 miners missing and 36 bodies recovered, the government has confirmed, according to Al Jazeera, citing AFP and Reuters. If all the missing are confirmed dead, it would be India\u0027s deadliest coal mine accident since 1995.",
+                                        "Recovery is slowed by flooding and toxic gas, and relatives have clashed with police over the delays. On Sunday authorities told families to assume the missing are dead and prepare documents for compensation. Relative Dilip Deepak asked: \"How long will we wait?\"",
+                                        "Coal Minister Kishan Reddy said the priority is \"to bring out every worker trapped\". He reaffirmed compensation of 9.9 million rupees, about $106,740, plus other benefits, after relatives alleged the government wanted to reduce it.",
+                                        "Survivors accuse the operator, Innovative Mining, of ignoring gas warnings. Eastern Coalfields, a Coal India subsidiary, owns the site, and Innovative Mining ran it under a revenue-sharing arrangement. ECL\u0027s chairman Satish Jha said the company wants to suspend the contract and take over. A criminal case names seven people and nine have been arrested. West Bengal has ordered safety audits of all state mines.",
+                                        "Euronews reported on 21 December that the blast had killed 42, a figure that differs from the government count of 36 bodies recovered.",
+                                        "The disaster has renewed calls to end private-sector involvement. Nearly 100 coal miners have died this year, almost triple the 2022 figure, Al Jazeera reported. More than 140 mines have been auctioned since 2020, 44 of them to bidders with no coal experience, and output has passed one billion tonnes."
+                                    ],
+                        "context":  "India relies on coal for most of its electricity and has opened the sector to private miners. Unions and safety campaigners have long warned about oversight of contract mining.",
+                        "image":  {
+                                      "caption":  "Asansol railway station in West Bengal, the city near the mine (file photo).",
+                                      "alt":  "Asansol railway station",
+                                      "url":  "images/2026-12-22-evening/india-coal-mine.jpg",
+                                      "credit":  "Jayantamitra980, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Jharia coalfield in Jharkhand, another Indian coal-mining region (file photo).",
+                                       "alt":  "Jharia coalfield",
+                                       "url":  "images/2026-12-22-evening/india-coal-mine-2.jpg",
+                                       "credit":  "Rahuldcosta, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/21/families-demand-answers-week-after-deadly-coal-mine-blast-in-east-india-killed-42"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "red-cross-hq",
+                        "topic":  "Politics",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "us politics",
+                                     "trump",
+                                     "red cross",
+                                     "washington"
+                                 ],
+                        "headline":  "Red Cross Objects to $25m Sale of Its Historic Headquarters to Trump Library Foundation",
+                        "deck":  "The General Services Administration says the sale followed all applicable laws; Democrats vow to challenge it",
+                        "body":  [
+                                     "The Washington Post reported a $25m no-bid sale of the American Red Cross\u0027s century-old Washington headquarters to the Donald J Trump Presidential Library Foundation. Its assessed value is $111.8m.",
+                                     "Red Cross chief executive Cliff Holtz said the charity was never consulted. The General Services Administration says the sale followed all applicable laws."
+                                 ],
+                        "article":  [
+                                        "The American Red Cross has criticised a reported $25 million sale of its century-old headquarters in Washington DC to the Donald J Trump Presidential Library Foundation. The Washington Post first reported the no-bid sale of the three-building complex, which has an assessed value of $111.8 million. Al Jazeera reported the details on 22 December.",
+                                        "The foundation made an unsolicited bid in July to the General Services Administration (GSA). Red Cross chief executive Cliff Holtz said the organisation was never consulted and that the sale would be \"terribly disappointing\" if true. He argues that a 1913 congressional charter bars the government from selling the building unilaterally.",
+                                        "The GSA\u0027s Michael Tammero says the sale \"followed all applicable laws\", that the 1913 statute and historic protections are retained, and that it turns a property with no revenue into $25 million. Critics say the GSA relied on a 2005 appropriations clause that applies \"notwithstanding any other provision of law\".",
+                                        "President Trump posted that the building needs work and is costly with \"ZERO rental income\". He wants it for a West Wing expansion or a library museum.",
+                                        "House Democratic leader Hakeem Jeffries called the sale \"corrupt self-dealing\" and said Democrats, who take control of the House on 3 January, \"will not let it stand\". Senator Chuck Schumer called it \"illegal and outrageous\" and promised a Senate probe. Representative Jamie Raskin called it \"fraudulent\".",
+                                        "The sale is due to close in 90 days, though its survival is uncertain once Democrats control Congress. The GSA and the White House are arranging meetings with the Red Cross."
+                                    ],
+                        "context":  "The Red Cross operates under a federal charter granted by Congress in 1905, and its Washington building has long been a landmark near the White House.",
+                        "perspectives":  "The GSA and President Trump say the sale is lawful and makes sense for an unused property. Democrats and the Red Cross say the process was improper and that the charter bars the sale.",
+                        "image":  {
+                                      "caption":  "The American Red Cross national headquarters in Washington DC (file photo).",
+                                      "alt":  "American Red Cross headquarters building",
+                                      "url":  "images/2026-12-22-evening/red-cross-hq.jpg",
+                                      "credit":  "APK, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The West Wing of the White House, which President Trump says he wants to expand (file photo).",
+                                       "alt":  "West Wing of the White House",
+                                       "url":  "images/2026-12-22-evening/red-cross-hq-2.jpg",
+                                       "credit":  "Tina Hager (White House photographer), Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "icc-sanctions",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "icc",
+                                     "sanctions",
+                                     "international law",
+                                     "us politics"
+                                 ],
+                        "headline":  "International Criminal Court Official Urges States to Shield It From US Sanctions \u0027Now\u0027",
+                        "deck":  "Registrar Osvaldo Zavala Giler wants a euro-based funding system independent of the dollar",
+                        "body":  [
+                                     "The International Criminal Court\u0027s registrar, Osvaldo Zavala Giler, told Reuters that member states must urgently set up a centralised, euro-based funding system so that the court is not dependent on commercial banks.",
+                                     "The Trump administration sanctioned the court itself in October. He said the crisis is due to peak next year."
+                                 ],
+                        "article":  [
+                                        "The registrar of the International Criminal Court has urged member states to act immediately to protect the court from US sanctions. Osvaldo Zavala Giler told Reuters in The Hague on Monday that states must set up a centralised, sovereign, euro-based funding system independent of the dollar. Al Jazeera reported his comments on 22 December.",
+                                        "He said: \"The future of the International Criminal Court cannot depend on the willingness of commercial banks to assume geopolitical risks.\" The court has no formal cut-off date, but action is needed \"right now\", he said, and if the ICC is not protected, \"this is not going to stop with the court\".",
+                                        "In October the Trump administration sanctioned the court as an institution, targeting those who provide services including banking. Secretary of State Marco Rubio said it would cut off resources and cripple the court. Earlier US sanctions hit judges, prosecutors and prosecutor Karim Khan in February 2025, over the court\u0027s Afghanistan probe and its arrest warrants for Israeli leaders Benjamin Netanyahu and Yoav Gallant.",
+                                        "Zavala Giler said the crisis is due to peak next year. Rory Stewart, the former British minister, has said middle powers must reduce their dependence on the US.",
+                                        "The court has 125 member states. The US, China, Russia and Israel are not members. The US has long objected to the court\u0027s jurisdiction, and Israel disputes the legitimacy of the warrants."
+                                    ],
+                        "context":  "The ICC, in The Hague, prosecutes war crimes, genocide and crimes against humanity. It depends on member states for funding and on banks and technology firms for day-to-day operations.",
+                        "perspectives":  "The US government says the court has acted beyond its mandate against non-members and that sanctions are justified. The ICC and many member states say it is an independent judicial body and that the sanctions undermine the rule of law.",
+                        "image":  {
+                                      "caption":  "The Hague, where the International Criminal Court is based (file photo).",
+                                      "alt":  "The Hague skyline",
+                                      "url":  "images/2026-12-22-evening/icc-sanctions.jpg",
+                                      "credit":  "Zairon, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Peace Palace in The Hague, seat of the International Court of Justice, a separate institution from the ICC (file photo).",
+                                       "alt":  "Peace Palace in The Hague",
+                                       "url":  "images/2026-12-22-evening/icc-sanctions-2.jpg",
+                                       "credit":  "Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "kim-nuclear",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "north korea",
+                                     "nuclear",
+                                     "asia",
+                                     "kim jong un"
+                                 ],
+                        "headline":  "Kim Jong Un Vows to Bolster North Korea\u0027s Nuclear Forces",
+                        "deck":  "A year-end party meeting signals Pyongyang will not give up or freeze its arsenal, analysts say",
+                        "body":  [
+                                     "North Korea\u0027s state media says leader Kim Jong Un told a party plenary that the party will pursue the \u0027unconditional development-oriented line of bolstering up the nuclear forces\u0027.",
+                                     "Analysts quoted by AFP read it as a rejection of any freeze, not only of denuclearisation. Kim did not name the US or South Korea."
+                                 ],
+                        "article":  [
+                                        "Kim Jong Un has vowed to strengthen North Korea\u0027s nuclear forces, according to the state news agency KCNA, which reported on Tuesday from a plenary meeting of the ruling party\u0027s Central Committee that began on Friday. Euronews summarised the report.",
+                                        "Kim said the party would pursue the \"unconditional development-oriented line of bolstering up the nuclear forces\". He said \"additional decisive measures\" had been taken, without giving detail, and vowed to \"thoroughly deter\" hostile moves to change North Korea\u0027s constitution and strategic position. He said the armed forces\u0027 formation had changed and new weapons were ready. He did not name the United States or South Korea.",
+                                        "Lim Eul-chul of Kyungnam University told AFP the statement signals a rejection of a nuclear freeze, not only denuclearisation. Hong Min of the Korea Institute for National Unification said changes might touch force structure and targeting, possibly adding more targets in South Korea and Japan.",
+                                        "Kim also called for maximising production and cutting costs. Seoul says the North\u0027s economy is recovering with the help of ties with Russia and China.",
+                                        "Background: the 2019 summit between Kim and Donald Trump collapsed, and North Korea enshrined its nuclear status in its constitution in 2023. Trump has said he will meet Kim \"sometime next year\", but talks are stalled. In August Trump said Pyongyang has 57 nuclear weapons, a figure that has not been independently verified."
+                                    ],
+                        "context":  "North Korea has conducted six nuclear tests and developed missiles able to reach the US mainland. International sanctions have not halted its programme.",
+                        "image":  {
+                                      "caption":  "Kim Jong Un with Russian President Vladimir Putin in 2023 (file photo).",
+                                      "alt":  "Kim Jong Un and Vladimir Putin",
+                                      "url":  "images/2026-12-22-evening/kim-nuclear.jpg",
+                                      "credit":  "Владимир Смирнов / ТАСС, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Pyongyang, the North Korean capital (file photo).",
+                                       "alt":  "Pyongyang skyline",
+                                       "url":  "images/2026-12-22-evening/kim-nuclear-2.jpg",
+                                       "credit":  "Clay Gilliland, CC BY-SA 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "zelensky-fp7",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "missiles"
+                                 ],
+                        "headline":  "Zelensky Claims First Strike With Ukraine\u0027s Own FP-7 Ballistic Missile",
+                        "deck":  "The claim could not be independently verified; Russia did not immediately comment",
+                        "body":  [
+                                     "Ukrainian President Volodymyr Zelensky said Ukraine made its first successful strike on a Russian military target with its domestically produced FP-7 ballistic missile, posting video on X.",
+                                     "AP said the claim could not be independently verified. Separately, Ukrainian drones hit a bridge on the Arabat Spit linking occupied Kherson region to Crimea."
+                                 ],
+                        "article":  [
+                                        "Volodymyr Zelensky said on Tuesday 22 December that Ukraine had carried out its first successful strike on a Russian military target using its domestically produced FP-7 ballistic missile. He posted video on X that appeared to show a projectile hitting a target at an undisclosed location. His words were: \"The first 100% effective strike with our own ballistic missile.\" AP, whose report Euronews carried, said the claim could not be independently verified, and Russia did not immediately comment.",
+                                        "Fire Point, a major Ukrainian missile and drone maker, produces the FP-7. Weeks earlier, armed forces chief Lieutenant General Mykhailo Drapatyi said Ukraine already had ballistic capability and that mass production would begin once development was complete.",
+                                        "Ukraine is struggling to counter Russian ballistic missiles hitting its largest cities. Kyiv says Western supplies of interceptors are slow or stalled.",
+                                        "Separately, Ukrainian drones hit a bridge on the Arabat Spit, between Russian-occupied Kherson region and Crimea. Russian-installed governor Vladimir Saldo said traffic was halted and a temporary structure was set up for crossings. Two days earlier, Ukraine\u0027s General Staff said more than 200 drones and rockets had hit the Kerch Bridge over 20 times, damaging the arch of the rail section and suspending trains, which Russian officials said resumed the next day.",
+                                        "Asked whether the strikes could affect planned Christmas and New Year ceasefires, Kremlin spokesman Dmitry Peskov said Russia would honour the ceasefire and that there had been no change in its position.",
+                                        "The war is nearly five years old."
+                                    ],
+                        "context":  "Ukraine has built a domestic missile and drone industry to reduce its dependence on Western supplies. Ballistic missiles fly faster than drones and are harder to intercept.",
+                        "image":  {
+                                      "caption":  "President Volodymyr Zelensky (official portrait).",
+                                      "alt":  "Volodymyr Zelensky",
+                                      "url":  "images/2026-12-22-evening/zelensky-fp7.jpg",
+                                      "credit":  "Press Service of the President of Ukraine, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Crimean Bridge, repeatedly targeted by Ukrainian strikes (file photo).",
+                                       "alt":  "The Crimean Bridge",
+                                       "url":  "images/2026-12-22-evening/zelensky-fp7-2.jpg",
+                                       "credit":  "Росавтодор, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "greenland-plan",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "greenland",
+                                     "denmark",
+                                     "us politics",
+                                     "arctic"
+                                 ],
+                        "headline":  "Greenland\u0027s Leaders Drew Up a Plan in Case the US Seized Their Prime Minister",
+                        "deck":  "Jens-Frederik Nielsen tells Danish broadcaster DR the conversations were \u0027utterly macabre\u0027",
+                        "body":  [
+                                     "Greenland\u0027s prime minister, Jens-Frederik Nielsen, told Danish broadcaster DR that leaders had a contingency plan in case the US seized him, after Washington captured Venezuela\u0027s former president in January.",
+                                     "A US-Denmark-Greenland defence agreement signed in September is now ratified."
+                                 ],
+                        "article":  [
+                                        "Greenland\u0027s prime minister, Jens-Frederik Nielsen, has said the territory\u0027s leaders made a plan in case the United States tried to seize him. He told Danish broadcaster DR, in an interview published on Monday, that planning was \"of course\" needed after the US captured Venezuela\u0027s former president Nicolás Maduro in January, because that operation showed Washington would go beyond words. \"That is when we see action,\" he said, according to AFP and Euronews.",
+                                        "He called the conversations \"utterly macabre\". He added that he sometimes thought that, if the US took drastic action, he would accept their coming for him and leaving everyone else alone.",
+                                        "Background: President Trump repeatedly said the US needed Greenland, home to about 57,000 people, for strategic reasons, and at the peak of the dispute would not rule out force. He backed down on 21 January by announcing a \"framework\" deal.",
+                                        "A US-Denmark-Greenland agreement was signed on 22 September at the UN General Assembly, and Danish lawmakers ratified it on 19 November. It lets the US expand its military presence by modernising Pituffik Space Base and creating new defence areas at Narsarsuaq and Mestersvig, with free access and movement between them, and lets US aircraft fly over and land anywhere on the island. It also aims to block Chinese or Russian economic footholds.",
+                                        "In October Trump called Greenland \"second to none\" for US and European security and said oil, gas and mineral exploration was about to start.",
+                                        "During the Cold War the US had 17 facilities and more than 10,000 troops in Greenland. It now has only Pituffik."
+                                    ],
+                        "context":  "Greenland is a self-governing territory of Denmark. Its location on routes between North America, Europe and Russia and its mineral resources have made it a focus of US strategic interest.",
+                        "image":  {
+                                      "caption":  "Greenland\u0027s prime minister Jens-Frederik Nielsen (file photo).",
+                                      "alt":  "Jens-Frederik Nielsen",
+                                      "url":  "images/2026-12-22-evening/greenland-plan.jpg",
+                                      "credit":  "Christian Ursilva, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Aerial view of the US base at Pituffik, formerly Thule Air Base (file photo).",
+                                       "alt":  "Aerial view of Pituffik Space Base",
+                                       "url":  "images/2026-12-22-evening/greenland-plan-2.jpg",
+                                       "credit":  "Unknown author, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/21/greenland-made-contingency-plan-for-possible-kidnap-of-pm-during-us-tensions"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "eu-chip-matchact",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ai",
+                                     "chips",
+                                     "eu",
+                                     "trade"
+                                 ],
+                        "headline":  "EU Urges US to Rethink AI Chip Export Law That Reaches Allies",
+                        "deck":  "Ursula von der Leyen says there is a \u0027window of opportunity\u0027 before the MATCH Act enters into force",
+                        "body":  [
+                                     "European Commission President Ursula von der Leyen said the EU regrets Congress\u0027s adoption of the MATCH Act, which tightens export controls on AI-critical chips and could force allies to tighten their own.",
+                                     "The European Parliament\u0027s trade chair called it a \u0027red line\u0027. The bill goes to President Trump, who has voiced reservations about restricting chip exports."
+                                 ],
+                        "article":  [
+                                        "The European Union has criticised a US law tightening controls on advanced chips. Commission President Ursula von der Leyen wrote on X: \"We regret the adoption by the US Congress of the MATCH Act.\" She objected that it brings extraterritorial controls \"even on its closest partners\" and added that \"before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground\", Euronews reported on 22 December.",
+                                        "The EU statement says extraterritorial controls run against the transatlantic partnership and shared economic security goals, and that multilateral cooperation is \"the most appropriate and effective way\" to handle proliferation risks.",
+                                        "The House passed the package 331 to 0 on Monday and sent it to the president. CNBC reported that it includes the MATCH Act, which could force US allies to tighten their own chip export controls. ASML said it was concerned the act could \"weaken\" its ability to service machines in China and \"accelerate the development of alternatives\". The Dutch company still plans a 30 per cent increase in DUV immersion capacity in 2027.",
+                                        "Bernd Lange, chair of the European Parliament\u0027s trade committee, said the US had crossed a \"red line\" and called the measure \"a massive infringement of our political and economic sovereignty\".",
+                                        "Chip shares fell on Tuesday: AMD dropped 6 per cent, Intel more than 4 per cent, Nvidia 4 per cent and Micron close to 4 per cent. The Philadelphia semiconductor index is still up nearly 35 per cent this year. On Monday, Wall Street and European markets had closed higher. Euronews said the move risks Chinese retaliation as the US and China compete on AI. Trump has voiced reservations about restricting chip exports."
+                                    ],
+                        "context":  "The US restricts sales of advanced chips to China. The new law follows a scandal over Nvidia chips allegedly diverted to China.",
+                        "perspectives":  "US lawmakers of both parties, who passed the bill unanimously in the House, say tighter controls protect national security. The EU and chip firms such as ASML say the extraterritorial reach harms allies and industry.",
+                        "image":  {
+                                      "caption":  "European Commission President Ursula von der Leyen (file photo).",
+                                      "alt":  "Ursula von der Leyen",
+                                      "url":  "images/2026-12-22-evening/eu-chip-matchact.jpg",
+                                      "credit":  "European People\u0027s Party, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "ASML\u0027s headquarters in Veldhoven, the Netherlands (file photo).",
+                                       "alt":  "ASML headquarters",
+                                       "url":  "images/2026-12-22-evening/eu-chip-matchact-2.jpg",
+                                       "credit":  "Johfrael, CC BY 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nvidia-downgrade",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ai",
+                                     "nvidia",
+                                     "chips",
+                                     "markets"
+                                 ],
+                        "headline":  "S\u0026P Cuts Nvidia\u0027s Credit Rating, Citing Possible Export-Control Violations",
+                        "deck":  "The agency moved the rating to AA- from AA with a negative outlook; shares fell almost 5 per cent",
+                        "body":  [
+                                     "S\u0026P Global Ratings lowered Nvidia\u0027s long-term credit rating one notch to AA- from AA, with a negative outlook, citing potential export-control violations, ongoing investigations and \u0027deficiencies in executive oversight\u0027.",
+                                     "Shares fell about 4.7 per cent. The rating remains high-grade investment quality."
+                                 ],
+                        "article":  [
+                                        "S\u0026P Global Ratings has cut Nvidia\u0027s long-term credit rating one notch, from AA to AA-, with a negative outlook. CNBC reported on Tuesday that S\u0026P said the company\u0027s fundamentals \"remain strong but potential export-control violations and ongoing investigations pose downside credit risks\", and also cited \"deficiencies in executive oversight\". The new rating is still high-grade investment quality.",
+                                        "S\u0026P said a further downgrade is possible if the investigations show that Nvidia\u0027s reputation or business was materially impaired. Nvidia did not respond immediately. Its shares fell 4.7 per cent on the day. The cost of insuring Nvidia\u0027s debt rose: five-year credit default swaps were up 123 basis points at 1,256.56, and its 4.5 per cent bond due in 2031 yielded 5.678 per cent.",
+                                        "Ken Mahoney, chief executive of Mahoney Asset Management, said the move \"undercuts\" the assumption that Nvidia\u0027s balance sheet is a cushion, and warned other chipmakers could face tougher credit terms.",
+                                        "The background is a scandal that began in November. Chief executive Jensen Huang resigned on 12 November amid revelations about an affair, including with a woman alleged to be a Chinese spy, and was reinstated less than two weeks later. Huang testified to Senate and House committees. Senator Ruben Gallego accused him of selling out his country. Huang admitted the affair with Alice Huang but said he did not believe she was a Chinese intelligence asset. Her Singapore-based firm is suspected of diverting chips to China.",
+                                        "S\u0026P put the rating on CreditWatch negative in late November. It also points to the risk from Nvidia\u0027s financing of AI cloud providers such as CoreWeave, which recently did a $3 billion equity offering and a $4.3 billion term loan.",
+                                        "The downgrade came on a day when chip shares fell broadly after Congress passed a bill tightening AI chip export controls."
+                                    ],
+                        "context":  "Nvidia makes the processors that power most AI systems and is among the world\u0027s most valuable companies. US officials have restricted the sale of its most advanced chips to China.",
+                        "image":  {
+                                      "caption":  "Nvidia\u0027s headquarters in Santa Clara, California (file photo).",
+                                      "alt":  "Nvidia headquarters",
+                                      "url":  "images/2026-12-22-evening/nvidia-downgrade.jpg",
+                                      "credit":  "Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Nvidia chief executive Jensen Huang (file photo).",
+                                       "alt":  "Jensen Huang",
+                                       "url":  "images/2026-12-22-evening/nvidia-downgrade-2.jpg",
+                                       "credit":  "Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "peru-ecuador-elnino",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "el nino",
+                                     "climate",
+                                     "peru",
+                                     "ecuador"
+                                 ],
+                        "headline":  "Mudslides Linked to El Niño Kill at Least 23 in Peru as Ecuador Town Struggles",
+                        "deck":  "A bus and cars were swept into a river in Puno region; in Ecuador the toll in San Vicente has reached 27",
+                        "body":  [
+                                     "At least 23 people died in a mudslide in San Gabán, in Peru\u0027s Puno region, on Monday night after heavy rain linked to El Niño. It is the second such disaster there in five days.",
+                                     "In Ecuador, residents of San Vicente, buried by mud, say aid is insufficient."
+                                 ],
+                        "article":  [
+                                        "At least 23 people were killed in a mudslide at San Gabán in Peru\u0027s Puno region on Monday night, after heavy rain linked to El Niño, France 24 reported with AFP. It is the second such disaster in five days. Marco Vinelli, head of the National Commission for El Niño Risk Management, said rescuers were still searching for survivors.",
+                                        "Transport Minister Angello Tangherlini said five of the dead were children and 120 people were injured. Vehicles on a highway, including two buses, were swept into a river. More than 200 metres of the Peru-Brazil highway collapsed and traffic is suspended. Mayor Antonio Escobar said some survivors broke bus windows to escape while others were carried away by the current. Five days earlier a landslide in Huancavelica killed 25, though authorities did not specifically link it to El Niño.",
+                                        "In Ecuador, the coastal town of San Vicente in Manabí province remains buried in mud after rains, flash floods and a mudslide last week. Residents say aid is insufficient. At least 27 people have died there, including 19 announced on Sunday, and one is still missing. Provincial prefect Leonardo Orlando called the situation \"critical and extremely difficult\". About 250 families \"have lost everything\" and are in shelters, Euronews reported with AP.",
+                                        "Nationwide, downpours since August have killed at least 74 people in Ecuador and affected about 142,000. Ecuador declared a 90-day national emergency last Sunday, with all 24 provinces affected. The EU announced 1.2 million euros in aid, and China, Israel and Germany are also helping.",
+                                        "The UN\u0027s weather agency says this El Niño will peak in January and stay strong for about three months. Peru\u0027s northern arid coast has been hit by what is described as the most intense El Niño on record, and the meteorology service has issued a heavy-rain alert for central and southern highlands until Wednesday."
+                                    ],
+                        "context":  "El Niño is a warming of the Pacific that changes weather worldwide. In South America it typically brings heavy rain to the Pacific coast of Peru and Ecuador.",
+                        "image":  {
+                                      "caption":  "A landslide in Peru in 2018 (file photo; not this event).",
+                                      "alt":  "Landslide in Peru",
+                                      "url":  "images/2026-12-22-evening/peru-ecuador-elnino.jpg",
+                                      "credit":  "Galeria del Ministerio de Defensa del Perú, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The coast of Manabí province in Ecuador (file photo).",
+                                       "alt":  "Coast of Manabí, Ecuador",
+                                       "url":  "images/2026-12-22-evening/peru-ecuador-elnino-2.jpg",
+                                       "credit":  "Ecuador planeta magico, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/live-news/20261222-at-least-23-dead-in-new-peru-mudslide-linked-to-el-nino"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/22/residents-of-ecuador-town-buried-by-mudslide-after-el-nino-rains-say-aid-is-insufficient"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "tube-nye-strike",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "transport",
+                                     "london",
+                                     "strikes",
+                                     "tube"
+                                 ],
+                        "headline":  "Piccadilly Line Staff to Strike on New Year\u0027s Eve Over a Sacking",
+                        "deck":  "The 24-hour TSSA walkout from 4.29pm on 31 December follows a dismissal for gross misconduct",
+                        "body":  [
+                                     "Piccadilly line staff in the TSSA union will strike for 24 hours from 4.29pm on 31 December, in a dispute over the sacking of a colleague.",
+                                     "London Underground says he was dismissed for gross misconduct after being found to have a second job. The union disputes the allegations."
+                                 ],
+                        "article":  [
+                                        "Tube workers on the Piccadilly line will strike on New Year\u0027s Eve, the Independent reported on 22 December. Members of the TSSA union will walk out for 24 hours from 4.29pm on 31 December. The dispute is over the dismissal of a colleague.",
+                                        "London Underground says the man was dismissed for gross misconduct after being found to have a second job. The union disputes the allegations. TSSA general secretary Maryam Eslamdoust said the employer had \"enlisted a team of The Sweeney-style investigators to prepare a secret dossier\".",
+                                        "Lee Stewart of Transport for London called the new strike \"very disappointing\" and said it \"will do nothing but disrupt Londoners and businesses\".",
+                                        "The announcement comes after the RMT union called off a series of 24-hour Tube strikes last week that were due to begin on 17 December. That dispute was over a four-day working week.",
+                                        "New Year\u0027s Eve is one of the busiest nights of the year in London, with large crowds travelling to central London for the fireworks. The Evening Standard reported that parts of central London, including Primrose Hill, will be closed on 31 December.",
+                                        "TfL has not yet said what service it expects to run on the night."
+                                    ],
+                        "context":  "The Piccadilly line links Heathrow Airport with central and north London and is one of the busiest routes on the Underground.",
+                        "perspectives":  "The union says the sacking was unfair and the evidence was gathered in a heavy-handed way. London Underground says the dismissal followed a finding of gross misconduct and that the strike is unjustified.",
+                        "image":  {
+                                      "caption":  "Piccadilly line trains at Rayners Lane (file photo).",
+                                      "alt":  "Piccadilly line trains",
+                                      "url":  "images/2026-12-22-evening/tube-nye-strike.jpg",
+                                      "credit":  "Chris McKenna (Thryduulf), CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The entrance to Piccadilly Circus Underground station (file photo).",
+                                       "alt":  "Piccadilly Circus station entrance",
+                                       "url":  "images/2026-12-22-evening/tube-nye-strike-2.jpg",
+                                       "credit":  "Martin Dunst, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/eve-travel-chaos-looms-tube-170239303.html"
+                                        },
+                                        {
+                                            "name":  "Evening Standard via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/tube-strike-announced-eve-control-085345480.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "squishy-toys",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "consumer",
+                                     "toys",
+                                     "trading standards",
+                                     "christmas"
+                                 ],
+                        "headline":  "More Than 320,000 Unsafe Squishy Toys Blocked at Felixstowe",
+                        "deck":  "Suffolk Trading Standards found potentially harmful chemicals in toys that lacked correct safety labels",
+                        "body":  [
+                                     "Trading standards officers blocked 321,854 potentially unsafe squishy toys at the Port of Felixstowe between 1 April and 30 November, Suffolk County Council said.",
+                                     "Testing found chemicals including xylenes and styrene. Shoppers are urged to buy from reputable retailers."
+                                 ],
+                        "article":  [
+                                        "Suffolk Trading Standards has issued a Christmas warning after blocking 321,854 potentially unsafe squishy toys at the Port of Felixstowe, the UK\u0027s largest container port. The Independent reported on 22 December that the seizures covered 1 April to 30 November 2026.",
+                                        "The items included squishy dumplings, lookalikes of the NeeDoh toy and \"butter\" squishies. Suffolk County Council says testing found potentially harmful chemicals, including xylenes and styrene. Inhaling high levels can cause headaches, dizziness, drowsiness, nausea, confusion and loss of muscle co-ordination, and serious exposure can lead to unconsciousness, coma or respiratory failure.",
+                                        "The toys lacked correct safety labels, and there was no evidence they had been checked against UK toy safety standards.",
+                                        "June Mummery, the council\u0027s cabinet member for public health, thanked trading standards and called sellers\u0027 conduct \"utterly disgraceful\", saying they exploit the toys\u0027 popularity and parents\u0027 wish to make children happy. She said: \"No Christmas present is worth putting a child\u0027s health at risk.\"",
+                                        "Advice for shoppers: buy from reputable retailers; be cautious if the supplier is outside the UK; look for CE or UKCA markings; read warnings; and check the Government\u0027s product safety and recalls notices. Anyone with concerns should stop using the product and report it to trading standards on 0808 223 1133.",
+                                        "No further enforcement steps were described in the report."
+                                    ],
+                        "context":  "Squishy toys are soft, stretchy toys that became a craze among children. Imported lookalikes are a recurring target for trading standards checks.",
+                        "image":  {
+                                      "caption":  "The Port of Felixstowe in Suffolk (file photo).",
+                                      "alt":  "Aerial view of the Port of Felixstowe",
+                                      "url":  "images/2026-12-22-evening/squishy-toys.jpg",
+                                      "credit":  "John Fielding, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A squeezable stress ball, similar in type to squishy toys (file photo).",
+                                       "alt":  "Stress ball",
+                                       "url":  "images/2026-12-22-evening/squishy-toys-2.jpg",
+                                       "credit":  "Lewis Ronald, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/christmas-squishy-toy-warning-issued-115320827.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "energy-mps-250",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cost of living",
+                                     "energy bills",
+                                     "uk politics"
+                                 ],
+                        "headline":  "MPs Call for Extra £250 for Low-Income Households as Price Cap Jumps 26%",
+                        "deck":  "The Energy Security and Net Zero Committee calls the Government\u0027s £100 payment \u0027grossly unfair\u0027",
+                        "body":  [
+                                     "A committee of MPs wants a further £150 for warm home discount households and £100 for pre-payment meter customers. Ofgem\u0027s price cap rises 26 per cent for the three months to March.",
+                                     "The Government says around six million low-income households will receive the £150 Warm Home Discount."
+                                 ],
+                        "article":  [
+                                        "MPs have called for low-income households to receive a further £250 to cover energy bills, ITV News reported on 22 December. The Energy Security and Net Zero Committee wants another £150 for households on the warm home discount and £100 for pre-payment meter customers.",
+                                        "Ofgem\u0027s price cap rises 26 per cent for the three months to March. A typical annual bill paid by direct debit would go from £1,723 to £2,166.",
+                                        "The Government\u0027s own £100 household energy payment goes to households in council tax bands A to D in England. The committee says that will leave about 700,000 low-income households without help, and that 3.5 million wealthier households will receive £350 million, 14 per cent of the funding.",
+                                        "Committee chair Bill Esterson called the plan \"grossly unfair and an ineffective use of taxpayer money\".",
+                                        "A spokeswoman for the Department for Energy Security and Net Zero said: \"around six million low-income households will receive the £150 Warm Home Discount.\"",
+                                        "Citizens Advice says more than 10 million households are worried about paying their bills."
+                                    ],
+                        "context":  "Ofgem sets a cap on the unit price suppliers can charge for gas and electricity in Great Britain and updates it every three months.",
+                        "perspectives":  "The committee says targeting by council tax band misses many poorer households and helps richer ones. The Government says its warm home discount reaches around six million low-income households.",
+                        "image":  {
+                                      "caption":  "Bill Esterson MP, chair of the Energy Security and Net Zero Committee (official portrait).",
+                                      "alt":  "Bill Esterson MP",
+                                      "url":  "images/2026-12-22-evening/energy-mps-250.jpg",
+                                      "credit":  "Richard Townshend, CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Palace of Westminster, home of the Houses of Parliament (file photo).",
+                                       "alt":  "Palace of Westminster",
+                                       "url":  "images/2026-12-22-evening/energy-mps-250-2.jpg",
+                                       "credit":  "ThatsTheBoss, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ITV News via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/mps-call-low-income-households-000100098.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "neso-costs",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "energy",
+                                     "grid",
+                                     "uk politics",
+                                     "cost of living"
+                                 ],
+                        "headline":  "Grid Operator Neso Says It May Need More Cash as Balancing Costs Rise",
+                        "deck":  "The state-owned body says October and November costs were \u0027significantly higher than forecast\u0027",
+                        "body":  [
+                                     "The National Energy System Operator says in its annual report it is likely to need further sources of liquidity before April, from government or higher fees to energy companies.",
+                                     "Balancing costs rose to £3.1bn in the year to March, up 15 per cent. Chief executive Fintan Slye resigned this month."
+                                 ],
+                        "article":  [
+                                        "Neso, which runs Britain\u0027s electricity grid, has said it is \"likely to require further sources of liquidity\" before April, either from the government or from higher fees charged to energy companies. The Guardian reported on 22 December, citing the body\u0027s annual report.",
+                                        "A month earlier the energy department raised Neso\u0027s working capital from £700 million to £1.7 billion. Neso says balancing costs were \"significantly higher than forecast\" in October and November, but remains \"confident that sufficient liquidity can be maintained\" after talks with the department.",
+                                        "Balancing costs reached £3.1 billion in the year to March, up 15 per cent from £2.7 billion, before this autumn\u0027s rises. Neso\u0027s share of an average domestic electricity bill rose to £9.32 from £6.46.",
+                                        "Chief executive Fintan Slye resigned abruptly this month after eight years. The government found Britain came closer to a summer blackout than Neso had claimed. An external law firm investigated whistleblower claims of a cover-up of blackout risk; Neso says no allegations were substantiated, but the firm found serious governance problems. Executives gave up potential bonuses worth almost £0.5 million. Chair Paul Golby told MPs the organisation needs \"cultural change\". Chief operating officer Kayte O\u0027Neill is in charge until a new boss is found.",
+                                        "The cost rise is driven by bottlenecks. Windfarms in Scotland are paid to switch off because wires cannot carry the power south, while gas and biomass plants are paid steeply when supply is short. \"Margin notices\" can cost 10 times the normal rate, and this month brought the first one for a morning period.",
+                                        "Neso moved from National Grid to public ownership in late 2024."
+                                    ],
+                        "context":  "Neso must keep electricity supply and demand in balance second by second. The costs of doing so are passed on to consumers through bills.",
+                        "image":  {
+                                      "caption":  "Whitelee wind farm in Scotland, where turbines can be paid to switch off when the grid cannot carry their power (file photo).",
+                                      "alt":  "Whitelee wind farm",
+                                      "url":  "images/2026-12-22-evening/neso-costs.jpg",
+                                      "credit":  "Bjmullan, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A high-voltage transmission tower (file photo).",
+                                       "alt":  "Electricity transmission tower",
+                                       "url":  "images/2026-12-22-evening/neso-costs-2.jpg",
+                                       "credit":  "Novoklimov, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/uk-grid-operator-says-may-193242335.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "trump-bbc-sanctions",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "bbc",
+                                     "trump",
+                                     "media",
+                                     "legal"
+                                 ],
+                        "headline":  "Trump Asks Judge to Sanction the BBC in $10bn Defamation Case",
+                        "deck":  "The BBC had itself sought sanctions, which could lead to the case being dismissed; Trump is due to be questioned under oath in January",
+                        "body":  [
+                                     "Donald Trump has asked the court to sanction the BBC and its lawyers and award his legal fees in his $10bn defamation case, accusing them of continuous blatant disregard for the court\u0027s disclosure ruling.",
+                                     "The BBC had itself sought sanctions, arguing Trump answered \u0027denied\u0027 to every question about his 6 January 2021 speech."
+                                 ],
+                        "article":  [
+                                        "Donald Trump has asked a US court to sanction the BBC and its lawyers and to award his legal fees in his $10 billion (£7.5 billion) defamation case, the Telegraph reported on 22 December. The filing, made on Saturday, accuses the broadcaster of \"continuous blatant disregard\" for the court\u0027s disclosure ruling. It asks the court to strike the BBC\u0027s own motion, and says the BBC skipped mandatory talks before going to court.",
+                                        "The BBC had sought sanctions, which could lead to the case\u0027s dismissal. It argues that Trump answered \"denied\" to every question about his 6 January 2021 speech, including basic facts such as that he mentioned Mike Pence.",
+                                        "The case stems from a Panorama programme that spliced Trump\u0027s speech, so that he seemed to say \"we fight like hell\" after saying \"walk down to the Capitol\". In fact he urged peaceful protest at another point. The BBC apologised, calling it an \"error of judgment\". The scandal led to the resignations of director-general Tim Davie and news chief Deborah Turness. Trump sued last December, and the BBC lost an appeal to have the case thrown out on 1 December.",
+                                        "Next, Trump will be questioned under oath for two days, on 19 and 20 January, from 10am local time. A judge earlier ruled the deposition may be filmed over his lawyers\u0027 objections; the Telegraph said it is unclear whether that ruling still stands.",
+                                        "The BBC has said it will defend the case. The motions are procedural and no finding has been made on the merits."
+                                    ],
+                        "context":  "The BBC is funded largely by the UK licence fee. The row over the Panorama edit began with a leaked internal memo and led to the biggest leadership change at the corporation in years.",
+                        "perspectives":  "Trump\u0027s side says the BBC has ignored the court\u0027s disclosure ruling. The BBC says Trump has refused to engage with basic factual questions. Both have asked for sanctions.",
+                        "image":  {
+                                      "caption":  "President Donald Trump (official portrait).",
+                                      "alt":  "Donald Trump",
+                                      "url":  "images/2026-12-22-evening/trump-bbc-sanctions.jpg",
+                                      "credit":  "Daniel Torok, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "BBC Broadcasting House in London (file photo).",
+                                       "alt":  "BBC Broadcasting House",
+                                       "url":  "images/2026-12-22-evening/trump-bbc-sanctions-2.jpg",
+                                       "credit":  "Alexander Svensson, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Telegraph via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/trump-asks-judge-sanction-bbc-170355371.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "burnham-china",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "uk politics",
+                                     "andy burnham",
+                                     "china"
+                                 ],
+                        "headline":  "Burnham Praises the \u0027Clarity\u0027 of China\u0027s Direction in Podcast Interview",
+                        "deck":  "The prime minister said Britain has been \u0027stumbling a little\u0027 since Brexit and defended a primary-school phone ban",
+                        "body":  [
+                                     "Prime Minister Andy Burnham told the Parenting Hell podcast that he met Xi Jinping at the G20 in Miami last week and that clear planning \u0027matters\u0027, saying Britain has lacked a sense of where it is going.",
+                                     "He defended a proposed ban on smartphones in primary schools, comparing allowing them to buying children cigarettes."
+                                 ],
+                        "article":  [
+                                        "Prime Minister Andy Burnham has said that clarity of direction matters in national planning and that Britain has lacked it, in a podcast released on Tuesday. The Independent reported his comments on 22 December.",
+                                        "He appeared on Parenting Hell, hosted by Josh Widdicombe and Rob Beckett. He said he met Xi Jinping at the G20 in Miami last week and that Xi opened by saying China was ending its 15th five-year plan. Burnham quipped that he was \"doing double time, I\u0027m doing the ten-year plan\". He said: \"clear matters\" and that Britain had been \"stumbling a little\" since Brexit, asking \"where is Britain going?\".",
+                                        "Asked to compare himself with Margaret Thatcher, who was in office for eleven years, he said she had a clear direction. He added: \"She did - and I\u0027ve just undone it.\"",
+                                        "He defended a proposed ban on smartphones in primary schools, saying giving children one is \"a bit like\" buying them cigarettes.",
+                                        "The \"Plan for Britain\", outlined last Thursday, builds on his September Labour conference speech. The Independent describes it as the most left-wing agenda since the 1970s. Its contents include a senate of regions and nations to replace the Lords, a £60 billion council housing fund, a 60p-a-mile cap on long-distance train fares and nationalising failing water companies.",
+                                        "The Independent notes that China is a one-party state with a record of criticised human rights practices. No next steps were set out in the report."
+                                    ],
+                        "context":  "China\u0027s five-year plans set national economic goals. Burnham has said he wants a ten-year plan for Britain, which the Government outlined last week.",
+                        "image":  {
+                                      "caption":  "Prime Minister Andy Burnham (official portrait).",
+                                      "alt":  "Andy Burnham",
+                                      "url":  "images/2026-12-22-evening/burnham-china.jpg",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Xi Jinping meeting a visiting British leader in Beijing (file photo).",
+                                       "alt":  "Xi Jinping in a meeting",
+                                       "url":  "images/2026-12-22-evening/burnham-china-2.jpg",
+                                       "credit":  "Simon Dawson / No 10 Downing Street, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/burnham-praises-china-clarity-direction-165825326.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "maradona-verdict",
+                        "topic":  "Sport",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "maradona",
+                                     "argentina",
+                                     "football",
+                                     "court"
+                                 ],
+                        "headline":  "Maradona\u0027s Medical Team Sentenced to Up to 10 Years Over His Death",
+                        "deck":  "Three were convicted of homicide with conditional intent; none will go to prison until appeals are exhausted",
+                        "body":  [
+                                     "A court in San Isidro, near Buenos Aires, sentenced three members of Diego Maradona\u0027s medical team to between 8 and 10 years for homicide with conditional intent over his death in 2020.",
+                                     "Three others received lesser sentences for involuntary manslaughter. The defendants can appeal."
+                                 ],
+                        "article":  [
+                                        "A court in San Isidro, near Buenos Aires, on Tuesday sentenced three of Diego Maradona\u0027s medical team to between 8 and 10 years in prison over his death, Al Jazeera reported, citing AFP. Maradona died aged 60 on 25 November 2020 of a heart attack and pulmonary oedema while convalescing at home after surgery to remove a brain blood clot.",
+                                        "The three were convicted of homicide with conditional intent, meaning they acted, or failed to act, knowing their decisions could lead to his death. Personal physician Leopoldo Luque received 10 years and a 10-year ban from practising medicine. Psychiatrist Agustina Cosachov received 9 years and a 9-year ban. Nancy Forlini, coordinator for his medical provider, received 8 years and an 8-year ban. The state had sought up to 12 years.",
+                                        "Three others were convicted of the lesser charge of involuntary manslaughter: psychologist Carlos Díaz got four years, and nursing coordinator Mariano Perrone and nurse Ricardo Almirón each got three years suspended, Euronews reported. A doctor, Pedro Di Spagna, was acquitted after charges were dropped, and a further nurse will face a separate jury trial.",
+                                        "Prosecutor Patricio Ferrari said the rented house should have been \"like a hospital ward set-up\" and called the arrangement \"the most inadequate and reckless arrangement for medical care ever\". Family testimony described a house lacking a defibrillator and adequate sanitary conditions. The defendants blamed one another.",
+                                        "Maradona\u0027s daughter Dalma said he could finally \"rest in peace\". None of the defendants goes to prison until appeals are exhausted. A first trial was annulled in 2025 after a judge took part in an unauthorised documentary, and the retrial lasted eight months.",
+                                        "Maradona captained Argentina to the 1986 World Cup."
+                                    ],
+                        "context":  "Maradona is regarded as one of football\u0027s greatest players. His death prompted national mourning in Argentina and a long investigation into his care.",
+                        "image":  {
+                                      "caption":  "Argentina celebrating a World Cup win, with Diego Maradona (file photo).",
+                                      "alt":  "Argentina team celebrating with Maradona",
+                                      "url":  "images/2026-12-22-evening/maradona-verdict.jpg",
+                                      "credit":  "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "San Isidro, near Buenos Aires, where the trial was held (file photo).",
+                                       "alt":  "Aerial view of San Isidro",
+                                       "url":  "images/2026-12-22-evening/maradona-verdict-2.jpg",
+                                       "credit":  "ALMORALBERTO, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "brook-eubank",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "boxing",
+                                     "kell brook",
+                                     "chris eubank jr"
+                                 ],
+                        "headline":  "Kell Brook Comes Out of Retirement to Fight Chris Eubank Jr in March",
+                        "deck":  "The super-middleweight bout is on 6 March at the AO Arena in Manchester",
+                        "body":  [
+                                     "Kell Brook, 40, has come out of retirement to fight Chris Eubank Jr, 37, at super-middleweight on 6 March at the AO Arena, Manchester. It is Brook\u0027s first fight since beating Amir Khan in 2022.",
+                                     "Brook said: \u0027I\u0027m ready to expose Eubank for what he really is.\u0027 Eubank said: \u0027Some things are worth waiting for.\u0027"
+                                 ],
+                        "article":  [
+                                        "Kell Brook will fight Chris Eubank Jr on 6 March at the AO Arena in Manchester, Sky Sports reported on 22 December. Brook is 40 and has not fought since beating Amir Khan in 2022. Eubank Jr is 37 and sat out this year after losing to Conor Benn in their second fight. He moves up to 168lbs for the contest.",
+                                        "Brook said: \"I\u0027m glad Eubank has finally found his pen and signed to fight me.\" He added that \"for me it\u0027s personal\" and that he would \"expose Eubank for what he really is\". Eubank replied: \"Some things are worth waiting for. On March 6, we\u0027ll settle this once and for all.\"",
+                                        "Brook became welterweight world champion by beating Shawn Porter in 2014. He had one middleweight bout, which Gennadiy Golovkin stopped. He lost his IBF belt to Errol Spence and challenged Terence Crawford in 2020.",
+                                        "Eubank Jr moves up to 168lbs for the contest, and the bout is the first announced for either man since Brook\u0027s retirement."
+                                    ],
+                        "context":  "Brook and Eubank Jr were long-time rivals in the British boxing scene but never fought during their prime years.",
+                        "image":  {
+                                      "caption":  "Kell Brook (file photo).",
+                                      "alt":  "Kell Brook",
+                                      "url":  "images/2026-12-22-evening/brook-eubank.jpg",
+                                      "credit":  "Mashrul Amin, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Chris Eubank Jr (file photo).",
+                                       "alt":  "Chris Eubank Jr",
+                                       "url":  "images/2026-12-22-evening/brook-eubank-2.jpg",
+                                       "credit":  "Csjphotography123, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/boxing/news/13626868/kell-brook-comes-out-of-retirement-to-fight-chris-eubank-jr-in-super-middleweight-bout-on-march-6-in-manchester"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "frankie-valli",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "music",
+                                     "obituary",
+                                     "frankie valli",
+                                     "four seasons"
+                                 ],
+                        "headline":  "Frankie Valli, Four Seasons Singer With the Famous Falsetto, Dies Aged 92",
+                        "deck":  "The group\u0027s hits included \u0027Sherry\u0027, \u0027Big Girls Don\u0027t Cry\u0027 and \u0027December, 1963 (Oh, What a Night)\u0027",
+                        "body":  [
+                                     "Frankie Valli, lead singer of The Four Seasons, died on Sunday aged 92, his family and the group\u0027s organisation announced. No cause was given.",
+                                     "His family said he had \u0027a voice that became part of the soundtrack of generations\u0027. The musical Jersey Boys told the group\u0027s story."
+                                 ],
+                        "article":  [
+                                        "Frankie Valli, the lead singer of The Four Seasons known for his falsetto, died on Sunday 20 December aged 92, according to a statement from his family and The Four Seasons Organization, reported by AFP and France 24. No cause was given. People magazine reported earlier this month that he was in intensive care in Los Angeles.",
+                                        "The family statement described \"a voice that became part of the soundtrack of generations\".",
+                                        "He was born Francesco Castelluccio on 3 May 1934 in Newark, New Jersey, and was inspired by Frank Sinatra. The actor Joe Pesci introduced him to the songwriter Bob Gaudio. The group\u0027s hits included \"Sherry\", \"Walk Like a Man\", \"Big Girls Don\u0027t Cry\", \"December, 1963 (Oh, What a Night)\" and \"Who Loves You\". As a solo artist he had \"Can\u0027t Take My Eyes Off You\" and the title song of the film \"Grease\".",
+                                        "In the 1970s he had an inner-ear ailment and heavy group debts. In 1980 his stepdaughter died in a car crash, and another daughter died of an overdose six months later. He had four wives and four children.",
+                                        "The group entered the Rock and Roll Hall of Fame in 1990. He never won a competitive Grammy but received a lifetime achievement award. The musical \"Jersey Boys\", which opened in 2005, ran for nearly two decades on Broadway."
+                                    ],
+                        "context":  "The Four Seasons were among the best-selling American groups of the 1960s, and Valli\u0027s falsetto became their trademark.",
+                        "image":  {
+                                      "caption":  "Frankie Valli performing in Liverpool (file photo).",
+                                      "alt":  "Frankie Valli on stage",
+                                      "url":  "images/2026-12-22-evening/frankie-valli.jpg",
+                                      "credit":  "NewShirtAgency, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Four Seasons in 1966 (file photo).",
+                                       "alt":  "The Four Seasons in 1966",
+                                       "url":  "images/2026-12-22-evening/frankie-valli-2.png",
+                                       "credit":  "Philips Records, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts-round-two",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "alexandra palace"
+                                 ],
+                        "headline":  "Bunting and Hood Book Darts Third-Round Places as Gurney Fights Back",
+                        "deck":  "Daryl Gurney came from 2-0 down, and Niels Zonneveld won despite missing 19 straight doubles",
+                        "body":  [
+                                     "At Alexandra Palace on Tuesday, Stephen Bunting beat Lukas Wenig 3-0, Justin Hood beat Danny Noppert 3-1, Daryl Gurney came from 2-0 down to beat Mensur Suljovic 3-2, and Niels Zonneveld beat Paolo Nebrida 3-2.",
+                                     "All four go into the last 32."
+                                 ],
+                        "article":  [
+                                        "Four players reached the third round of the World Darts Championship at Alexandra Palace on Tuesday, according to PA Media.",
+                                        "Stephen Bunting, the world number 10 and a 2025 semi-finalist, beat Lukas Wenig 3-0. He opened the third set with a 148 checkout and finished on double two. Wenig missed three darts at double 10 in the second set.",
+                                        "Justin Hood beat Danny Noppert 3-1, landing a 167 finish in the second leg of the first set. Hood had knocked Noppert out last year on his debut run to the quarter-finals. Sky Sports showed Noppert hitting a 130 bullseye checkout in the match.",
+                                        "Daryl Gurney, the number 31 seed, came from 2-0 down to beat Mensur Suljovic 3-2. He won seven of the last eight legs and clinched victory with a 104 checkout.",
+                                        "Niels Zonneveld, the number 26 seed, beat Paolo Nebrida 3-2 after missing 19 consecutive darts at a double.",
+                                        "On Monday evening 17-year-old Archie Self beat Joe Hunt in a comeback, and Callan Rydz beat Nathan Aspinall. Sky Sports says Raymond van Barneveld also won on Tuesday and that Michael Smith plays Gary Anderson next. Bunting returns to the stage after Christmas."
+                                    ],
+                        "context":  "The World Championship runs over Christmas and New Year at Alexandra Palace in London. Round-two matches continue after Christmas.",
+                        "image":  {
+                                      "caption":  "Alexandra Palace in London, the venue for the championship (file photo).",
+                                      "alt":  "Alexandra Palace",
+                                      "url":  "images/2026-12-22-evening/darts-round-two.jpg",
+                                      "credit":  "Jack Rose, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Stephen Bunting (file photo).",
+                                       "alt":  "Stephen Bunting",
+                                       "url":  "images/2026-12-22-evening/darts-round-two-2.jpg",
+                                       "credit":  "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ESPN UK (PA)",
+                                            "url":  "https://www.espn.co.uk/darts/story/_/id/50859085/world-darts-championship-stephen-bunting-justin-hood"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pazuzu-heathrow",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "archaeology",
+                                     "heathrow",
+                                     "border force",
+                                     "antiquities"
+                                 ],
+                        "headline":  "Ancient Stone Head of Demon Pazuzu Seized in a Suitcase at Heathrow",
+                        "deck":  "British Museum experts judged the 10cm head Mesopotamian, from 800 to 500 BC; a second item was a fake",
+                        "body":  [
+                                     "Border Force officers at Heathrow found a stone head of the Mesopotamian demon Pazuzu in the suitcase of a passenger travelling to Dubai. British Museum experts judged it to date from 800 to 500 BC.",
+                                     "The passenger said he bought it from a market stall. UK law requires an export licence for cultural objects leaving Britain."
+                                 ],
+                        "article":  [
+                                        "Border Force officers at Heathrow found an ancient stone head of the Mesopotamian demon Pazuzu in the suitcase of a passenger travelling to Dubai, the Telegraph reported on 22 December. The seizure was on 20 November. The passenger said he had bought it from a market stall.",
+                                        "Pazuzu, king of the wind demons, inspired the demon in the film The Exorcist. British Museum Middle East experts judged the head to be Mesopotamian, from 800 to 500 BC. It is about 10 centimetres tall, weighs about 4 kilograms and is said to be worth at least £100,000.",
+                                        "A second item, an apparent Assyrian stone boat, was a \"sophisticated fake\".",
+                                        "UK law requires an export licence for cultural objects leaving Britain. Danny Hewitt of Border Force said: \"Behind items like this can be criminals who treat history as a commodity.\" Migration minister Jo White said: \"Those who steal artefacts steal history, and they must be stopped.\"",
+                                        "In 2019 the same Border Force team seized two trunks containing 190 apparent Mesopotamian items that turned out to be fakes."
+                                    ],
+                        "context":  "The illegal trade in antiquities is worth billions of pounds a year. Objects from Iraq and Syria have been looted and smuggled since the 1990s.",
+                        "image":  {
+                                      "caption":  "A Pazuzu figure from Assyria, first millennium BC (file photo; not the seized head).",
+                                      "alt":  "Pazuzu demon figure",
+                                      "url":  "images/2026-12-22-evening/pazuzu-heathrow.jpg",
+                                      "credit":  "Unknown authorUnknown author, CC BY 2.5, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Heathrow Airport, where the head was found (file photo).",
+                                       "alt":  "Heathrow Airport",
+                                       "url":  "images/2026-12-22-evening/pazuzu-heathrow-2.jpg",
+                                       "credit":  "Konstantin Von Wedelstaedt, GFDL 1.2, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Telegraph via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/ancient-stone-head-mesopotamian-demon-194700777.html"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "First Jade Eagle Found at China\u0027s Shimao Stone City",
+                       "text":  "Archaeologists excavating a cemetery beside the central platform at Shimao, Shaanxi, found a jade ornament showing an eagle in shallow relief and cloud scrolls, about 4,000 years old. The Shaanxi Provincial Institute of Archaeology says it is the first jade eagle at the site.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/4000-year-old-jade-eagle-reveals-ritual-beliefs-at-chinas-shimao-stone-city/160434"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Latvia Completes Its First Underwater Archaeological Dig",
+                       "text":  "Researchers excavating Cepurite Island in Lake Indzers found a cultural layer about half a metre thick and pottery mostly from the second half of the first millennium AD. A bone spear for large fish was provisionally dated to the Mesolithic.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/latvias-first-underwater-archaeological-excavation-reveals-unusual-ancient-settlement/160431"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "4,500-Year-Old Fortification Uncovered in Southern Spain",
+                       "text":  "The University of Granada says more than 45 metres of wall, standing almost 3 metres high in places, has been found at Cerro de la Virgen in Orce. It was built about 2550 to 2500 BC, and digging has resumed after more than two decades.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/4500-year-old-monumental-fortification-uncovered-in-southern-spain/160427"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "neutral",
+                       "headline":  "250-Year-Old Toothbrush Found Under Potsdam Palace May Have Been Frederick the Great\u0027s",
+                       "text":  "A 9cm bone toothbrush with pig bristles was found in a cellar under the New Palace in 2017. There is no direct evidence linking it to Frederick, and DNA testing has not been done.",
+                       "source":  {
+                                      "name":  "HeritageDaily",
+                                      "url":  "https://www.heritagedaily.com/2026/12/250-year-old-toothbrush-may-have-belonged-to-frederick-the-great/160437"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "neutral",
+                       "headline":  "Muscle Loss With Age Linked to 42% Higher Dementia Risk",
+                       "text":  "A review of more than 80 cohort studies by Curtin University researchers found sarcopenia was linked to a 42 per cent higher risk of dementia. The authors say it does not mean older people should gain weight.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261215075926.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Blood Test May Flag Cancer Drug Resistance Months Before Scans",
+                       "text":  "A study of 48 patients at Hospital Sírio-Libanês in São Paulo found resistance mutations in lung cancer on average about 167 days before imaging showed progression. The sample was small and survival benefit was not tested.",
+                       "source":  {
+                                      "name":  "Medical Xpress",
+                                      "url":  "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Bacteria-Powered Computer Gets More Powerful as It Grows",
+                       "text":  "McGill University researchers encoded a maths problem as a network of tiny channels and let multiplying bacteria explore the routes in parallel. Senior author Dan Nicolau says it is meant to complement electronic and quantum computers.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "DNA Reveals a Wealth of Tiny Animals in Antarctic Seabed",
+                       "text":  "Sampling in the Ross Sea turned up 747 distinct animal sequence variants, 582 of them tiny permanent seabed dwellers such as roundworms and tardigrades. Most are undescribed species.",
+                       "source":  {
+                                      "name":  "Phys.org",
+                                      "url":  "https://phys.org/news/2026-12-dna-reveals-wealth-tiny-animals.html"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "US Approves $12bn Missile-Warning System Sale to Saudi Arabia",
+                       "text":  "The State Department approved the sale of ballistic missile warning satellites, ground stations and training. Congress has 30 days to object. The sale follows Houthi attacks on Saudi targets, including an October strike on Riyadh\u0027s airport.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "US Holds Military Drills Near Cuba as Rubio Announces New Sanctions",
+                       "text":  "US Southern Command says it is running maritime and amphibious training in the Caribbean, including near Guantanamo Bay. Marco Rubio announced sanctions on five individuals and 11 entities. Cuba\u0027s president warned it would be hell on earth for invaders.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "UN Raises 2027 Gaza Appeal to $4.6bn",
+                       "text":  "The United Nations raised its appeal for the Palestinian territories to $4.6bn from $4.06bn, as Gazans were said to be struggling to survive, France 24 reported.",
+                       "source":  {
+                                      "name":  "France 24",
+                                      "url":  "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "negative",
+                       "headline":  "Spain\u0027s Supreme Court Upholds Rubiales Sexual Assault Conviction",
+                       "text":  "The court confirmed the conviction of former football federation chief Luis Rubiales over the kiss on Jenni Hermoso at the 2023 World Cup, with a €10,800 fine. One judge dissented, saying the kiss was not sexual in nature.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Sam Kerr Rejoins Chelsea Women on 3½-Year Deal",
+                       "text":  "The 33-year-old striker returns six months after leaving for Gotham FC. The move becomes official when the January registration window opens.",
+                       "source":  {
+                                      "name":  "ESPN UK",
+                                      "url":  "https://www.espn.co.uk/football/story/_/id/50858776/sam-kerr-transfer-chelsea-wsl-gotham-fc"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "F1 Champion Kimi Antonelli Meets Pope Leo XIV and Giorgia Meloni",
+                       "text":  "The 20-year-old Mercedes driver, Italy\u0027s first F1 champion since 1953, gave the Pope a signed helmet. The Pope invited him to Chicago.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Hussain Would Keep Debutant Asa Tribe for Second South Africa Test",
+                       "text":  "England lead the series 1-0 after winning the first Test in Johannesburg by 218 runs. Tribe, 22, made 56 on debut. The second Test is at Centurion from 26 December.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/cricket/news/13626890/nasser-hussain-would-keep-asa-tribe-in-england-side-for-second-south-africa-test-after-debut-reminiscent-of-michael-vaughans"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Minister Orders Investigation Into Surrey Support for Children With Severe Mental Health Needs",
+                       "text":  "Schools minister Georgia Gould has asked Department for Education teams to investigate Surrey County Council after pressure from Lib Dem MP Chris Coghlan and reporting by the Independent. Surrey says inspectors found positive experiences for many children.",
+                       "source":  {
+                                      "name":  "The Independent via Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/minister-orders-investigation-independent-exposes-153750728.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "positive",
+                       "headline":  "Northern Ireland Parties Accept £1.5bn Budget Offer",
+                       "text":  "Northern Ireland Secretary Sir Chris Bryant welcomed all four Executive parties accepting the three-year offer. The Executive must agree and legislate for a multi-year budget before the pre-election period to secure the funding.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Judges Publish AI Guide for Employment Tribunal Claimants",
+                       "text":  "An 18-page guide with 20 standard prompts is aimed at people without lawyers. Tribunal president Judge Barry Clarke said AI can improve access to justice but may produce material that is wrong. A record 53,161 claims were made in 2025-26.",
+                       "source":  {
+                                      "name":  "The Telegraph via Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/judges-advise-workers-ai-sue-164625001.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "neutral",
+                       "headline":  "Scientists Warn Christmas Trees May Carry an Invasive Aphid",
+                       "text":  "Polish researchers say the North American aphid Cinara curvipes may be spreading through the Christmas tree trade. They advise inspecting the trunk and lower branches before bringing a tree indoors.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/22/is-your-christmas-tree-carrying-an-invasive-species-scientists-issue-warning"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "US Chip Shares Slide as Nasdaq Falls for First Time in Five Days",
+                       "text":  "Intraday on Tuesday the Nasdaq was down 1.3 per cent and the S\u0026P 500 down 0.6 per cent as chip stocks reacted to the new export restriction bill, CNBC reported. US consumer confidence fell to 92.2 in December from 102.4.",
+                       "source":  {
+                                      "name":  "CNBC",
+                                      "url":  "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+                                  }
+                   }
+               ]
+}
