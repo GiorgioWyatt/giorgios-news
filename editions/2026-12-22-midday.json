@@ -1,0 +1,1815 @@
+{
+    "label":  "Midday Edition",
+    "number":  21,
+    "publishedAt":  "2026-12-22T15:48:55+00:00",
+    "stories":  [
+                    {
+                        "id":  "saqqara-prince-shaft",
+                        "lead":  true,
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient egypt",
+                                     "saqqara"
+                                 ],
+                        "headline":  "Burial Shaft Linked to Ramesses II\u0027s Son Unveiled at Saqqara",
+                        "deck":  "Egyptian officials say the 11-metre shaft held three sarcophagi, including that of Queen Isetnofret",
+                        "body":  [
+                                     "Egypt unveiled a newly found burial shaft at Saqqara, south of Cairo, on Monday. Prime Minister Mostafa Madbouly said it belonged to Prince Khaemwaset, a son of Ramesses II.",
+                                     "The shaft is 11 metres deep and contained three sarcophagi, officials said: one for Queen Isetnofret and two for the prince."
+                                 ],
+                        "article":  [
+                                        "Egypt presented a newly discovered burial shaft at Saqqara, south of Cairo, on Monday 21 December. Prime Minister Mostafa Madbouly said the shaft belonged to Prince Khaemwaset, a son of the pharaoh Ramesses II.",
+                                        "The shaft is about 11 metres (36 feet) deep. According to the accounts of the announcement, its chamber held three sarcophagi: one for Queen Isetnofret and two for Khaemwaset himself. Another sarcophagus and remains were found beneath the ramp leading into the shaft.",
+                                        "Hisham el-Leithy, secretary-general of the Supreme Council of Antiquities, said a joint team from the council and a local university had worked at the site for five years and made the find about two months ago. Tourism and Antiquities Minister Sherif Fathy inspected the shaft on Sunday.",
+                                        "Khaemwaset is often described by scholars as a pioneering figure. Egyptologist Monica Hanna told the Associated Press that he restored the monuments of earlier rulers, which is why some call him the first Egyptologist.",
+                                        "The discovery lies in the Tabbet al-Geish area of South Saqqara, which has been less excavated than other parts of the necropolis. Hanna said security against looting has improved but that the site remains difficult to guard.",
+                                        "Hanna also cautioned that the importance of the find will be judged by the peer-reviewed scientific publication that follows. It is not yet clear when the shaft will open to visitors or whether artefacts will be moved, because examination is continuing. Minister Fathy said further excavations could yield more."
+                                    ],
+                        "context":  "Saqqara served as the burial ground of the ancient Egyptian capital Memphis and contains pyramids and tombs spanning thousands of years. Ramesses II ruled for around six decades in the 13th century BC.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/saqqara-prince-shaft.jpg",
+                                      "caption":  "A statue of Ramesses II, the pharaoh whose son is linked to the shaft (file photo).",
+                                      "credit":  "Pbuergler, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Statue of Ramesses II in the British Museum"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/saqqara-prince-shaft-2.jpg",
+                                       "caption":  "The step pyramid of Djoser at Saqqara, part of the same necropolis (file photo).",
+                                       "credit":  "Olaf Tausch, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Step pyramid at Saqqara"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "starship-double-catch",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "spacex",
+                                     "starship"
+                                 ],
+                        "headline":  "SpaceX Launches Starship and Catches Booster in Attempt at Double Catch",
+                        "deck":  "The upper stage was due to try its own catch on Tuesday afternoon",
+                        "body":  [
+                                     "SpaceX launched its 124-metre Starship from Texas on Monday and caught the Super Heavy booster with the launch tower\u0027s arms minutes after separation.",
+                                     "The upper stage was to orbit Earth several times, release 24 Starlink satellites and then attempt its own catch. The page reporting the launch did not give that result."
+                                 ],
+                        "article":  [
+                                        "SpaceX launched Starship from its Starbase site in Texas on Monday 21 December, shortly after 3pm local time (2100 GMT). The vehicle stands 124 metres (407 feet) tall.",
+                                        "The Super Heavy booster was caught by the launch tower\u0027s mechanical arms minutes after separating from the upper stage. The upper stage was due to orbit Earth several times and release 24 Starlink satellites, then attempt its own catch on Tuesday afternoon. If both stages are recovered, it would be a first for the vehicle.",
+                                        "In the previous flight, last month, the upper stage was caught for the first time, but the booster catch was abandoned over a fuel issue and the booster splashed down in the Gulf of Mexico, according to France 24.",
+                                        "SpaceX is working on improvements to the heat shield, including curved tiles that reduce heating in the gaps between them. Unresolved challenges include refuelling in orbit: supercooled fuel evaporates in sunlight, and the rate of loss will decide whether the plan is viable.",
+                                        "Starship is central to SpaceX\u0027s Starlink plans and to proposals for orbital data centres. A version is also intended for NASA\u0027s delayed Artemis Moon missions, and Elon Musk wants it for Mars. The next flight, Flight 17, is due to be the first launched from Florida.",
+                                        "At the time of the report the outcome of the upper-stage catch was not known."
+                                    ],
+                        "context":  "Catching boosters with a tower is designed to let SpaceX reuse its rockets rapidly, which the company says is key to cutting launch costs.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/starship-double-catch.jpg",
+                                      "caption":  "A Starship prototype (file photo of an earlier vehicle).",
+                                      "credit":  "DimaLopatin1999, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Starship prototype"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/starship-double-catch-2.jpg",
+                                       "caption":  "A SpaceX Starship at ignition during an earlier test flight (file photo).",
+                                       "credit":  "Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Starship ignition"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "worm-deletes-dna",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "biology",
+                                     "genetics",
+                                     "science"
+                                 ],
+                        "headline":  "Worm Discarded 61% of Its DNA as It Develops, Scientists Find",
+                        "deck":  "Only two cells in the embryo of Auanema rhodense keep the full genome",
+                        "body":  [
+                                     "Researchers report that the roundworm Auanema rhodense cuts away about 61 per cent of its genome during embryonic development.",
+                                     "Only germline cells keep the full set of roughly 180 million DNA letters; body cells keep about 60 million."
+                                 ],
+                        "article":  [
+                                        "A roundworm called Auanema rhodense deletes about 61 per cent of its own DNA as it develops, according to a study published in the Proceedings of the National Academy of Sciences.",
+                                        "Only germline cells, which pass genes to the next generation, keep the full genome of about 180 million DNA letters. Body cells keep about 60 million. DNA is cut at 28 precise sites, which splits the worm\u0027s seven chromosomes into 14. Most of the removal is complete by the roughly 30-cell stage of the embryo, and just two cells keep the full genome.",
+                                        "The discarded DNA is mostly repetitive remnants of jumping genes and holds only 3 per cent of the worm\u0027s genes. For comparison, the worm Oscheius tipulae removes 0.6 per cent of its genome, and three Caenorhabditis species remove 0.7 to 2.3 per cent.",
+                                        "Professor Andre Pires da Silva of the University of Warwick led the work with the Wellcome Sanger Institute, where Mark Blaxter\u0027s group took part, and Stanford University.",
+                                        "The team does not know why the worm does this. They hope the finding could lead to tools for removing large stretches of DNA."
+                                    ],
+                        "context":  "Most animals keep the same genome in every cell, so large-scale deletion in body cells is rare. Understanding how this worm does it could inform genetic engineering.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/worm-deletes-dna.jpg",
+                                      "caption":  "An adult Caenorhabditis elegans, a related roundworm. The study species, Auanema rhodense, is a different worm.",
+                                      "credit":  "The original uploader was Kbradnam at English Wikipedia. (Original text: Zeynep F. Altun,..., CC BY-SA 2.5, via Wikimedia Commons",
+                                      "alt":  "Microscope view of a roundworm"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/worm-deletes-dna-2.jpg",
+                                       "caption":  "A second view of C. elegans, a related roundworm used in research (file photo).",
+                                       "credit":  "Bob Goldstein, UNC Chapel Hill http://bio.unc.edu/people/faculty/goldstein/, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Roundworm C. elegans under microscope"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "camp-century-warning",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "climate",
+                                     "greenland",
+                                     "ice sheet"
+                                 ],
+                        "headline":  "Cold War Ice Core Shows Greenland Was Ice-Free 416,000 Years Ago",
+                        "deck":  "Sediment from beneath Camp Century points to summers 4.7C warmer than today",
+                        "body":  [
+                                     "Sediment drilled from nearly a mile under the ice at a former US Army base shows the site was ice-free about 416,000 years ago, researchers say.",
+                                     "Summers then were 4.7C warmer than today, and the ice sheet would have retreated more than 60 miles."
+                                 ],
+                        "article":  [
+                                        "Sediment drilled from nearly a mile under the ice at Camp Century, a former US Army base in Greenland, shows the site was ice-free around 416,000 years ago, according to a University at Buffalo study in the journal Climate of the Past.",
+                                        "The team, whose first author is John Michael Aguilar and corresponding author Elizabeth Thomas, estimates summers were 4.7C (8.5F) warmer than today. In that case the ice sheet would have retreated more than 60 miles. They used temperature-sensitive fatty molecules left by bacteria and compared them with molecules in modern Arctic lakes. They believe it is the first numerical estimate of summer land temperature in Greenland for that interval.",
+                                        "Similar summer temperatures 5,000 to 10,000 years ago did not clear the ice, which suggests the duration of warming matters as much as its size.",
+                                        "Thomas notes that today\u0027s warming is more intense, and that IPCC projections give Arctic warming of 3.3 to 10C by 2100.",
+                                        "The samples were taken during the Cold War project known as Project Iceworm, went to Buffalo in 1975, later to Copenhagen, and were rediscovered in a 2018 freezer clear-out."
+                                    ],
+                        "context":  "Greenland\u0027s ice sheet holds enough water to raise global sea levels by several metres if it melted fully, so its past behaviour is closely studied.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/camp-century-warning.png",
+                                      "caption":  "Diagram of the layout of Camp Century in Greenland (file image).",
+                                      "credit":  "Zygerth, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Diagram of Camp Century"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/camp-century-warning-2.jpg",
+                                       "caption":  "A section of Arctic ice core (file photo).",
+                                       "credit":  "Photo by Lonnie Thompson, Byrd Polar Research Center, Ohio State University., Public domain, via Wikimedia Commons",
+                                       "alt":  "Ice core sample"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "little-red-dots-clusters",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "astronomy",
+                                     "james webb"
+                                 ],
+                        "headline":  "Webb\u0027s \u0027Little Red Dots\u0027 May Be Globular Clusters in the Making",
+                        "deck":  "Astronomers propose a short-lived supermassive star at the heart of each one",
+                        "body":  [
+                                     "Astronomers at the University of Texas at Austin propose that the James Webb Space Telescope\u0027s mysterious \u0027Little Red Dots\u0027 are young globular clusters.",
+                                     "The dots appear about 600 million years after the Big Bang and seem to vanish roughly 1.5 billion years later."
+                                 ],
+                        "article":  [
+                                        "Astronomers at the University of Texas at Austin say the \u0027Little Red Dots\u0027 found by the James Webb Space Telescope may be young globular clusters, according to a paper in The Astrophysical Journal Letters.",
+                                        "The dots were discovered in 2022. They appear about 600 million years after the Big Bang and seem to vanish about 1.5 billion years later. The team, led by John Chisholm with Danielle Berg, Mike Boylan-Kolchin and others, proposes that stellar collisions build a supermassive star of hundreds of thousands of solar masses at a cluster\u0027s centre. Such a star would be short-lived, so once it dies the object stops looking like a dot while the cluster survives.",
+                                        "The idea could also explain the odd chemistry of old globular clusters, which have high helium, nitrogen, sodium and aluminium and low carbon, oxygen and magnesium. About 150 globular clusters are known in the Milky Way.",
+                                        "Boylan-Kolchin said there is no single smoking gun. A rival explanation, that the dots are black holes, remains in play."
+                                    ],
+                        "context":  "Globular clusters are dense balls of old stars; how the first ones formed is a long-standing puzzle.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/little-red-dots-clusters.jpg",
+                                      "caption":  "A Little Red Dot galaxy seen by Webb (file image).",
+                                      "credit":  "Jorryt Matthee, Rohan P. Naidu, Gabriel Brammer, John Chisholm, Anna-Christina Eilers, And..., CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Little red dot galaxy"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/little-red-dots-clusters-2.jpg",
+                                       "caption":  "Messier 2, a globular cluster in the Milky Way (file photo).",
+                                       "credit":  "NASA Hubble, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Globular cluster M2"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "speech-clock",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "health",
+                                     "ageing",
+                                     "dementia",
+                                     "ai"
+                                 ],
+                        "headline":  "Machine-Learning \u0027Speech Clock\u0027 Estimates How Fast Brain and Body Age",
+                        "deck":  "Study of 2,928 people in Latin America links speech patterns to brain age and dementia markers",
+                        "body":  [
+                                     "Researchers have built a machine-learning \u0027speech clock\u0027 that estimates age from features such as speed, pauses, pitch and vocabulary.",
+                                     "A larger gap between speech age and real age tracked older brain age and worse cognition, but the authors say it is not yet a diagnostic tool."
+                                 ],
+                        "article":  [
+                                        "A machine-learning model that estimates a person\u0027s age from their speech may reveal how fast their brain and body are ageing, according to a study in Science Advances.",
+                                        "The \u0027speech clock\u0027 analyses hundreds of features, including speed, pauses, pitch, emotion and vocabulary. It was tested on 2,928 Spanish-speaking people in Argentina, Chile, Colombia, Mexico and Peru, including healthy adults and people with mild cognitive impairment, Alzheimer\u0027s disease or frontotemporal dementia.",
+                                        "A larger \u0027speech age gap\u0027 tracked older brain age, three DNA-methylation ageing clocks and worse cognition. In Alzheimer\u0027s patients it also tracked higher blood levels of p-tau217, and it was linked to cumulative social adversity.",
+                                        "Senior author Agustin Ibanez, of Trinity College Dublin\u0027s Global Brain Health Institute, cautioned that it is not yet a diagnostic tool. The data are cross-sectional, so the method cannot predict future decline."
+                                    ],
+                        "context":  "Speech is easy to record and non-invasive, which makes it attractive as a possible screening aid for age-related brain conditions.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/speech-clock.png",
+                                      "caption":  "A waveform and spectrum of a recorded voice (file image).",
+                                      "credit":  "Bob K at English Wikipedia, Public domain, via Wikimedia Commons",
+                                      "alt":  "Voice waveform"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/speech-clock-2.jpg",
+                                       "caption":  "Trinity College Dublin, where the senior author is based (file photo).",
+                                       "credit":  "Stephen Bergin steve_, CC0, via Wikimedia Commons",
+                                       "alt":  "Entrance to Trinity College Dublin"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ozone-hole-2026",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "climate",
+                                     "ozone",
+                                     "antarctica",
+                                     "esa"
+                                 ],
+                        "headline":  "Antarctic Ozone Hole Among the Largest in 48 Years of Records",
+                        "deck":  "ESA says a strong polar vortex drove the size, but long-term recovery remains on track",
+                        "body":  [
+                                     "The 2026 Antarctic ozone hole is among the largest in 48 years of records, the European Space Agency says, covering 27.3 million square kilometres on 20 September.",
+                                     "The cause was an unusually strong, long-lasting polar vortex, and long-term recovery under the Montreal Protocol remains on track."
+                                 ],
+                        "article":  [
+                                        "Antarctica\u0027s 2026 ozone hole is among the largest in 48 years of satellite records, according to the European Space Agency.",
+                                        "Data from the Copernicus Sentinel-5P satellite show it covered 27.3 million square kilometres on 20 September, about 6.5 million square kilometres, or 31 per cent, above the 20-year average for that date.",
+                                        "The cause was an unusually strong and long-lasting polar vortex. Its depth was near average, so ozone loss was less severe than in some past large holes. 2025 had the fifth-smallest hole since 1992, so the contrast is sharp.",
+                                        "ESA says long-term recovery under the Montreal Protocol, the treaty that phased out ozone-depleting chemicals, remains on track.",
+                                        "Sentinel-5P launched in October 2017 and carries the Tropomi spectrometer. Further measurements are due from Copernicus Sentinel-5 on the MetOp-SG A satellite and from the upcoming Altius mission, which will measure ozone and other gases by altitude."
+                                    ],
+                        "context":  "The ozone layer shields life from harmful ultraviolet radiation. The Antarctic hole opens each southern spring, and its size varies with weather as well as chemistry.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/ozone-hole-2026.jpg",
+                                      "caption":  "Model of the Sentinel-5P satellite that monitors ozone (file image).",
+                                      "credit":  "SkywalkerPL, CC BY 3.0, via Wikimedia Commons",
+                                      "alt":  "Sentinel-5P satellite model"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/ozone-hole-2026-2.png",
+                                       "caption":  "A chart of satellite ozone measurements (file image).",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                       "alt":  "Chart of ozone measurements"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (ESA)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "silphium-extinct",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "history",
+                                     "ancient rome",
+                                     "plants",
+                                     "archaeology"
+                                 ],
+                        "headline":  "Did the Romans Love Silphium Into Extinction?",
+                        "deck":  "A researcher reviews the evidence on the prized plant that vanished",
+                        "body":  [
+                                     "Silphium, a Libyan plant prized by Greeks and Romans as medicine, seasoning and contraceptive, may have been driven to extinction by overharvesting and other pressures.",
+                                     "Pliny wrote that Nero owned the last stalk, though local use may have lasted for centuries after."
+                                 ],
+                        "article":  [
+                                        "Silphium was a Libyan plant prized by Greeks and Romans for contraception and abortion, medicine, seasoning and perfume, writes Thomas J. Derrick of Macquarie University in The Conversation. Its resin was called laser or laserpicium.",
+                                        "The plant resisted cultivation. Overharvesting, grazing and desertification may have caused its extinction. Romans considered it gone in the first century CE, and Pliny says Nero owned the last stalk, but local use may have continued to the fifth century.",
+                                        "Soranus of Ephesus, a physician of the first and second centuries CE, described silphium-type herbs as oral contraceptives. Derrick notes there is no proof that silphium actually worked.",
+                                        "In 2021 a giant fennel, Ferula drudeana, was identified in Anatolia, Turkey, that resembles ancient depictions of silphium.",
+                                        "Derrick says the next step is to find silphium seeds in securely dated archaeological deposits to test the link. Modern giant fennels face over-harvesting because of false aphrodisiac claims."
+                                    ],
+                        "context":  "Silphium appeared on the coins of Cyrene, the Greek colony in what is now Libya whose wealth rested on the plant.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/silphium-extinct.jpg",
+                                      "caption":  "A giant fennel, Ferula communis, a relative of the plants proposed as silphium (file photo).",
+                                      "credit":  "Unknown author, Public domain, via Wikimedia Commons",
+                                      "alt":  "Giant fennel plant"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/silphium-extinct-2.jpg",
+                                       "caption":  "A coin of Cyrenaica, where silphium was a symbol of trade (file photo).",
+                                       "credit":  "Theupheidès (magistrat monétaire de Cyrène). Magistrat monétaire Alexandre lll (0356-0323..., Public domain, via Wikimedia Commons",
+                                       "alt":  "Ancient gold coin from Cyrenaica"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (The Conversation)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261213004709.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "garter-snake-1965",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "wildlife",
+                                     "mexico",
+                                     "reptiles"
+                                 ],
+                        "headline":  "Snake Collected in 1965 Turns Out to Be a New Species",
+                        "deck":  "A student spotted the unusual garter snake in a university collection",
+                        "body":  [
+                                     "A garter snake collected in 1965 has been described as a new species, Thamnophis citlaltepetl, from the cloud forests of Hidalgo and Veracruz in Mexico.",
+                                     "Student Nathan Kutok noticed it in the Illinois Natural History Survey collection in 2022."
+                                 ],
+                        "article":  [
+                                        "A snake specimen collected in 1965 is a previously unknown species of garter snake, Thamnophis citlaltepetl, according to a paper in ZooKeys.",
+                                        "University of Illinois Urbana-Champaign student Nathan Kutok spotted the specimen in the Illinois Natural History Survey collection in early 2022 and later found six more snakes in Mexico. The team measured about 50 characteristics on 15 to 20 specimens of each related species. PhD student Kaitlin Karl sequenced two mitochondrial genes and found about 5 per cent divergence from its closest relatives.",
+                                        "The snake lives in cloud forests in Hidalgo and Veracruz, and its known range now extends nearly 150 kilometres further north-west into Hidalgo. Cloud forests in the region have lost more than half of their original cover, and only 5 per cent of the remaining suitable forest is protected.",
+                                        "Mark Davis, a co-author, said: \u0027We can\u0027t successfully conserve biodiversity if we don\u0027t know what it is.\u0027 Kutok plans more work on Mexican reptiles and amphibians."
+                                    ],
+                        "context":  "Museum collections regularly hold unrecognised species; genetic tools now allow old specimens to be re-examined.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/garter-snake-1965.jpg",
+                                      "caption":  "A common garter snake, a relative of the new species (file photo).",
+                                      "credit":  "Wilson44691, Public domain, via Wikimedia Commons",
+                                      "alt":  "Garter snake"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/garter-snake-1965-2.jpg",
+                                       "caption":  "Hidalgo state in Mexico, part of the snake\u0027s range (file photo).",
+                                       "credit":  "Thelmadatter, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Canyon landscape in Hidalgo, Mexico"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (University of Illinois)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261207182458.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "parkinsons-gpnmb",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "health",
+                                     "parkinson\u0027s",
+                                     "neuroscience"
+                                 ],
+                        "headline":  "Protein That Helps Parkinson\u0027s Spread Between Neurons Identified",
+                        "deck":  "Blocking GPNMB with antibodies stopped the spread in lab-grown neurons",
+                        "body":  [
+                                     "US researchers say a protein released by the brain\u0027s immune cells, GPNMB, helps Parkinson\u0027s-linked clumps spread from neuron to neuron.",
+                                     "Antibodies against it stopped the spread in lab-grown neurons, but have not been tested in patients."
+                                 ],
+                        "article":  [
+                                        "A protein released by the brain\u0027s immune cells helps Parkinson\u0027s disease spread between neurons, researchers at the University of Pennsylvania\u0027s Perelman School of Medicine report in the journal Neuron.",
+                                        "Alice Chen-Plotkin\u0027s team found that microglia release the protein GPNMB, which helps clumps of alpha-synuclein spread. Monoclonal antibodies against GPNMB stopped the spread in lab-grown neurons.",
+                                        "In 1,675 brains from the Penn Brain Bank, genetic variants linked to higher GPNMB went with more alpha-synuclein pathology. They did not go with Alzheimer\u0027s markers.",
+                                        "More than a million Americans live with Parkinson\u0027s, and about 90,000 are diagnosed each year. No current treatment slows its progression.",
+                                        "Chen-Plotkin said \u0027we still have a lot of work to do\u0027. The antibodies have not been tested in patients, so their safety and effectiveness are unknown. The work was funded by the National Institutes of Health and others."
+                                    ],
+                        "context":  "Alpha-synuclein clumps are a hallmark of Parkinson\u0027s. Finding how they spread offers a possible drug target.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/parkinsons-gpnmb.jpg",
+                                      "caption":  "Microglia, the brain\u0027s immune cells (file micrograph).",
+                                      "credit":  "No machine-readable author provided. GrzegorzWicher~commonswiki assumed (based on copyrigh..., Public domain, via Wikimedia Commons",
+                                      "alt":  "Microglia under the microscope"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/parkinsons-gpnmb-2.jpg",
+                                       "caption":  "A 19th-century illustration of Parkinson\u0027s disease (file image).",
+                                       "credit":  "William Gowers; retouched by User:Dustfreeworld, Public domain, via Wikimedia Commons",
+                                       "alt":  "Historic illustration of Parkinson\u0027s disease"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily (University of Pennsylvania)",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261216062030.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "earth-mercury-outer-solar-system",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "asteroids",
+                                     "solar system",
+                                     "planets"
+                                 ],
+                        "headline":  "Asteroid Samples Suggest Half of Earth\u0027s Mercury Came From the Outer Solar System",
+                        "deck":  "Isotopes in Ryugu and Bennu material feed 10,000 simulations of Earth\u0027s formation",
+                        "body":  [
+                                     "A Nature study measuring mercury in samples from asteroids Ryugu and Bennu suggests roughly half of Earth\u0027s mercury came from beyond the inner solar system.",
+                                     "The most common simulation result had about 9 per cent of Earth\u0027s mass arriving from the outer solar system."
+                                 ],
+                        "article":  [
+                                        "Roughly half of the mercury on Earth may have come from the outer solar system, according to a study in Nature led by Frederic Moynier of the Institut de Physique du Globe de Paris and Jiubin Chen of Tianjin University.",
+                                        "The team measured mercury isotopes in samples of the asteroids Ryugu, returned by Japan\u0027s Hayabusa2, and Bennu, returned by NASA\u0027s OSIRIS-REx, and in meteorites. The asteroid samples held about 100 to 250 nanograms of mercury per gram. Fragments of the Orgueil meteorite varied up to about 40-fold. Mercury-199 acts as a tracer for inner versus outer solar system material.",
+                                        "In 10,000 simulations of Earth\u0027s formation, the most common result was about 9 per cent of Earth\u0027s mass coming from the outer solar system, supplying roughly half of its mercury.",
+                                        "The authors say this gives a new benchmark for models of how rocky planets gained volatile elements."
+                                    ],
+                        "context":  "Volatile elements such as water and mercury are central to the question of why Earth became habitable.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/earth-mercury-outer-solar-system.png",
+                                      "caption":  "Asteroid Ryugu, imaged by Hayabusa2 (file image).",
+                                      "credit":  "Original image taken by JAXA/ISAS, processed by User:Anonymsiy, image adjusted by User:Nrc..., CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Asteroid Ryugu"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/earth-mercury-outer-solar-system-2.jpg",
+                                       "caption":  "A fragment of the Orgueil meteorite (file photo).",
+                                       "credit":  "G.A. Daubrée, Public domain, via Wikimedia Commons",
+                                       "alt":  "Orgueil meteorite"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "homo-naledi-feet",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "human evolution",
+                                     "homo naledi",
+                                     "fossils"
+                                 ],
+                        "headline":  "Homo Naledi Foot Bones Show Upright Walking, With a More Mobile Midfoot",
+                        "deck":  "Micro-CT scans and deep learning suggest foot evolution was not a single path",
+                        "body":  [
+                                     "A study of the foot bones of Homo naledi, an extinct human relative, shows it habitually walked upright, with a more mobile ankle and midfoot than modern humans.",
+                                     "The authors say it suggests foot evolution did not follow a single path to the modern form."
+                                 ],
+                        "article":  [
+                                        "Homo naledi, the small-brained human relative found in South Africa\u0027s Rising Star Cave system, walked upright habitually but with a more flexible foot than ours, according to a study in Scientific Reports.",
+                                        "Andrea Lukova and colleagues used micro-CT scanning and deep-learning models to analyse the internal and outer bone architecture of its foot bones. The results point to human-like push-off and weight transfer. Density of the big-toe bone resembled humans\u0027, not that of chimpanzees or gorillas.",
+                                        "The ankle and midfoot were more mobile than the rigid midfoot of a modern human, which suggests foot evolution was not a single path to the modern form.",
+                                        "Homo naledi was discovered in 2013 and lived between about 335,000 and 236,000 years ago."
+                                    ],
+                        "context":  "The origin of upright walking is one of the central questions in human evolution; foot bones offer direct evidence of how it worked.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/homo-naledi-feet.jpg",
+                                      "caption":  "Foot bones of Homo naledi (file photo).",
+                                      "credit":  "Lee Roger Berger research team, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Homo naledi foot bones"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/homo-naledi-feet-2.jpg",
+                                       "caption":  "Homo naledi skeletal specimens (file photo).",
+                                       "credit":  "Lee Roger Berger research team, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Homo naledi skeletal remains"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "iran-iraq-strike-kuwait",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "iraq",
+                                     "middle east",
+                                     "us-iran war"
+                                 ],
+                        "headline":  "Iran Vows \u0027Painful Revenge\u0027 After Drone Strike in Iraq Kills Three Iranians",
+                        "deck":  "Tehran blames the US; Iraq\u0027s prime minister orders an inquiry into a \u0027flagrant violation\u0027",
+                        "body":  [
+                                     "Iran has blamed the United States for a drone strike in southern Iraq that killed three Iranians and a Kataib Hezbollah commander on Monday evening. Mohsen Rezaei, secretary of Iran\u0027s Supreme National Security Council, promised \u0027painful revenge\u0027.",
+                                     "Anonymous US officials told Axios that US forces carried out the strike. Separately, Iran\u0027s Revolutionary Guards said they hit a US Patriot missile site at a Kuwaiti air base, which Kuwait condemned."
+                                 ],
+                        "article":  [
+                                        "A drone struck a vehicle travelling from Karbala to Basra in al-Batha, Dhi Qar governorate, on Monday 21 December, killing three Iranians and a commander of the Iraqi group Kataib Hezbollah. The driver survived, according to Al Jazeera. Kataib Hezbollah named the dead and blamed the United States and Israel.",
+                                        "Iran\u0027s Foreign Ministry called it a \u0027terrorist attack\u0027 and a violation of Iraqi sovereignty, vowed to use \u0027all available means\u0027 and demanded an investigation. Mohsen Rezaei said enemies had turned to \u0027hasty assassinations\u0027 after battlefield defeat. Anonymous US officials told the news site Axios that US forces carried out the strike; Al Jazeera notes the US had not publicly claimed responsibility.",
+                                        "Iraq\u0027s prime minister, Ali al-Zaidi, called it a \u0027flagrant violation\u0027 of sovereignty and ordered an inquiry. The Badr bloc said the Iranians were advisers, and the Coordination Framework, a grouping of Iraqi parties, asked for the circumstances to be revealed and for no repeat. An Iranian consular delegation is working with Iraqi authorities on the cause and the identities of the victims.",
+                                        "The strike came amid a wider confrontation. Iran\u0027s Revolutionary Guards said they fired missiles at a US Patriot system at Kuwait\u0027s Ali Al-Salem air base. Kuwait\u0027s army said it was intercepting \u0027hostile drone and missile threats\u0027 and its government condemned the attacks. Reuters noted the location, date and targets of a video of the attack could not be verified.",
+                                        "In Washington, President Donald Trump said Iran was \u0027losing badly\u0027, according to CNBC, while Secretary of State Marco Rubio was reported to have said Washington is no closer to a resolution. Al Jazeera\u0027s analyst Rania Qassemi said the strike could mark a return to a shadow war, while analyst Bassam al-Qazwini said Iraq is in an \u0027awkward position\u0027."
+                                    ],
+                        "context":  "The US and Iran have been in open conflict this year, with Iraq\u0027s armed factions and the disarmament debate adding to tensions. Iraq\u0027s government has tried to avoid becoming a battleground.",
+                        "perspectives":  "Iran calls the strike terrorism and a breach of Iraqi sovereignty and promises retaliation. Anonymous US officials reportedly acknowledged carrying it out, and Trump says Iran is losing. Iraq\u0027s government condemns the strike but is wary of confrontation with either side.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/iran-iraq-strike-kuwait.jpg",
+                                      "caption":  "Mohsen Rezaei, secretary of Iran\u0027s Supreme National Security Council (file photo).",
+                                      "credit":  "General Mohsen Rezai, CC0, via Wikimedia Commons",
+                                      "alt":  "Mohsen Rezaei"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/iran-iraq-strike-kuwait-2.jpg",
+                                       "caption":  "Karbala, on the route the vehicle was travelling (file photo).",
+                                       "credit":  "Karbobala Photos, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Karbala city"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "eisenkot-trump-meeting",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "gaza",
+                                     "trump",
+                                     "middle east"
+                                 ],
+                        "headline":  "Israel\u0027s New Prime Minister Eisenkot Meets Trump for the First Time",
+                        "deck":  "Iran and Gaza top the agenda as violence in Gaza rises",
+                        "body":  [
+                                     "Israeli Prime Minister Gadi Eisenkot, who succeeded Benjamin Netanyahu on 10 December, flew to Florida to meet Donald Trump at Mar-a-Lago.",
+                                     "He said Iran would be the main issue. Gaza officials say violations have risen since he took office."
+                                 ],
+                        "article":  [
+                                        "Gadi Eisenkot, who ousted Benjamin Netanyahu as Israel\u0027s prime minister on 10 December, landed in West Palm Beach on Tuesday for a short meeting with Donald Trump at Mar-a-Lago, their first since he took office, according to France 24.",
+                                        "Eisenkot said Iran would be \u0027the main issue on the agenda\u0027 and called the meeting \u0027very short and focused\u0027. A White House official said the agenda also included Trump\u0027s 20-point Gaza plan, West Bank stability and regional peace. Trump has phoned Eisenkot twice and calls him \u0027the general\u0027.",
+                                        "Asked on the plane whether Israel would halt targeted strikes in Gaza, Eisenkot answered \u0027No\u0027, Israeli media reported, saying Israel insists on freedom of military action. He has said he will keep fighting to destroy Hamas while advancing Trump\u0027s October 2025 plan, and promised to crack down on violent settlers while backing settlements.",
+                                        "Gaza\u0027s Health Ministry reported at least nine people killed and 32 wounded in 24 hours. It says 1,817 people have been killed since the October 2025 ceasefire. Gaza\u0027s government media office said violations rose 38 per cent in Eisenkot\u0027s first ten days. Al Jazeera describes the war in terms Israel disputes.",
+                                        "The Board of Peace, which includes Nickolay Mladenov and Tony Blair, has offered Hamas what it calls a \u0027genuine and time-limited opportunity\u0027 to disarm. Avigdor Lieberman set a 90-day deadline before Israel acts \u0027by all means\u0027. Netanyahu has called Eisenkot illegitimate and urged protests.",
+                                        "Former diplomat Jeremy Issacharoff said the visit offered a chance to \u0027reset\u0027 ties, while Democratic Congressman Joaquin Castro called the new government\u0027s line \u0027a fresh marketing strategy\u0027."
+                                    ],
+                        "context":  "Eisenkot, a former army chief of staff, took over after a political crisis in Israel. Ties with Washington were strained by the Gaza war and by US involvement in the conflict with Iran.",
+                        "perspectives":  "Supporters in Israel and Washington see a chance to repair relations after Netanyahu. Palestinian officials and critics point to continuing strikes and say little has changed. Netanyahu disputes the legitimacy of the new government.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/eisenkot-trump-meeting.jpg",
+                                      "caption":  "Gadi Eisenkot (file photo).",
+                                      "credit":  "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Gadi Eisenkot"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/eisenkot-trump-meeting-2.jpg",
+                                       "caption":  "Mar-a-Lago in Palm Beach, Florida, where the meeting was held (file photo).",
+                                       "credit":  "Jud McCranie, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Mar-a-Lago"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "macron-lebanon-visit",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "lebanon",
+                                     "france",
+                                     "unifil",
+                                     "middle east"
+                                 ],
+                        "headline":  "Macron Calls for New Multinational Force in Southern Lebanon",
+                        "deck":  "French president urges Israeli withdrawal as the UN mission winds down",
+                        "body":  [
+                                     "Emmanuel Macron visited French UN troops in southern Lebanon on Monday and called for a new multinational mission to support the Lebanese army and avoid a security vacuum.",
+                                     "He urged Israel to end its occupation of southern Lebanon and met President Joseph Aoun in Beirut on Tuesday."
+                                 ],
+                        "article":  [
+                                        "Emmanuel Macron visited French troops of the UN force UNIFIL at the Deir Kifa base on Monday 21 December and called for a \u0027new multinational mission\u0027 with French involvement to support Lebanon\u0027s army and prevent a security vacuum, France 24 reported.",
+                                        "He also urged Israel to end its occupation of southern Lebanon, calling withdrawal \u0027a condition for lasting security\u0027 for northern Israel and southern Lebanon.",
+                                        "The UN Security Council ended UNIFIL\u0027s mandate at the end of December under US pressure. France won a resolution letting the force continue some work during a year-long drawdown, which a French diplomatic source said would \u0027buy a little time\u0027.",
+                                        "Israel invaded southern Lebanon this year in a war with Hezbollah and declared a \u0027security zone\u0027, forcing out residents and demolishing villages. A US-backed Lebanon-Israel framework from June calls for gradual Israeli withdrawal and Hezbollah disarmament. Hezbollah and its supporters want to keep their arsenal, while the Lebanese government insists on a state monopoly on weapons.",
+                                        "On Tuesday Macron met Lebanese President Joseph Aoun in Baabda and pledged French support for Lebanon\u0027s reconstruction. Macron leaves office next year, and the post-UNIFIL arrangement is still undecided."
+                                    ],
+                        "context":  "France has long had close ties with Lebanon, a former French mandate, and is one of the main contributors to UNIFIL, which has operated in the south since 1978.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/macron-lebanon-visit.jpg",
+                                      "caption":  "Emmanuel Macron (file photo).",
+                                      "credit":  "Nebojša Tejić, Public domain, via Wikimedia Commons",
+                                      "alt":  "Emmanuel Macron"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/macron-lebanon-visit-2.jpg",
+                                       "caption":  "Lebanese President Joseph Aoun, whom Macron met in Beirut (file photo).",
+                                       "credit":  "Republic of Lebanon, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Joseph Aoun"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "beirut-port-blast-arrests",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "lebanon",
+                                     "beirut",
+                                     "justice"
+                                 ],
+                        "headline":  "Lebanon Arrests Former Army Chief and Officials Over 2020 Beirut Port Blast",
+                        "deck":  "Judge Tarek Bitar issues indictment and warrants including one for ex-prime minister Hassan Diab",
+                        "body":  [
+                                     "Lebanese authorities arrested several former senior officials on Monday over the 2020 port explosion that killed more than 220 people, in what France 24 calls an unprecedented move.",
+                                     "Judge Tarek Bitar detained eight military and security figures, including ex-army chief Jean Kahwaji, and issued a warrant for former prime minister Hassan Diab."
+                                 ],
+                        "article":  [
+                                        "Lebanese authorities arrested several former senior officials on Monday 21 December over the 4 August 2020 explosion at Beirut\u0027s port, which killed more than 220 people and injured more than 6,500.",
+                                        "Judge Tarek Bitar detained eight military and security figures as they appeared before him, including former army chief General Jean Kahwaji, former intelligence chief Camille Daher and six generals. Abbas Ibrahim, the former head of General Security, was arrested at a hospital. Bitar issued a warrant for former prime minister Hassan Diab and warrants for three former ministers, and asked parliament to decide whether former president Michel Aoun should face a special court. Last week he summoned 30 figures.",
+                                        "A source told AFP that the unpublished findings say \u0027no Lebanese party\u0027 was implicated in transporting or using the ammonium nitrate that exploded, and that there was no sign the blast was deliberate. Hezbollah has long been suspected of a role.",
+                                        "Prime Minister Nawaf Salam said \u0027no official will be shielded\u0027. Victims\u0027 lawyer Cecile Roukoz said measures that should have been taken earlier were now under way. Parliament Speaker Nabih Berri called the decisions \u0027arbitrary\u0027 and wants former ministers tried before a special court; two of them are in his Amal movement.",
+                                        "Bitar\u0027s investigation was suspended in January 2023 under political pressure. It resumed last year after Hezbollah was weakened, and he completed it in March. Parliament must now decide on Aoun, and the report is not yet public."
+                                    ],
+                        "context":  "The 2020 blast, one of the largest non-nuclear explosions on record, destroyed parts of Beirut. Families of the victims have waited more than five years for accountability.",
+                        "perspectives":  "Victims\u0027 families and the government say the arrests show nobody is above the law. Speaker Berri says the decisions are arbitrary and that ministers should be tried by a special court.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/beirut-port-blast-arrests.jpg",
+                                      "caption":  "Damage after the 2020 Beirut port explosion (file photo).",
+                                      "credit":  "Mahdi Shojaeian, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Damage in Beirut after the 2020 explosion"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/beirut-port-blast-arrests-2.jpg",
+                                       "caption":  "Former army chief Jean Kahwaji (file photo from 2012).",
+                                       "credit":  "European Commission - Anwar Amro, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Jean Kahwaji"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "chip-export-bill",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ai",
+                                     "chips",
+                                     "us-china",
+                                     "markets"
+                                 ],
+                        "headline":  "US House Passes AI Chip Export Bills 331-0 as Chip Shares Fall",
+                        "deck":  "The package, including the MATCH Act, heads to Trump; China and the EU object",
+                        "body":  [
+                                     "The US House of Representatives voted 331-0 on Monday for a package of AI chip export-control bills, which now goes to President Trump.",
+                                     "Chip shares fell on Tuesday, with Nvidia down nearly 5 per cent and ASML down 5 per cent, while China and the EU criticised the measures."
+                                 ],
+                        "article":  [
+                                        "The House of Representatives passed a three-bill package on AI chip export controls by 331 votes to zero on Monday 21 December. The package includes the CHIP Security Act, which would verify the location of exported chips and require reports of suspected diversion; the AI Overwatch Act, which adds congressional oversight of Commerce Department decisions; and the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act, which would require allies to adopt similar restrictions.",
+                                        "The MATCH Act could restrict ASML\u0027s sales of less advanced products and services in China. At Tuesday\u0027s open, Nvidia fell nearly 5 per cent, AMD 7 per cent, Micron 6 per cent, Intel more than 4 per cent and Broadcom nearly 4 per cent. US-listed ASML shares fell 5 per cent and TSMC 4 per cent, CNBC reported. The Philadelphia Semiconductor Index remains up nearly 35 per cent this year.",
+                                        "ASML said the vote changes nothing immediately but fears the Act will \u0027weaken\u0027 its ability to service machines in China and \u0027accelerate the development of alternatives\u0027. It still plans a 30 per cent rise in capacity for DUV immersion machines in 2027.",
+                                        "China\u0027s foreign ministry spokesman Guo Jiakun said Beijing would take \u0027resolute measures\u0027 if the bills become law. European Parliament trade committee chair Bernd Lange said the US had crossed a \u0027red line\u0027 with a \u0027massive infringement of our political and economic sovereignty\u0027, and European Commission president Ursula von der Leyen said it would introduce extraterritorial controls. Dutch prime minister Rob Jetten called the MATCH Act \u0027unnecessary\u0027.",
+                                        "House Foreign Affairs chairman Brian Mast said the century \u0027will be framed as the United States of America versus China\u0027. The bills follow a scandal at Nvidia, and Trump, who has defended the company and its chief executive Jensen Huang, has opposed such restrictions and could veto the package."
+                                    ],
+                        "context":  "The US has restricted exports of advanced chips to China since 2022, citing national security. Allies such as the Netherlands, home to ASML, control key manufacturing equipment.",
+                        "perspectives":  "Supporters in Congress say tighter controls are needed to protect US security. China and the EU call the extraterritorial reach an overreach, and chip companies warn of disruption to supply chains.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/chip-export-bill.jpg",
+                                      "caption":  "Nvidia chief executive Jensen Huang (file photo).",
+                                      "credit":  "Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Jensen Huang"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/chip-export-bill-2.jpg",
+                                       "caption":  "ASML\u0027s headquarters tower in the Netherlands (file photo).",
+                                       "credit":  "Johfrael, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "ASML headquarters"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "un-caretaker-chief",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "united nations",
+                                     "diplomacy"
+                                 ],
+                        "headline":  "Security Council Backs Catherine Pollard as Interim UN Secretary-General",
+                        "deck":  "The council failed to choose a successor to Guterres for the first time since 1961",
+                        "body":  [
+                                     "The UN Security Council unanimously backed Catherine Pollard of Guyana as caretaker secretary-general from 1 January to 28 February.",
+                                     "The General Assembly must still approve her. The council could not agree on a successor to Antonio Guterres, who leaves on 31 December."
+                                 ],
+                        "article":  [
+                                        "The UN Security Council has unanimously recommended Catherine Pollard of Guyana, currently under-secretary-general for management strategy, policy and compliance, as caretaker secretary-general, France 24 reported on 21 December.",
+                                        "She would serve from 1 January to 28 February, and the 193-member General Assembly must ratify the choice. She replaces Antonio Guterres, who leaves on 31 December and plans to return to Portugal. It is the first time since 1961 that the council has failed to choose a successor in time.",
+                                        "The deadlock reportedly stems from objections to candidates. Britain will not accept the Emirati candidate, Lana Nusseibeh, because of Abu Dhabi\u0027s alleged role in the conflict in Sudan. Rebeca Grynspan of Costa Rica has topped several secret straw polls but reportedly faces a likely veto. Carolyn Rodrigues-Birkett, a former Guyanese foreign minister, also failed to win enough votes.",
+                                        "Pollard is seen as a safe pair of hands who will keep a close check on spending, which suits the United States. Daniel Forti of the International Crisis Group said she can \u0027deftly navigate its labyrinth-like bureaucracy\u0027. Guyana\u0027s foreign minister Hugh Hilton Todd said the permanent five \u0027could not agree on a candidate\u0027.",
+                                        "The date of the next vote is unknown and the matter returns to member states. The UN faces a budget hole and attacks on its legitimacy by the United States and Israel."
+                                    ],
+                        "context":  "Secretaries-general are recommended by the Security Council, where the five permanent members hold vetoes, and then appointed by the General Assembly.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/un-caretaker-chief.jpg",
+                                      "caption":  "Catherine Pollard (file photo, 2025).",
+                                      "credit":  "Dean Calma / IAEA, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Catherine Pollard"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/un-caretaker-chief-2.jpg",
+                                       "caption":  "Rebeca Grynspan of Costa Rica, reported to have topped straw polls (file photo).",
+                                       "credit":  "UN Trade and Development (UNCTAD), CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Rebeca Grynspan"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "serbia-explosives-plant",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "serbia",
+                                     "russia",
+                                     "europe",
+                                     "security"
+                                 ],
+                        "headline":  "Serbia Plant Blasts Death Toll Rises to 20 as Russia Denies Involvement",
+                        "deck":  "US intelligence reportedly assesses Russia\u0027s GRU was behind the 12 December explosions; Moscow rejects the claim",
+                        "body":  [
+                                     "The death toll from the 12 December blasts at Serbia\u0027s state-owned Prva Iskra explosives plant has risen from 16 to 20, according to acting Interior Minister Ivica Dacic.",
+                                     "Russia denies reports that its military intelligence was behind the incident."
+                                 ],
+                        "article":  [
+                                        "The death toll from the 12 December explosions at the Prva Iskra explosives plant in Baric, outside Belgrade, has risen from 16 to 20, Al Jazeera reported. Acting Interior Minister Ivica Dacic said one person died in hospital and three more were confirmed as victims by the Institute of Forensic Medicine.",
+                                        "The blasts damaged hundreds of houses and forced thousands of people to evacuate. The factory was a rare European producer of TNT and other high explosives.",
+                                        "Serbian authorities and EU prosecutors are investigating, and sabotage has not been ruled out. The blasts followed a series of fires and explosions at military industry sites in Bulgaria, Estonia, Italy, Poland and Slovakia. The New York Times reported on Saturday that US intelligence assessed Russia\u0027s GRU military intelligence service was behind the incident.",
+                                        "Kremlin spokesman Dmitry Peskov called the accusations \u0027completely empty\u0027 and said \u0027we categorically deny them\u0027. Russian Economy Minister Maxim Reshetnikov, visiting Belgrade on Monday, said Moscow had no motive and was ready to join the investigation.",
+                                        "Serbia seeks EU membership but has refused Western sanctions on Russia and depends on Russia for energy. The loss of the plant is expected to affect military supplies elsewhere in Europe. The blasts came during a political transition after a student movement defeated Aleksandar Vucic on 25 October."
+                                    ],
+                        "context":  "Several European states have blamed Russia for sabotage at industrial and military sites since the invasion of Ukraine; Moscow has denied involvement.",
+                        "perspectives":  "US intelligence is reported to point to Russia\u0027s GRU; Moscow says it has no motive and offers to help investigators. Serbian officials have not ruled out sabotage.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/serbia-explosives-plant.jpg",
+                                      "caption":  "BariÄ near Belgrade, where the Prva Iskra explosives plant stands (file photo of the site).",
+                                      "credit":  "Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Explosives plant at BariÄ, Serbia"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/serbia-explosives-plant-2.jpg",
+                                       "caption":  "Belgrade, the Serbian capital (file photo).",
+                                       "credit":  "ZlatanJovanovic, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Belgrade panorama"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "armenia-referendums",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "armenia",
+                                     "eu",
+                                     "russia",
+                                     "caucasus"
+                                 ],
+                        "headline":  "Pashinyan Plans Referendums on EU Path and a New Constitution",
+                        "deck":  "Armenia\u0027s leader says he will resign if voters reject the constitution",
+                        "body":  [
+                                     "Armenian Prime Minister Nikol Pashinyan wants two referendums on the same day in 2027: one on leaving the Russia-led Eurasian Economic Union for the EU, and one on a new constitution.",
+                                     "He said he would resign if voters reject the constitution; opposition lawmakers pledge to block it."
+                                 ],
+                        "article":  [
+                                        "Armenia\u0027s prime minister, Nikol Pashinyan, 51, wants two referendums on the same day in 2027, France 24 reports. No date has been set.",
+                                        "The first would ask whether Armenia should leave the Russia-led Eurasian Economic Union in favour of pursuing EU membership. The second concerns a new constitution that drops the reference to reunification with Nagorno-Karabakh, a change Azerbaijan demands before a peace treaty. Only the constitutional vote is legally necessary. Pashinyan said: \u0027If the people vote against the constitution, I will resign.\u0027",
+                                        "All 41 lawmakers from the opposition Strong Armenia and Armenia Alliance blocs pledge to block it, and some call it \u0027Aliyev\u0027s Constitution\u0027. Pashinyan needs at least six opposition votes for a two-thirds majority. He has floated early elections, and not running again, if it is blocked.",
+                                        "An IRI survey published in December found 53 per cent would vote to join the EU. Pashinyan said in November he wants to apply by 2028. Moscow says Armenia cannot be in both blocs; the EEU is to discuss suspending Yerevan this month, and Russia has restricted Armenian exports.",
+                                        "Azerbaijan took Nagorno-Karabakh in 2023 and more than 100,000 ethnic Armenians fled. Many Armenians blame Russia, which had peacekeepers there. Ondrej Ditrych of the EU Institute for Security Studies said Pashinyan seeks to \u0027score a win on both\u0027. Taline Papazian of Sciences Po Aix-en-Provence said the alliance with Russia \u0027has completely collapsed\u0027."
+                                    ],
+                        "context":  "Armenia has long relied on Russia for security, but ties frayed after the loss of Nagorno-Karabakh in 2023.",
+                        "perspectives":  "Pashinyan says the votes will settle the country\u0027s direction and clear the way to peace. The opposition says the constitution concedes ground to Azerbaijan. Russia says Armenia must choose between the EU and its economic union.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/armenia-referendums.jpg",
+                                      "caption":  "Nikol Pashinyan (file photo).",
+                                      "credit":  "Stenbocki maja, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Nikol Pashinyan"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/armenia-referendums-2.jpg",
+                                       "caption":  "Yerevan with Mount Ararat behind (file photo).",
+                                       "credit":  "Սէրուժ Ուրիշեան (Serouj Ourishian), CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Yerevan skyline"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "south-sudan-famine-warning",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "south sudan",
+                                     "famine",
+                                     "humanitarian"
+                                 ],
+                        "headline":  "Famine Expected in Parts of South Sudan by End of March, Experts Warn",
+                        "deck":  "UN-backed committee points to three counties in Jonglei State",
+                        "body":  [
+                                     "The UN-backed Famine Review Committee says famine is expected in several areas of South Sudan before the end of March, including three largely opposition-held counties in Jonglei State.",
+                                     "An IPC report projects 7.3 million people, more than half the population, face severe hunger from December to March."
+                                 ],
+                        "article":  [
+                                        "The UN-backed Famine Review Committee said on Monday that famine is expected in several areas of South Sudan between now and the end of March, Al Jazeera reported. It expects famine in three largely opposition-held counties of Jonglei State: Nyirol, Uror and Akobo West.",
+                                        "An IPC report this month projects 7.3 million people, more than half the population, will face severe hunger from December to March, and about 2.2 million children are or will become acutely malnourished.",
+                                        "Drivers include dry spells linked to El Nino, a poor economy, humanitarian funding cuts and renewed fighting since a 2025 peace deal collapsed, which the UN says has displaced about 465,000 people and killed more than 1,000 since January. Some families are surviving on wild fruits and water lilies.",
+                                        "World Food Programme country director Mutina Chimuka said: \u0027Families are reporting that children and elderly are dying.\u0027 WFP chief Luke Lindberg pledged to mobilise resources \u0027before it is too late\u0027.",
+                                        "If confirmed, it would be the third famine believed to have occurred in South Sudan since independence in 2011."
+                                    ],
+                        "context":  "South Sudan became independent in 2011 and has faced recurring conflict and hunger. The IPC is the global system used to classify food insecurity.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/south-sudan-famine-warning.jpg",
+                                      "caption":  "Juba, the capital of South Sudan (file photo).",
+                                      "credit":  "Rigan123, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Juba city"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/south-sudan-famine-warning-2.jpg",
+                                       "caption":  "Jamam refugee camp in South Sudan, seen from the air (file photo from an earlier year).",
+                                       "credit":  "DFID - UK Department for International Development, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Aerial view of a refugee camp"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "maradona-trial-verdict",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "argentina",
+                                     "maradona",
+                                     "football",
+                                     "courts"
+                                 ],
+                        "headline":  "Argentine Court Due to Rule in Maradona Medical Negligence Trial",
+                        "deck":  "Six health workers face charges over the footballer\u0027s death in 2020",
+                        "body":  [
+                                     "A court in Buenos Aires was due to rule on Tuesday on the liability of three doctors, two nurses and a psychologist who cared for Diego Maradona before his death on 25 November 2020.",
+                                     "Prosecutors seek four to 12 years in prison; the defendants blame each other."
+                                 ],
+                        "article":  [
+                                        "An Argentine court was due to rule on Tuesday 22 December on the liability of three doctors, two nurses and a psychologist who cared for Diego Maradona after minor brain surgery to remove a clot. He was found dead on 25 November 2020, aged 60, in a rented house in Tigre. The cause was a heart attack and pulmonary oedema, according to France 24.",
+                                        "The trial lasted six months. Neurosurgeon Leopoldo Luque, psychiatrist Agustina Cosachov and home-care coordinator Nancy Forlini face homicide with conditional intent. Three others face involuntary manslaughter. Prosecutors seek four to 12 years in prison.",
+                                        "Prosecutor Patricio Ferrari said the home should have been \u0027like a hospital ward set up inside a home\u0027, calling the arrangement \u0027the most inadequate and reckless arrangement for medical care ever\u0027. Maradona\u0027s eldest daughter Dalma told the court that promised staff, an ambulance and equipment never materialised, and the house had no defibrillator.",
+                                        "The defendants blame each other. Luque says his role was limited to monitoring recovery, and his lawyers urged the court to \u0027not convict an innocent man just to honor an idol\u0027. Forlini and Cosachov blame each other.",
+                                        "A first trial was annulled in 2025 after a judge took part in an unauthorised documentary. Prosecutor Cosme Iribarren said that even if convicted, nobody goes to prison until appeals are exhausted. The page reporting the case did not give the verdict."
+                                    ],
+                        "context":  "Maradona, who captained Argentina to the 1986 World Cup, remains a national icon, and his death prompted years of legal proceedings.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/maradona-trial-verdict.jpg",
+                                      "caption":  "Maradona celebrating with Argentina (file photo).",
+                                      "credit":  "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+                                      "alt":  "Diego Maradona with Argentina team"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/maradona-trial-verdict-2.jpg",
+                                       "caption":  "Maradona with the World Cup trophy in 1986 (file photo).",
+                                       "credit":  "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+                                       "alt":  "Diego Maradona with the World Cup"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "joanne-young-sentencing",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "uk crime",
+                                     "uk politics",
+                                     "courts"
+                                 ],
+                        "headline":  "Philip Young Jailed for Life as Burnham Says Government Will Look at Consent Law",
+                        "deck":  "Judge calls Joanne Young \u0027a hero of our times\u0027; a seventh man is still sought",
+                        "body":  [
+                                     "Philip Young, 50, a former Conservative councillor, was jailed for life at Winchester Crown Court for drugging and raping his wife Joanne and inviting men to abuse her at their Swindon home.",
+                                     "Prime Minister Andy Burnham said he was \u0027ready, absolutely, to look at\u0027 a law preventing third-party consent."
+                                 ],
+                        "article":  [
+                                        "Philip Young, a former Conservative councillor, was sentenced to life imprisonment at Winchester Crown Court on Monday 21 December. He pleaded guilty to 56 charges, including rape and voyeurism. Reports give a minimum term of 24 or 25 years. Between 2016 and 2023 he drugged his wife Joanne at their Swindon home and recruited men from sites such as Craigslist and Grindr to abuse her, according to France 24 and The Independent.",
+                                        "Judge Pushpinder Saini called Joanne Young \u0027a hero of our times\u0027. She waived her anonymity and urged a change in the law and urged the public to report abuse. She said the betrayal was something she and her children would never recover from.",
+                                        "Prime Minister Andy Burnham, speaking in South Wales, called her bravery \u0027immense\u0027 and said he was \u0027ready, absolutely, to look at\u0027 a law preventing third-party consent. He said he would push \u0027men, lads and boys\u0027 to take responsibility.",
+                                        "On Tuesday a sixth man, warehouse manager Mohammed Hassan, was jailed for eight years for one count of sexual touching in February 2023. Wiltshire Police renewed an appeal to identify a seventh man seen in images from April to May 2022. Detective Superintendent Geoff Smith said the investigation \u0027remains ongoing\u0027.",
+                                        "Prosecutors consulted French investigators from the Pelicot case, and Young met Gisele Pelicot this month. A charity has warned that drug-facilitated assault is more common than thought. Rape Crisis support lines are available for anyone affected."
+                                    ],
+                        "context":  "The case drew comparisons with the Pelicot case in France, in which a husband drugged his wife and recruited men to abuse her.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/joanne-young-sentencing.jpg",
+                                      "caption":  "Winchester Crown Court, where Young was sentenced (file photo).",
+                                      "credit":  "Chris Talbot, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Winchester Combined Court Centre"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/joanne-young-sentencing-2.jpg",
+                                       "caption":  "Prime Minister Andy Burnham (file photo).",
+                                       "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Andy Burnham"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/joanne-young-case-prompts-andy-141032398.html"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hmrc-data-breach",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "uk cyber",
+                                     "hmrc",
+                                     "data protection"
+                                 ],
+                        "headline":  "HMRC Did Not Tell 8.5 Million Taxpayers Their Data Was Stolen, ICO Finds",
+                        "deck":  "Regulator issues a reprimand over an unpatched server exploited in 2023",
+                        "body":  [
+                                     "The Information Commissioner\u0027s Office has reprimanded HMRC for failing to ensure appropriate security after hackers took the names and addresses of 8.5 million people in 2023.",
+                                     "HMRC said no accounts were accessed and there is no evidence of financial loss."
+                                 ],
+                        "article":  [
+                                        "The Information Commissioner\u0027s Office reprimanded HMRC on Friday for failing to ensure \u0027appropriate security\u0027 of personal data, the Guardian reported. In 2023 a threat actor exploited an unpatched, \u0027high risk\u0027 server vulnerability and took the names and addresses of 8.5 million people. One person had more data taken, including postcode, sex, date of birth, National Insurance number and phone number.",
+                                        "A patch had been available since October 2017. A third party warned HMRC in March 2023, but it chose not to fix the problem, saying the risk was \u0027deemed acceptable\u0027 because it planned to leave the data centre soon. The move was then delayed. The hackers stayed undetected until at least 25 October 2023, the National Cyber Security Centre alerted HMRC in January 2024, and patching finished in December 2024.",
+                                        "The ICO said HMRC\u0027s decision not to tell the public was reasonable given the \u0027low sensitivity\u0027 of the data, but added that economic harm \u0027is not impossible\u0027. HMRC accepted that phishing and dark-web resale were possible.",
+                                        "HMRC permanent secretary John-Paul Marks said the department accepts the findings, that customers need not contact it, that no accounts were accessed and there is no evidence of financial loss. He said the issues are fixed and older technology is being replaced.",
+                                        "A separate ICO report found more than 100 cyber-attacks a week affecting personal data, with 2026 on course to be the worst year on record."
+                                    ],
+                        "context":  "HMRC holds sensitive data on almost every UK taxpayer, which makes it a high-value target for criminals and a test of government cyber security.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/hmrc-data-breach.jpg",
+                                      "caption":  "Government offices in Westminster (file photo).",
+                                      "credit":  "Carlos Delgado, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Government offices in Westminster"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/hmrc-data-breach-2.jpg",
+                                       "caption":  "A data centre (file photo).",
+                                       "credit":  "Earthranger, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Data centre servers"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/hmrc-failed-tell-8-5m-083526774.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "your-first-home-scheme",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "housing",
+                                     "cost of living",
+                                     "uk politics",
+                                     "first-time buyers"
+                                 ],
+                        "headline":  "First-Time Buyers Can Register for \u0027Your First Home\u0027 Scheme With 2.5% Deposit",
+                        "deck":  "£4.7bn scheme pairs a small deposit with a government equity loan",
+                        "body":  [
+                                     "Pre-registration has opened for Your First Home, a £4.7bn scheme that lets first-time buyers buy a new-build with a 2.5 per cent deposit plus a government equity loan of 10, 15 or 20 per cent.",
+                                     "Full applications are expected to open in February 2027, with first keys from April 2027."
+                                 ],
+                        "article":  [
+                                        "Pre-registration is now open for Your First Home, a scheme backed by £4.7bn, the government said. It lets first-time buyers purchase a new-build home with a 2.5 per cent deposit plus a government equity loan of 10, 15 or 20 per cent.",
+                                        "On a £300,000 home, the deposit would be £7,500, against £15,000 at 5 per cent, with a £60,000 loan. There are no repayments on the loan while the buyer lives in the home, and it is interest-free for five years.",
+                                        "The Chancellor confirmed the scheme at the 28 October 2026 Budget. Household income caps are £110,000 outside London and £140,000 in London. Price caps are the median local new-build price plus 10 per cent; in London they are £650,000 in inner London and £500,000 in outer London.",
+                                        "Housing Secretary Angela Rayner said the first step \u0027shouldn\u0027t depend on having the Bank of Mum and Dad\u0027. Homes England chief executive Amy Rees said the agency will work with housebuilders, and developers help fund the running costs.",
+                                        "Pre-registration is not an application and does not guarantee eligibility. Full applications are expected to open in February 2027, with the first keys from April 2027. Separate conveyancing reforms should cut buying times by about four weeks and save first-time buyers an average of £650."
+                                    ],
+                        "context":  "Deposits are one of the biggest barriers for first-time buyers, with house prices high relative to incomes.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/your-first-home-scheme.jpg",
+                                      "caption":  "Housing Secretary Angela Rayner (file photo).",
+                                      "credit":  "Simon Dawson / No10 Downing Street, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Angela Rayner"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/your-first-home-scheme-2.jpg",
+                                       "caption":  "New homes in England (file photo).",
+                                       "credit":  "Evelyn Simak, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "New houses"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cabinet-ai-committee",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "ai",
+                                     "uk politics",
+                                     "cyber"
+                                 ],
+                        "headline":  "Burnham Chairs First Cabinet Committee on Artificial Intelligence",
+                        "deck":  "Prime minister asks ministers to step up resilience against AI-enabled cyber-attacks",
+                        "body":  [
+                                     "Prime Minister Andy Burnham chaired the first meeting of the Cabinet Committee on Artificial Intelligence at Downing Street on Monday.",
+                                     "He asked ministers to step up work on the resilience of government departments and critical national infrastructure."
+                                 ],
+                        "article":  [
+                                        "Prime Minister Andy Burnham chaired the first meeting of the Cabinet Committee on Artificial Intelligence at Downing Street on Monday 21 December, according to a readout published on GOV.UK.",
+                                        "Burnham said AI could be a major force for good, transforming healthcare, creating good jobs and driving growth, but only with the right guardrails. He said the pace of AI progress meant the government must move faster to protect the country from cyber-attacks, and asked ministers to step up work on the resilience of government departments and critical national infrastructure.",
+                                        "Ministers discussed delivery of the AI security and cyber defence measures announced at the Budget and in the \u0027Hope for Britain\u0027 plan, and the wider approach to harnessing AI while keeping people safe.",
+                                        "Burnham concluded that the UK must keep leading on \u0027Trusted AI\u0027, and said the G20 presidency gives Britain a platform to build international agreement on AI safety.",
+                                        "The readout gives no figures or dated next steps. The meeting came as the European Central Bank and a UK industry group both warned of rising AI-enabled cyber-attacks."
+                                    ],
+                        "context":  "The UK holds the G20 presidency and has made AI safety a theme of its international agenda.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/cabinet-ai-committee.jpg",
+                                      "caption":  "10 Downing Street (file photo).",
+                                      "credit":  "Sergeant Tom Robinson RLC, OGL v1.0, via Wikimedia Commons",
+                                      "alt":  "10 Downing Street"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/cabinet-ai-committee-2.jpg",
+                                       "caption":  "The Cabinet Office building in Whitehall (file photo).",
+                                       "credit":  "Miguel Discart, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Cabinet Office"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "naloxone-hostels",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "nhs",
+                                     "health",
+                                     "drugs",
+                                     "homelessness"
+                                 ],
+                        "headline":  "Overdose Medicine Naloxone to Be Available at Homeless Hostels Without Prescription",
+                        "deck":  "Law change next year; £500,000 pilot of public-access boxes in about six areas",
+                        "body":  [
+                                     "A change in the law next year will let hostels, day centres and outreach teams supply the overdose-reversal medicine naloxone without a prescription, the Department of Health and Social Care said.",
+                                     "Councils can apply for a £500,000 pilot of public-access naloxone boxes at about six high-homelessness sites."
+                                 ],
+                        "article":  [
+                                        "Hostels, day centres, outreach teams and eligible temporary and supported accommodation in England will be able to supply naloxone without a prescription after a change in the law next year, the Department of Health and Social Care announced on 22 December.",
+                                        "Nasal naloxone can also be kept in secure public-access boxes, like defibrillators. Councils can apply for a £500,000, 12-month pilot at about six high-homelessness sites, expected to launch in early 2027 once regulations are in force. The boxes would open to the public only after that.",
+                                        "A consultation launched in 2025 drew more than 1,000 responses. On average 96 per cent backed supply by hostels, day centres and outreach services without a prescription, and 93 per cent backed public locked boxes. A December 2024 change already let police, paramedics and probation workers supply naloxone.",
+                                        "In 2025, 5,519 drug poisoning deaths were registered in England and Wales, of which 2,324 involved opiates or opioids. Health minister Alison McGovern said naloxone \u0027can mean the difference between life and death\u0027. Charities Change Grow Live and the Salvation Army welcomed the move."
+                                    ],
+                        "context":  "Naloxone temporarily reverses the effects of an opioid overdose and can be given by non-clinicians, buying time for emergency help.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/naloxone-hostels.jpg",
+                                      "caption":  "A naloxone kit (file photo).",
+                                      "credit":  "James Heilman, MD, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Naloxone kit"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/naloxone-hostels-2.jpg",
+                                       "caption":  "A hostel for homeless people in London (file photo).",
+                                       "credit":  "Basher Eyre, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Hostel for the homeless"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wessex-water-prosecution",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "water companies",
+                                     "sewage",
+                                     "environment agency",
+                                     "uk"
+                                 ],
+                        "headline":  "Environment Agency to Prosecute Wessex Water in Largest Sewage Inquiry",
+                        "deck":  "First action from a criminal investigation covering 2,200 treatment works run by ten companies",
+                        "body":  [
+                                     "The Environment Agency will prosecute Wessex Water over alleged permit breaches, the first action from its largest ever criminal investigation into sewage discharges.",
+                                     "The investigation covers more than 2,200 wastewater treatment works run by ten water companies."
+                                 ],
+                        "article":  [
+                                        "The Environment Agency will prosecute Wessex Water for alleged environmental permit breaches, the agency announced on 22 December. It is the first action from what it calls its largest ever criminal investigation, which covers more than 2,200 wastewater treatment works run by ten companies.",
+                                        "Investigators have analysed around 2 billion pieces of information, and interviews under caution are under way, some of them finished. The agency will decide action in each case once they conclude.",
+                                        "Chief executive Philip Duffy called it \u0027a major step forward\u0027 and said that wherever evidence of wrongdoing is found, \u0027we will act\u0027. The announcement does not include a response from Wessex Water, and no court date is given.",
+                                        "In the past year the agency carried out more than 10,000 inspections and made about 3,000 improvement demands. Since 2015 it has concluded 77 prosecutions of water companies, securing more than £175m in fines. Fines can follow only a guilty plea or a conviction.",
+                                        "In July 2026 it announced proceedings against Southern Water and former staff, including its former chief executive. The government\u0027s \u0027Hope for Britain\u0027 plan aims for cleaner rivers and seas by 2036."
+                                    ],
+                        "context":  "Sewage discharges from storm overflows and treatment works have been a major public and political issue in England.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/wessex-water-prosecution.jpg",
+                                      "caption":  "Wessex Water\u0027s headquarters (file photo).",
+                                      "credit":  "Rodw, CC0, via Wikimedia Commons",
+                                      "alt":  "Wessex Water headquarters"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/wessex-water-prosecution-2.jpg",
+                                       "caption":  "Bath, where Wessex Water is based (file photo).",
+                                       "credit":  "Diliff, CC BY 2.5, via Wikimedia Commons",
+                                       "alt":  "Roman Baths in Bath"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "england-first-test-win",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket",
+                                     "south africa"
+                                 ],
+                        "headline":  "England Win First Test by 218 Runs; Brook\u0027s Form Under Scrutiny",
+                        "deck":  "Root passes Ponting with his 42nd Test century as the series moves to Centurion",
+                        "body":  [
+                                     "England beat South Africa by 218 runs in the first Test in Johannesburg to lead the three-match series 1-0. Joe Root made his 42nd Test century, passing Ricky Ponting.",
+                                     "Harry Brook made 0 and 9 and has no Test century since July 2025. The second Test begins at Centurion on Boxing Day."
+                                 ],
+                        "article":  [
+                                        "England won the first Test against South Africa in Johannesburg by 218 runs and lead the three-match series 1-0, Sky Sports reported. Joe Root scored his 42nd Test century, moving past Ricky Ponting.",
+                                        "South Africa\u0027s Marques Ackerman made a century chasing 551. He averages 74.50 with three hundreds in five Tests.",
+                                        "Harry Brook, 27 and ranked world number one, made a duck and 9, the latter after advancing to Kagiso Rabada. He has no Test century since July 2025, though his career average is 51.70. Former England bowler James Anderson said: \u0027You don\u0027t get to No 1 in the world if you\u0027re not doing something right\u0027, and suggested adjusting to bouncier pitches and talking to coach Stephen Fleming and Marcus Trescothick.",
+                                        "Michael Atherton suggested creative leg-side fields for Ackerman, and Anderson advised moving the ball laterally and varying angles. Dan Lawrence took two key wickets and scored 23 and 24.",
+                                        "The second Test is at Centurion from 26 to 30 December, starting at 8am UK time. The third is in Cape Town from 3 to 7 January, followed by one-day internationals on 10, 13 and 15 January."
+                                    ],
+                        "context":  "England are on a tour of South Africa that combines Tests and one-day internationals, with a selection question over Brook\u0027s place in the middle order.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/england-first-test-win.jpg",
+                                      "caption":  "Joe Root (file photo).",
+                                      "credit":  "Dave Morton, Public domain, via Wikimedia Commons",
+                                      "alt":  "Joe Root"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/england-first-test-win-2.jpg",
+                                       "caption":  "The Wanderers Stadium in Johannesburg, venue of the first Test (file photo).",
+                                       "credit":  "TapticInfo, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Wanderers Stadium"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/cricket/news/13626483/south-africa-vs-england-harry-brooks-approach-and-tourists-tactics-to-marques-ackerman-under-scrutiny-ahead-of-second-test-at-centurion"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "archie-self-darts",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship"
+                                 ],
+                        "headline":  "Teenager Archie Self Beats Joe Hunt in World Darts Championship Thriller",
+                        "deck":  "17-year-old comes from 2-1 down; Wayne Mardle calls his composure \u0027Littler-like\u0027",
+                        "body":  [
+                                     "Archie Self, 17, beat Joe Hunt 3-2 in the second round of the World Darts Championship at Alexandra Palace on Monday, coming from 2-1 down in sets.",
+                                     "In the deciding set he hit a bullseye 90 checkout and a 130 checkout and won with a 13-darter."
+                                 ],
+                        "article":  [
+                                        "Seventeen-year-old Archie Self beat Joe Hunt 3-2 in the second round of the World Darts Championship on Monday 21 December, coming from 2-1 down in sets, Sky Sports reported.",
+                                        "In the deciding set he overcame a possible 2-0 deficit in legs with a bullseye 90 checkout and a 130 checkout, then won with a 13-dart leg.",
+                                        "Former world finalist Wayne Mardle called the composure \u0027Littler-like\u0027 and \u0027world-class\u0027. Self beat Spain\u0027s Cristo Reyes in round one and hit a televised nine-darter on the Modus Super Series in October, aged 16.",
+                                        "Self said \u0027There\u0027s never going to be another Luke Littler\u0027 and said he enjoyed the \u0027Archie Archie Self\u0027 chant. He plays Andrew Gilding in the last 32 after the Christmas break.",
+                                        "Elsewhere on the second-round programme, Callan Rydz beat Nathan Aspinall, Daryl Gurney came back from two sets down to beat Mensur Suljovic, and Martin Schindler beat Karel Sedlacek. Coverage continues on Sky Sports Darts until 3 January."
+                                    ],
+                        "context":  "Luke Littler won the world title as a teenager in 2025, setting a benchmark for young players.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/archie-self-darts.jpg",
+                                      "caption":  "Luke Littler, the teenager Self is compared with (file photo).",
+                                      "credit":  "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Luke Littler throwing darts"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/archie-self-darts-2.jpg",
+                                       "caption":  "Alexandra Palace in London, home of the championship (file photo).",
+                                       "credit":  "Jack Rose, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Alexandra Palace"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13626588/archie-self-is-luke-littler-like-says-wayne-mardle-after-17-year-old-beats-joe-hunt-at-world-darts-championship"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "patriots-beat-chiefs",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "nfl",
+                                     "american football"
+                                 ],
+                        "headline":  "Patriots Beat Chiefs 23-20 With Late DeVito Touchdown",
+                        "deck":  "Mahomes has the fewest passing yards of his career in a game he finished",
+                        "body":  [
+                                     "The New England Patriots beat the Kansas City Chiefs 23-20 on Monday night after Tommy DeVito threw a touchdown pass to Hunter Henry with eight seconds left.",
+                                     "Patrick Mahomes managed 109 yards, his lowest total in a game he finished."
+                                 ],
+                        "article":  [
+                                        "The New England Patriots (8-6) beat the Kansas City Chiefs (9-5) 23-20 on Monday night, Sky Sports reported. Tommy DeVito threw a nine-yard touchdown pass to Hunter Henry with eight seconds left.",
+                                        "The Patriots had trailed 20-13. DeVito finished with 255 passing yards and two touchdowns, including a 49-yard score to Eli Raridon. Coach Mike Vrabel kicked a field goal when trailing 20-13.",
+                                        "Chiefs quarterback Patrick Mahomes went 13 of 27 for 109 yards, the fewest in a game he finished. Kenneth Walker III ran for 113 yards and two touchdowns for Kansas City. Justin Tucker\u0027s 68-yard field goal attempt to tie the game fell well short.",
+                                        "Travis Kelce became the first NFL player with 800 or more receiving yards in 13 straight seasons. The result moved the Patriots into the playoff places. Next, the Patriots visit the Jets and the Chiefs host the 49ers."
+                                    ],
+                        "context":  "The Chiefs have been among the NFL\u0027s most successful teams of recent years, so a defeat at this stage damages their playoff seeding.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/patriots-beat-chiefs.jpg",
+                                      "caption":  "Patrick Mahomes (file photo).",
+                                      "credit":  "All-Pro Reels from District of Columbia, USA, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Patrick Mahomes"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/patriots-beat-chiefs-2.jpg",
+                                       "caption":  "Gillette Stadium, the Patriots\u0027 home ground (file photo).",
+                                       "credit":  "Art N., CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Gillette Stadium"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/nfl/news/13626668/new-england-patriots-stun-kansas-city-chiefs-as-tommy-devitos-late-touchdown-seals-dramatic-victory-over-patrick-mahomes"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "china-bond-yields",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "china",
+                                     "economy",
+                                     "markets",
+                                     "bonds"
+                                 ],
+                        "headline":  "China\u0027s Record-Low Bond Yields Stoke Fears of Japan-Style Stagnation",
+                        "deck":  "Ten-year yield around 1.5% as retail sales rise just 0.5%",
+                        "body":  [
+                                     "China\u0027s ten-year government bond yield has fallen to a record low of about 1.5 per cent, and some forecasts see 1.2 per cent in 2027.",
+                                     "Analysts compare the position with Japan\u0027s long stagnation, though one says the two are \u0027completely different\u0027."
+                                 ],
+                        "article":  [
+                                        "China\u0027s ten-year government bond yield has fallen to a record low of around 1.5 per cent, with some forecasts of 1.2 per cent in 2027, CNBC reported.",
+                                        "Households are saving, businesses are reluctant to borrow and the property slump continues. GDP grew 4.5 per cent year on year in the third quarter, but retail sales rose only 0.5 per cent in November. The People\u0027s Bank of China has cut its funding rate from 1.4 per cent to 1.25 per cent since early November.",
+                                        "Rushabh Amin of Allspring said investors are pricing \u0027an extended period of subdued nominal growth, low inflation\u0027. Becky Liu of Standard Chartered argued China and Japan are \u0027completely different\u0027 stories. Nomura urged forced recognition of bad assets.",
+                                        "Analysts quoted see no sustained rise in yields without a recovery in household spending and in the property market."
+                                    ],
+                        "context":  "Falling bond yields can signal weak demand and expectations of low inflation. Japan endured decades of low growth after its 1990s asset bubble.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/china-bond-yields.jpg",
+                                      "caption":  "The People\u0027s Bank of China headquarters in Beijing (file photo).",
+                                      "credit":  "Boubloub, CC0, via Wikimedia Commons",
+                                      "alt":  "People\u0027s Bank of China building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/china-bond-yields-2.jpg",
+                                       "caption":  "Beijing\u0027s central business district (file photo).",
+                                       "credit":  "N509FZ, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Beijing skyline"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dune-china-cancelled",
+                        "topic":  "Culture",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "film",
+                                     "china",
+                                     "dune"
+                                 ],
+                        "headline":  "China Cancels \u0027Dune: Part Three\u0027 Premiere Over Dalai Lama Costume Link",
+                        "deck":  "France 24 reports the cancellation after the costume designer\u0027s comment",
+                        "body":  [
+                                     "A premiere of \u0027Dune: Part Three\u0027 in China was cancelled after the film\u0027s costume designer said an outfit worn by Timothée Chalamet\u0027s character was inspired by the Dalai Lama, according to France 24.",
+                                     "The report gave no further detail on which events were affected or on any official response."
+                                 ],
+                        "article":  [
+                                        "China\u0027s premiere of \u0027Dune: Part Three\u0027 was cancelled after the film\u0027s costume designer said an outfit worn by Timothée Chalamet\u0027s character was inspired by the Dalai Lama, according to a France 24 video report published on 22 December.",
+                                        "The report does not say which cinemas or events were affected, whether Chinese officials commented, or when the film is due for release in China.",
+                                        "China regards the Dalai Lama, the exiled Tibetan spiritual leader, as a separatist, and has previously objected to films and companies that refer to him positively.",
+                                        "Chalamet plays Paul Atreides in the science-fiction series based on Frank Herbert\u0027s novels."
+                                    ],
+                        "context":  "China controls which foreign films reach its large cinema market, and political sensitivities have led to cuts and cancellations before.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/dune-china-cancelled.jpg",
+                                      "caption":  "Timothée Chalamet (file photo).",
+                                      "credit":  "Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Timothée Chalamet"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/dune-china-cancelled-2.jpg",
+                                       "caption":  "The Dalai Lama (file photo).",
+                                       "credit":  "Luca Galuzzi (Lucag), CC BY-SA 2.5, via Wikimedia Commons",
+                                       "alt":  "The Dalai Lama"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ecb-cash-warning",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "cyber",
+                                     "banking",
+                                     "ai",
+                                     "ecb"
+                                 ],
+                        "headline":  "ECB Says Keep Some Cash at Home as AI-Powered Cyber-Attacks Surge",
+                        "deck":  "Banks reported 90 cyber incidents this year, double 2025\u0027s number",
+                        "body":  [
+                                     "The European Central Bank says people should keep \u0027a limited amount of cash at home\u0027 for emergencies and has urged banks to fix vulnerabilities after a surge in AI-powered cyber-attacks.",
+                                     "Supervisory board member Anneli Tuominen said there is \u0027no need for people to fear their money will disappear\u0027."
+                                 ],
+                        "article":  [
+                                        "The European Central Bank said on Monday that people should keep \u0027a limited amount of cash at home\u0027 for emergencies, and urged banks to fix vulnerabilities after a surge in AI-powered cyber-attacks, France 24 reported.",
+                                        "ECB supervisory board member Anneli Tuominen told Handelsblatt that banks reported 90 cyber incidents to the ECB this year, double the 2025 number, with a spike in the second half. She said Anthropic\u0027s Claude Mythos, unveiled in April, was \u0027a game changer\u0027 for hackers, and that Europe must prepare for attacks \u0027at a completely different speed and in a much higher volume\u0027.",
+                                        "She said banks must \u0027fix vulnerabilities more quickly\u0027 and that there is \u0027no need for people to fear their money will disappear\u0027, but that they \u0027must be prepared for more delays and disruptions\u0027.",
+                                        "Tuominen called for a dedicated EU authority on cyber-attacks, since responsibility is now split among financial authorities, national cyber bodies and militaries. She said it would need to deter commercial attackers and state-backed ones with \u0027geopolitical goals\u0027."
+                                    ],
+                        "context":  "Governments have urged households to prepare for disruption; in the UK the \u0027Be Ready\u0027 campaign has put emergency supplies on Christmas gift lists.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/ecb-cash-warning.jpg",
+                                      "caption":  "The European Central Bank in Frankfurt (file photo).",
+                                      "credit":  "Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, via Wikimedia Commons",
+                                      "alt":  "European Central Bank building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/ecb-cash-warning-2.png",
+                                       "caption":  "Euro banknotes (file photo).",
+                                       "credit":  "Bericht, CC0, via Wikimedia Commons",
+                                       "alt":  "Euro banknotes"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "el-nino-peak",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "el nino",
+                                     "weather",
+                                     "wmo"
+                                 ],
+                        "headline":  "UN Says El Nino to Peak in January and Stay Strong, Strongest on Record",
+                        "deck":  "WMO expects 2026 to be among the warmest years and 2027 warmer still",
+                        "body":  [
+                                     "The World Meteorological Organization says El Nino should peak around January and stay \u0027very strong\u0027 for three months, calling it the strongest since records began in 1950.",
+                                     "It said 2026 will be one of the warmest years on record and 2027 is expected to be even warmer."
+                                 ],
+                        "article":  [
+                                        "The UN\u0027s World Meteorological Organization said on Tuesday that El Nino should peak around January, stay \u0027very strong\u0027 over the next three months, then weaken gradually, AFP reported. It calls the event the strongest since records began in 1950, though the exact timing and magnitude of the peak are uncertain.",
+                                        "The WMO\u0027s monthly update said the event is \u0027reshaping rainfall patterns, increasing temperatures\u0027 and that consequences for public health, food and water security, the economy and supply chains will extend into 2027.",
+                                        "El Nino warms the central and eastern equatorial Pacific, usually recurs every two to seven years and lasts about nine to 12 months. The last one helped make 2023 the second-hottest year and 2024 the hottest on record.",
+                                        "WMO chief Celeste Saulo said: \u00272026 will be one of the warmest years on record, and 2027 is expected to be even warmer.\u0027 The WMO cited this week\u0027s deadly floods in Ecuador and Tanzania, Fiji\u0027s drought emergency and unusual warmth in Thailand."
+                                    ],
+                        "context":  "El Nino events shift weather worldwide, bringing drought to some regions and floods to others, and add to the background of human-caused warming.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/el-nino-peak.jpg",
+                                      "caption":  "A map of typical El Nino climate impacts by season (file image).",
+                                      "credit":  "Content published by Rebecca Lindsey and reviewed by Tom Di Liberto. Image credit to NOAA..., Public domain, via Wikimedia Commons",
+                                      "alt":  "El Nino climate impacts map"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/el-nino-peak-2.jpg",
+                                       "caption":  "Sea-surface temperatures across the Pacific in a past year (file image).",
+                                       "credit":  "NASA image by Jesse Allen, using AMSR-E data processed and provided by Chelle Gentemann an..., Public domain, via Wikimedia Commons",
+                                       "alt":  "Sea surface temperature map"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24 (AFP)",
+                                            "url":  "https://www.france24.com/en/live-news/20261222-el-nino-to-peak-in-january-then-stay-strong-un"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hartlepool-museum-closure",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "museums",
+                                     "uk politics",
+                                     "local government",
+                                     "reform uk"
+                                 ],
+                        "headline":  "Hartlepool Council Considers Closing Museum and Art Gallery to Save £540,000",
+                        "deck":  "More than 100 protesters gather; no final decision until a consultation in the new year",
+                        "body":  [
+                                     "Reform UK-run Hartlepool council\u0027s executive met on Tuesday to consider savings proposals that include closing the Museum of Hartlepool and the art gallery, saving £540,000 a year.",
+                                     "Reform councillors said no final decision will be made until a public consultation in the new year."
+                                 ],
+                        "article":  [
+                                        "Hartlepool council\u0027s executive met on Tuesday 22 December to consider savings proposals drawn up by officers, which include closing the Museum of Hartlepool and the art gallery, saving £540,000 a year, the Guardian reported.",
+                                        "Closing the gallery would also shut its cafe, which trains young people with special educational needs and disabilities. More than 100 people protested outside the civic centre and filled the public gallery, with banners reading \u0027Save Our Culture\u0027.",
+                                        "Reform councillors said no final decisions will be made until a public consultation in the new year. Council leader Dave Bruce said the council faces its \u0027most significant financial challenge in its history\u0027 because of spiralling children\u0027s social care costs, and that council tax will also have to rise. Reform won all 12 Hartlepool seats up for election in May 2026.",
+                                        "Sophie Angus, who owns a bar in the town, called the plans \u0027cultural vandalism\u0027. Labour MP Jonathan Brash called the closures \u0027a disgrace\u0027 and promised \u0027the fight of your life\u0027."
+                                    ],
+                        "context":  "Many English councils are under severe financial pressure, with children\u0027s social care among the fastest-growing costs.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/hartlepool-museum-closure.jpg",
+                                      "caption":  "Hartlepool Art Gallery (file photo).",
+                                      "credit":  "Dave Kelly, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Hartlepool Art Gallery building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/hartlepool-museum-closure-2.jpg",
+                                       "caption":  "Hartlepool Historic Quay (file photo).",
+                                       "credit":  "ianpudsey, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Hartlepool Historic Quay"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/cultural-vandalism-anger-reform-plan-150349332.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "stonehenge-solstice-2026",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "stonehenge",
+                                     "history",
+                                     "uk",
+                                     "winter solstice"
+                                 ],
+                        "headline":  "7,000 Gather at Stonehenge to Greet Winter Solstice Sunrise",
+                        "deck":  "Police report a \u0027wonderful atmosphere\u0027 and no arrests",
+                        "body":  [
+                                     "Wiltshire Police said 7,000 people gathered at Stonehenge for the winter solstice sunrise on Tuesday, with a further 300 at Avebury.",
+                                     "There were no arrests, and morris dancers performed in 4C overnight cold."
+                                 ],
+                        "article":  [
+                                        "About 7,000 people gathered at Stonehenge to watch the winter solstice sunrise, Wiltshire Police said, with a further 300 at nearby Avebury.",
+                                        "Revellers began arriving at 5.15am for the 8.09am sunrise. Royal Museums Greenwich put the solstice itself at 8.50pm on Monday 21 December, when London had 7 hours 49 minutes 42 seconds of daylight. It was 4C overnight at Stonehenge, with a forecast high of 7C.",
+                                        "There were no arrests, though three vehicles parked illegally on the highway were removed. Morris dancers performed.",
+                                        "Chief Constable Catherine Roper said there was \u0027a wonderful atmosphere at Stonehenge this morning\u0027, and Chief Inspector Dan Green thanked attendees for their co-operation. English Heritage and the National Trust also helped. Astronomical winter runs until 20 March."
+                                    ],
+                        "context":  "Stonehenge\u0027s stones are aligned with the solstice sunrise and sunset, and English Heritage opens the monument for free access at the summer and winter solstices.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/stonehenge-solstice-2026.jpg",
+                                      "caption":  "Stonehenge (file photo).",
+                                      "credit":  "garethwiscombe, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Stonehenge"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/stonehenge-solstice-2026-2.jpg",
+                                       "caption":  "Avebury in Wiltshire, where a further 300 people gathered (file photo).",
+                                       "credit":  "MikPeach, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Avebury stone circle"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PA Media via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/wonderful-atmosphere-thousands-celebrate-winter-135522721.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "masked-man-andrew-sandringham",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "uk crime",
+                                     "royal family",
+                                     "courts"
+                                 ],
+                        "headline":  "Masked Man Found Guilty of Causing Andrew Mountbatten-Windsor to Fear Violence",
+                        "deck":  "Alex Jenkinson chased the former prince\u0027s Land Rover on the Sandringham estate",
+                        "body":  [
+                                     "Alex Jenkinson, 39, was found guilty at Westminster Magistrates\u0027 Court of threatening behaviour towards Andrew Mountbatten-Windsor and his protection officer on the Sandringham estate.",
+                                     "He faces sentencing and Suffolk Police are seeking a stalking protection order."
+                                 ],
+                        "article":  [
+                                        "Alex Jenkinson, 39, was found guilty at Westminster Magistrates\u0027 Court of threatening, abusive or insulting behaviour towards Andrew Mountbatten-Windsor and his protection officer Stephen Terry, intending to cause them fear of violence, PA Media reported.",
+                                        "On 6 May he sprinted after their Land Rover on the Sandringham estate in a black balaclava, then chased them in his own car. When arrested he had a rock in his pocket and a pickaxe handle in his car. Phone searches between February and May covered royal security, the Windsor crossbow case, manslaughter and extradition.",
+                                        "Chief Magistrate Paul Goldspring said Jenkinson\u0027s account was \u0027evasive, inconsistent, and ultimately unbelievable\u0027 and found he \u0027planned and targeted\u0027 Andrew after a 75-mile journey. Jenkinson claimed he wore a beanie and wanted to talk to Andrew because Instagram posts had convinced him that Andrew burgled his home and hurt his dog.",
+                                        "Andrew gave evidence by video link, calling the man a \u0027hostile threat\u0027 and saying such incidents are \u0027potentially an occupational hazard\u0027. Jenkinson faces sentencing, including for failing to give a blood specimen, which he admitted. Suffolk Police are seeking a stalking protection order."
+                                    ],
+                        "context":  "Andrew Mountbatten-Windsor lives on the Sandringham estate in Norfolk and is protected by police officers.",
+                        "image":  {
+                                      "url":  "images/2026-12-22-midday/masked-man-andrew-sandringham.jpg",
+                                      "caption":  "Andrew Mountbatten-Windsor (file photo).",
+                                      "credit":  "Titanic Belfast, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Andrew Mountbatten-Windsor"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-22-midday/masked-man-andrew-sandringham-2.jpg",
+                                       "caption":  "Sandringham House in Norfolk (file aerial photo).",
+                                       "credit":  "John Fielding from Norwich, UK, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Sandringham House"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PA Media via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/masked-man-guilty-causing-andrew-151509615.html"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Iran Undergoes Another Shutdown Amid Energy Woes and Flu Outbreak",
+                       "text":  "Al Jazeera reports that Iran has had another shutdown as the country struggles with energy shortages and an outbreak of flu, during its continuing conflict with the United States.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "UN Warns of Famine Risk in Yemen\u0027s Taiz as Fighting Intensifies",
+                       "text":  "Saudi-led coalition strikes on Houthi targets continue around the besieged city of Taiz. UNICEF says 12.2 million children in Yemen need humanitarian aid.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "India Bans Overseas Citizens and Foreigners From Antigovernment Protests",
+                       "text":  "India has barred overseas citizens of India and foreign nationals from taking part in antigovernment protests, Al Jazeera reports.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Barrick Declares Force Majeure at Pakistan Mine After Deadly Attack",
+                       "text":  "The Canadian miner has suspended operations at a key copper-gold project in Pakistan. Pakistan says it has evidence against India and Afghanistan over the attack.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Seattle Snowstorm Leaves 350,000 Without Power and Cancels Flights",
+                       "text":  "About 13cm of snow brought Seattle to a standstill, with Sea-Tac recording 312 cancellations on Sunday and 90 on Monday. The storm moves into the Plains on Tuesday ahead of the busiest US holiday travel in 20 years.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
+                                  }
+                   },
+                   {
+                       "topic":  "Politics",
+                       "tone":  "negative",
+                       "headline":  "US Senate Falls Four Votes Short on Defence Bill",
+                       "text":  "The Senate voted 56-42 on the National Defense Authorization Act, four short of the 60 needed, putting at risk a 65-year streak of passing the bill. Trump said the delay \u0027will cost us time and lives\u0027.",
+                       "source":  {
+                                      "name":  "CNBC",
+                                      "url":  "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Nasdaq Falls 1.1% as US Consumer Confidence Drops to 92.2",
+                       "text":  "The Conference Board\u0027s index fell from 102.4 in November to 92.2 in December, against expectations of 103.3. The FTSE 100 rose about 0.5 per cent at the open.",
+                       "source":  {
+                                      "name":  "CNBC",
+                                      "url":  "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Man City Appeal Hearing Ends; Decision Expected Around 20 January",
+                       "text":  "City are appealing a finding that they breached 114 Premier League rules by inflating revenue by £830m through sponsorship deals. The club denies wrongdoing.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football/news/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Ten-Man Aston Villa Win 2-0 at Chelsea",
+                       "text":  "Alysson scored twice in the first half at Stamford Bridge. Villa are unbeaten in 12 league games and moved up to seventh, while Chelsea had two goals ruled out for offside.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Paramedics to Be Allowed to Carry Controlled Drugs Under New Authority",
+                       "text":  "Registered paramedics in Great Britain will be able to possess and administer fentanyl, diazepam and morphine in specified forms under a new Group Authority.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/publications/group-authority-for-registered-paramedics"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "neutral",
+                       "headline":  "Fosse Green Energy Development Consent Granted",
+                       "text":  "The Department for Energy Security and Net Zero granted development consent for the Fosse Green Energy project on 22 December.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/fosse-green-energy-development-consent-decision-announced"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "neutral",
+                       "headline":  "England\u0027s Healthy Food Standard Stalls Amid Industry Lobbying",
+                       "text":  "The Guardian reports the plan to set healthier-sales targets for supermarkets and chains is delayed and absent from the Prime Minister\u0027s 10-year plan. The government says it will \u0027consult soon\u0027.",
+                       "source":  {
+                                      "name":  "The Guardian via Yahoo",
+                                      "url":  "https://uk.news.yahoo.com/fears-world-first-plan-force-192432531.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Two Dead After Multi-Vehicle Crash Shuts M5",
+                       "text":  "The crash closed the motorway and disrupted thousands of travellers, according to The Independent.",
+                       "source":  {
+                                      "name":  "The Independent via Yahoo",
+                                      "url":  "https://uk.news.yahoo.com/m5-shut-crash-throws-thousands-132226805.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "65ft Sinkhole Forces Families From Homes Days Before Christmas",
+                       "text":  "The Northern Echo reports that families have had to leave their homes after a 65-foot sinkhole opened nearby.",
+                       "source":  {
+                                      "name":  "The Northern Echo via Yahoo",
+                                      "url":  "https://uk.news.yahoo.com/families-forced-homes-just-days-122049453.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Jack Draper Set for Return in Australian Open Qualifying",
+                       "text":  "The former British number one comes back from a long injury layoff at the first Grand Slam of 2027, Sky Sports reports.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/tennis/news/13626692/jack-draper-enters-australian-open-qualifying-as-former-british-no-1-eyes-return-from-long-injury-layoff-in-2027s-first-grand-slam"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Richarlison Reported to Agree Tottenham Exit for Trabzonspor",
+                       "text":  "ESPN, citing sources, reports the forward has verbally agreed to join the Turkish club. No fee was given.",
+                       "source":  {
+                                      "name":  "ESPN",
+                                      "url":  "https://www.espn.co.uk/football/story/_/id/50857086/richarlison-trabzonspor-tottenhaam"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Buffalo Shooter Payton Gendron Convicted of Hate Crimes",
+                       "text":  "Gendron was convicted of hate crimes over the 2022 killing of 10 Black people in Buffalo, New York, and may face the death penalty.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Australia Warns of Growing Cyber-Attack Threat",
+                       "text":  "Australia\u0027s spy agency blames \u0027opportunistic\u0027 criminals for recent cyber-attacks, according to ASD chief Abigail Bradshaw and Prime Minister Anthony Albanese.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks"
+                                  }
+                   }
+               ]
+}
