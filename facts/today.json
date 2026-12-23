@@ -1,935 +1,893 @@
 {
-    "date":  "2026-12-22",
+    "date":  "2026-12-23",
     "facts":  [
                   {
-                      "id":  "elephants-call-each-other-by-name",
+                      "id":  "godwit-nonstop-flight",
                       "category":  "Nature",
-                      "title":  "Wild African elephants appear to call each other by name",
-                      "fact":  "A 2024 study found that African savannah elephants use individual-specific rumbles for different herd-mates, and respond more strongly when a recording addresses them.",
+                      "title":  "A four-month-old bird flew about 13,500 km non-stop from Alaska to Tasmania",
+                      "fact":  "In October 2022 a juvenile bar-tailed godwit, tracked by satellite tag, flew from Alaska to Tasmania in roughly 11 days without landing, the longest non-stop flight ever recorded for a bird.",
                       "sections":  [
                                        {
-                                           "heading":  "What the researchers found",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "A team led by Michael Pardo, then at Colorado State University, analysed hundreds of rumbles recorded from wild elephants in Amboseli National Park and the Samburu reserve in Kenya. Using a machine-learning model, they showed that a rumble could be used to predict which elephant was being addressed, something that would not be possible if the calls were generic greetings.",
-                                                              "They then played recordings back. Elephants reacted more quickly and more vigorously to a call originally aimed at them than to calls meant for others. The results were published in Nature Ecology \u0026 Evolution in June 2024."
+                                                              "Bar-tailed godwits breed in Alaska and spend the southern summer in New Zealand and Australia. Rather than hop along the coast of Asia, they fly straight across the Pacific. In 2022, researchers tracking a young bird, tagged B6, saw it leave the Yukon-Kuskokwim Delta on 13 October and reach Tasmania on 24 October, covering about 13,500 km. Reports vary slightly on the distance, and the figure had not been peer reviewed when announced, so it is best treated as a provisional record.",
+                                                              "Before this, the best documented flight was around 12,000 km, also by a godwit. The birds do not eat, drink or sleep in the usual way on the journey."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Dolphins and parrots are known to use signature calls, but those are generally imitations of the individual they are addressing. The elephants seem different: the label does not appear to copy the receiver\u0027s own voice, which suggests something closer to an arbitrary name.",
-                                                              "Scientists urge caution. The work shows names are likely, rather than proving elephants understand them as we do. Still, it adds to evidence that elephant society, with its long memories and close family bonds, depends on rich vocal communication, and it strengthens the case for protecting their social groups."
+                                                              "Before departure the godwits fatten up massively and even shrink their digestive organs to save weight, turning themselves into flying fuel tanks. They also appear to sleep with one half of the brain at a time. The flight shows how far biology can be pushed, and it warns conservationists that these birds depend on a few key refuelling sites. If the mudflats where they feed are lost, there is no stopping place along the way to fall back on."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Elephant cognition",
-                                          "url":  "https://en.wikipedia.org/wiki/Elephant_cognition"
+                                          "name":  "ABC News: godwit flies from Alaska to Tasmania",
+                                          "url":  "https://www.abc.net.au/news/2022-10-27/bar-tailed-godwit-breaking-world-record-longest-nonstop-flight/101583748"
                                       },
                                       {
-                                          "name":  "Nature Ecology \u0026 Evolution: African elephants address one another with individually specific name-like calls",
-                                          "url":  "https://www.nature.com/articles/s41559-024-02420-w"
+                                          "name":  "Wikipedia: Bar-tailed godwit",
+                                          "url":  "https://en.wikipedia.org/wiki/Bar-tailed_godwit"
                                       }
                                   ]
                   },
                   {
-                      "id":  "gold-from-colliding-neutron-stars",
-                      "category":  "Space",
-                      "title":  "Much of the gold in your jewellery was probably forged when neutron stars collided",
-                      "fact":  "In 2017 astronomers watched two neutron stars merge and saw the glow of freshly made heavy elements, including gold and platinum.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How we know",
-                                           "paragraphs":  [
-                                                              "On 17 August 2017 the LIGO and Virgo detectors picked up gravitational waves from two neutron stars spiralling together in a galaxy about 130 million light-years away. Within hours, telescopes around the world saw a fading, reddening flash called a kilonova.",
-                                                              "Its light matched what physicists had predicted for debris rich in elements heavier than iron, produced by rapid neutron capture. Estimates suggest this single event made several Earth masses\u0027 worth of gold and platinum."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Is it the whole story?",
-                                           "paragraphs":  [
-                                                              "Not necessarily. Stars cannot make gold by ordinary fusion, so something violent is needed. Neutron star mergers are now a leading candidate, but some researchers think other events, such as unusual supernovae or giant flares from magnetars, may also contribute. The question is still being debated.",
-                                                              "Whatever the source, the gold in your ring was blown into space long before the Sun formed, then gathered into the cloud that became our solar system. It is, quite literally, older than the Earth."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: GW170817",
-                                          "url":  "https://en.wikipedia.org/wiki/GW170817"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Kilonova",
-                                          "url":  "https://en.wikipedia.org/wiki/Kilonova"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "domesday-book-name",
-                      "category":  "History",
-                      "title":  "The Domesday Book was compiled in about a year, and named after Judgement Day",
-                      "fact":  "William the Conqueror ordered the great land survey at Christmas 1085, and most of it was done in 1086. A later writer likened its verdicts to the Last Judgement, since there was no appeal.",
+                      "id":  "slime-mould-tokyo-rail",
+                      "category":  "Nature",
+                      "title":  "A brainless slime mould designed a rail network almost as efficient as Tokyo\u0027s",
+                      "fact":  "In a 2010 experiment, the yellow slime mould Physarum polycephalum, set loose on a map with oat flakes marking the cities around Tokyo, grew a network of tubes comparable to the real rail system.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "The Anglo-Saxon Chronicle says that William held his court at Gloucester at Christmas 1085 and sent commissioners across England to record who held which land and what it was worth. Teams of royal officials gathered evidence from local juries in each county, and the results were compiled with astonishing speed.",
-                                                              "The motive was money and control: knowing who owed what helped the king raise taxes and settle disputes after the Norman Conquest."
+                                                              "Japanese researchers led by Atsushi Tero placed oat flakes on a damp surface in positions matching the cities of the Tokyo area, then placed the slime mould on the spot for Tokyo. Slime moulds are single, giant cells with no brain or nerves. Over about a day the organism spread out, found the food, and then thinned away the weaker connections while thickening the busiest ones.",
+                                                              "The result was published in the journal Science in 2010. The mould\u0027s network matched the real railway in efficiency, cost and resilience to broken links."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The name",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Originally it was just the \u0027Winchester book\u0027 or the \u0027book of the Exchequer\u0027. About a century later Richard FitzNeal explained that the English called it Domesday because its decisions, like those of the Last Judgement, could not be set aside. \u0027Doom\u0027 meant judgement.",
-                                                              "The survey still exists at the National Archives at Kew in two volumes. It is a unique snapshot of England in the 1080s, and historians still use it to trace the origins of villages and manors that survive today."
+                                                              "The mould follows a simple rule: tubes that carry more flow grow thicker, and those that carry little shrink. That feedback is a type of computing that engineers can copy. The team turned it into an algorithm for designing networks, with possible uses in transport, power grids and communications. It is also a reminder that intelligent-looking behaviour does not always need a brain. A caveat: the mould did not beat human planners on every measure, it simply came close with no planning at all."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Domesday Book",
-                                          "url":  "https://en.wikipedia.org/wiki/Domesday_Book"
+                                          "name":  "Wikipedia: Physarum polycephalum",
+                                          "url":  "https://en.wikipedia.org/wiki/Physarum_polycephalum"
                                       },
                                       {
-                                          "name":  "The National Archives: Domesday Book",
-                                          "url":  "https://www.nationalarchives.gov.uk/domesday/"
+                                          "name":  "Science (2010): Rules for biologically inspired adaptive network design",
+                                          "url":  "https://www.science.org/doi/10.1126/science.1177894"
                                       }
                                   ]
                   },
                   {
-                      "id":  "laki-eruption-1783",
+                      "id":  "radium-girls-workplace-safety",
                       "category":  "History",
-                      "title":  "An Icelandic eruption in 1783 killed thousands of people in Britain",
-                      "fact":  "The Laki fissure eruption poisoned Iceland\u0027s livestock, killing about a fifth of its people, and its haze over Europe may have caused some 23,000 extra deaths in Britain.",
+                      "title":  "Factory women who licked glowing paint brushes changed workplace safety law",
+                      "fact":  "In the 1910s and 20s, young women painting watch dials with radium paint in the US were told to point their brushes with their lips, and many fell fatally ill; their court cases helped establish workers\u0027 rights.",
                       "sections":  [
                                        {
-                                           "heading":  "What happened",
+                                           "heading":  "The history",
                                            "paragraphs":  [
-                                                              "From June 1783 a 25-kilometre fissure at Laki in Iceland spewed lava and enormous clouds of sulphur dioxide and fluorine for around eight months. In Iceland, grazing animals were poisoned and crops failed. The ensuing \u0027Mist Hardships\u0027 famine killed roughly a fifth of the population.",
-                                                              "The gas drifted over Europe as a dry, smelly haze. Contemporary writers in Britain described a dim, reddish sun, ruined crops and people struggling to breathe."
+                                                              "Radium-based paint glowed in the dark, so it was used on watch and clock dials and, during the First World War, on military instruments. At firms such as the United States Radium Corporation in New Jersey, women were told the paint was harmless and shaped the tips of their brushes with their lips. Many swallowed radium daily. Over the following years numerous workers developed anaemia, jaw and bone disease and cancers.",
+                                                              "Companies denied responsibility for years, and some delayed legal cases by pointing to technicalities."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The wider toll",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "A 2004 study by researchers at the University of Cambridge estimated that around 23,000 additional deaths occurred in England in the summer and autumn of 1783, probably linked to air pollution. The following winter was exceptionally harsh.",
-                                                              "Benjamin Franklin, then in Paris, suggested the haze and cold might be connected to Icelandic volcanic activity. Modern volcanologists treat Laki as a warning: a similar eruption today would disrupt aviation and health across Europe."
+                                                              "A group of women in Orange, New Jersey sued in 1927 and received a settlement. Later cases, including that of Catherine Wolfe Donohue in the 1930s, helped establish that employers could be held responsible for occupational illness. The affair fed into stronger radiation safety standards, and the studies of the women are still used by scientists to understand radiation\u0027s effects on the body. It is a landmark in the history of occupational health."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Laki",
-                                          "url":  "https://en.wikipedia.org/wiki/Laki"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Laki (impact on Europe)",
-                                          "url":  "https://en.wikipedia.org/wiki/Laki#Impact_on_Europe"
+                                          "name":  "Wikipedia: Radium Girls",
+                                          "url":  "https://en.wikipedia.org/wiki/Radium_Girls"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pantheon-dome-concrete-record",
-                      "category":  "History",
-                      "title":  "Rome\u0027s Pantheon still has the biggest unreinforced concrete dome ever built",
-                      "fact":  "Completed around 126 AD, its dome is about 43 metres across and has held up for nearly 1,900 years without steel reinforcement.",
+                      "id":  "first-folio-saved-plays",
+                      "category":  "Culture",
+                      "title":  "Without the First Folio, half of Shakespeare\u0027s plays might have been lost",
+                      "fact":  "About 18 of Shakespeare\u0027s 36 plays in the 1623 First Folio, including Macbeth and The Tempest, had never been printed before it appeared.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Shakespeare died in 1616. During his lifetime about half of his plays appeared in cheap single-play editions known as quartos, often of variable quality. Plays were seen as performance scripts rather than literature. Seven years after his death, two fellow actors and friends from his company, John Heminges and Henry Condell, gathered 36 plays into one large volume, the First Folio.",
+                                                              "It is thought that around 750 copies were printed, and some 230 or so survive today."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Roughly 18 plays appear in print for the first time in the Folio, including Macbeth, Twelfth Night, Julius Caesar, As You Like It and The Tempest. Had the manuscripts stayed in the theatre, fire, damage or neglect could have claimed them; the Globe itself burned down in 1613. The Folio also shaped Shakespeare\u0027s reputation as a serious author. One caveat is that scholars still debate how closely the printed texts match what was performed."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: First Folio",
+                                          "url":  "https://en.wikipedia.org/wiki/First_Folio"
+                                      },
+                                      {
+                                          "name":  "British Library: Shakespeare\u0027s First Folio",
+                                          "url":  "https://www.bl.uk/collection-items/shakespeares-first-folio"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "lunar-laser-ranging",
+                      "category":  "Space",
+                      "title":  "Scientists still bounce lasers off mirrors left on the Moon by Apollo astronauts",
+                      "fact":  "Reflectors placed on the Moon by Apollo 11, 14 and 15 are still used to measure the Earth-Moon distance to within millimetres.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Roman builders poured concrete made with volcanic ash, lime and chunks of stone. To cut the weight, they used heavier aggregate such as travertine and tufa near the base and lighter volcanic rock and pumice towards the top. The dome also thins as it rises, from about six metres thick at the base to around 1.2 metres at the oculus, the circular opening at the top.",
-                                                              "Sunken panels called coffers further reduce weight while looking magnificent."
+                                                              "The retroreflectors are panels of small corner-cube prisms that send light straight back to where it came from. Observatories on Earth fire short laser pulses at them and time the round trip. Because light\u0027s speed is known, the time gives the distance. Very few photons return, perhaps one in many billions, but modern equipment can detect them. Soviet Lunokhod rovers also carried reflectors.",
+                                                              "Dust and wear have reduced the returns over the decades, but the Apollo arrays still work."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it has lasted",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Concrete is strong when squeezed but weak when pulled, and a dome naturally puts parts of itself under tension. The Pantheon\u0027s mass, shape and ring-like thickening at the base keep the stresses low, so the cracks that do exist do not threaten it.",
-                                                              "Another reason it survives is continuous use: it became a Christian church in 609 and has been maintained ever since. The record has stood for almost two millennia, and engineers still study it for lessons on durable construction."
+                                                              "Decades of measurements show the Moon is moving away from us at about 3.8 cm a year, and they have helped test Einstein\u0027s general relativity to a high degree of precision. They also reveal that the Moon has a partly liquid interior. It is rare for equipment from the 1960s to remain at the cutting edge of research for more than half a century."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Pantheon, Rome",
-                                          "url":  "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+                                          "name":  "Wikipedia: Lunar Laser Ranging experiment",
+                                          "url":  "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment"
                                       },
                                       {
-                                          "name":  "Wikipedia: Roman concrete",
-                                          "url":  "https://en.wikipedia.org/wiki/Roman_concrete"
+                                          "name":  "NASA: Lunar Laser Ranging",
+                                          "url":  "https://www.nasa.gov/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "freezing-rain-supercooled",
+                      "id":  "hedy-lamarr-patent",
+                      "category":  "History",
+                      "title":  "Hollywood star Hedy Lamarr co-patented a frequency-hopping radio system in 1942",
+                      "fact":  "Actress Hedy Lamarr and composer George Antheil patented a \u0027secret communication system\u0027 that switched radio frequencies to avoid jamming, though the claim that it gave us Wi-Fi is an exaggeration.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Lamarr, an Austrian-born film star, was also a keen inventor. During the Second World War she worked with Antheil on a way of guiding torpedoes by radio without enemy jamming. Their idea was for transmitter and receiver to hop between frequencies in a synchronised pattern, controlled by punched paper rolls like those in a player piano. The US granted the patent in 1942.",
+                                                              "The navy did not adopt it at the time."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Frequency hopping later became an important military technique, and the same broad family of ideas, spread spectrum, appears in some modern wireless systems such as Bluetooth. It is often claimed that Lamarr invented Wi-Fi, and that goes too far: Wi-Fi was developed by many people, and later engineers worked from other ideas. Still, she and Antheil were honoured late in life for their foresight, and Lamarr entered the National Inventors Hall of Fame in 2014."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Hedy Lamarr",
+                                          "url":  "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Frequency-hopping spread spectrum",
+                                          "url":  "https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "caffeine-six-hours-sleep",
+                      "category":  "Life Pro Tip",
+                      "title":  "Coffee six hours before bed can still cost you about an hour of sleep",
+                      "fact":  "A small 2013 sleep-lab study found that a strong dose of caffeine taken six hours before bedtime measurably cut sleep, so a late-afternoon coffee may be affecting your night.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why the tip works",
+                                           "paragraphs":  [
+                                                              "Caffeine blocks adenosine, a chemical that builds up while you are awake and makes you sleepy. Its half-life in an average adult is around five to six hours, so half of an afternoon dose is still in your system at bedtime. In the study, published in the Journal of Clinical Sleep Medicine, volunteers took 400 mg of caffeine (several cups of coffee) either at bedtime, three hours before or six hours before. Even the six-hour dose cut objectively measured sleep by about an hour.",
+                                                              "So the tip is to stop caffeine at least six hours before bed, earlier if you are sensitive."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats",
+                                           "paragraphs":  [
+                                                              "The study was small and used a high dose, and people differ a lot, partly due to genes, age, medicines and habit. Many people also feel they sleep fine on late coffee while their sleep is lighter. Remember that tea, cola, energy drinks and chocolate contain caffeine too. Try a two-week experiment: move your last caffeinated drink to midday and see whether you fall asleep faster or wake less."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Journal of Clinical Sleep Medicine (2013): Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed",
+                                          "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/"
+                                      },
+                                      {
+                                          "name":  "ScienceDaily: Late afternoon caffeine can disrupt sleep",
+                                          "url":  "https://www.sciencedaily.com/releases/2013/11/131114155838.htm"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "mushrooms-closer-to-animals",
+                      "category":  "Nature",
+                      "title":  "Mushrooms are more closely related to you than to any plant",
+                      "fact":  "Fungi are in the same major group as animals, called the opisthokonts, and share a more recent common ancestor with us than they do with plants.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "For a long time fungi were classed with plants because they stay put and grow from soil. DNA comparisons changed that picture. Animals and fungi split from a shared ancestor, roughly a billion years ago, while the line that led to plants had already branched off. Together they form the opisthokonts.",
+                                                              "Fungi also have traits that are closer to ours: they cannot make food from sunlight, they eat by absorbing digested food, they store energy as glycogen, as we do, and their cell walls contain chitin, the same material found in insect shells."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The link explains why fungal infections are hard to treat: fungal cells resemble ours enough that many drugs which harm fungi also harm us, so there are fewer safe antifungal medicines than antibiotics. It is also a good example of how modern genetics has rearranged the family tree of life, often against appearances. The mushroom you eat is just the fruiting body of a much larger underground network."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Opisthokont",
+                                          "url":  "https://en.wikipedia.org/wiki/Opisthokont"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Fungus",
+                                          "url":  "https://en.wikipedia.org/wiki/Fungus"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "bolivia-two-capitals",
+                      "category":  "Geography",
+                      "title":  "Bolivia has two capitals, and neither is the whole story",
+                      "fact":  "Sucre is Bolivia\u0027s constitutional capital and seat of the judiciary, while La Paz is the seat of government and the country\u0027s biggest metropolitan area.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "Sucre was the capital after independence in 1825 and was named in honour of Antonio José de Sucre, an independence leader. By the late nineteenth century La Paz was the economic centre, thanks to tin and silver wealth and a growing population. In the Federal War of 1898 to 1899, the conflict between Sucre\u0027s elite and La Paz\u0027s ended with La Paz winning, and the government moved there.",
+                                                              "Sucre kept its constitutional status and the Supreme Court."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The split remains a source of friction. Sucre\u0027s people have at times campaigned for the full return of government functions. La Paz sits at around 3,600 m, and is often called the highest administrative capital in the world, though the answer depends on how one defines \u0027capital\u0027. Bolivia is not unique: South Africa has three capitals, and the Netherlands separates its official capital, Amsterdam, from its seat of government, The Hague."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Capital of Bolivia",
+                                          "url":  "https://en.wikipedia.org/wiki/List_of_national_capitals"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Sucre",
+                                          "url":  "https://en.wikipedia.org/wiki/Sucre"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "icefish-clear-blood",
+                      "category":  "Nature",
+                      "title":  "Antarctic icefish have clear blood because they lack haemoglobin",
+                      "fact":  "Icefish are the only known vertebrates as adults to have no red blood cells carrying haemoglobin, and their blood is nearly colourless.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "In most vertebrates, haemoglobin in red blood cells carries oxygen and turns blood red. Icefish of the family Channichthyidae, living in the freezing waters around Antarctica, lost the working genes for it. Their blood is pale and carries oxygen simply dissolved in the plasma.",
+                                                              "That works because cold water holds more dissolved oxygen, and because the fish compensate with larger hearts, bigger blood vessels, a greater blood volume and scaleless skin that absorbs some oxygen directly."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Scientists think the loss may have been a quirk of evolution rather than an advantage, surviving only because the stable, oxygen-rich polar sea made it tolerable. That makes icefish a worrying indicator: as the Southern Ocean warms and holds less oxygen, such specialised animals could struggle. They are also studied for clues about how hearts and blood vessels adapt to extreme conditions."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Crocodile icefish",
+                                          "url":  "https://en.wikipedia.org/wiki/Channichthyidae"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "velcro-burrs-dog-walk",
+                      "category":  "Business",
+                      "title":  "Velcro was invented after a Swiss engineer got burrs stuck to his dog",
+                      "fact":  "George de Mestral studied the burrs on his clothes and dog after a walk in the Alps in 1941, and spent years turning them into the hook-and-loop fastener.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Back from a walk, de Mestral wondered why the burrs clung so tightly. Under a microscope he saw tiny hooks on the burrs catching in the loops of fabric and fur. He then spent roughly a decade perfecting a way to make two strips, one with hooks and one with loops, that could be produced reliably. Nylon proved the best material, and he patented the invention in the 1950s.",
+                                                              "The name blends the French words velours, for velvet, and crochet, for hook."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Velcro found fans in space programmes, where it held objects down in zero gravity, and later in children\u0027s shoes, sports gear and medical devices. It is a famous example of biomimicry, learning from nature\u0027s designs. It is often said NASA invented it; in fact it arrived long before the space age, though NASA helped to popularise it."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: George de Mestral",
+                                          "url":  "https://en.wikipedia.org/wiki/George_de_Mestral"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Velcro",
+                                          "url":  "https://en.wikipedia.org/wiki/Velcro"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "teflon-accident-1938",
                       "category":  "Science",
-                      "title":  "Rain can fall as liquid well below freezing, then turn to ice on touch",
-                      "fact":  "Freezing rain is made of supercooled droplets that stay liquid until they hit a surface, coating roads and trees in clear ice.",
+                      "title":  "Non-stick Teflon was discovered by accident in a cylinder of \u0027empty\u0027 gas",
+                      "fact":  "In 1938 chemist Roy Plunkett found that a cylinder of refrigerant gas had turned into a waxy white powder, which turned out to be the slipperiest solid then known.",
                       "sections":  [
                                        {
-                                           "heading":  "How it works",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Freezing rain usually starts as snow high up. It melts as it falls through a warm layer, then enters a shallow layer of sub-zero air near the ground. The drops are too brief in that layer to freeze, and, without something to trigger crystallisation, they remain liquid below 0°C. This is called supercooling.",
-                                                              "When they strike a cold road, branch or power line, they freeze at once, spreading into a smooth glaze."
+                                                              "Plunkett, working for DuPont in New Jersey, was looking for new refrigerants. A pressurised cylinder of tetrafluoroethylene seemed to have run out because it had stopped releasing gas, yet it weighed the same as before. When he cut it open he found a slippery white solid. The gas had polymerised, forming polytetrafluoroethylene (PTFE).",
+                                                              "DuPont tested its properties and found it was extremely resistant to heat and chemicals."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Pure water can stay liquid to roughly minus 40°C in the lab. In real clouds, tiny supercooled droplets are common, and they are also the reason aircraft can pick up wing ice.",
-                                                              "Freezing rain is more hazardous than snow because it is hard to see and adds heavy weight to trees and cables. The 1998 ice storm in eastern Canada brought down thousands of pylons and left millions without power. In Britain it is rarer than elsewhere, but when it comes, the Met Office treats it as a serious warning, because an apparently wet road may be a skating rink."
+                                                              "Its first major use was not in frying pans but in the wartime Manhattan Project, where it resisted corrosive uranium hexafluoride. Non-stick cookware followed in the 1950s. PTFE now appears in cables, medical devices and weatherproof clothing. A modern caveat: some older non-stick coatings were made with a chemical called PFOA, which has been phased out, and overheating any non-stick pan can give off fumes, which can harm pet birds in particular."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Freezing rain",
-                                          "url":  "https://en.wikipedia.org/wiki/Freezing_rain"
+                                          "name":  "Wikipedia: Polytetrafluoroethylene",
+                                          "url":  "https://en.wikipedia.org/wiki/Polytetrafluoroethylene"
                                       },
                                       {
-                                          "name":  "Wikipedia: Supercooling",
-                                          "url":  "https://en.wikipedia.org/wiki/Supercooling"
+                                          "name":  "Wikipedia: Roy J. Plunkett",
+                                          "url":  "https://en.wikipedia.org/wiki/Roy_J._Plunkett"
                                       }
                                   ]
                   },
                   {
-                      "id":  "mediterranean-nearly-dried-up",
-                      "category":  "Geography",
-                      "title":  "The Mediterranean Sea once largely dried up, then refilled in a colossal flood",
-                      "fact":  "Around 5.9 million years ago, the sea\u0027s link to the Atlantic was cut, and evaporation left kilometres-thick salt deposits on the seabed.",
+                      "id":  "slinky-naval-accident",
+                      "category":  "Business",
+                      "title":  "The Slinky was born when a ship\u0027s spring fell off a shelf and \u0027walked\u0027",
+                      "fact":  "Naval engineer Richard James saw a tension spring tumble across his desk in 1943, and turned the idea into a toy that has sold hundreds of millions of copies.",
                       "sections":  [
                                        {
-                                           "heading":  "The Messinian salinity crisis",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Between roughly 5.96 and 5.33 million years ago, tectonic movements and falling sea levels seem to have closed the Strait of Gibraltar. Cut off, the Mediterranean lost water faster than rivers could replace it. Much of its basin became a salt-encrusted lowland, and rivers such as the Nile carved deep canyons as they ran down to the new shoreline.",
-                                                              "Geologists know this from thick layers of salt and gypsum buried beneath the sea floor, drilled and mapped since the 1970s."
+                                                              "James was working in Philadelphia on springs to stabilise ship instruments. When one fell, it stepped down in a series of graceful movements. He took some home, tried different wire sizes, and with his wife Betty came up with the name Slinky, meaning sleek and graceful.",
+                                                              "In 1945 they borrowed money to make 400 and put them on sale at a department store, Gimbels. The story goes that the stock sold out within about 90 minutes."
                                                           ]
                                        },
                                        {
-                                           "heading":  "The flood",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The basin refilled in the Zanclean flood, about 5.33 million years ago. A 2009 modelling study suggested the Atlantic broke through at Gibraltar and may have refilled the sea in months to a couple of years, with a flow hundreds of times greater than the Amazon\u0027s.",
-                                                              "Scientists still debate how completely the sea dried and how fast it refilled, but the salt is real. It is a striking reminder that today\u0027s geography is temporary."
+                                                              "The toy cost little, had no batteries and relied on physics: when released, a wave of motion travels along the coil and carries the spring down a staircase. In later years it became a classic in physics classes for demonstrating waves. A well-known twist: Richard left the business and the family, and Betty ran the company and rescued it from debt, turning it into a household name."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Messinian salinity crisis",
-                                          "url":  "https://en.wikipedia.org/wiki/Messinian_salinity_crisis"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Zanclean flood",
-                                          "url":  "https://en.wikipedia.org/wiki/Zanclean_flood"
+                                          "name":  "Wikipedia: Slinky",
+                                          "url":  "https://en.wikipedia.org/wiki/Slinky"
                                       }
                                   ]
                   },
                   {
-                      "id":  "days-were-shorter-long-ago",
+                      "id":  "hollywoodland-sign",
+                      "category":  "Culture",
+                      "title":  "The Hollywood sign was a property advert that originally read \u0027Hollywoodland\u0027",
+                      "fact":  "The famous hillside letters were erected in 1923 to advertise a housing development, and the final four letters were removed in 1949.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "The sign was put up in 1923 to promote a new housing estate called Hollywoodland, and it was meant to last only about a year and a half. It was lit with thousands of bulbs and flashed in sections. The film industry was growing nearby, and the sign soon became linked with it.",
+                                                              "By the 1940s it was in a bad state. In 1949 the Hollywood Chamber of Commerce agreed to repair it and to drop the word \u0027land\u0027."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The sign became an icon of the film industry. By the 1970s it had deteriorated again, and in 1978 a campaign led by Hugh Hefner and others funded a rebuild, with donors sponsoring letters. It shows how something temporary and commercial can turn into a landmark. One note: the sign has been altered by pranksters on numerous occasions, famously to read \u0027Hollyweed\u0027 in 1976."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Hollywood Sign",
+                                          "url":  "https://en.wikipedia.org/wiki/Hollywood_Sign"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "windsor-name-1917",
+                      "category":  "History",
+                      "title":  "The royal family changed its name to Windsor in 1917 to sound less German",
+                      "fact":  "On 17 July 1917, in the middle of the First World War, King George V declared that the royal house would be known as Windsor rather than Saxe-Coburg and Gotha.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The royal house had borne the German name Saxe-Coburg and Gotha since Queen Victoria married Prince Albert. By 1917 anti-German feeling in Britain was strong. Bombing raids by German airships and aircraft, and the sinking of ships, had increased resentment. Some members of the royal family were targets of public criticism over their German ties.",
+                                                              "The king\u0027s advisers suggested a name that sounded thoroughly English, and Windsor, after the castle, was chosen."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "George V also asked relatives to give up German titles, and relatives such as the Battenbergs became Mountbatten. The name has lasted through to today, with King Charles III\u0027s line still the House of Windsor. It is a reminder that the monarchy survives partly by adapting to public mood. The change did not remove the family\u0027s real German ancestry, which goes back to the Hanoverians."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: House of Windsor",
+                                          "url":  "https://en.wikipedia.org/wiki/House_of_Windsor"
+                                      },
+                                      {
+                                          "name":  "Royal.uk: The House of Windsor",
+                                          "url":  "https://www.royal.uk/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "new-zealand-votes-for-women",
+                      "category":  "History",
+                      "title":  "In 1893 New Zealand became the first self-governing country where women could vote",
+                      "fact":  "After a huge petition led by Kate Sheppard, New Zealand\u0027s Electoral Act of 1893 gave women the right to vote in national elections, decades before Britain did.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Campaigners including Kate Sheppard and the Women\u0027s Christian Temperance Union gathered petitions over several years. The largest, in 1893, had about 32,000 signatures, a large share of the adult women of the colony, and was pasted into a long roll. Parliament passed the Electoral Act in September 1893 after a tense debate, and women voted in that year\u0027s general election.",
+                                                              "Women could vote, but could not stand for Parliament until 1919."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The phrase \u0027first\u0027 needs care. Some places, such as the Pitcairn Islands and certain US territories, had earlier limited forms of female voting, but New Zealand is generally credited as the first self-governing country. Britain gave votes to some women aged over 30 in 1918 and to all women over 21 in 1928. Māori women were included from the start in 1893. The campaign inspired suffrage movements overseas."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NZ History: Women and the vote",
+                                          "url":  "https://nzhistory.govt.nz/politics/womens-suffrage"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Women\u0027s suffrage in New Zealand",
+                                          "url":  "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "sound-faster-in-water",
+                      "category":  "Science",
+                      "title":  "Sound travels more than four times faster in water than in air",
+                      "fact":  "Sound moves at about 343 metres per second in air but around 1,480 metres per second in seawater, which is why underwater sound seems to come from everywhere.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Sound is a vibration passed from molecule to molecule. In water the molecules are far closer together than in air, and water is much harder to compress, so the vibration is passed on faster. The speed depends on the temperature, depth and salinity, with typical values in the sea of 1,450 to 1,550 m/s.",
+                                                              "In steel it is faster still, at around 5,000 m/s."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Our brains find where sound is coming from by comparing tiny differences in arrival times between our two ears. Because underwater the sound arrives so quickly, those differences shrink, which makes it very hard for divers to tell direction. Sonar, whales and dolphins all exploit how well sound carries in water, and some whale calls can travel for many kilometres. It also means that ships\u0027 noise can interfere with marine animals over a wide area."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Speed of sound",
+                                          "url":  "https://en.wikipedia.org/wiki/Speed_of_sound"
+                                      },
+                                      {
+                                          "name":  "Discovery of Sound in the Sea (University of Rhode Island)",
+                                          "url":  "https://dosits.org/science/sound/how-does-sound-speed-vary-in-the-sea/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "rubber-band-heats-up",
+                      "category":  "Science",
+                      "title":  "A stretched rubber band warms up, and cools down when you let go",
+                      "fact":  "Stretch a rubber band quickly and hold it to your lip: it feels slightly warmer, and as it relaxes it cools, an effect first described in 1805.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Rubber is made of long, tangled polymer chains. When you pull it, the chains line up and become more orderly. For rubber, an ordered state has lower entropy, and if the stretching happens fast there is no time for heat to escape, so the energy appears as a rise in temperature. Let go, and the chains tangle again and the band cools.",
+                                                              "The effect is small, a degree or two at most, but your lip is sensitive enough to detect it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Physicist John Gough noticed the effect in 1805, and it was later studied by Lord Kelvin and James Joule. It is an example of rubber being unlike most solids: a metal wire cools slightly when stretched, rubber does the opposite. Modern researchers are exploring \u0027elastocaloric\u0027 cooling, which uses stretching and relaxing materials to make fridges that avoid harmful refrigerant gases."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Gough-Joule effect",
+                                          "url":  "https://en.wikipedia.org/wiki/Gough%E2%80%93Joule_effect"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "moon-far-side-not-dark",
                       "category":  "Space",
-                      "title":  "Over a billion years ago, a day on Earth lasted only around 19 hours",
-                      "fact":  "Tidal friction from the Moon slows Earth\u0027s spin, so our days have been getting longer for billions of years.",
+                      "title":  "The far side of the Moon gets as much sunlight as the near side",
+                      "fact":  "The side we never see is not \u0027dark\u0027: it has day and night like the near side, and it was first photographed in 1959 by the Soviet probe Luna 3.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "The Moon\u0027s gravity raises tidal bulges in Earth\u0027s oceans. As the planet rotates, friction drags those bulges slightly ahead of the Moon, which tugs back on them. The effect saps Earth\u0027s rotational energy and pushes the Moon outward, by a few centimetres a year.",
-                                                              "Averaged over long periods, the day lengthens by around 1.7 milliseconds per century."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "The evidence",
-                                           "paragraphs":  [
-                                                              "Fossil corals from the Devonian period, about 400 million years ago, show daily growth lines grouped into roughly 400 per year. Since a year\u0027s length is steady, that means days were around 22 hours long. Studies of ancient rock layers suggest a day of about 19 hours some 1.4 billion years ago.",
-                                                              "Day length is not simply increasing, though. Ocean currents, ice sheets, the atmosphere and Earth\u0027s core all cause small shifts, and in recent years Earth has set records for its shortest days. Timekeepers watch carefully because it affects how leap seconds are handled."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Tidal acceleration",
-                                          "url":  "https://en.wikipedia.org/wiki/Tidal_acceleration"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Day length fluctuations",
-                                          "url":  "https://en.wikipedia.org/wiki/Day_length_fluctuations"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "ebay-first-item-laser-pointer",
-                      "category":  "Business",
-                      "title":  "eBay\u0027s first sale was a broken laser pointer, bought by a collector of broken laser pointers",
-                      "fact":  "As the founder\u0027s story goes, the first item sold on AuctionWeb in 1995 was a faulty laser pointer that fetched $14.83.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Pierre Omidyar, a French-born programmer, wrote the code for an auction site over the 1995 Labor Day weekend. It first ran as part of his personal website, and listing items was free. He tried selling his broken laser pointer partly as an experiment.",
-                                                              "To his surprise it sold, and he emailed the winner to check that they understood it was broken. The buyer replied that he collected broken laser pointers."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "A myth worth knowing about",
-                                           "paragraphs":  [
-                                                              "Another famous eBay tale, that Omidyar built the site so his fiancée could trade Pez dispensers, was invented by a PR employee in 1997 to give the company a friendlier story. The company has since acknowledged it. The laser pointer anecdote, by contrast, comes from early accounts of the business, though like many founder stories it is hard to check independently.",
-                                                              "The site began charging fees in 1996 and became eBay in 1997, and it went on to show how many niche markets the internet could create."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: EBay",
-                                          "url":  "https://en.wikipedia.org/wiki/EBay"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Pierre Omidyar",
-                                          "url":  "https://en.wikipedia.org/wiki/Pierre_Omidyar"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "amazon-was-cadabra",
-                      "category":  "Business",
-                      "title":  "Amazon was almost called Cadabra, until a lawyer misheard it as \u0027cadaver\u0027",
-                      "fact":  "Jeff Bezos incorporated his online bookshop as Cadabra in 1994, then switched to Amazon, partly because the name would come early in alphabetical lists.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The name change",
-                                           "paragraphs":  [
-                                                              "Bezos left a Wall Street job in 1994 and set up in Washington state with the idea of selling books online. The company was first called Cadabra, as in abracadabra. According to accounts of its early days, a lawyer mis-heard it as \u0027cadaver\u0027, which did not help.",
-                                                              "He soon chose Amazon, after the world\u0027s largest river by volume, to signal ambition. A name beginning with A was also handy at a time when websites were often listed alphabetically."
+                                                              "The Moon is tidally locked, so it spins once for every orbit of Earth and always shows us the same face. But it still turns relative to the Sun, so each part of the surface sees the Sun rise and set over a lunar day of about 29.5 Earth days. When we see a new Moon, the far side is in full sunshine.",
+                                                              "Luna 3 flew round the Moon in October 1959 and sent back blurry pictures that showed a landscape with few of the dark plains seen on our side."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The site opened in July 1995, and books were the first product because there are so many titles that no physical shop could stock them all. Within a few years it added music, electronics and much else, and now runs cloud computing, streaming and logistics.",
-                                                              "It is a neat lesson in naming: a poor first choice was cheap to fix when the company was tiny, and the second choice has become one of the most recognised brands in the world."
+                                                              "The far side has a thicker crust and fewer lava plains, a puzzle scientists are still working to explain. In 2019 China\u0027s Chang\u0027e 4 made the first soft landing there, and it has shown rocks and layers beneath the surface. Because the Moon blocks radio noise from Earth there, it is a prime spot for future radio telescopes. The nickname \u0027dark side\u0027 is a poetic one, meaning unknown, not unlit."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Amazon (company)",
-                                          "url":  "https://en.wikipedia.org/wiki/Amazon_(company)"
+                                          "name":  "Wikipedia: Far side of the Moon",
+                                          "url":  "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
                                       },
                                       {
-                                          "name":  "Wikipedia: Jeff Bezos",
-                                          "url":  "https://en.wikipedia.org/wiki/Jeff_Bezos"
+                                          "name":  "Wikipedia: Luna 3",
+                                          "url":  "https://en.wikipedia.org/wiki/Luna_3"
                                       }
                                   ]
                   },
                   {
-                      "id":  "superglue-gunsights-accident",
-                      "category":  "Business",
-                      "title":  "Superglue was invented twice, because the first time it was too sticky to be useful",
-                      "fact":  "Chemist Harry Coover found cyanoacrylate in 1942 while hunting for clear gun-sight plastic, discarded it for sticking to everything, and rediscovered it in 1951.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Coover was working at Eastman Kodak in 1942, trying to make clear plastics for precision gunsights. One compound glued everything it touched, ruining his test equipment, so he set it aside as useless for the job.",
-                                                              "In 1951 he was leading a team at Eastman looking at heat-resistant polymers for jet canopies. A colleague, Fred Joyner, spread the same compound between two lenses and they stuck fast. This time Coover saw the potential."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How it works and why it matters",
-                                           "paragraphs":  [
-                                                              "Cyanoacrylate cures when it meets the tiny amount of moisture on almost any surface, linking into long chains in seconds. That is why it bonds skin so readily, and why the glue in a sealed tube stays runny until you open it.",
-                                                              "It went on sale in 1958 and was used by medics in the Vietnam War to close wounds temporarily. Modern medical versions of the glue are now routine for closing small cuts."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Harry Coover",
-                                          "url":  "https://en.wikipedia.org/wiki/Harry_Coover"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Cyanoacrylate",
-                                          "url":  "https://en.wikipedia.org/wiki/Cyanoacrylate"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "nasal-cycle-one-nostril-at-a-time",
-                      "category":  "Body",
-                      "title":  "You breathe mostly through one nostril at a time, and swap every few hours",
-                      "fact":  "This \u0027nasal cycle\u0027 is caused by swelling in the tissue inside your nose, and most people never notice it.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Inside each nostril are turbinates, structures lined with spongy tissue that swells and shrinks with blood flow. Under the control of the autonomic nervous system, one side becomes congested while the other opens up, and then they trade places. A full cycle commonly takes a few hours, though it varies between people and over the day.",
-                                                              "The German physician Richard Kayser described it in 1895, and later studies suggest most people show it to some degree."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Total airflow stays about the same, so you do not normally feel anything. The cycle may help the nose in humidifying and filtering air, and give each side\u0027s lining time to recover.",
-                                                              "You notice it when you have a cold, because the swollen side becomes more blocked, and lying on one side can push more blood to the lower nostril and make it feel stuffier. If the same side is always blocked, or breathing feels constantly hard, it is worth mentioning to a GP, since a crooked septum or polyps could be the cause."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Nasal cycle",
-                                          "url":  "https://en.wikipedia.org/wiki/Nasal_cycle"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "hagfish-slime-bucket",
-                      "category":  "Nature",
-                      "title":  "A hagfish can turn a bucket of water into slime in seconds",
-                      "fact":  "When attacked, these eel-like sea creatures release a tiny amount of mucus and threads that expand explosively into litres of gel.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Hagfish have glands along their bodies that release a small packet of mucus and coiled protein threads. On contact with seawater the threads uncoil and the mucins swell, producing a vast cloud of slime that is mostly water held in a fine mesh.",
-                                                              "Each thread is a fraction of the width of a human hair, but strong and elastic. The slime clogs the gills of predatory fish, which often back off or choke."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The hagfish avoids clogging itself by tying its body in a knot and sliding the knot along to scrape the slime off, and it can also sneeze it out of its nostrils.",
-                                                              "Scientists see potential in the threads, which resemble spider silk in strength. Researchers are exploring whether similar fibres could be grown as a sustainable alternative to plastics-based textiles. Hagfish are also unusual animals: they are jawless, have been around for hundreds of millions of years, and can feed by burrowing into dead whales."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Hagfish",
-                                          "url":  "https://en.wikipedia.org/wiki/Hagfish"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "stapes-smallest-bone",
-                      "category":  "Body",
-                      "title":  "The smallest bone in your body is in your ear, and it is only about 3mm long",
-                      "fact":  "The stapes, or stirrup, weighs just a few milligrams, yet it passes every sound you hear into your inner ear.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What it does",
-                                           "paragraphs":  [
-                                                              "Sound waves vibrate your eardrum, which moves three tiny bones in a chain: the malleus (hammer), incus (anvil) and stapes (stirrup). The stapes sits against a small oval window leading into the fluid-filled cochlea.",
-                                                              "Air vibrations are weak compared with the effort needed to move fluid. The lever action of the bones, and the fact that the eardrum is much bigger than the oval window, concentrates the force and increases the pressure, so sound is efficiently transferred."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The stapes is named after the Latin word for a stirrup, which it resembles. It is already close to full adult size at birth.",
-                                                              "In a condition called otosclerosis, abnormal bone growth fixes the stapes in place and causes gradual hearing loss. Surgeons can treat it by replacing the stapes with a tiny prosthesis in a procedure called stapedotomy, among the most delicate operations in medicine."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Stapes",
-                                          "url":  "https://en.wikipedia.org/wiki/Stapes"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Otosclerosis",
-                                          "url":  "https://en.wikipedia.org/wiki/Otosclerosis"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "earworms-chewing-gum",
+                      "id":  "loftus-smashed-word-memory",
                       "category":  "Mind",
-                      "title":  "Chewing gum can help get a tune out of your head",
-                      "fact":  "A 2015 experiment found that chewing gum reduced how often people experienced stuck-song \u0027earworms\u0027, probably because it occupies the mental machinery used for imagining sound.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The science",
-                                           "paragraphs":  [
-                                                              "Researchers call earworms \u0027involuntary musical imagery\u0027. Surveys suggest most people experience them regularly, and tunes that are simple, repetitive and with a fast tempo are the most likely culprits.",
-                                                              "In a study led by Philip Beaman at the University of Reading, volunteers heard catchy songs and then tried to avoid thinking about them. Those who chewed gum reported fewer unwanted tunes than those who did not."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it might work, and other tricks",
-                                           "paragraphs":  [
-                                                              "Imagining music uses some of the same brain processes as articulating it, including silent planning of mouth movements. Chewing may interfere with that, much as it disrupts the \u0027inner voice\u0027 used when rehearsing words.",
-                                                              "Other approaches have some support too. Listening to the song all the way to the end can stop the loop, as can an absorbing task such as a puzzle or an easy conversation. The evidence comes from small studies, so treat it as a handy trick rather than a guaranteed cure."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Earworm",
-                                          "url":  "https://en.wikipedia.org/wiki/Earworm"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "orange-colour-named-after-fruit",
-                      "category":  "Language",
-                      "title":  "The colour orange was named after the fruit, not the other way round",
-                      "fact":  "English had no common word for the colour until oranges became familiar in the 1500s, which is why a robin\u0027s orange breast is called red.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "The word comes from Sanskrit \u0027naranga\u0027 through Persian and Arabic, into Old French as \u0027pomme d\u0027orenge\u0027. In English \u0027a norange\u0027 was heard as \u0027an orange\u0027, losing its first letter.",
-                                                              "The earliest recorded use of orange as a colour in English dates from the early 1500s. Before that, people spoke of \u0027yellow-red\u0027. Old English had a word, \u0027geoluhread\u0027, for just that."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "It explains oddities such as the robin redbreast, named when the bird\u0027s colouring would have been called red, and \u0027red\u0027 hair, which is really orange. Redheads who dislike the label have a point of etymology on their side.",
-                                                              "Languages often add colour terms as items become familiar. In many tongues, a fruit or a dye gave its name to a hue: \u0027pink\u0027 is also a flower, and \u0027lavender\u0027 and \u0027olive\u0027 work the same way. Language, in other words, is shaped by what people have in their kitchens and gardens."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Orange (colour)",
-                                          "url":  "https://en.wikipedia.org/wiki/Orange_(colour)"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Orange (fruit)",
-                                          "url":  "https://en.wikipedia.org/wiki/Orange_(fruit)"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "hawaiian-alphabet-13-letters",
-                      "category":  "Language",
-                      "title":  "The Hawaiian alphabet has only 13 letters",
-                      "fact":  "It uses five vowels, seven consonants and the okina, a mark for a glottal stop, which counts as a letter.",
+                      "title":  "Changing one verb in a question altered what witnesses \u0027remembered\u0027 about a crash",
+                      "fact":  "In a 1974 experiment, people asked how fast cars \u0027smashed\u0027 into each other gave higher speed estimates than those asked about cars that \u0027hit\u0027, and were more likely to recall broken glass that was never there.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Hawaiian was spoken for centuries before it was written. In the 1820s, American missionaries and Hawaiian scholars worked together to create a writing system based on the sounds of the language, giving it a simple alphabet that was quick for people to learn. Literacy spread rapidly in the following decades.",
-                                                              "The letters are A, E, I, O, U, H, K, L, M, N, P and W, plus the okina. Sounds like \u0027T\u0027 or \u0027S\u0027 do not exist in traditional Hawaiian words."
+                                                              "Psychologists Elizabeth Loftus and John Palmer showed volunteers films of traffic accidents and then asked how fast the cars were going when they \u0027smashed\u0027, \u0027collided\u0027, \u0027bumped\u0027, \u0027hit\u0027 or \u0027contacted\u0027 each other. The wording changed the average estimate by about 8 mph. A week later, those who had heard \u0027smashed\u0027 were more likely to say they had seen broken glass, though the film showed none.",
+                                                              "The study used small groups of students, but its findings have been repeated in many forms."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The okina, a small mark like a reversed apostrophe, stands for a catch in the throat, as in the middle of \u0027uh-oh\u0027. A line over a vowel, the kahako, marks a long vowel. Both change meaning: \u0027kau\u0027 and \u0027kaʻu\u0027 are different words.",
-                                                              "After Hawaiian was banned in schools in 1896 it nearly died out, but revival efforts since the 1980s, including immersion schools, have brought it back. Writing the okina and kahako correctly is now seen as a mark of respect for the language."
+                                                              "Memory is not a video recording. Each time we recall something, we rebuild it, and later information can slip into the reconstruction. This has had a major influence on how police interview witnesses, encouraging neutral, open questions. It is also a warning for everyday life: your confident memory of an argument or event may have been shaped by how others later described it."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Hawaiian alphabet",
-                                          "url":  "https://en.wikipedia.org/wiki/Hawaiian_alphabet"
+                                          "name":  "Wikipedia: Elizabeth Loftus",
+                                          "url":  "https://en.wikipedia.org/wiki/Elizabeth_Loftus"
                                       },
                                       {
-                                          "name":  "Wikipedia: Hawaiian language",
-                                          "url":  "https://en.wikipedia.org/wiki/Hawaiian_language"
+                                          "name":  "Wikipedia: Eyewitness memory",
+                                          "url":  "https://en.wikipedia.org/wiki/Eyewitness_memory"
                                       }
                                   ]
                   },
                   {
-                      "id":  "bonfire-bone-fire",
-                      "category":  "Language",
-                      "title":  "A \u0027bonfire\u0027 was originally a \u0027bone fire\u0027",
-                      "fact":  "Dictionaries trace the word to medieval \u0027bonefires\u0027, in which bones were burned, long before anyone lit a bonfire for Guy Fawkes.",
+                      "id":  "anchoring-wheel-of-fortune",
+                      "category":  "Mind",
+                      "title":  "A rigged wheel of fortune changed people\u0027s guesses about African countries",
+                      "fact":  "In a famous 1974 study, people who had just seen a random high number from a spinning wheel gave much higher estimates of a factual quantity than those who saw a low number.",
                       "sections":  [
                                        {
-                                           "heading":  "The history",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "In the 1400s the word appeared as \u0027bonefire\u0027 or \u0027banefyre\u0027. It referred to fires fuelled with animal bones, which burn slowly and hot. They might have been used for disposing of carcasses, or lit at festivals such as Midsummer, when communities gathered around a great blaze.",
-                                                              "Later, the word was applied to any large open fire, especially for celebration or signalling."
+                                                              "Psychologists Amos Tversky and Daniel Kahneman spun a wheel marked 0 to 100 that was rigged to stop at either 10 or 65. They asked volunteers whether the percentage of African countries in the United Nations was higher or lower than that number, then to give their own estimate. The median answers were around 25 per cent after seeing 10 and about 45 per cent after seeing 65.",
+                                                              "The number was plainly random, yet it pulled estimates towards it."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Some people claim that \u0027bon\u0027 means \u0027good\u0027 in French, giving \u0027good fire\u0027, and this folk explanation is common. But the evidence points to bones, which are recorded in the early spellings.",
-                                                              "Words that seem to have an obvious meaning can mislead. By Tudor times the fires were also used to burn effigies and mark victories, and since 1605 Bonfire Night has been linked in Britain to the failure of the Gunpowder Plot. The bones are long gone, yet the name remains as a fossil of older customs."
+                                                              "This is called anchoring. Shops show a \u0027was\u0027 price next to the sale price, estate agents list high asking prices, and negotiators who make the first offer often get a result nearer their figure. A caveat is that later research found the strength of the effect varies. A defence is to form your own estimate before you see someone else\u0027s number, and to ask what a fair price is without reference to the first one."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Bonfire",
-                                          "url":  "https://en.wikipedia.org/wiki/Bonfire"
+                                          "name":  "Wikipedia: Anchoring effect",
+                                          "url":  "https://en.wikipedia.org/wiki/Anchoring_(cognitive_bias)"
+                                      },
+                                      {
+                                          "name":  "Science (1974): Judgment under Uncertainty",
+                                          "url":  "https://www.science.org/doi/10.1126/science.185.4157.1124"
                                       }
                                   ]
                   },
                   {
-                      "id":  "parmesan-bank-collateral",
+                      "id":  "malaria-bad-air",
+                      "category":  "Language",
+                      "title":  "\u0027Malaria\u0027 literally means \u0027bad air\u0027, from a time before the mosquito link was known",
+                      "fact":  "The word comes from the Italian mala aria, \u0027bad air\u0027, because people long believed the disease came from foul air around marshes.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "The disease was common in the marshy areas around Rome and elsewhere, and people noticed that it was found in swampy, smelly places. They blamed the \u0027miasma\u0027, or bad air. The Italian phrase mala aria passed into English in the eighteenth century.",
+                                                              "The real cause was only revealed in stages: in 1880 Alphonse Laveran saw the parasite in blood, and in 1897 Ronald Ross showed that mosquitoes carry it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "The old theory was wrong about the cause but half right about the place: marshes breed mosquitoes. Draining swamps cut malaria in many regions. The disease still causes hundreds of thousands of deaths each year, mainly of children in Africa, according to the World Health Organization. New vaccines were approved in recent years. The word is a lasting fossil of an older medical idea."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Malaria",
+                                          "url":  "https://en.wikipedia.org/wiki/Malaria"
+                                      },
+                                      {
+                                          "name":  "Online Etymology Dictionary: malaria",
+                                          "url":  "https://www.etymonline.com/word/malaria"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "whisky-water-of-life",
+                      "category":  "Language",
+                      "title":  "\u0027Whisky\u0027 comes from the Gaelic for \u0027water of life\u0027",
+                      "fact":  "The word is a shortened form of uisge beatha, Scottish Gaelic for \u0027water of life\u0027, itself echoing the Latin aqua vitae.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Distilled spirits were often called aqua vitae, \u0027water of life\u0027, in medieval Europe, partly because they were used as medicine. Gaelic speakers in Scotland and Ireland rendered that as uisge beatha. Over time English speakers wore it down, first to forms such as \u0027usquebaugh\u0027 and then to \u0027whisky\u0027.",
+                                                              "The earliest known Scottish record of distilling is in the Exchequer Rolls of 1494, which mention malt for making aqua vitae."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Related words appear across Europe: French eau-de-vie and Scandinavian aquavit have the same meaning. The spelling differs by place, with \u0027whisky\u0027 typical for Scotland and Canada and \u0027whiskey\u0027 for Ireland and the US, though there are exceptions. The word hints at how alcohol was seen for centuries: as a healing tonic, rather than just a drink."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Whisky",
+                                          "url":  "https://en.wikipedia.org/wiki/Whisky"
+                                      },
+                                      {
+                                          "name":  "Online Etymology Dictionary: whiskey",
+                                          "url":  "https://www.etymonline.com/word/whiskey"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "worcestershire-sauce-anchovies",
                       "category":  "Food",
-                      "title":  "An Italian bank accepts wheels of Parmesan as loan security",
-                      "fact":  "Credito Emiliano has lent money to cheesemakers against maturing Parmigiano-Reggiano since the 1950s, storing the wheels in a vast warehouse.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "A wheel of Parmigiano-Reggiano weighs around 40 kilograms and must mature for at least 12 months, often much longer. During that time a small dairy has milk bills to pay but nothing to sell. The bank lends against the wheels, which are kept in its own climate-controlled vaults, and the dairy repays the loan when the cheese is sold.",
-                                                              "The cheese is easy to value, because it is graded by an official consortium and has a steady market."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "It shows how food can work as a form of capital, as with grain or whisky in other parts of the world. For the bank, the collateral also improves with age.",
-                                                              "True Parmigiano-Reggiano is protected: it can only be made in the provinces of Parma, Reggio Emilia, Modena and parts of Bologna and Mantua, using milk from local cows and following strict rules. Wheels that pass inspection are branded with the consortium\u0027s mark, which is what turns a heavy lump of cheese into reliable security."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Parmigiano-Reggiano",
-                                          "url":  "https://en.wikipedia.org/wiki/Parmigiano-Reggiano"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "rubiks-cube-month-to-solve",
-                      "category":  "Culture",
-                      "title":  "Rubik took about a month to solve his own cube",
-                      "fact":  "Hungarian architect Ernő Rubik built the first one in 1974 as a teaching aid, and said he needed over a month to work out how to restore it.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Rubik taught design at the Budapest College of Applied Arts. He wanted a way to help students understand three-dimensional movement, and built a wooden cube whose parts could turn without falling apart. After scrambling it, he realised he had no idea how to reverse it.",
-                                                              "He has said it took him around a month to find a method. Realising he had made a puzzle rather than a model, he sought a manufacturer, and it reached Western markets in 1980 as the Rubik\u0027s Cube."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The standard cube has about 43 quintillion possible positions, yet in 2010 a computer-assisted proof showed that any can be solved in 20 moves or fewer, a result known as \u0027God\u0027s number\u0027.",
-                                                              "Hundreds of millions have been sold, and competitive \u0027speedcubing\u0027 now has solvers finishing in just a few seconds. The cube also became a favourite teaching tool for group theory, the branch of mathematics that studies symmetry."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Rubik\u0027s Cube",
-                                          "url":  "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Ernő Rubik",
-                                          "url":  "https://en.wikipedia.org/wiki/Ern%C5%91_Rubik"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "scrabble-unemployed-architect",
-                      "category":  "Culture",
-                      "title":  "Scrabble was invented by an out-of-work architect who counted letters in the newspaper",
-                      "fact":  "Alfred Butts lost his job in the Great Depression and designed a word game, working out letter frequencies from the front page of the New York Times.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Alfred Mosher Butts was an architect in New York State who lost work during the Depression. He decided to design a game, and first made \u0027Lexiko\u0027, in which players made words from letter tiles, but with no board.",
-                                                              "To decide how many tiles of each letter, he counted how often each appeared in newspapers, including the front page of the New York Times. He later added a board and a scoring system, calling it \u0027Criss-Crosswords\u0027."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Butts struggled to sell it. In 1948 a game enthusiast called James Brunot bought the rights, made some tweaks and renamed it Scrabble. Sales stayed slow until, by tradition, the head of Macy\u0027s department store discovered it on holiday and ordered stock, after which demand took off in the early 1950s.",
-                                                              "Butts\u0027s frequency counts survive in the game\u0027s tile mix: 100 tiles, with twelve Es but only one Z. It is a nice example of an idea built from simple data, and of how products can take years to find their moment."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Scrabble",
-                                          "url":  "https://en.wikipedia.org/wiki/Scrabble"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Alfred Mosher Butts",
-                                          "url":  "https://en.wikipedia.org/wiki/Alfred_Mosher_Butts"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "monaco-smaller-than-central-park",
-                      "category":  "Geography",
-                      "title":  "Monaco is smaller than New York\u0027s Central Park",
-                      "fact":  "The principality covers about 2 square kilometres, while Central Park is around 3.4, yet Monaco is a fully independent state.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The numbers",
-                                           "paragraphs":  [
-                                                              "Monaco has an area of roughly 2.02 square kilometres and about 39,000 residents, making it one of the most densely populated countries on Earth. Central Park covers about 3.41 square kilometres. Only Vatican City is smaller among the world\u0027s recognised countries.",
-                                                              "You can walk across Monaco in well under an hour."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "How it grows",
-                                           "paragraphs":  [
-                                                              "Monaco has been ruled by the Grimaldi family since 1297. With little room left, it has expanded by reclaiming land from the Mediterranean, adding districts such as Fontvieille and expanding its area by around a fifth since the 1960s.",
-                                                              "Its small size has not stopped it from becoming a hub for finance, tourism and motor racing, and it has no personal income tax for most residents, which is a large part of its appeal. It also illustrates that being a state does not depend on size: it has its own government, though it relies on France for defence."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Monaco",
-                                          "url":  "https://en.wikipedia.org/wiki/Monaco"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Central Park",
-                                          "url":  "https://en.wikipedia.org/wiki/Central_Park"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "jupiter-great-red-spot-shrinking",
-                      "category":  "Space",
-                      "title":  "Jupiter\u0027s Great Red Spot is a storm bigger than Earth, and it is shrinking",
-                      "fact":  "Telescopes have tracked it since the 1830s, and it has narrowed from about 40,000 km across to around 16,000 km.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What we know",
-                                           "paragraphs":  [
-                                                              "The Great Red Spot is an enormous anticyclone, a high-pressure storm, in Jupiter\u0027s southern hemisphere. Winds around its edge reach well over 400 kilometres per hour, and it has been continuously observed since the 1830s.",
-                                                              "Earlier astronomers, including Giovanni Cassini in the 1600s, saw a spot on Jupiter, but it is unclear whether it was the same storm. Many scientists think today\u0027s spot may have formed more recently."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "In the late 1800s the spot was around 40,000 kilometres wide, more than three Earths. Hubble images in 2017 showed it to be about 16,000 kilometres, roughly 1.3 Earths, and it has become more circular.",
-                                                              "Nobody is sure why it is shrinking, nor whether it will vanish. Studying it helps meteorologists understand how long-lived storms form on gas giants, where there is no solid ground to slow them down. Spacecraft such as NASA\u0027s Juno have probed beneath its clouds and found its roots extend hundreds of kilometres down."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Great Red Spot",
-                                          "url":  "https://en.wikipedia.org/wiki/Great_Red_Spot"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "alarm-all-arme-to-arms",
-                      "category":  "Language",
-                      "title":  "\u0027Alarm\u0027 began as an Italian battle cry meaning \u0027to arms!\u0027",
-                      "fact":  "The word comes from \u0027all\u0027arme\u0027, shouted to call soldiers to their weapons, and an older English spelling, \u0027alarum\u0027, survives in Shakespeare\u0027s stage directions.",
+                      "title":  "Worcestershire sauce is made from fermented anchovies, and matured for months",
+                      "fact":  "The original Lea \u0026 Perrins recipe contains anchovies, alongside malt vinegar, molasses, tamarind and onions, and the mixture is aged in casks for around 18 months.",
                       "sections":  [
                                        {
                                            "heading":  "The history",
                                            "paragraphs":  [
-                                                              "In medieval Italy, \u0027all\u0027arme\u0027 meant \u0027to the arms\u0027. The phrase passed into French as \u0027alarme\u0027 and into English in the 1300s. It originally meant a call to take up weapons, and later any warning of danger.",
-                                                              "The older form \u0027alarum\u0027 was commonly used in the 1500s. Shakespeare\u0027s plays are full of directions such as \u0027Alarums and excursions\u0027, meaning trumpet calls and skirmishing actors."
+                                                              "The sauce was first sold in Worcester in the 1830s by chemists John Lea and William Perrins. Legend says a nobleman back from India asked them to copy a recipe, and that their first batch tasted so bad they put it in the cellar and forgot about it. When rediscovered years later, it had mellowed into something delicious. That tale is a company legend and cannot be verified.",
+                                                              "Whether or not the story is true, the principle is real: aging makes the flavour blend."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The extended meaning, a device that wakes you, appeared with the first alarm clocks. Likewise, a person who feels \u0027alarmed\u0027 is, etymologically, being called to arms.",
-                                                              "Many everyday words have military roots. \u0027Alert\u0027 comes from the Italian \u0027all\u0027erta\u0027, \u0027on the watchtower\u0027, and \u0027sentinel\u0027 and \u0027rank and file\u0027 are also military. They show how deeply conflict shaped early European languages, with the vocabulary of warning, readiness and surprise absorbed into everyday speech."
+                                                              "Anchovies give a savoury, umami flavour, which is why a few drops lift stews, cheese on toast and a Bloody Mary. It matters for people who avoid fish, because the sauce is not vegetarian; vegetarian and vegan versions exist, so check the label. Fish is also an allergen that must be declared on UK labels."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Alarm",
-                                          "url":  "https://en.wikipedia.org/wiki/Alarm"
-                                      },
-                                      {
-                                          "name":  "Wiktionary: alarm",
-                                          "url":  "https://en.wiktionary.org/wiki/alarm"
+                                          "name":  "Wikipedia: Worcestershire sauce",
+                                          "url":  "https://en.wikipedia.org/wiki/Worcestershire_sauce"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pro-tip-wet-phone-not-rice",
-                      "category":  "Life Pro Tip",
-                      "title":  "Dropped your phone in water? Skip the rice",
-                      "fact":  "Apple advises against using rice to dry a wet iPhone, because grains can get inside and rice is not especially effective.",
-                      "sections":  [
-                                       {
-                                           "heading":  "What to do instead",
-                                           "paragraphs":  [
-                                                              "Take the phone out, switch it off, remove the case and gently wipe it. Apple\u0027s advice is to tap the phone against your hand with the connector facing down to remove excess liquid, then leave it in a dry spot with some airflow. It can take a day or more to dry fully.",
-                                                              "Do not charge it while the connector is wet, as that can corrode the pins. Wait until it is properly dry, or use wireless charging if available."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why rice does not help, and the caveats",
-                                           "paragraphs":  [
-                                                              "Rice absorbs moisture slowly from the air around it, but much less from inside a sealed phone. A 2014 test by resale firm Gazelle found uncooked rice performed worst of several materials. Rice can also leave starch dust or grains in the ports.",
-                                                              "Avoid hairdryers, compressed air and cotton buds, which can push water further in or damage seals. Many phones are rated water-resistant, but seals wear with age, and rated resistance usually covers fresh water, not salt water or pools. If it was in salt water, rinse with fresh water, as makers advise, and seek professional help if it does not recover."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Apple Support: If you see a liquid-detection alert on your iPhone",
-                                          "url":  "https://support.apple.com/en-us/102643"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "pro-tip-phone-battery-20-80",
-                      "category":  "Life Pro Tip",
-                      "title":  "Your phone battery lasts longer if you avoid running it to 0% or 100%",
-                      "fact":  "Lithium-ion batteries wear faster at very high or very low charge, and especially when hot.",
+                      "id":  "goosebumps-vestigial-reflex",
+                      "category":  "Body",
+                      "title":  "Goosebumps are a leftover from when our ancestors had fur to fluff up",
+                      "fact":  "Each goosebump is a tiny muscle, the arrector pili, pulling a hair upright, a reflex that in furry mammals traps warm air or makes the animal look bigger.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "Each charge cycle slightly degrades a lithium-ion battery. Sitting at 100% keeps the cells at high voltage, which speeds up unwanted chemical reactions, while repeated deep discharges also add stress. Battery University, a respected reference site, suggests partial charges between roughly 20% and 80% put less strain on the cells.",
-                                                              "Heat is the biggest enemy. Leaving a phone on a hot dashboard or charging it under a pillow can do more damage than any charging habit."
+                                                              "When you are cold, frightened or moved by music, your sympathetic nervous system signals the arrector pili muscles attached to each hair follicle. They contract, pulling the hair upright and dimpling the skin. The medical term is piloerection.",
+                                                              "In a cat or dog the raised fur traps an insulating layer of air, or makes the animal look bigger when threatened."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Practical advice and caveats",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Use the built-in settings: iPhones have Optimised Battery Charging and many Android phones have Adaptive Charging or a charge limit, which pause at around 80% and finish just before you wake.",
-                                                              "Do not obsess. If you need a full charge for a long day, take it; the cost is small. Remove thick cases if the phone gets warm while charging, and avoid using demanding apps while it charges. Batteries inevitably age, so the aim is to slow the decline rather than prevent it. If your phone dies at 30% or drains fast, a replacement battery can feel like a new phone."
+                                                              "In humans, with our thin body hair, the response does little to keep us warm, so it is generally seen as a vestigial trait. Researchers have also found that muscle contraction in the same tiny system helps to activate stem cells in hair follicles in mice, so the muscles are not entirely without purpose. Goosebumps from music are linked to emotional reward in the brain, which makes them a neat example of an ancient reflex responding to a modern pleasure."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Battery University: BU-808 How to Prolong Lithium-based Batteries",
-                                          "url":  "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Lithium-ion battery",
-                                          "url":  "https://en.wikipedia.org/wiki/Lithium-ion_battery"
+                                          "name":  "Wikipedia: Goose bumps",
+                                          "url":  "https://en.wikipedia.org/wiki/Goose_bumps"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pro-tip-cyclic-sighing",
+                      "id":  "tip-check-unit-price",
                       "category":  "Life Pro Tip",
-                      "title":  "Five minutes of \u0027cyclic sighing\u0027 can lift your mood, a Stanford trial found",
-                      "fact":  "Two sharp breaths in through the nose followed by a long, slow breath out through the mouth improved mood more than mindfulness meditation in a 2023 study.",
+                      "title":  "Compare the \u0027price per kilo\u0027 on shelf labels, not the sticker price",
+                      "fact":  "UK shops must display a unit price, such as pence per 100g or per litre, on most pre-packed goods, and a bigger pack is not always cheaper per gram.",
                       "sections":  [
                                        {
-                                           "heading":  "How to do it",
+                                           "heading":  "Why the tip works",
                                            "paragraphs":  [
-                                                              "Breathe in through your nose, then add a second short sniff to top up your lungs. Then breathe out slowly through your mouth for as long as is comfortable, longer than the inhale. Repeat for about five minutes. Do not strain, and stop if you feel dizzy.",
-                                                              "In the study, published in Cell Reports Medicine in 2023, 111 volunteers practised a daily five-minute routine for a month. Those doing cyclic sighing reported bigger gains in mood and a lower resting breathing rate than those doing mindfulness meditation."
+                                                              "Packs vary in size, so the headline price tells you little. The small unit price, usually in the corner of the shelf label, puts all products on the same scale. Rules under the Price Marking Order require it for most goods sold by weight or volume. Comparing it makes it easy to spot, for example, that two small packs on offer can beat a big one, or that a \u0027premium\u0027 tin is cheaper than the standard one.",
+                                                              "Shrinkflation, where the pack gets smaller and the price stays the same, shows up straight away in the unit price."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it may work, and caveats",
+                                           "heading":  "Caveats",
                                            "paragraphs":  [
-                                                              "A long outbreath is thought to slow the heart rate through the vagus nerve, and the double inhale may help reopen tiny air sacs in the lungs. Spontaneous sighs happen naturally every few minutes for this reason.",
-                                                              "The effects were modest and the study was small, so it is not a treatment for anxiety disorders or depression. If worry is affecting your daily life, speak to your GP or see NHS mental health services. As a free, quick technique for a stressful moment, though, it is hard to beat."
+                                                              "Check that the units match, since one product may be priced per 100g and another per kilo. A cheaper unit price only helps if you will use it all; food thrown away costs more than any saving. Loyalty-card prices and multibuy deals may not appear in the unit price, so work those out yourself. Supermarket apps and price comparison tools can help."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Cell Reports Medicine: Brief structured respiration practices enhance mood and reduce physiological arousal",
-                                          "url":  "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(22)00474-8"
+                                          "name":  "GOV.UK: Price marking guidance for traders",
+                                          "url":  "https://www.gov.uk/government/publications/the-price-marking-order-2004-guidance"
                                       },
                                       {
-                                          "name":  "Wikipedia: Sigh",
-                                          "url":  "https://en.wikipedia.org/wiki/Sigh"
+                                          "name":  "Which?: Unit pricing",
+                                          "url":  "https://www.which.co.uk/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pro-tip-raisins-dogs-christmas",
+                      "id":  "tip-check-mot-history",
                       "category":  "Life Pro Tip",
-                      "title":  "Mince pies and Christmas pudding can poison dogs",
-                      "fact":  "Grapes, raisins, sultanas and currants can cause kidney failure in dogs, and even small amounts may be dangerous.",
+                      "title":  "Check any car\u0027s MOT history online, free, before you buy it",
+                      "fact":  "GOV.UK lets you enter a registration number to see a vehicle\u0027s past MOT results, advisories and recorded mileage, which can expose clocked or neglected cars.",
                       "sections":  [
                                        {
-                                           "heading":  "What to know",
+                                           "heading":  "Why the tip works",
                                            "paragraphs":  [
-                                                              "Vets, including the PDSA, warn that dried vine fruit is toxic to dogs. The dose that causes harm varies a lot between dogs, and there is no known safe amount. Hidden sources include mince pies, Christmas cake and pudding, stollen, fruit loaves and hot cross buns.",
-                                                              "Signs such as vomiting, tiredness and drinking more can appear within hours, but kidney damage may develop later."
+                                                              "Every MOT test result is stored in a national database, and the service is free. A listing shows passes and fails, the reasons for failure and \u0027advisory\u0027 warnings about parts that are wearing out. It also shows the mileage at each test. If the mileage jumps around, or goes down, that is a warning sign of clocking, and a string of advisories about corrosion or brakes suggests the car has had little care.",
+                                                              "You need only the registration number, which any seller should give you."
                                                           ]
                                        },
                                        {
-                                           "heading":  "What to do and why",
+                                           "heading":  "Caveats",
                                            "paragraphs":  [
-                                                              "If your dog may have eaten any, phone a vet straight away. Do not wait for symptoms, because early treatment, such as inducing vomiting and fluids, gives the best chance of avoiding damage. Do not try to make the dog sick yourself unless a vet tells you to.",
-                                                              "The cause is not fully settled. A 2021 study from the ASPCA\u0027s poison-control centre suggested tartaric acid, which is abundant in grapes, but the exact mechanism is still being researched. Because some dogs seem unaffected, owners often assume it is fine, which is a risk. Keep festive food high up and tell guests not to share scraps."
+                                                              "A good history does not guarantee a good car, since an MOT is only a snapshot of safety items on the day of the test. Combine it with a vehicle history check for finance owed or insurance write-offs, and ask to see the service history. Some vehicles, such as those under three years old, will not yet have a record, and the same site lets you check tax and MOT status for your own car, which helps you avoid fines."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "PDSA: Grape, raisin, currant and sultana poisoning in dogs",
-                                          "url":  "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/grape-raisin-currant-and-sultana-poisoning-in-dogs"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Grape toxicity in dogs",
-                                          "url":  "https://en.wikipedia.org/wiki/Grape_toxicity_in_dogs"
+                                          "name":  "GOV.UK: Check the MOT history of a vehicle",
+                                          "url":  "https://www.gov.uk/check-mot-history"
                                       }
                                   ]
                   },
                   {
-                      "id":  "pro-tip-walk-after-meals",
+                      "id":  "tip-submit-meter-readings",
                       "category":  "Life Pro Tip",
-                      "title":  "A short walk after eating lowers your blood sugar spike",
-                      "fact":  "A 2022 review found that even two to five minutes of light walking after a meal reduced blood glucose compared with sitting.",
+                      "title":  "Send your energy supplier regular meter readings to avoid inflated estimated bills",
+                      "fact":  "If your supplier has to estimate your usage, you may be billed for more or less than you really use, and a regular reading keeps your bill accurate.",
                       "sections":  [
                                        {
-                                           "heading":  "How it works",
+                                           "heading":  "Why the tip works",
                                            "paragraphs":  [
-                                                              "After a meal, glucose from food enters the bloodstream. Working muscles take up glucose without needing as much insulin, so light movement soon after eating can blunt the peak.",
-                                                              "A review published in Sports Medicine in 2022, led by Aidan Buffey at the University of Limerick, pooled seven studies. It found that standing and light walking after meals lowered blood glucose compared with sitting, and that short walks did well."
+                                                              "Without a recent reading, suppliers estimate your use from past patterns. In winter, when you use more, the estimate may fall short, leading to a large catch-up bill later; in other months you may overpay and be owed credit. Giving your readings every month, or whenever asked, means the supplier bills what you actually used. Ofgem, the energy regulator, advises customers to provide readings regularly.",
+                                                              "Photographing the meter on the same day each month takes seconds."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Caveats and how to use it",
+                                           "heading":  "Caveats",
                                            "paragraphs":  [
-                                                              "The studies were small and short-term, so the evidence for long-term health benefits is still developing. Still, lowering big spikes is generally considered helpful, and walking has other proven benefits, from heart health to mood.",
-                                                              "Keep it gentle: hard exercise on a full stomach can cause discomfort. A stroll round the block or a turn about the house is enough. If you have diabetes, take advice from your care team, since your glucose may respond differently. And if you cannot walk, even standing for a bit rather than slumping on the sofa may help."
+                                                              "If you have a smart meter that is working, it should send readings itself, but it is worth checking occasionally that the figures on your bill match the meter. Be sure to read the numbers correctly: ignore digits in red or after a decimal point on some meters. If a bill looks wrong, you can complain to your supplier, and then escalate to the Energy Ombudsman if it is not sorted out."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Sports Medicine: The Effect of Breaking Up Prolonged Sitting on Postprandial Glucose (Buffey et al., 2022)",
-                                          "url":  "https://link.springer.com/article/10.1007/s40279-022-01649-4"
+                                          "name":  "Ofgem: Check your energy bill",
+                                          "url":  "https://www.ofgem.gov.uk/information-consumers/energy-advice-households"
                                       },
+                                      {
+                                          "name":  "Citizens Advice: Meter readings",
+                                          "url":  "https://www.citizensadvice.org.uk/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tip-curtains-at-dusk",
+                      "category":  "Life Pro Tip",
+                      "title":  "Close your curtains at dusk to keep the heat in, and open them in winter sunshine",
+                      "fact":  "Windows lose far more heat than walls, and drawing curtains once it gets dark adds a layer of trapped air that helps to cut heat loss for free.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why the tip works",
+                                           "paragraphs":  [
+                                                              "Even double glazing lets heat through faster than an insulated wall. A curtain, especially lined or thermal, traps a layer of still air between itself and the glass, which slows the loss. The Energy Saving Trust advises closing curtains at dusk and notes that thick or lined curtains help reduce heat loss.",
+                                                              "By day, the reverse applies: on sunny winter days, open them so the sun can warm the room for free."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats",
+                                           "paragraphs":  [
+                                                              "Do not let curtains hang over a radiator, since that traps the heat behind the fabric and pushes it out through the window. Tuck short curtains behind the radiator or use ones ending above it. Condensation can form on cold glass behind closed curtains, so air the room briefly each day. The savings are modest, not dramatic, but the tip costs nothing."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Energy Saving Trust: Home energy saving tips",
+                                          "url":  "https://energysavingtrust.org.uk/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tip-short-bursts-of-activity",
+                      "category":  "Life Pro Tip",
+                      "title":  "Short bursts of activity count towards your weekly exercise target",
+                      "fact":  "UK guidance suggests adults aim for 150 minutes of moderate activity a week, and says that any amount counts, so a brisk ten-minute walk is a genuine contribution.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why the tip works",
+                                           "paragraphs":  [
+                                                              "The UK Chief Medical Officers\u0027 guidelines advise adults to do at least 150 minutes of moderate-intensity activity a week, or 75 minutes of vigorous activity, plus strength work on two days. The guidelines stress that every minute counts, and earlier advice that exercise must come in blocks of ten minutes was dropped.",
+                                                              "Brisk means that your breathing quickens and you feel warmer, but you can still talk."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats",
+                                           "paragraphs":  [
+                                                              "Targets are minimums for health, not ceilings, and more brings further benefit. Short bursts will not necessarily train endurance as well as longer sessions. If you have a health condition, are pregnant or have been inactive for a long time, build up gradually and seek advice from a GP. Simple ways to add bursts include walking one stop further, taking stairs and walking during phone calls."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
                                       {
                                           "name":  "NHS: Physical activity guidelines for adults aged 19 to 64",
                                           "url":  "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "pro-tip-water-your-christmas-tree",
-                      "category":  "Life Pro Tip",
-                      "title":  "If you have a real Christmas tree, keep its water topped up for safety",
-                      "fact":  "London Fire Brigade says a tree can drink up to two pints a day, and a dried-out tree burns far faster than a fresh one.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why it works",
-                                           "paragraphs":  [
-                                                              "A cut tree draws water up through its trunk. If the base dips out of water, resin can seal the cut and stop it absorbing more, and needles dry out and drop. A watered tree stays fresher and is much less flammable.",
-                                                              "Dry conifers can go up in flames extremely quickly if a spark or hot bulb touches them, which is why fire services stress watering."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "What to do",
-                                           "paragraphs":  [
-                                                              "Check the stand every day, especially in the first week when the tree drinks most. If you cut a fresh slice off the base before standing it up, it will take up water more easily. Keep the tree away from fires, radiators and heaters, and do not let it block an exit route.",
-                                                              "Use LED lights, which run cooler, check older strings for damage, and switch them off when you go to bed or leave. London Fire Brigade also says a real tree stays reasonably safe for only around two weeks indoors, so take it down once it dries. Do not burn old trees in a wood burner or open fire, as the resin can build up in the chimney."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "London Fire Brigade: Christmas trees",
-                                          "url":  "https://www.london-fire.gov.uk/safety/christmas-fire-safety/christmas-trees"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Christmas tree",
-                                          "url":  "https://en.wikipedia.org/wiki/Christmas_tree"
                                       }
                                   ]
                   }
