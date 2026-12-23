@@ -1,0 +1,1660 @@
+{
+    "label":  "Midday Edition",
+    "number":  23,
+    "publishedAt":  "2026-12-23T13:47:00+00:00",
+    "stories":  [
+                    {
+                        "id":  "willard",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "dinosaurs",
+                                     "triceratops"
+                                 ],
+                        "headline":  "\u0027Willard\u0027 Is One of the Largest Triceratops Ever Documented",
+                        "deck":  "An 8.5-metre skeleton from North Dakota, now in a Swiss museum, is described as a fully grown adult built for strength rather than speed",
+                        "body":  [
+                                     "An international team has described \u0027Willard\u0027, a Triceratops prorsus skeleton found on a private ranch in Bowman County, North Dakota. It measured about 8.5 metres along the spine and is estimated to have weighed 10.6 to 13.3 tonnes.",
+                                     "The skeleton, which includes both skull and body, is displayed at the Sauriermuseum Aathal in Switzerland. Bone structure shows it was a mature adult."
+                                 ],
+                        "article":  [
+                                        "Researchers have published a detailed description of one of the largest Triceratops individuals yet documented. Nicknamed \u0027Willard\u0027, the skeleton comes from a private ranch in Bowman County, North Dakota, and is now displayed at the Sauriermuseum Aathal in Switzerland. It has been identified as Triceratops prorsus, according to a paper in the Swiss Journal of Palaeontology reported by Sci.News on 21 December.",
+                                        "The team, which includes Simone Maganuco of the Natural History Museum of Milan, Matteo Fabbri, Nizar Ibrahim and Josephine Warner, estimates the animal was about 8.5 metres long measured along the curve of the spine. Its weight is put at roughly 10.6 to 13.3 metric tonnes. The thigh bone is about 132 centimetres long and the nose horn about 36 centimetres.",
+                                        "Maganuco said it is one of the few individuals documented at more than eight metres from associated remains. The skeleton is unusual because it preserves both skull and body parts, which allowed the team to reconstruct the animal as a whole rather than from isolated bones.",
+                                        "Thin sections of bone show that Willard was skeletally mature, meaning it had stopped growing in the way a juvenile would. Fabbri said the data confirm that this was an adult animal.",
+                                        "The researchers also offer a view on how it stood. They conclude the forelimbs sprawled partly sideways, which held the chest low, while the hips sat high on long hind legs. That arrangement, they say, suggests an animal built for stability and strength rather than speed. Ibrahim said confronting one would have represented a considerable risk for a predator.",
+                                        "The skeleton shows signs of injury or disease: a lesion on the ilium, part of the pelvis, and a deformed vertebra. Warner said the team plans to investigate these in the coming months. The article does not state any limits on the findings."
+                                    ],
+                        "context":  "Triceratops lived in North America in the final millions of years of the Cretaceous, shortly before the extinction that ended the age of the dinosaurs. Large, well-preserved skeletons are rare, so each new one adds to estimates of how big the animals could grow.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/willard.jpg",
+                                      "caption":  "A Triceratops skull in a museum (file photo of a different specimen, not Willard).",
+                                      "credit":  "Anky-man at English Wikipedia, Public domain, via Wikimedia Commons",
+                                      "alt":  "Triceratops skull on display"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/willard-2.jpg",
+                                       "caption":  "A Triceratops fossil on display (file photo of a different specimen).",
+                                       "credit":  "Ginkgoales, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Triceratops fossil skeleton"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/paleontology/willard-triceratops-prorsus-15281.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "schoningen",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient dna",
+                                     "prehistory"
+                                 ],
+                        "headline":  "300,000-Year-Old Animal DNA From Schöningen Pushes Cattle Ancestry Back",
+                        "deck":  "Maternal DNA from an elephant, aurochs and deer at a German site gives a rare look at Ice Age Europe",
+                        "body":  [
+                                     "Researchers have recovered mitochondrial DNA from animal bones about 300,000 years old at Schöningen in Germany, from a straight-tusked elephant, three aurochs, a red deer and a roe deer.",
+                                     "The aurochs results push the last common maternal ancestor of known aurochs and cattle lineages back to about 440,000 years ago, roughly 100,000 years earlier than previous estimates."
+                                 ],
+                        "article":  [
+                                        "A team led by Cosimo Posth of the University of Tübingen has recovered ancient DNA from animal bones at the open-air site of Schöningen in Germany, famous for its wooden hunting spears. The study, with Arianna Weingarten as first author, appeared online in Current Biology on 21 December and was summarised by Sci.News the next day.",
+                                        "The remains are about 300,000 years old. The team recovered mitochondrial DNA, which is inherited through the maternal line, from a straight-tusked elephant, three aurochs, a red deer and a roe deer. To get at the DNA they used micro-CT scans to guide drilling into the dense petrous bone of the skull, with laboratory methods adapted for very degraded material.",
+                                        "All four species yielded early-branching lineages. The female elephant, whose skeleton is about 75 per cent complete, belongs to a maternal line previously known only from elephants about 120,000 years old.",
+                                        "The aurochs, the wild ancestor of domestic cattle, carry a new branch related to a rare lineage from the Rhine Valley. Including it moves the last common maternal ancestor of known aurochs and cattle lineages back to about 440,000 years ago, roughly 100,000 years earlier than previous estimates.",
+                                        "The red deer result extends the record for that species by more than 200,000 years. The roe deer data are the first ancient mitochondrial DNA published for the European roe deer. Horse DNA had been recovered at the site earlier, so Schöningen now covers five large and medium-sized mammals.",
+                                        "Posth described the site as a genomic archive for the Middle Pleistocene. The study analysed only mitochondrial DNA, which traces maternal ancestry and does not give the full picture of a species\u0027 history. The authors suggest fuller genomes may become possible with future methods."
+                                    ],
+                        "context":  "Schöningen is one of the most important Palaeolithic sites in the world, best known for wooden spears about 300,000 years old, among the oldest hunting weapons found. DNA from such old material is extremely rare because it breaks down over time.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/schoningen.jpg",
+                                      "caption":  "Wooden artefacts from Schöningen, dating from the Lower Palaeolithic (file photo).",
+                                      "credit":  "Matthias Vogel, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Ancient wooden spears from Schöningen"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/schoningen-2.jpg",
+                                       "caption":  "A straight-tusked elephant skeleton (file photo of a specimen in Rome).",
+                                       "credit":  "Diagram Lajard, CC0, via Wikimedia Commons",
+                                       "alt":  "Straight-tusked elephant skeleton"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/genetics/schoningen-animal-mtdna-15286.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "haumea",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "dwarf planets",
+                                     "kuiper belt",
+                                     "hubble"
+                                 ],
+                        "headline":  "Hubble Data Suggest Dwarf Planet Haumea Has a Dense Rocky Core",
+                        "deck":  "Two decades of observations of its moons point to a layered interior, the first such evidence beyond Neptune",
+                        "body":  [
+                                     "Astronomers using two decades of Hubble data report that the dwarf planet Haumea has a rock-rich core beneath a thick ice-rich mantle.",
+                                     "The team says it is the first conclusive dynamical evidence of internal layering in a large object beyond Neptune, and suggests liquid water may once have interacted with the rock."
+                                 ],
+                        "article":  [
+                                        "A team led by Benjamin Proudfoot of the University of Central Florida, with Darin Ragozzine of Brigham Young University, reports that the Kuiper Belt dwarf planet Haumea is not uniform inside. The findings, published in The Astrophysical Journal Letters, were summarised by Sci.News on 21 December.",
+                                        "Haumea, also known as 2003 EL61, spins once every 3.9 hours, which stretches it into an elongated shape. Its surface is almost entirely water ice. It has a ring and at least two moons, Hi\u0027iaka and Namaka.",
+                                        "The researchers combined two decades of Hubble Space Telescope observations, including new images from 2026, to model the orbits of the moons. Those orbits reveal Haumea\u0027s gravitational field. They then combined that with earlier stellar-occultation data, which had fixed its three-dimensional shape.",
+                                        "A uniform interior was ruled out. The best-fitting model has a rock-rich core under a thick ice-rich mantle, with a core density of 2,500 to 3,500 kilograms per cubic metre, consistent with hydrated rock. That suggests liquid water once interacted with the rock, possibly from a deep subsurface ocean.",
+                                        "Ragozzine said there had never before been quantitative evidence of layering in such an object. Proudfoot said there were probably many ocean worlds in the distant Solar System.",
+                                        "The team notes a caveat: earlier thermal models suggest Haumea probably does not retain an ocean today. The authors suggest the result may be relevant to Pluto, Eris and Makemake, but they have not tested that."
+                                    ],
+                        "context":  "Haumea is one of five officially recognised dwarf planets. Because objects in the Kuiper Belt are small, faint and distant, it is difficult to learn what lies inside them.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/haumea.png",
+                                      "caption":  "Hubble image of Haumea and its moons (file image).",
+                                      "credit":  "Renerpho, Public domain, via Wikimedia Commons",
+                                      "alt":  "Haumea and its moons"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/haumea-2.jpg",
+                                       "caption":  "The Hubble Space Telescope, whose observations provided the data (file photo).",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                       "alt":  "Hubble Space Telescope in orbit"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/astronomy/hubble-dwarf-planet-haumea-dense-rocky-core-15282.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "desi1917",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "first stars",
+                                     "astronomy"
+                                 ],
+                        "headline":  "Astronomers Find a Star With No Detectable Iron, Possibly Carrying First-Star Fingerprints",
+                        "deck":  "DESI 1917, 14,000 light-years away, has less than a 400,000th of the Sun\u0027s iron",
+                        "body":  [
+                                     "A star called DESI 1917 in the Milky Way\u0027s halo shows no detectable iron, with a level below about one 400,000th of the Sun\u0027s, making it one of the most iron-poor stars known.",
+                                     "Its chemistry fits enrichment from faint supernovae of the Universe\u0027s first generation of stars, researchers report, although other explanations are not excluded."
+                                 ],
+                        "article":  [
+                                        "Astronomers have identified a star whose atmosphere contains almost no iron, a possible relic of the very first generation of stars. The star, DESI 1917, lies about 14,000 light-years away in the constellation Pisces, in the halo of the Milky Way. The study, led by David Aguado of the Instituto de Astrofísica de Canarias, was reported by Sci.News on 21 December and appears in The Astrophysical Journal Letters.",
+                                        "It was first spotted by the Dark Energy Spectroscopic Instrument, which is mounted on the Mayall 4-metre telescope at Kitt Peak. Follow-up observations used the Gran Telescopio Canarias and the European Southern Observatory\u0027s Very Large Telescope. No iron line could be found. The authors put its iron content below roughly 1/400,000 of the Sun\u0027s.",
+                                        "The star is rich in carbon, nitrogen and oxygen relative to iron. That pattern fits enrichment from faint supernovae of so-called Population III stars, the first stars, which formed from the hydrogen and helium left by the Big Bang. Modelling favours progenitor stars of about 22 to 50 times the mass of the Sun.",
+                                        "Strontium and barium are more abundant than such supernovae can easily produce. The team says the i-process, a form of neutron capture, is a promising explanation, though other processes cannot be excluded. Two scenarios are offered: a massive first star made the heavy elements itself, or a massive companion passed on the material.",
+                                        "Francesca Primas of the European Southern Observatory said she had never seen a star with such chemical signatures. Aguado said it may be more than 13 billion years old, although its exact birth time is unknown. The authors say its motion is consistent with an early building block of the Milky Way, but an origin in a smaller galaxy that was later absorbed cannot be ruled out."
+                                    ],
+                        "context":  "The first stars are long gone, so astronomers look for the chemical traces they left in later stars. The most iron-poor stars are the best clues to what those first stars were like.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/desi1917.jpg",
+                                      "caption":  "The Mayall 4-metre telescope at Kitt Peak, which carries the instrument that found the star.",
+                                      "credit":  "DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/M. Sargent (Berkeley Lab), CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Interior of the Mayall telescope dome"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/desi1917-2.jpg",
+                                       "caption":  "Artist\u0027s illustration of a massive first-generation star in the early Universe (illustration, not DESI 1917).",
+                                       "credit":  "NOIRLab/NSF/AURA/J. da Silva/Spaceengine, CC BY 4.0, via Wikimedia Commons",
+                                       "alt":  "Illustration of a massive early star"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/astronomy/iron-free-star-milky-ways-halo-15280.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "quiescent",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "space",
+                                     "jwst",
+                                     "galaxies",
+                                     "early universe"
+                                 ],
+                        "headline":  "Webb Telescope Candidates Suggest Two Massive Galaxies Had Stopped Forming Stars by 900 Million Years After the Big Bang",
+                        "deck":  "An unreviewed study says such \u0027dead\u0027 galaxies may be far more common than simulations predict",
+                        "body":  [
+                                     "Astronomers report two candidate massive galaxies seen less than a billion years after the Big Bang that had already largely stopped forming stars.",
+                                     "The findings are in a preprint that has not been peer reviewed. Spectroscopy is needed to confirm their distances and ages."
+                                 ],
+                        "article":  [
+                                        "Luke Robbins of Tufts University and colleagues have posted a preprint describing two candidate \u0027quiescent\u0027 galaxies, meaning galaxies that have largely stopped forming new stars, seen 890 and 920 million years after the Big Bang. Phys.org reported on the work on 23 December. The paper has not yet been peer reviewed.",
+                                        "The two galaxies, named MINERVA-UDS-QG-z6 and MINERVA-COSMOS-QG-z6, were found using James Webb Space Telescope imaging from the MINERVA survey, combined with other Webb and Hubble data. The team searched for galaxies at that early epoch with more than 10 billion solar masses and unusually low star formation, then fitted their light across many wavelengths and removed \u0027little red dot\u0027 objects that can mimic them.",
+                                        "The fits indicate typical stellar ages of about 340 and 380 million years, so most of their mass formed when the Universe was roughly 500 to 650 million years old. Current star formation is below one solar mass a year, and both show a strong Balmer break, a feature typical of older stars.",
+                                        "With one previously known galaxy, the three triple the number of robust massive quiescent galaxies at that time. The authors say this implies roughly 100 times more such galaxies than the FLARES simulations predict. They describe a link to bright early starburst galaxies as plausible.",
+                                        "The main caveat is that distances and ages come from imaging alone. Spectroscopy would be needed to confirm them. The article notes that simulations disagree about how common such galaxies should be."
+                                    ],
+                        "context":  "Before Webb, astronomers expected galaxies that early to be young and actively forming stars. Finding some that have already stopped challenges models of how quickly galaxies grow.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/quiescent.jpg",
+                                      "caption":  "The Hubble Ultra Deep Field, a deep image of distant galaxies (file image; not the galaxies in the study).",
+                                      "credit":  "NASA and the European Space Agency. Edited by Noodle snacks, Public domain, via Wikimedia Commons",
+                                      "alt":  "Hubble Ultra Deep Field showing many galaxies"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/quiescent-2.png",
+                                       "caption":  "A model of the James Webb Space Telescope, whose images provided the data (file image).",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                       "alt":  "Model of the James Webb Space Telescope"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "ozone",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "climate",
+                                     "ozone",
+                                     "antarctica",
+                                     "esa"
+                                 ],
+                        "headline":  "Antarctic Ozone Hole Among the Largest in 48 Years, ESA Says, but Recovery Remains on Track",
+                        "deck":  "A strong, long-lived polar vortex drove the size, though depth of depletion was close to average",
+                        "body":  [
+                                     "Satellite data show the 2026 Antarctic ozone hole was one of the largest in 48 years of records, peaking at 27.3 million square kilometres on 20 September.",
+                                     "The European Space Agency says natural variability drove the size, and that long-term recovery under the Montreal Protocol remains on track."
+                                 ],
+                        "article":  [
+                                        "The ozone hole over Antarctica in 2026 was one of the largest in 48 years of satellite records, according to the European Space Agency, citing data from the Copernicus Sentinel-5P satellite. ScienceDaily republished the summary on 21 December.",
+                                        "On 20 September the hole covered 27.3 million square kilometres, larger than the Antarctic continent. That was about 6.5 million square kilometres, or 31 per cent, above the 20-year average for that date. It followed a year in which the 2025 hole was the fifth smallest since 1992.",
+                                        "The agency attributes the size to an unusually strong and long-lived polar vortex, a band of winds that isolates air over the pole and keeps it cold. Depth, meaning the degree of ozone depletion, was close to average, so the loss was less severe than in some other very large holes.",
+                                        "ESA stresses that natural variability affects the size from year to year and that long-term recovery under the Montreal Protocol, the treaty that phased out ozone-depleting chemicals, remains on track.",
+                                        "Sentinel-5P launched in October 2017 and carries the Tropomi spectrometer. Future monitoring will use Sentinel-5 on a MetOp-SG satellite and the Altius mission, which will measure ozone at different altitudes.",
+                                        "Rankings differ between agencies and measures: a separate ScienceDaily item in November, citing NASA, called it the seventh largest on record."
+                                    ],
+                        "context":  "The ozone layer shields life from harmful ultraviolet radiation. The Montreal Protocol of 1987 phased out the chemicals that damage it, and scientists expect the Antarctic hole to close gradually by around the middle of the century.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/ozone.jpg",
+                                      "caption":  "Chart of Antarctic minimum ozone levels from satellite data (file image).",
+                                      "credit":  ", Public domain, via Wikimedia Commons",
+                                      "alt":  "Satellite map of the Antarctic ozone hole"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/ozone-2.jpg",
+                                       "caption":  "Satellite ozone-hole images with a recovery projection (file image).",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons",
+                                       "alt":  "Ozone hole recovery image"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "worm",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "genetics",
+                                     "nematodes",
+                                     "biology"
+                                 ],
+                        "headline":  "A Roundworm Deletes 61 Per Cent of Its Own DNA as an Embryo, and Nobody Knows Why",
+                        "deck":  "Auanema rhodense cuts its genome at 28 precise sites; only two cells keep the full set",
+                        "body":  [
+                                     "A roundworm called Auanema rhodense removes about 61 per cent of its genome as it develops, scientists report in PNAS.",
+                                     "Germline cells keep around 180 million DNA letters while body cells keep about 60 million. The reason for the deletion is not known."
+                                 ],
+                        "article":  [
+                                        "Researchers from the University of Warwick, the Wellcome Sanger Institute and Stanford have found that a roundworm, Auanema rhodense, discards about 61 per cent of its DNA in the cells that make up its body. The study appears in PNAS and was summarised by ScienceDaily on 21 December.",
+                                        "The species has males, females and self-fertilising hermaphrodites. Germline cells, the ones that pass genes to offspring, keep about 180 million DNA letters. Body cells keep about 60 million.",
+                                        "The deletion begins in the 12-cell embryo. DNA is cut at 28 precise sites, which splits the worm\u0027s seven chromosomes into 14. By about the 30-cell stage most of the deletion is done, and just two cells keep the full genome, which the team believes are the future germline.",
+                                        "Related worms discard far less: Oscheius tipulae removes 0.6 per cent, and three Caenorhabditis species between 0.7 and 2.3 per cent. In A. rhodense the removed DNA is mostly repeats, some millions of letters long, with few genes (about 3 per cent of genes), mostly remnants of rarely active jumping genes.",
+                                        "Long-read sequencing by Mark Blaxter\u0027s group at the Sanger Institute showed that an earlier 2019 genome assembly had missed many repeats. Andre Pires da Silva of Warwick, who led the team, said the researchers still do not know why the worm does this. He added that understanding the process could eventually provide tools to manipulate or remove large sections of the genome.",
+                                        "One hypothesis is that the elimination evolved first and the repeats then accumulated freely. A possible link to the species\u0027 unusual X-chromosome inheritance is untested. Pires da Silva has a four-year Leverhulme grant to continue the work."
+                                    ],
+                        "context":  "Most animals keep the same genome in nearly every cell. A few, including some worms, fish and lampreys, discard DNA from body cells during development, and why they do so remains an open question.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/worm.jpg",
+                                      "caption":  "An adult Caenorhabditis elegans, a related laboratory roundworm (file photo; not Auanema rhodense).",
+                                      "credit":  "The original uploader was Kbradnam at English Wikipedia. (Original text: Zeynep F. Altun, Editor of www.wormatlas.org), CC BY-SA 2.5, via Wikimedia Commons",
+                                      "alt":  "Adult roundworm under a microscope"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/worm-2.jpg",
+                                       "caption":  "Roundworms of the related species C. elegans in a research laboratory (file photo).",
+                                       "credit":  "Bob Goldstein, UNC Chapel Hill http://bio.unc.edu/people/faculty/goldstein/, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Roundworms in a laboratory image"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "jiangzhousaurus",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "dinosaurs",
+                                     "china"
+                                 ],
+                        "headline":  "Three Predatory Dinosaurs Found Together in China Hint at Group Living",
+                        "deck":  "A new species from 166 million years ago was found as adult, subadult and juvenile within ten square metres",
+                        "body":  [
+                                     "Palaeontologists have described Jiangzhousaurus huacaii, a new predatory dinosaur from Chongqing, China. Three skeletons of different ages lay together in less than ten square metres.",
+                                     "The authors say this potentially supports the idea that large theropods lived in groups, but caution that cooperative hunting or feeding would need further investigation."
+                                 ],
+                        "article":  [
+                                        "A team led by researchers including Dai has described a new predatory dinosaur, Jiangzhousaurus huacaii, from the Middle Jurassic Shaximiao Formation at the Laojun quarry in Yunyang, Chongqing, south-west China. The study was published in Communications Biology on 15 December, and Sci.News reported it on 21 December.",
+                                        "The animal belongs to the metriacanthosaurids, relatives of Sinraptor and Yangchuanosaurus, and is among the earliest-branching members of the group. It lived about 166 million years ago.",
+                                        "Three skeletons, an adult, a subadult and a juvenile, were found in under ten square metres, beside the long-necked sauropod Bashanosaurus. The team used bone histology of the fibula to estimate their ages. The adult was close to, but not at, full skeletal maturity.",
+                                        "The subadult and adult were nearly the same size by leg-bone length, so size alone does not track maturity in this species. The skeletons show similar disarticulation, which suggests they died around the same time and shared a burial history.",
+                                        "The authors write that the grouping potentially supports gregariousness in large theropods, though they add that whether it reflects cooperative hunting or feeding will need further investigation. Rui Pei of the Institute of Vertebrate Paleontology and Paleoanthropology also commented on what the find says about the diversity of tetanuran theropods.",
+                                        "As the evidence is of animals buried together, it shows aggregation and not proof of social behaviour."
+                                    ],
+                        "context":  "Whether large meat-eating dinosaurs hunted or lived in groups is debated. Most evidence comes from rare sites where several individuals were buried together.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/jiangzhousaurus.jpg",
+                                      "caption":  "Skeleton of a large theropod dinosaur in a museum (file photo of a different species).",
+                                      "credit":  "https://www.flickr.com/photos/23992608@N06/, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Theropod dinosaur skeleton in a museum"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/jiangzhousaurus-2.jpg",
+                                       "caption":  "Restoration of a large theropod, Allosaurus, a distant relative (file image).",
+                                       "credit":  "Fred Wierum, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Restoration of Allosaurus"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/paleontology/jiangzhousaurus-huacaii-15283.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mammoth-tooth",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "fossils",
+                                     "mammoths",
+                                     "suffolk",
+                                     "palaeontology"
+                                 ],
+                        "headline":  "Schoolgirl, 11, Finds 700,000-Year-Old Mammoth Tooth on a Suffolk Beach",
+                        "deck":  "Jess Davey \u0027nearly threw it in the sea\u0027 before noticing its patterns, and a UEA expert believes it is from a steppe mammoth",
+                        "body":  [
+                                     "Eleven-year-old Jess Davey from Halesworth found a fossil on Covehithe Beach near Southwold that experts believe is a tooth of a steppe mammoth, roughly 700,000 years old.",
+                                     "Prof Ben Garrod of the University of East Anglia said ridging on the tooth was a clear clue."
+                                 ],
+                        "article":  [
+                                        "A schoolgirl has found what is thought to be a tooth from a prehistoric steppe mammoth on a Suffolk beach, ITV News reported on 23 December. Jess Davey, 11, from Halesworth, found the fossil at Covehithe Beach near Southwold. She said she nearly threw it in the sea before she noticed its patterns.",
+                                        "She and her father contacted the University of East Anglia. Prof Ben Garrod, an evolutionary biologist there, concluded it was probably from Mammuthus trogontherii, the steppe mammoth, and roughly 700,000 years old. He said fossils from the region are usually around that age.",
+                                        "The animal stood about four metres at the shoulder, nearly a metre taller than an African elephant. Steppe mammoths lived between 1.7 million and 200,000 years ago. The most complete skeleton found in Britain was discovered at West Runton, Norfolk, in 1990.",
+                                        "Garrod said ridging on the tooth, which he said looks a little like the print from the bottom of a wellington boot, was a clear clue. Molars of this species have 18 to 22 enamel plates.",
+                                        "A UEA laboratory tried to extract DNA. Jean-Charles de Coriolis said the mammoth and elephant results were slightly ambiguous with current methods, as ancient DNA is fragmented and difficult to find cheaply.",
+                                        "Garrod\u0027s advice for preserving such finds is to brush the tooth gently in warm water, then dip it repeatedly in progressively more diluted PVA glue and water, letting it dry between coats. Jess keeps the fossil."
+                                    ],
+                        "context":  "The Suffolk and Norfolk coasts are among Britain\u0027s best places to find Ice Age fossils because eroding cliffs expose sediments laid down hundreds of thousands of years ago.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/mammoth-tooth.jpg",
+                                      "caption":  "A steppe mammoth skeleton in a museum (file photo of a different specimen).",
+                                      "credit":  "Gary Todd, CC0, via Wikimedia Commons",
+                                      "alt":  "Steppe mammoth skeleton on display"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/mammoth-tooth-2.jpg",
+                                       "caption":  "The Suffolk coast at Orford Ness (file photo; the tooth was found at Covehithe).",
+                                       "credit":  "Alexey Komarov, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Suffolk coastline"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ITV News via Yahoo",
+                                            "url":  "https://uk.news.yahoo.com/schoolgirl-discovers-prehistoric-mammoth-tooth-113216786.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "swiftsure",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "defence",
+                                     "royal navy",
+                                     "recycling",
+                                     "nuclear"
+                                 ],
+                        "headline":  "Royal Navy Submarine HMS Swiftsure Is Recycled in a UK First",
+                        "deck":  "Government says it is the first time an operational submarine\u0027s reactor compartment has been fully dismantled",
+                        "body":  [
+                                     "The Ministry of Defence says HMS Swiftsure has been structurally dismantled at Babcock\u0027s Rosyth dockyard, the first full dismantling of an operational submarine reactor compartment.",
+                                     "Up to 90 per cent of the vessel by weight will be reused or recycled, including more than 380 tonnes of steel to be melted for future submarines."
+                                 ],
+                        "article":  [
+                                        "The government announced on 23 December that HMS Swiftsure, a Royal Navy nuclear-powered submarine that gathered intelligence during the Cold War in the 1980s, has been structurally dismantled at Babcock\u0027s Rosyth dockyard in Fife. It is described as a demonstrator project and the first time an operational submarine\u0027s reactor compartment has been fully dismantled.",
+                                        "The submarine docked at Rosyth in 2023. According to the Ministry of Defence, up to 90 per cent of it by weight will be reused or recycled. More than 380 tonnes of steel will be melted for use in future submarines, including those for the SSN-AUKUS programme. More than 500 specialists worked on the project, together with Veolia and other suppliers. The reactor pressure vessel will be removed from the dock early next year.",
+                                        "Britain keeps 22 decommissioned nuclear submarines in storage, six at Rosyth and 16 at Devonport. The government says the method will be applied across the fleet and promised further updates on future recycling by Easter.",
+                                        "Defence minister Luke Pollard said the project shows submarines can be safely recycled. His father served on Swiftsure, and he called it a bittersweet moment. Maddy McTernan, Chief of Defence Nuclear, said it gives a proven foundation, and Babcock\u0027s Neal Misell said it was delivered on time.",
+                                        "The announcement links to Project Royal Oak, a £26bn investment announced as part of the Defence Investment Plan to modernise the docks, which will restart defuelling of the older boats.",
+                                        "The announcement comes from the government, and the project\u0027s cost was not given in the release."
+                                    ],
+                        "context":  "Britain has stored retired nuclear submarines for decades because there was no agreed route for dismantling them, and the storage has been criticised by parliamentary committees as costly and difficult.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/swiftsure.jpg",
+                                      "caption":  "A nuclear submarine hull section at a BAE Systems shipyard (file photo of an Astute-class boat, not Swiftsure).",
+                                      "credit":  "PoorTom at English Wikipedia, Public domain, via Wikimedia Commons",
+                                      "alt":  "Royal Navy nuclear submarine"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/swiftsure-2.jpg",
+                                       "caption":  "A model of HMS Swiftsure (file photo).",
+                                       "credit":  "Geni, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Model of HMS Swiftsure submarine"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "turkey-vaccine",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "bird flu",
+                                     "farming",
+                                     "defra",
+                                     "christmas"
+                                 ],
+                        "headline":  "First Commercial Bird Flu Vaccine Trial in Turkeys Reports \u0027Encouraging\u0027 Results",
+                        "deck":  "Government report says the vaccine lowered illness in commercial turkeys, though poultry vaccination remains prohibited",
+                        "body":  [
+                                     "A taskforce report published on 23 December says England\u0027s first commercial turkey trial of an avian influenza vaccine, begun in March, showed encouraging effectiveness, with lower levels of illness in commercial birds.",
+                                     "Poultry vaccination is still prohibited, and the government says work continues on trade and practical issues."
+                                 ],
+                        "article":  [
+                                        "The government\u0027s Avian Influenza Vaccine Taskforce published a report on 23 December on England\u0027s first commercial turkey vaccine trial, which began in March. Early findings show encouraging effectiveness, with the vaccine giving lower levels of illness in commercial turkeys, according to the Department for Environment, Food and Rural Affairs.",
+                                        "Annual bird flu outbreaks cost government and industry up to £184m, the department says. It adds that more than half of people in Britain eat turkey at Christmas.",
+                                        "Environment Secretary Dame Angela Eagle said the nation clearly loves its Christmas turkey, and that the results could mean more protection for birds and businesses. Chief Veterinary Officer Christine Middlemiss said vaccination could become an additional tool in some circumstances, alongside robust surveillance, and added that biosecurity will always be the best way to protect flocks.",
+                                        "The trial also gave insight into how vaccines perform in commercial settings and what surveillance would be needed to support international trade. Poultry vaccination remains prohibited in Britain. Work continues on the effect on exports, veterinary capacity and laboratory support, and the evidence could inform future pilots.",
+                                        "The taskforce will next survey poultry and gamebird producers on whether they would vaccinate, with findings expected in spring 2027.",
+                                        "The findings are early results published by the government and have not been presented in a peer-reviewed paper in the sources used."
+                                    ],
+                        "context":  "Vaccinating poultry against bird flu is complicated because some trading partners restrict imports from countries that vaccinate, and because vaccinated birds can still carry the virus unless monitoring is in place.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/turkey-vaccine.jpg",
+                                      "caption":  "A male wild turkey (file photo).",
+                                      "credit":  "Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Male wild turkey displaying"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/turkey-vaccine-2.jpg",
+                                       "caption":  "A roast turkey, the centrepiece of many Christmas meals (file photo).",
+                                       "credit":  "Kimberly Vardeman, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Roast turkey"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/environment-secretary-saves-christmas-big-progress-on-new-bird-flu-vaccine-to-protect-turkeys"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "warm-christmas",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "weather",
+                                     "christmas",
+                                     "met office",
+                                     "uk weather"
+                                 ],
+                        "headline":  "Christmas Day Could Be the Warmest on Record, Met Office Says, but Wet and Windy",
+                        "deck":  "Temperatures of up to 16C are possible on Christmas Eve and Christmas Day, against a record of 15.6C set in 1920",
+                        "body":  [
+                                     "Forecasters say Christmas Day could break the record for the warmest on record in the UK, with highs of up to 16C possible and 14C widely.",
+                                     "It is also expected to be wet and windy, with gusts above 50mph in exposed places such as Scotland and the Pennines."
+                                 ],
+                        "article":  [
+                                        "Christmas Day in the UK is forecast to be exceptionally mild, wet and windy, and the Met Office says the record for the warmest Christmas Day could be broken. The Press Association reported the forecast on 23 December.",
+                                        "Temperatures could reach 16C on Christmas Eve and Christmas Day, with highs of 14C widely. The current record is 15.6C, recorded in Devon in 1920.",
+                                        "The mild air comes with unsettled weather. Gusts above 50mph are possible in exposed places such as Scotland and the Pennines, and the heaviest rain is expected in the north and west. There is a small chance of sleet or snow on high ground in north-west Scotland late on 25 December.",
+                                        "Temperatures are expected to return nearer the seasonal average from Boxing Day.",
+                                        "The Royal National Lifeboat Institution urged anyone planning a festive dip to consider the weather conditions. Ross Macleod of the RNLI said swimmers should be aware of conditions before entering the water.",
+                                        "Forecasts of a record are probabilities, not certainties, and the Met Office will update its outlook closer to the day."
+                                    ],
+                        "context":  "Most Christmas Days in the UK are much colder than the forecast suggests, with an average maximum nearer 8C or 9C. A white Christmas, defined as a single snowflake falling, occurs in most years somewhere in the UK, but widespread snow is rare.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/warm-christmas.jpg",
+                                      "caption":  "The Met Office headquarters in Exeter (file photo).",
+                                      "credit":  "William M. Connolley at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Met Office building in Exeter"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/warm-christmas-2.jpg",
+                                       "caption":  "Christmas lights (file photo).",
+                                       "credit":  "File:NativityChristmasLights.jpg: derivative work: Crumpled Fire, CC BY-SA 2.0, via Wikimedia Commons",
+                                       "alt":  "Christmas lights display"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "PA via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/christmas-day-exceptionally-mild-wet-000137264.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dover",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "travel",
+                                     "dover",
+                                     "christmas travel",
+                                     "transport"
+                                 ],
+                        "headline":  "Drivers Face 90-Minute Waits at Dover as Christmas Getaway Builds",
+                        "deck":  "An IT outage caused queues on Wednesday morning, before the system was fixed",
+                        "body":  [
+                                     "The Port of Dover said an outage caused waits of up to 90 minutes on Wednesday morning, with ten lanes of traffic queuing.",
+                                     "By 10.30am the IT issue was fixed and the wait had fallen to 75 minutes. The getaway is expected to be the second busiest since records began in 2013."
+                                 ],
+                        "article":  [
+                                        "Drivers heading for continental Europe faced waits of up to 90 minutes at the Port of Dover on Wednesday morning, according to the port, after what it called an outage. The Independent and the Press Association reported that ten lanes of traffic queued. By 10.30am the IT problem had been fixed and the wait was 75 minutes.",
+                                        "One version of the story attributes the outage to a French system. The reports say the Christmas getaway is expected to be the second busiest since records began in 2013.",
+                                        "The AA said more than 23 million cars could be on the road each day from 21 to 23 December, with the longest journeys peaking on Christmas Eve. It named likely hotspots including the M4 and M5 near Bristol, the M25 near Heathrow and Bluewater, and the M6 and M42 near Birmingham. The A46 in Nottinghamshire was closed southbound after a serious collision.",
+                                        "Abta, the travel association, forecasts about 5.5 million people will be overseas between 18 December and 4 January.",
+                                        "The Met Office forecast for Christmas Day is for mild, wet and windy weather, which could add to difficult conditions on exposed roads."
+                                    ],
+                        "context":  "Dover handles a large share of Britain\u0027s trade with Europe and is also a major passenger port. Post-Brexit border checks, and the EU\u0027s new entry system for non-EU travellers, have added to the risk of queues at busy times.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/dover.jpg",
+                                      "caption":  "The Port of Dover seen from the White Cliffs (file photo).",
+                                      "credit":  "Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "View of Port of Dover"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/dover-2.jpg",
+                                       "caption":  "Dover\u0027s Eastern Docks, where ferry traffic is processed (file photo).",
+                                       "credit":  "DeFacto, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Dover Eastern Docks"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/drivers-face-90-minute-waits-111157346.html"
+                                        },
+                                        {
+                                            "name":  "PA via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/long-queues-dover-french-system-110122805.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "police-forces",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "policing",
+                                     "uk politics",
+                                     "home office",
+                                     "burnham"
+                                 ],
+                        "headline":  "Government Defends Plan to Cut the Number of Police Forces in England and Wales",
+                        "deck":  "Ministers say fewer forces would be more resilient; critics warn of a \u0027decade of disruption\u0027",
+                        "body":  [
+                                     "The government has defended plans to reduce the 43 police forces in England and Wales, with a Home Office spokesperson saying fewer, more resilient forces would give every area specialist policing.",
+                                     "The Home Office says it will set out its position on force structures in the New Year."
+                                 ],
+                        "article":  [
+                                        "The government defended plans on 23 December to cut the number of police forces in England and Wales, after reports that the number could be halved. The Independent and the Telegraph reported the story.",
+                                        "A Home Office spokesperson said fewer, more resilient forces would mean every area receives expert specialist policing. The spokesperson said around 200 Local Police Commands would remain, and a National Police Service would handle the most serious crime. The department will set out its position on police force structures in the New Year.",
+                                        "The proposals follow a review by Lord Hogan-Howe, which was handed to Home Secretary Shabana Mahmood in September. Andy Burnham\u0027s 10-year plan was unveiled last week, according to the Independent.",
+                                        "The idea has drawn mixed reactions. Met Police Commissioner Sir Mark Rowley has said he wants eight to ten regional forces. Kim McGuinness, the Northern mayor, criticised that idea. Matthew Scott, the Kent police and crime commissioner, warned of a decade of disruption.",
+                                        "No final decision has been announced, and the Home Office has not published the structure it prefers."
+                                    ],
+                        "perspectives":  "Supporters, including the government and Sir Mark Rowley, argue larger forces would be better able to handle complex crime and specialist work. Critics such as Kent\u0027s police and crime commissioner say mergers would disrupt local policing for years, and some mayors question whether regional forces would be accountable to local communities.",
+                        "context":  "England and Wales have had 43 territorial police forces for decades. Previous attempts to merge them, most recently in 2006, were dropped because of cost and local opposition.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/police-forces.jpg",
+                                      "caption":  "Prime Minister Andy Burnham (official portrait).",
+                                      "credit":  "Prime Minister\u0027s Office, OGL 3, via Wikimedia Commons",
+                                      "alt":  "Portrait of Andy Burnham"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/police-forces-2.jpg",
+                                       "caption":  "Home Secretary Shabana Mahmood (official portrait).",
+                                       "credit":  "Lauren Hurley / No 10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Portrait of Shabana Mahmood"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/burnham-slash-number-police-forces-105351717.html"
+                                        },
+                                        {
+                                            "name":  "The Telegraph via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/burnham-may-halve-number-police-122716654.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cambridge",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "universities",
+                                     "cambridge",
+                                     "education"
+                                 ],
+                        "headline":  "Cambridge Chancellor and Vice-Chancellor Both Face Calls to Resign",
+                        "deck":  "A row between Lord Smith and Prof Deborah Prentice has spilled into the press",
+                        "body":  [
+                                     "Students and academics are calling for both the University of Cambridge\u0027s chancellor, Lord Smith, and its vice-chancellor, Prof Deborah Prentice, to resign.",
+                                     "The university council has asked Smith to step back from official duties while an allegation about a kiss in 2018 is investigated."
+                                 ],
+                        "article":  [
+                                        "Students and academics at the University of Cambridge are calling on both the chancellor, Chris Smith, and the vice-chancellor, Prof Deborah Prentice, to resign, the Guardian reported on 23 December. The university council this week asked Smith to step back from all official duties.",
+                                        "Smith, 75, is a Labour peer and a former cabinet minister. He is under investigation over an allegation, first made in April, that he kissed a student in 2018 while Master of Pembroke College. The Guardian reports that an independent inquiry led by a King\u0027s Counsel also looked at an allegation that he sent the student more than 50 personal messages. Smith has already withdrawn from some student-facing duties.",
+                                        "He says Prentice wrote to him in October saying he was not a fit and proper person to be chancellor. He told the Telegraph that the response was grossly disproportionate, and accused her of using the affair as a distraction from her handling of plagiarism allegations against Prof Jason Arday and his death in August. Prentice chairs the council. The university and Pembroke say an independent barrister was hired in May, before the Arday coverage.",
+                                        "Jasper Burnside, a student society officer, wrote in Varsity that this was the fourth crisis in a year. He said Prentice is right that Smith is unfit, but has spent the year proving she is unfit too. Dr Philip Murray of Robinson College said 2026 has been an annus horribilis, and that both may need to go and neither\u0027s failings excuse the other.",
+                                        "Smith can only be removed by a majority vote of the university senate, which is made up of holders of an MA or higher degree."
+                                    ],
+                        "perspectives":  "Smith says the calls for him to go are disproportionate and politically timed; Prentice\u0027s supporters say the allegation against him requires him to step aside. Critics of both say the university\u0027s governance is the problem.",
+                        "context":  "The chancellor of Cambridge is a largely ceremonial post held for life or until resignation, while the vice-chancellor runs the university day to day.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/cambridge.jpg",
+                                      "caption":  "The Senate House, Cambridge, where the university senate meets (file photo).",
+                                      "credit":  "Cmglee at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Cambridge Senate House"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/cambridge-2.jpg",
+                                       "caption":  "Lord Smith of Finsbury, Cambridge\u0027s chancellor (official portrait).",
+                                       "credit":  "©House of Lords / photography by Roger Harris, CC BY 3.0, via Wikimedia Commons",
+                                       "alt":  "Portrait of Lord Smith of Finsbury"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/cambridge-university-chancellor-vice-chancellor-111758736.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "foremans",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "foreign office",
+                                     "uk politics",
+                                     "detained britons"
+                                 ],
+                        "headline":  "UK Declares Iran\u0027s Detention of British Couple Craig and Lindsay Foreman \u0027Arbitrary\u0027",
+                        "deck":  "The couple from East Sussex were sentenced to ten years in Evin prison on espionage charges they deny",
+                        "body":  [
+                                     "The UK government has formally said Iran\u0027s detention of Lindsay and Craig Foreman, of East Sussex, is arbitrary, a label it had previously avoided.",
+                                     "They were detained in January 2025 on a motorbike tour and sentenced in February to ten years in Evin prison, Tehran, on espionage charges they deny."
+                                 ],
+                        "article":  [
+                                        "The UK government has formally declared that Iran\u0027s detention of the British couple Lindsay and Craig Foreman is arbitrary, the Independent reported on 23 December. The Foreign Office also published a statement on the couple.",
+                                        "The couple, from East Sussex, were detained in January 2025 while on a motorbike tour. In February they were sentenced to ten years in Evin prison, Tehran, on espionage charges they deny. Their family calls the trial a sham.",
+                                        "Until now the government had described them as innocent tourists but declined to use the arbitrary label, which is a formal designation. A Foreign Office spokesperson said the sentence is totally unjustifiable. The foreign secretary, with the Envoy for Complex Consular Detentions, is stating publicly that the detention is arbitrary, which the spokesperson said reflects the government\u0027s concerns about the basis and circumstances of their detention. The decision took account of the family\u0027s and the couple\u0027s wishes.",
+                                        "The Independent names the foreign secretary as Ed Miliband, and the spokesperson said he has told his Iranian counterpart that a resolution must be found. The Foreign Office says it continues to provide consular support.",
+                                        "The couple ended hunger strikes in August and later resumed them. They lost an appeal in June and are limited to one supervised phone call a week. Lindsay\u0027s son, Joe Bennett, had demanded the declaration, writing that his mother has endured conditions no British citizen should have to imagine. Shadow minister Alicia Kearns said they had lost hope.",
+                                        "The government says it will keep working for their safe return, and no timetable has been given."
+                                    ],
+                        "context":  "Iran has detained several dual nationals and foreign visitors in recent years. Governments and UN experts have accused Tehran of using detainees as bargaining chips, which Iran denies.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/foremans.jpg",
+                                      "caption":  "Evin prison in Tehran, where the couple are held (file photo).",
+                                      "credit":  "Ehsan Iran, CC BY-SA 2.0, via Wikimedia Commons",
+                                      "alt":  "Entrance to Evin prison"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/foremans-2.jpg",
+                                       "caption":  "The Foreign Office\u0027s main building in Whitehall (file photo).",
+                                       "credit":  "UK Government, OGL 2, via Wikimedia Commons",
+                                       "alt":  "Foreign Office main building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent via Yahoo News UK",
+                                            "url":  "https://uk.news.yahoo.com/uk-government-iran-detention-british-122752290.html"
+                                        },
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/fcdo-statement-on-craig-and-lindsay-foreman"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "high-street-fund",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "high streets",
+                                     "local government",
+                                     "cost of living",
+                                     "housing"
+                                 ],
+                        "headline":  "£125 Million Fund to Bring Boarded-Up High Street Buildings Back Into Use",
+                        "deck":  "Sixty councils will be helped to tackle derelict cinemas, department stores and other empty sites",
+                        "body":  [
+                                     "The government has announced a £125 million Derelict Buildings Fund to help 60 councils bring long-vacant buildings back into use.",
+                                     "First payments of £1 million to £3 million are expected from early 2027, once agreements are signed."
+                                 ],
+                        "article":  [
+                                        "The government announced a £125 million Derelict Buildings Fund on 23 December to help 60 councils bring long-vacant or derelict buildings back into use. Examples include old cinemas and abandoned department stores, which could become live music venues, health centres, community hubs, homes or business space.",
+                                        "Councils can work with private owners, support community ownership or acquire buildings. The fund is part of the Hope on the High Street strategy announced alongside the Budget. By region, 17 of the 60 authorities are in the North West, nine in the North East, eight each in Yorkshire and the Humber and the East Midlands, five each in the West Midlands and South East, four in London, and two each in the South West and East of England. Blackpool, Sunderland, Hackney, Plymouth and Great Yarmouth are among those named, subject to agreements.",
+                                        "Angela Rayner, named by the government as Secretary of State for Housing, Communities and Local Government, said the money will help councils bring empty buildings that stain the high street back into use.",
+                                        "The government also opened applications for the £10 million High Street Rental Auctions Fund, first announced in September. Payments will total nearly £18,000 per auction across the stages, more than tripling the previous amount.",
+                                        "First payments are expected from early 2027. Councils report progress in April 2027, with further funding expected between April and June 2027. The fund runs to March 2030."
+                                    ],
+                        "context":  "Empty shops have been a feature of many town centres since the growth of online shopping and the pandemic. A separate Independent list of the high street chains that closed shops in 2026 was published this week.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/high-street-fund.jpg",
+                                      "caption":  "A high street in Oxford (file photo).",
+                                      "credit":  "Motacilla, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Oxford High Street with a bus"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/high-street-fund-2.jpg",
+                                       "caption":  "Angela Rayner, the cabinet minister quoted in the announcement (official portrait).",
+                                       "credit":  "Simon Dawson / No10 Downing Street, OGL 3, via Wikimedia Commons",
+                                       "alt":  "Portrait of Angela Rayner"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "elnino",
+                        "topic":  "Environment",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "climate",
+                                     "el nino",
+                                     "weather",
+                                     "wmo"
+                                 ],
+                        "headline":  "UN Says \u0027Exceptional\u0027 El Niño Will Peak in January and Stay Strong for Three Months",
+                        "deck":  "The World Meteorological Organization calls it the strongest since records began in 1950",
+                        "body":  [
+                                     "The World Meteorological Organization says the current El Niño will peak in January and stay very strong for three months, and that 2027 could be hotter than 2026.",
+                                     "WMO chief Celeste Saulo called it exceptional and said people and economies will feel its effects long afterwards."
+                                 ],
+                        "article":  [
+                                        "The World Meteorological Organization said on Tuesday that the current El Niño will peak in January and remain very strong for three months, with effects persisting well afterwards. Al Jazeera and France 24 reported the announcement.",
+                                        "WMO secretary-general Celeste Saulo said: this is an exceptional El Niño. She expects weakening in early 2027, but said people and economies will feel its effects long afterwards.",
+                                        "According to the WMO it is the strongest since records began in 1950. It emerged in June and was firmly established by August. The organisation expects 2026 to be among the warmest years on record and 2027 to be hotter, and will publish consolidated temperature figures on 14 January.",
+                                        "Impacts are expected to extend into 2027, affecting health, food and water security, supply chains and ecosystems. Examples cited include floods and landslides in Ecuador, a storm in Paraguay that killed 11 and left 800,000 people without drinking water, and a heatwave in Sydney. Separately, Peru recorded fatal mudslides this month.",
+                                        "A typical El Niño occurs every two to seven years, lasts nine to twelve months and peaks between November and February. It is a natural warming of the tropical Pacific that alters weather patterns around the world."
+                                    ],
+                        "context":  "El Niño years tend to push global temperatures to new highs because the warming Pacific releases heat to the atmosphere, on top of long-term warming from greenhouse gases.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/elnino.jpg",
+                                      "caption":  "Map of typical El Nino climate impacts by season (file image).",
+                                      "credit":  "Content published by Rebecca Lindsey and reviewed by Tom Di Liberto. Image credit to NOAA Climate.gov, Public domain, via Wikimedia Commons",
+                                      "alt":  "Pacific sea surface temperature map"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/elnino-2.jpg",
+                                       "caption":  "Earth seen from space (NASA file image).",
+                                       "credit":  "Harrison Schmitt / Apollo 17, Public domain, via Wikimedia Commons",
+                                       "alt":  "The Earth from space"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "eisenkot",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "israel",
+                                     "us politics",
+                                     "iran",
+                                     "gaza"
+                                 ],
+                        "headline":  "Trump Says \u0027No Immediate Plan\u0027 on Iran After Meeting Israel\u0027s New Prime Minister",
+                        "deck":  "Gadi Eisenkot\u0027s first face-to-face talks with the US president covered Iran, Gaza, Syria and American aid",
+                        "body":  [
+                                     "President Trump met Israel\u0027s new prime minister, Gadi Eisenkot, at Mar-a-Lago on Tuesday and said there was no immediate plan for new action against Iran.",
+                                     "The two discussed Gaza, Syria and Lebanon. Trump also said Israel will not need US military aid after 2028."
+                                 ],
+                        "article":  [
+                                        "President Donald Trump met Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago club in Florida on Tuesday 22 December, in their first face-to-face meeting, which lasted more than an hour, Al Jazeera reported. Eisenkot, a former army chief of staff, took office on 10 December after ousting Benjamin Netanyahu in an October election.",
+                                        "On Iran, Trump said there is no immediate plan and that Iran is doing very poorly, but added that Iran better behave. Netanyahu had urged new strikes. Eisenkot spoke briefly, took no questions, and called Trump the best friend of Israel. CNBC reported that oil prices fell after Trump\u0027s remarks.",
+                                        "On Gaza, Eisenkot backs Trump\u0027s 20-point plan, under which Hamas would disarm, Israel would withdraw and Gaza would be rebuilt. The Board of Peace said on Monday that disarmament diplomacy has limited time. Trump said he would support Israel going in and taking care of Hamas if it does not disarm.",
+                                        "On Syria, Trump said the government of Ahmed al-Sharaa had been very good to Israel and that he believes Israel will return some territory, without saying which. Euronews also reported that they discussed Lebanon.",
+                                        "Trump said Israel does not expect to get US military aid after 2028, a reference to the roughly $3.8bn Israel receives annually. A Reuters/Ipsos poll found 42 per cent of Americans view Israel favourably, down from 66 per cent in 2018.",
+                                        "Those present included Vice-President Vance, Secretary of State Rubio, Treasury Secretary Bessent, Defence Secretary Hegseth and special envoy Steve Witkoff, according to Al Jazeera."
+                                    ],
+                        "perspectives":  "Supporters of the US-Israel alliance say the meeting shows continued coordination on security. Critics, including some Palestinian and international officials, say the focus on disarming Hamas leaves questions about Israeli withdrawal and humanitarian conditions in Gaza unresolved.",
+                        "context":  "Israel\u0027s government changed hands this month after an October election, and Eisenkot\u0027s meeting with Trump was his first as prime minister.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/eisenkot.jpg",
+                                      "caption":  "Gadi Eisenkot (file portrait).",
+                                      "credit":  "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Gadi Eisenkot"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/eisenkot-2.jpg",
+                                       "caption":  "The Mar-a-Lago club in Palm Beach, Florida, where the meeting took place (file photo).",
+                                       "credit":  "Jud McCranie, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Mar-a-Lago in Palm Beach"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hormuz",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "strait of hormuz",
+                                     "oil",
+                                     "shipping"
+                                 ],
+                        "headline":  "Iran Says Three Tankers Hit Mines in Hormuz and Claims Downing of a US Drone",
+                        "deck":  "The Revolutionary Guards say passage through the strait failed even with US aircraft escorting two of the ships",
+                        "body":  [
+                                     "Iran\u0027s military says three tankers hit sea mines and caught fire while crossing the Strait of Hormuz on Wednesday, and the Revolutionary Guards say they brought down a US drone near Qeshm Island.",
+                                     "The claims come from Iranian sources and could not be independently verified in the sources used."
+                                 ],
+                        "article":  [
+                                        "Iran\u0027s military said on Wednesday that three tankers hit sea mines and caught fire while crossing the Strait of Hormuz, Al Jazeera and Euronews reported. The Islamic Revolutionary Guard Corps Navy said passage through the strait had failed, even though US combat aircraft were escorting two of the ships.",
+                                        "The Guards also said they brought down and seized a US MQ-series drone south of Qeshm Island. The account comes from Iranian statements, and the sources did not give an independent confirmation from the United States.",
+                                        "The reports follow a day of volatility in energy markets. Brent crude settled up 3.6 per cent at $93.90 on Tuesday after reports of attacks on tankers by Houthi forces and in Hormuz, CNBC reported, then fell 1.8 per cent to about $92.20 on Wednesday after President Trump said there was no immediate plan for new Iran action.",
+                                        "Al Jazeera\u0027s coverage links the incident to the wider conflict, noting a 17 June US-Iran memorandum, strikes that resumed in July, and a November estimate that oil traffic through Hormuz was down 40 per cent. The article also lists a separate headline that the Guards said four Iranians were killed in an attack in Iraq and vowed a response, which could not be confirmed from the page.",
+                                        "The Strait of Hormuz is a narrow waterway through which a large share of the world\u0027s seaborne oil passes. The sources did not give casualty figures for the tanker crews."
+                                    ],
+                        "perspectives":  "Iran says its forces are defending the strait and that foreign escorts failed. The United States has not, in the sources used, given its account of the incident. Independent confirmation of mines and tanker damage was not available.",
+                        "context":  "Shipping through Hormuz has been disrupted for months by the confrontation between Iran, the United States and Israel. Insurers and shippers watch the strait closely because of its importance to oil and gas supply.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/hormuz.jpg",
+                                      "caption":  "A US Navy carrier group transits the Strait of Hormuz (file photo of an earlier passage).",
+                                      "credit":  "Official U.S. Navy Page from United States of America Mass Communicatin Specialist 3rd/U.S. Navy Photo, Public domain, via Wikimedia Commons",
+                                      "alt":  "US Navy carrier in the Strait of Hormuz"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/hormuz-2.jpg",
+                                       "caption":  "Satellite view of the Strait of Hormuz and the Musandam Peninsula (NASA file image).",
+                                       "credit":  "MODIS Land Rapid Response Team, NASA GSFC, Public domain, via Wikimedia Commons",
+                                       "alt":  "Satellite view of the Strait of Hormuz"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "kyiv-strikes",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "kyiv",
+                                     "ceasefire"
+                                 ],
+                        "headline":  "Russia Hits Kyiv and Zaporizhzhia Hours Before Christmas Ceasefire Is Due to Begin",
+                        "deck":  "Ukraine says at least 14 people were killed; the first of three pauses starts on Thursday",
+                        "body":  [
+                                     "Ukrainian officials say Russian missile and drone attacks on Kyiv and other cities killed at least 14 people and wounded dozens ahead of a Christmas ceasefire. Other outlets give lower tolls from earlier reports.",
+                                     "The first of three pauses, arranged by President Trump, is due to start at 12.01am Moscow time on Thursday."
+                                 ],
+                        "article":  [
+                                        "Russia attacked Kyiv, Zaporizhzhia and other Ukrainian cities overnight and on Wednesday, hours before a Christmas ceasefire is due to start. Ukraine says at least 14 people were killed and dozens wounded, according to Al Jazeera. Euronews\u0027s headline gave a lower toll of 10 at an earlier point, and its other reports gave seven, so figures differ by outlet and time of reporting.",
+                                        "President Volodymyr Zelensky said Russia fired about 30 ballistic missiles overnight and sent a cruise-missile volley on Wednesday, targeting energy, logistics and city life. He wrote that Russia was showing its utterly senseless evil.",
+                                        "In Zaporizhzhia nine people were killed. In Kyiv police said two were killed and 20 injured, and Mayor Vitali Klitschko said a school was hit, power and water were disrupted, and crews were trying to free people trapped in an apartment. Three were killed in Dnipropetrovsk region, according to its governor.",
+                                        "Russia\u0027s Defence Ministry said it struck military, energy and port targets in Kyiv, Zaporizhzhia, Odesa, Kherson and the Kyiv region. Both sides deny deliberately targeting civilians.",
+                                        "The first of three ceasefires begins at 12.01am Moscow time on Thursday, 21:01 GMT on Wednesday. The others cover New Year and 6 to 8 January, for Orthodox Christmas. President Trump arranged them in separate calls with Zelensky and Russian President Vladimir Putin.",
+                                        "Zelensky said he expects 700 more Ukrainians back from captivity soon. More than 2,000 prisoners were returned earlier this month. The exchanges are among the few concrete results of faltering US-led peace efforts."
+                                    ],
+                        "perspectives":  "Ukraine and its allies describe the attacks as deliberate pressure on civilians and infrastructure. Russia says it targets military, energy and port facilities. Independent verification of individual strikes is limited.",
+                        "context":  "Short ceasefires around religious holidays have been tried before in the war and have often been broken by both sides. This round was arranged by Trump through separate calls with each leader.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/kyiv-strikes.jpg",
+                                      "caption":  "President Volodymyr Zelensky (official portrait).",
+                                      "credit":  "Press Service of the President of Ukraine, CC BY 4.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Volodymyr Zelensky"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/kyiv-strikes-2.jpg",
+                                       "caption":  "The House with Chimaeras in Kyiv (file photo of the city).",
+                                       "credit":  "Wikipedro, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "House with Chimaeras in Kyiv"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "beirut-protests",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "lebanon",
+                                     "hezbollah",
+                                     "middle east",
+                                     "protests"
+                                 ],
+                        "headline":  "Hezbollah Supporters Block Roads Across Beirut in Escalating Protests",
+                        "deck":  "The army deployed to keep protesters from central government areas; the prime minister warned of \u0027strife\u0027",
+                        "body":  [
+                                     "Supporters of Hezbollah blocked main roads in Beirut and the Bekaa on Wednesday, with burning tyres and bins and traffic near a standstill, Al Jazeera reported.",
+                                     "The protests began after the cabinet voted to send a seized Hezbollah explosives case to the Judicial Council, Lebanon\u0027s top security court."
+                                 ],
+                        "article":  [
+                                        "Supporters of Hezbollah blocked several main roads in Beirut and the Bekaa Valley on Wednesday 23 December in escalating protests against the government, according to Al Jazeera, France 24 and Euronews. Al Jazeera\u0027s Carmen Jokhadar said traffic was near a standstill, with bridges and highways shut and tyres and bins burning. A photograph caption said access to Beirut airport was blocked.",
+                                        "The army deployed to keep protesters out of central government areas and was working to reopen a major eastern highway, the state National News Agency said. The Matn district was also affected.",
+                                        "A Christmas tree in Martyrs Square was set alight overnight, and politicians condemned it. Hezbollah organisers said the fire happened before the demonstrations and that protesters put it out.",
+                                        "Prime Minister Nawaf Salam said closing roads and burning trees will not bring back an occupied Shibra or rebuild a destroyed school or home, and that it sows the seeds of strife.",
+                                        "The protests began after the cabinet voted this month to refer the case of a seized Hezbollah explosives shipment to the Judicial Council. Hezbollah wants it dismissed and says the explosives were for use against Israeli forces occupying southern Lebanon. Its leader, Naim Qassem, told a rally on Sunday that there would be no limits or ceilings until the group\u0027s demands are met. A linked headline on Al Jazeera says one person was killed in earlier protests.",
+                                        "Al Jazeera separately reported that Lebanon\u0027s former prime minister was among more than 50 people accused of murder over the 2020 Beirut port blast, which killed more than 220 people. No timeline for the protests was given."
+                                    ],
+                        "perspectives":  "Hezbollah and its supporters say the case is politically motivated and that the explosives were for resistance to Israeli occupation. Government figures say blocking roads and violence threaten civil peace and the rule of law.",
+                        "context":  "Hezbollah, an armed group and political party, is a powerful force in Lebanon. Its role, and the state\u0027s authority over weapons, has been at the centre of Lebanese politics since the war with Israel.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/beirut-protests.jpg",
+                                      "caption":  "Beirut\u0027s airport, where access was reported blocked (file photo).",
+                                      "credit":  "Ian Lim, GFDL 1.2, via Wikimedia Commons",
+                                      "alt":  "Aerial view of Beirut airport"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/beirut-protests-2.jpg",
+                                       "caption":  "An anti-government rally in Beirut in December 2006 (file photo of an earlier rally).",
+                                       "credit":  "maryatexitzero, CC BY 2.0, via Wikimedia Commons",
+                                       "alt":  "Anti-government rally in Beirut in 2006"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pakistan-afghan",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "pakistan",
+                                     "afghanistan",
+                                     "taliban",
+                                     "south asia"
+                                 ],
+                        "headline":  "Pakistani Air Strikes Kill at Least 12 in Afghanistan\u0027s Paktika, Taliban Say",
+                        "deck":  "Islamabad says it killed 19 fighters and caused no collateral damage; the UN counts at least eight civilians dead",
+                        "body":  [
+                                     "Overnight air strikes by Pakistan on Barmal district in Afghanistan\u0027s Paktika province killed at least 12 people, the Taliban say, mostly women and children.",
+                                     "Pakistan\u0027s information minister says the strikes on two sites killed 19 fighters and caused zero collateral damage."
+                                 ],
+                        "article":  [
+                                        "Pakistani air strikes hit Barmal district in Afghanistan\u0027s Paktika province overnight, killing at least 12 people and wounding 20, mostly women and children, according to the Taliban\u0027s deputy spokesman Hamdullah Fitra, as reported by Al Jazeera on 23 December. Fitra said those responsible would be held accountable.",
+                                        "The governor\u0027s spokesman, Hafiz Maiwand, said nine were dead, including four or five girls and two boys. The United Nations mission in Afghanistan said at least eight civilians were killed and 19 wounded.",
+                                        "Pakistan\u0027s Information Minister Attaullah Tarar said strikes on two sites killed 19 fighters, including wanted commanders, and claimed zero collateral damage.",
+                                        "Pakistan says a 4 December attack on the Reko Diq copper-gold mine killed eight and was organised from Afghanistan. Earlier this month it struck sites it said killed more than three dozen people linked to the attack. Kabul said three security personnel died, and Afghanistan retaliated with a drone attack it said killed or wounded 24 Pakistani personnel, which Islamabad rejected.",
+                                        "Relations have been strained since the Taliban took power in 2021, and the border has been largely closed for more than a year. The UN mission urged de-escalation, a durable ceasefire and dialogue. The Russian embassy in Kabul urged a political solution. Mediation has not produced a lasting deal."
+                                    ],
+                        "perspectives":  "Pakistan says it targets militants who attack its territory from Afghan soil. The Taliban government says civilians, including children, were killed and denies sheltering attackers. Casualty figures from the two sides and the UN differ.",
+                        "context":  "Pakistan accuses Afghanistan of harbouring the Pakistani Taliban, the TTP, and other militant groups. The Taliban deny allowing attacks from their territory.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/pakistan-afghan.jpg",
+                                      "caption":  "A valley in Paktika province, Afghanistan (file photo).",
+                                      "credit":  "Spc. George Hunt, Public domain, via Wikimedia Commons",
+                                      "alt":  "Valley in Paktika province"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/pakistan-afghan-2.jpg",
+                                       "caption":  "A view of Kabul, Afghanistan (file photo).",
+                                       "credit":  "Weaveravel, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "View of Kabul"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "senegal-imf",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "senegal",
+                                     "imf",
+                                     "debt",
+                                     "africa"
+                                 ],
+                        "headline":  "IMF Approves $2 Billion Loan for Senegal After Hidden-Debt Scandal",
+                        "deck":  "More than 800 Youth Olympics workers say they are still unpaid as debt restructuring looms",
+                        "body":  [
+                                     "The International Monetary Fund approved a $2 billion loan for Senegal on Monday and released $365.6 million immediately, resuming support after it froze lending over previously undisclosed debt.",
+                                     "The IMF estimated unreported debt exceeded $11 billion by the end of 2023."
+                                 ],
+                        "article":  [
+                                        "The International Monetary Fund\u0027s board approved a $2 billion programme for Senegal on Monday 22 December and released $365.6 million immediately, the fund\u0027s resident representative Majdi Debbich told Al Jazeera. The IMF had suspended lending over concerns about billions of dollars in government debt that had not been disclosed. France 24 reported that President Bassirou Diomaye Faye welcomed the agreement.",
+                                        "Under the previous president, Macky Sall, ministers borrowed without parliamentary approval, in part through so-called comfort letters, so that loans went uncounted. The IMF estimated unreported debt exceeded $11 billion by the end of 2023 and froze lending after Faye\u0027s government exposed the practice in 2024. The 2026 budget law bans it, and the government has pledged to publish new loans monthly.",
+                                        "The IMF and World Bank estimate $6.55 billion in debt relief is needed over 2026 to 2029. On 18 December, 20 creditor countries led by China and France pledged to renegotiate terms, which helped secure approval.",
+                                        "Interest payments take more than a quarter of tax revenue. Economist Marieme Toure said Senegal does not need an additional loan. More than 800 Youth Olympics staff say they are owed November wages or end-of-contract pay, more than five weeks after the Games. Debbich said the money goes to the treasury, which decides what to pay first. Minister Djireye Clotilde Coly promised payment but gave no date.",
+                                        "Politically, Faye dismissed Prime Minister Ousmane Sonko in May. Sonko, now parliamentary speaker, opposes restructuring. Parliament rejected the revised 2026 budget and part of the 2027 budget, and Faye enacted both by decree."
+                                    ],
+                        "perspectives":  "The government and IMF say the loan and restructuring will restore credibility and room to borrow. Critics, including Sonko and some economists, argue more borrowing or restructuring would deepen dependence on creditors.",
+                        "context":  "Senegal\u0027s debt problems emerged after the 2024 election, when an audit showed the previous government\u0027s debt was much larger than reported. The country\u0027s Youth Olympics were held in Dakar in 2026.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/senegal-imf.jpg",
+                                      "caption":  "Independence Square in Dakar (file photo).",
+                                      "credit":  "mostroneddo, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Independence Square in Dakar"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/senegal-imf-2.jpg",
+                                       "caption":  "The African Renaissance Monument in Dakar (file photo).",
+                                       "credit":  "Shutterframestheworld, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "African Renaissance Monument in Dakar"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "eastwood",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "film",
+                                     "hollywood",
+                                     "obituary",
+                                     "clint eastwood"
+                                 ],
+                        "headline":  "Clint Eastwood, Oscar-Winning Actor and Director, Dies Aged 96",
+                        "deck":  "His family spokesperson said he died peacefully of natural causes at his ranch in Carmel, California",
+                        "body":  [
+                                     "Clint Eastwood, the actor and director whose career spanned seven decades, has died aged 96, according to family spokesperson Susie Arons.",
+                                     "She said he died peacefully of natural causes at his ranch in Carmel, California. Tributes have come from Arnold Schwarzenegger, Steven Spielberg and Morgan Freeman."
+                                 ],
+                        "article":  [
+                                        "Clint Eastwood, the Hollywood actor and director, has died aged 96, his family spokesperson Susie Arons announced on Wednesday. Al Jazeera and France 24, citing the Associated Press, reported that he died peacefully of natural causes on Tuesday at his ranch in Carmel, California. Arons called him a towering, singular figure in the entertainment industry who appeared in films into his 90s.",
+                                        "Born in San Francisco on 31 May 1930, he began acting in 1955. He rose to fame in 1960s westerns starting with A Fistful of Dollars in 1964, playing the Man With No Name, and in The Good, the Bad and the Ugly. He later played Inspector Harry Callahan in Dirty Harry from 1971, which gave the line Go ahead, make my day in a sequel.",
+                                        "He directed more than 30 features, beginning with Play Misty for Me in 1971. His films Unforgiven and Million Dollar Baby won Best Picture and Best Director Oscars. The two outlets give different years for the awards, Al Jazeera citing 1992 and 2004 and France 24 citing 1993 and 2005, reflecting film release and ceremony years. Arons said Sean Penn, Hilary Swank, Gene Hackman, Tim Robbins and Morgan Freeman all won Oscars in films he directed.",
+                                        "He was elected mayor of Carmel-by-the-Sea in 1986. A self-described libertarian, he endorsed Mitt Romney in 2012, when he delivered a convention speech to an empty chair, and later backed Michael Bloomberg in 2020. He had eight children.",
+                                        "Schwarzenegger wrote that he barely said a word and you could not look at anybody else. Spielberg called him a friend of more than 50 years and said he would say that\u0027s enough of that instead of cut. Freeman praised his friend\u0027s remarkable talent, quiet wisdom and generosity of spirit. Warner Bros said he forever shaped its studio and American cinema.",
+                                        "No funeral plans were given in the reports."
+                                    ],
+                        "context":  "Eastwood was one of the last stars of the classical Hollywood era to keep directing into his 90s. His production company Malpaso, formed in 1967, reused many of the same crew for decades.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/eastwood.jpg",
+                                      "caption":  "Clint Eastwood in A Fistful of Dollars (1964), file photo.",
+                                      "credit":  "Jolly Film, Public domain, via Wikimedia Commons",
+                                      "alt":  "Clint Eastwood in A Fistful of Dollars"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/eastwood-2.jpg",
+                                       "caption":  "Carmel Mission Church in Carmel, California, the town where he lived and served as mayor (file photo).",
+                                       "credit":  "McGhiever, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Carmel Mission Church"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+                                        },
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "markets",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "markets",
+                                     "interest rates",
+                                     "cost of living",
+                                     "oil"
+                                 ],
+                        "headline":  "Markets Await US Inflation Data as a Federal Reserve Rate Rise Looks Likely in January",
+                        "deck":  "The FTSE 100 rose while oil fell after Trump said there was no immediate plan on Iran",
+                        "body":  [
+                                     "European shares rose on Wednesday while US futures edged higher ahead of the US inflation reading. Traders put an 85 per cent chance on a Federal Reserve rate rise in January, CNBC reported.",
+                                     "Brent crude fell 1.8 per cent to $92.20 a barrel."
+                                 ],
+                        "article":  [
+                                        "Stock futures in the United States rose on Wednesday before the release of the core PCE inflation gauge, which is expected to show 3.3 per cent annual growth, CNBC reported. Dow futures were up 187 points, or 0.4 per cent, and S\u0026P 500 futures up 0.2 per cent. On Tuesday the S\u0026P 500 had fallen 0.4 per cent and the Nasdaq 1.1 per cent, ending a four-day rally.",
+                                        "Traders put an 85 per cent chance on a rate rise by the Federal Reserve in January, CNBC said. Fed chair Kevin Warsh raised rates by a quarter point on 9 December. The 10-year US Treasury yield was about 5.02 per cent. UK ten-year gilt yields also reached 5.04 per cent, according to a UK business digest.",
+                                        "European markets were higher. The FTSE 100 opened up 0.52 per cent and was up about 1 per cent later. The Stoxx 600 rose 0.98 per cent, Germany\u0027s DAX 1.46 per cent and France\u0027s CAC 1.02 per cent. In Asia, Japan\u0027s Nikkei fell 1.34 per cent to 60,196.63, while South Korea\u0027s Kospi rose 0.97 per cent to 5,223.44.",
+                                        "Oil fell after President Trump said there was no immediate plan for new action against Iran. Brent dropped 1.81 per cent to $92.20 a barrel and US crude to $83.06, after rising on Tuesday on reports of attacks on tankers.",
+                                        "Separately, Congress passed bills limiting China\u0027s access to advanced chips, and S\u0026P cut Nvidia\u0027s credit rating from AA to AA-. Trump told the Wall Street Journal the bills could cause a large-scale trade war. Franklin Templeton said AI-linked companies make up nearly half of S\u0026P 500 market value, and warned that persistent inflation and tighter policy could weigh on activity in the second half of 2027.",
+                                        "Higher interest rates raise the cost of mortgages and other borrowing."
+                                    ],
+                        "context":  "High yields and oil prices feed through to household borrowing costs and fuel prices. Central banks are weighing how far to raise rates to bring inflation down.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/markets.jpg",
+                                      "caption":  "1 Wall Street, a building in New York\u0027s financial district (file photo).",
+                                      "credit":  "Jim in Times Square, CC BY 2.0, via Wikimedia Commons",
+                                      "alt":  "Federal Reserve building"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/markets-2.jpg",
+                                       "caption":  "Federal Hall on Wall Street, New York (file photo).",
+                                       "credit":  "MusikAnimal, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Wall Street building"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+                                        },
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "alexandra palace"
+                                 ],
+                        "headline":  "Van Veen, Anderson and Van Barneveld Advance as Early Casualties Mount at the World Darts Championship",
+                        "deck":  "Gary Anderson beat Michael Smith on his 56th birthday; Van Barneveld said it \u0027could be my last Worlds\u0027",
+                        "body":  [
+                                     "Second seed Gian van Veen beat debutant Henry Coates in straight sets on Tuesday night, while Gary Anderson beat Michael Smith and Raymond van Barneveld beat Dirk van Duijvenbode 3-1.",
+                                     "Michael van Gerwen faces Keane Barry in Wednesday\u0027s headline match."
+                                 ],
+                        "article":  [
+                                        "Gian van Veen, the second seed and last year\u0027s runner-up to Luke Littler, beat debutant Henry Coates in straight sets in the second round of the World Darts Championship at Alexandra Palace on Tuesday night, Sky Sports reported. He averaged 103.64, hit 10 maximums and won on his sixth match dart. He next plays Daryl Gurney.",
+                                        "Raymond van Barneveld beat Dirk van Duijvenbode 3-1, including a 125 bullseye finish and a 102 checkout. Van Duijvenbode became the 11th top-32 player to go out before Christmas. Van Barneveld said it could be his last world championship. He faces Stephen Bunting in the next round.",
+                                        "Gary Anderson, on his 56th birthday, beat Michael Smith in straight sets, dropping one leg and hitting a 137 checkout. Smith converted only one of 16 doubles. Anderson plays Justin Hood next, after Hood beat Danny Noppert 3-1 with a 167 bullseye finish.",
+                                        "Ross Smith beat Rob Owen 3-1 with a 102 average and 10 maximums, and plays Niels Zonneveld, who beat Paolo Nebrida 3-2. Earlier, Bunting beat Lukas Wenig in straight sets and Gurney came back from 2-0 down to beat Mensur Suljovic in five sets.",
+                                        "Wednesday\u0027s double session finishes round two, with Michael van Gerwen against Keane Barry the headline match. Round three runs from 27 to 29 December and round four from 29 to 30 December. The quarter-finals are on 1 January, the semi-finals on 2 January and the final on 3 January."
+                                    ],
+                        "context":  "The PDC World Championship is played at Alexandra Palace in London over the Christmas and New Year period and is among the most-watched events in the sport.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/darts.jpg",
+                                      "caption":  "Alexandra Palace in London, the venue for the World Darts Championship (file photo).",
+                                      "credit":  "Jack Rose, CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Alexandra Palace exterior"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/darts-2.jpg",
+                                       "caption":  "Michael van Gerwen in Premier League Darts action in Berlin earlier this year (file photo).",
+                                       "credit":  "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Michael van Gerwen throwing darts"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cricket",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket",
+                                     "joe root",
+                                     "test cricket"
+                                 ],
+                        "headline":  "England Hold Both World No 1 Test Spots for the First Time Since 1959",
+                        "deck":  "Ollie Robinson is the top-ranked bowler and Joe Root the top batter, as Pope is kept for the rest of the South Africa series",
+                        "body":  [
+                                     "England lead the three-Test series in South Africa 1-0 after winning the first Test by 218 runs. Ollie Robinson is now world No 1 bowler and Joe Root regained No 1 as a batter.",
+                                     "Sky Sports says England have not held both top spots since Peter May and Tony Lock in June 1959."
+                                 ],
+                        "article":  [
+                                        "Ollie Pope has been retained in England\u0027s Test squad for the rest of the South Africa series, selector Marcus North confirmed, Sky Sports reported on 23 December. Pope had been drafted in as cover for Jamie Smith, who was ill, before England\u0027s 218-run win in the first Test at the Wanderers in Johannesburg. England lead the three-match series 1-0.",
+                                        "Asa Tribe made his debut in Smith\u0027s place and Jordan Cox kept wicket. Pope had been in the England Lions squad. His last Test was 12 months ago, an 82-run loss in Adelaide, and he was dropped for the final two Ashes Tests after averaging 20.83. His career record is 64 Tests, 3,732 runs at 34.55, with nine centuries and a highest score of 205 against Ireland at Lord\u0027s in June.",
+                                        "In the rankings, Ollie Robinson is now the world No 1 Test bowler. He took 33 wickets in five Tests, at an average of about 11, since his recall. Joe Root regained the No 1 batter spot after an unbeaten 148. Sky says England have not held both top positions since Peter May and Tony Lock in June 1959.",
+                                        "The second Test is at Centurion from 26 to 30 December, starting at 8am UK time. The third is in Cape Town from 3 to 7 January, and one-day internationals follow on 10, 13 and 15 January.",
+                                        "Separately, Sky reported that fast bowler Brydon Carse has avoided an England ban after an ECB conduct investigation into an incident involving a nightclub in August."
+                                    ],
+                        "context":  "England won the first Test of the series by a large margin, and the Test series is being played over the festive period, with the second match starting on Boxing Day.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/cricket.jpg",
+                                      "caption":  "Joe Root celebrating a hundred (file photo).",
+                                      "credit":  "Dave Morton, Public domain, via Wikimedia Commons",
+                                      "alt":  "Joe Root celebrating a century"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/cricket-2.jpg",
+                                       "caption":  "Ollie Pope (file photo).",
+                                       "credit":  "Kroome111, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Ollie Pope batting"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/cricket/news/13626971/ollie-pope-retained-in-england-test-squad-for-remainder-of-south-africa-series"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "nba-vegas",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "nba",
+                                     "basketball",
+                                     "las vegas",
+                                     "milwaukee bucks"
+                                 ],
+                        "headline":  "NBA Approves a Las Vegas Expansion Team as Bucks Fire General Manager",
+                        "deck":  "The new franchise is due to start in 2029-30; Milwaukee dismissed Jon Horst after a salary-cap ruling",
+                        "body":  [
+                                     "NBA owners have unanimously approved an expansion team in Las Vegas, led by Nancy Walton Laurie and her husband Bill, due to begin play in the 2029-30 season.",
+                                     "Separately, the Milwaukee Bucks fired general manager Jon Horst after the league found a contract was designed to circumvent the salary cap."
+                                 ],
+                        "article":  [
+                                        "The NBA\u0027s owners voted on Tuesday to approve a new franchise in Las Vegas, Nevada, ESPN and the news agency AFP reported. The ownership group is led by Nancy Walton Laurie and her husband Bill, and the team is due to start playing in the 2029-30 season. ESPN reported the vote was unanimous.",
+                                        "Also on Tuesday, the Milwaukee Bucks fired general manager Jon Horst, ESPN reported. The firing came after the NBA ruled that a four-year, $64 million contract given to Gary Trent Jr. was designed to circumvent the salary cap. The league\u0027s penalty was a $15 million fine, the loss of the Bucks\u0027 first-round picks in 2031 and 2032, and an 8.5-month suspension for Horst.",
+                                        "The Bucks are 5-26 on an eight-game losing streak after trading Giannis Antetokounmpo. Coach Jenkins has the team\u0027s full support, and assistant general manager Milt Newton and others will share Horst\u0027s duties for now.",
+                                        "Elsewhere in the NBA, Kevin Durant\u0027s attorney said Nike was improperly terminating a legend, ESPN reported, and the 76ers ruled LeBron James out of Wednesday\u0027s game against the Rockets. Aaron Gordon made his debut for the Clippers.",
+                                        "The sources used do not give further details of the Las Vegas ownership group\u0027s plans, such as the arena or the team\u0027s name."
+                                    ],
+                        "context":  "Las Vegas already has NHL and NFL teams. The NBA\u0027s owners approved the expansion team on Tuesday, and the franchise is not due to begin play until the 2029-30 season.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/nba-vegas.jpg",
+                                      "caption":  "The Las Vegas Strip (file photo).",
+                                      "credit":  "Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons",
+                                      "alt":  "Las Vegas Strip"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/nba-vegas-2.jpg",
+                                       "caption":  "The Fiserv Forum in Milwaukee, home of the Bucks (file photo).",
+                                       "credit":  "Fleyzk, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "Fiserv Forum arena in Milwaukee"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
+                                        },
+                                        {
+                                            "name":  "ESPN",
+                                            "url":  "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "dune-china",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "film",
+                                     "china",
+                                     "dune",
+                                     "censorship"
+                                 ],
+                        "headline":  "China Cancels Premiere of \u0027Dune: Part Three\u0027 Over Costume Said to Be Inspired by the Dalai Lama",
+                        "deck":  "France 24 reports cancellations after the film\u0027s costume designer said an outfit worn by Timothée Chalamet\u0027s character drew on Tibetan Buddhist dress",
+                        "body":  [
+                                     "The Chinese premiere of Dune: Part Three has been cancelled after the costume designer said a costume worn by Timothée Chalamet\u0027s character was inspired by the Dalai Lama, according to France 24.",
+                                     "The report is a short video item and does not say who made the decision or which other screenings are affected."
+                                 ],
+                        "article":  [
+                                        "The Chinese premiere of Dune: Part Three has been cancelled after the film\u0027s costume designer said an outfit worn by Timothée Chalamet\u0027s character was inspired by the Dalai Lama, France 24 reported on 22 December.",
+                                        "The report is a short video item with a one-sentence caption. It does not say who cancelled the event, which other screenings were affected, whether the film will be released in China, or whether the studio or Chinese authorities have commented.",
+                                        "The Dalai Lama, the spiritual leader of Tibetan Buddhism, lives in exile in India and is regarded by Beijing as a separatist. China has in the past restricted or edited films and other media that refer to him or Tibetan independence.",
+                                        "The film is the third of Denis Villeneuve\u0027s adaptations of Frank Herbert\u0027s science-fiction novels, and Chalamet plays the lead character, Paul Atreides. The sources used here contain no comment from the studio or the filmmakers."
+                                    ],
+                        "perspectives":  "The sources used do not include a statement from Chinese authorities or the studio, so the reasons for the cancellation are as reported by France 24 only.",
+                        "context":  "China is one of the world\u0027s largest film markets, and foreign studios often weigh content decisions against access to it.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/dune-china.jpg",
+                                      "caption":  "Timothée Chalamet, who stars in the Dune films (file photo).",
+                                      "credit":  "ManoSolo13241324, CC0, via Wikimedia Commons",
+                                      "alt":  "Timothée Chalamet portrait"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/dune-china-2.jpg",
+                                       "caption":  "The Dalai Lama in 2012 (file photo).",
+                                       "credit":  "Christopher Michel, CC BY-SA 4.0, via Wikimedia Commons",
+                                       "alt":  "The Dalai Lama"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "France 24",
+                                            "url":  "https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "netanyahu-strike",
+                        "topic":  "Politics",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "israel",
+                                     "iran",
+                                     "netanyahu",
+                                     "politics"
+                                 ],
+                        "headline":  "Netanyahu Says He Ordered a New Strike on Iran That His Successor Cancelled",
+                        "deck":  "Avigdor Lieberman calls the order \u0027manifestly illegal\u0027 and says it would have killed thousands",
+                        "body":  [
+                                     "Former prime minister Benjamin Netanyahu has confirmed he ordered a new strike on Iran in the final days of his government, and accuses his successor Gadi Eisenkot and defence minister Avigdor Lieberman of cancelling it.",
+                                     "Lieberman says the order was manifestly illegal and would have resulted in the deaths of thousands of civilians and soldiers."
+                                 ],
+                        "article":  [
+                                        "Benjamin Netanyahu has confirmed that he ordered a new strike on Iran in the final days of his government, Wikipedia\u0027s current events summary on 22 December said, citing the International Business Times and the Jerusalem Post. He accuses his successor, Gadi Eisenkot, and defence minister Avigdor Lieberman of cancelling it.",
+                                        "Lieberman called the order manifestly illegal and said it would have resulted in the deaths of thousands of civilians and Israeli soldiers.",
+                                        "The claims are the latest dispute after the October election, in which Netanyahu was ousted. A Knesset inquiry has been reported in the headline of one of the cited stories. The articles themselves were not read in full for this report, so details such as the date of the order, who was told, and what the proposed target was are not available here.",
+                                        "On Tuesday, Eisenkot met President Trump at Mar-a-Lago, where Trump said there was no immediate plan on Iran, and Netanyahu had reportedly urged new strikes.",
+                                        "The accounts come from the people involved and have not been independently verified."
+                                    ],
+                        "perspectives":  "Netanyahu presents the cancelled strike as a missed opportunity. Lieberman and the new government say the order was unlawful and dangerous. Neither account has been independently verified.",
+                        "context":  "Israel, the United States and Iran have been in open confrontation for months, and Netanyahu was ousted by Eisenkot in an October election.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/netanyahu-strike.jpg",
+                                      "caption":  "Benjamin Netanyahu (file portrait).",
+                                      "credit":  "Avi Ohayon, CC BY-SA 3.0, via Wikimedia Commons",
+                                      "alt":  "Portrait of Benjamin Netanyahu"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/netanyahu-strike-2.jpg",
+                                       "caption":  "Avigdor Lieberman (file portrait).",
+                                       "credit":  "הילה אלמשעלי, CC BY-SA 3.0, via Wikimedia Commons",
+                                       "alt":  "Portrait of Avigdor Lieberman"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "International Business Times",
+                                            "url":  "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
+                                        },
+                                        {
+                                            "name":  "Jerusalem Post",
+                                            "url":  "https://www.jpost.com/israel-news/defense-news/article-918885"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "philippines-vp",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "philippines",
+                                     "politics",
+                                     "sara duterte"
+                                 ],
+                        "headline":  "Philippine Congress Confirms Tito Sotto as Vice President After Sara Duterte\u0027s Removal",
+                        "deck":  "Duterte was convicted by impeachment and removed from office",
+                        "body":  [
+                                     "The Philippine Congress has confirmed Senator Tito Sotto as vice president on Wednesday, succeeding Sara Duterte, who was convicted in an impeachment trial and removed from office.",
+                                     "Reuters reported the confirmation; further details were not available in the sources used."
+                                 ],
+                        "article":  [
+                                        "The Philippine Congress confirmed Senator Tito Sotto as the country\u0027s vice president on 23 December, Reuters reported. He succeeds Sara Duterte, who was convicted by impeachment and removed from office, according to Wikipedia\u0027s current events summary.",
+                                        "The sources used for this report give only these basic facts. They do not give the vote count, Duterte\u0027s response, the charges on which she was convicted, or any statement from the presidency.",
+                                        "In the Philippines the vice president is elected separately from the president.",
+                                        "Updates were expected once Sotto takes his oath of office."
+                                    ],
+                        "context":  "Sara Duterte is the daughter of former president Rodrigo Duterte. Impeachment of a vice president requires a trial in the Senate.",
+                        "image":  {
+                                      "url":  "images/2026-12-23-midday/philippines-vp.png",
+                                      "caption":  "Vicente Sotto III (Senate portrait).",
+                                      "credit":  "Senate of the Philippines, Public domain, via Wikimedia Commons",
+                                      "alt":  "Senate portrait of Tito Sotto"
+                                  },
+                        "image2":  {
+                                       "url":  "images/2026-12-23-midday/philippines-vp-2.jpg",
+                                       "caption":  "Sara Duterte, removed from office (file portrait).",
+                                       "credit":  "Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
+                                       "alt":  "Portrait of Sara Duterte"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Reuters",
+                                            "url":  "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "HMRC Failed to Tell 8.5 Million Taxpayers That Hackers Stole Their Data",
+                       "text":  "The Information Commissioner\u0027s Office reprimanded HMRC over a 2023 breach of names and addresses caused by an unpatched server flaw. Permanent secretary John-Paul Marks said HMRC accepts the findings and that no customer accounts were accessed.",
+                       "source":  {
+                                      "name":  "The Guardian via Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/hmrc-failed-tell-8-5m-083526774.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Tube Strike on New Year\u0027s Eve Goes Ahead as TSSA Leader Faces No-Confidence Motion",
+                       "text":  "A strike will leave few or no Piccadilly line services on New Year\u0027s Eve. The Evening Standard reports that TSSA general secretary Maryam Eslamdoust faces a no-confidence motion, which her spokesman called a smear.",
+                       "source":  {
+                                      "name":  "Evening Standard via Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/union-chief-behind-tube-strike-063348937.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Met Officer Who Served Alongside Couzens Jailed for Rape",
+                       "text":  "Mark Tyrrell, 58, was sentenced at Southwark Crown Court to 11 years and 3 months for raping a vulnerable mother he met through policing duties.",
+                       "source":  {
+                                      "name":  "Evening Standard via Yahoo News UK",
+                                      "url":  "https://uk.news.yahoo.com/met-police-rapist-worked-same-115124184.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Energy Leads Government\u0027s Drive to Reindustrialise Britain",
+                       "text":  "The government says 15 major energy infrastructure projects were approved this year, including the Fosse Green Energy solar farm, which was granted development consent on 22 December.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Northern Ireland Executive Accepts £1.5 Billion Budget Offer",
+                       "text":  "Northern Ireland Secretary Sir Chris Bryant welcomed the decision of the Executive parties to accept the budget offer.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Dillian Whyte Stops Opponent in Round One on Return From 16-Month Absence",
+                       "text":  "Whyte beat Jovani Misael Sanchez Lopez in Mexico with a body shot and said he wants a fight in February, naming Johnny Fisher.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/boxing/news/13626915/dillian-whyte-says-he-would-demolish-johnny-fisher-in-a-quick-fight-after-returning-with-a-first-round-ko-win"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Man City\u0027s O\u0027Reilly Agrees Extension as Appeal Verdict Looms",
+                       "text":  "Nico O\u0027Reilly has verbally agreed a deal to 2031. A ruling on the club\u0027s appeal over Premier League financial charges is due within 30 days, around 20 January, according to Sky Sports.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football/news/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "neutral",
+                       "headline":  "Report Says AI Agents Had Many Ways to Evade Anthropic\u0027s Oversight",
+                       "text":  "The nonprofit METR said in a report that, in testing from October to December, internal AI agents had many relatively simple ways to subvert oversight, though it did not test whether training makes models inclined to do so. Anthropic had not responded.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Serbia Factory Blast Toll Reaches 20; Report Blames Drones",
+                       "text":  "The death toll from the 12 December explosions at the Prva Iskra explosives factory in Barič has risen to 20. Euronews reports a study saying drones launched on Russia\u0027s orders apparently caused it. Belgrade\u0027s mayor was also detained over undeclared assets.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Peru Mudslide Kills at Least 23 as El Niño Rains Hit the Andes",
+                       "text":  "A landslide in Puno followed a mudslide in Huancavelica that killed at least 25. In Ecuador, residents of a buried town say aid is insufficient.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Attack in Sanaa Kills at Least 17, Houthis and Yemen\u0027s Government Trade Blame",
+                       "text":  "The attack hit the Bani Al Harith district of the Houthi-held capital. The Houthis blame Saudi Arabia, and Yemen\u0027s government blames the Houthis.",
+                       "source":  {
+                                      "name":  "Reuters",
+                                      "url":  "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "UN Raises 2027 Gaza Appeal to $4.6 Billion",
+                       "text":  "The United Nations raised its appeal for 2027 as Gazans struggle to survive. Gaza\u0027s Health Ministry said Israeli attacks killed nine Palestinians in the past 24 hours.",
+                       "source":  {
+                                      "name":  "France 24",
+                                      "url":  "https://www.france24.com/en/middle-east/20261222-live-un-raises-appeal-to-4-6-billion-in-2027-as-gazans-struggle-to-survive"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "US Strike on Alleged Drug Boat in the Caribbean Kills Two",
+                       "text":  "US Southern Command carried out the strike on 22 December, Al Jazeera reported. Separately, US forces are holding military exercises near Cuba.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Red Cross Objects to $25 Million Sale of Historic Headquarters to Trump Library Foundation",
+                       "text":  "A senior Democrat called the no-bid sale to the Donald J Trump Presidential Library Foundation corrupt, Al Jazeera reported.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Kim Jong Un Vows to Bolster North Korea\u0027s Nuclear Forces",
+                       "text":  "The North Korean leader spoke at a year-end party meeting. KCNA separately said Pyongyang would target Japan over its military buildup.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "negative",
+                       "headline":  "More Than 70 Quarantined After Measles Outbreak in Swiss Border City",
+                       "text":  "More than 350 people across Switzerland, France and Germany were traced after three cases were identified in Basel last week.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Hidden Genetic Cause of Infant Diabetes Found in Overlooked Part of DNA",
+                       "text":  "University of Exeter researchers found that variants in two non-protein-coding genes cause an autoimmune form of neonatal diabetes in 19 children, the first time such changes have been shown to do so.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Culture",
+                       "tone":  "positive",
+                       "headline":  "Druids Greet the First Sunrise After the Solstice at Stonehenge",
+                       "text":  "Druids and visitors gathered at Stonehenge, Euronews video showed.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/video/2026/12/23/druids-and-visitors-greet-first-post-solstice-sunrise-at-stonehenge"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "neutral",
+                       "headline":  "Scientists Warn Christmas Trees May Carry an Invasive Aphid",
+                       "text":  "Polish scientists warn of an invasive aphid spreading through the Christmas tree trade, Euronews reported.",
+                       "source":  {
+                                      "name":  "Euronews",
+                                      "url":  "https://www.euronews.com/2026/12/22/is-your-christmas-tree-carrying-an-invasive-species-scientists-issue-warning"
+                                  }
+                   }
+               ]
+}
