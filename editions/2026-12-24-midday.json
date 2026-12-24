@@ -1,0 +1,1597 @@
+{
+    "label":  "Midday Edition",
+    "number":  24,
+    "publishedAt":  "2026-12-24T13:30:54+00:00",
+    "stories":  [
+                    {
+                        "id":  "curiosity",
+                        "lead":  true,
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "mars",
+                                     "nasa",
+                                     "curiosity rover"
+                                 ],
+                        "headline":  "Curiosity Becomes the Longest-Operating Mission on the Surface of Mars",
+                        "deck":  "NASA\u0027s rover passes Opportunity\u0027s total on its 5,112th Martian day and marks the moment with its first selfie in five years",
+                        "body":  [
+                                     "NASA\u0027s Curiosity rover reached its 5,112th Martian day, or sol, on 23 December, one sol more than Opportunity operated. That makes it the longest-operating mission on the Martian surface.",
+                                     "To mark the record it took its first selfie in five years, stitched from 57 images taken on 11 December in a valley the team nicknamed \u0027Valle Grande\u0027."
+                                 ],
+                        "article":  [
+                                        "NASA\u0027s Curiosity rover has become the longest-operating mission on the surface of Mars. On 23 December, its 5,112th Martian day, it passed the total achieved by the agency\u0027s Opportunity rover by a single sol, according to a NASA release published by Phys.org. A sol, the length of a Martian day, lasts 24 hours and 39 minutes.",
+                                        "Curiosity landed in Gale Crater in 2012. Two years after landing it began climbing the foothills of Mount Sharp, a mountain that rises about 5 km (3 miles) from the crater floor. On 26 August this year it reached 1 km (3,281 ft) of elevation gain.",
+                                        "To mark the milestone, engineers at NASA\u0027s Jet Propulsion Laboratory (JPL) produced a selfie. It is stitched together on Earth from 57 images taken by the MAHLI camera on the end of the rover\u0027s 2.5 m (7 ft) arm on 11 December, the 5,101st sol. The Mastcam cameras filled in the scenery on 17 December. The rover sits in a valley nicknamed \u0027Valle Grande\u0027, in front of a butte called \u0027Cordillera\u0027, with the northern rim of Gale Crater visible through dusty haze. The colours were adjusted to look as the human eye would see them on Earth.",
+                                        "It is the first Curiosity selfie in five years, partly because the arm\u0027s brakes have worn with age. JPL engineers have limited arm movements mostly to science use. Rover driver Joseph Carsten, who choreographed the first selfie in 2012, adapted the process so that the demand on the brakes matched a normal science day. Carsten called the picture \u0027a highlight of my career\u0027 and \u0027a testament to all the people who built and operated Curiosity\u0027.",
+                                        "The rover has also been working at the site. It recently drilled a rock, leaving a drill hole named \u0027Nazca\u0027, and found rice-grain-sized flakes of crystallised sediment. The mission is managed by Caltech\u0027s JPL for NASA\u0027s Science Mission Directorate, and Malin Space Science Systems built and operates the MAHLI and Mastcam cameras.",
+                                        "Opportunity landed in 2004 and its mission ended in 2018 after a global dust storm, so the comparison measures time on the surface rather than distance driven or discoveries made. NASA\u0027s release does not set out any end date for Curiosity. It says the rover is continuing to climb and to carry out science operations."
+                                    ],
+                        "context":  "Curiosity\u0027s early results showed that Gale Crater once held a lake with conditions that could have supported microbial life. Its long climb up Mount Sharp reads layers of rock that record how Mars dried out over time.",
+                        "image":  {
+                                      "caption":  "A Curiosity selfie from an earlier drilling site, \u0027Big Sky\u0027 (file photo, not the new selfie).",
+                                      "alt":  "Curiosity rover selfie on Mars",
+                                      "url":  "images/2026-12-24-midday/curiosity.jpg",
+                                      "credit":  "NASA, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "An early Curiosity camera view with Mount Sharp on the horizon (file photo).",
+                                       "alt":  "Black and white Curiosity image of Mount Sharp",
+                                       "url":  "images/2026-12-24-midday/curiosity-2.jpg",
+                                       "credit":  "NASA/JPL-Caltech, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org (NASA release)",
+                                            "url":  "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "truce",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "ukraine war",
+                                     "russia",
+                                     "ceasefire",
+                                     "kyiv"
+                                 ],
+                        "headline":  "Christmas Truce Holds Along Most of the Front as Ukraine and Allies Ask Russia to Extend It",
+                        "deck":  "The 48-hour pause began after a Russian barrage that killed at least 14 to 17 people; the Kremlin says no extension has been discussed",
+                        "body":  [
+                                     "A 48-hour US-brokered ceasefire began late on Wednesday, after a near-24-hour Russian barrage on Ukraine. Volodymyr Zelensky said the truce was holding along most of the front, with some violations.",
+                                     "Ukraine, the UK and European leaders want it extended; the Kremlin\u0027s Dmitry Peskov said \u0027there have been no discussions\u0027 on that."
+                                 ],
+                        "article":  [
+                                        "A Christmas ceasefire between Russia and Ukraine took effect at 23:01 local time (21:01 GMT) on Wednesday, the first of three 48-hour pauses agreed, with US President Donald Trump, who helped broker it, calling it \u0027an important step forward toward PEACE\u0027. Both sides vowed to respond if it was broken.",
+                                        "It came after heavy fighting. Zelensky said Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones on Tuesday night, hitting offices, homes, shops and Kyiv\u0027s hydroelectric dam. ITV News puts the death toll at at least 17, while the Telegraph says at least 14 died across Ukraine, including at least seven in Kyiv; Euronews says \u0027more than a dozen\u0027. The Red Cross says a drone hit its Kyiv offices and injured a staff member. Russia\u0027s Defence Ministry called its attack a \u0027massive strike\u0027 on energy, transport, storage and port infrastructure and said it downed 852 Ukrainian drones.",
+                                        "On Thursday Zelensky said the truce was holding along most of the front, with some violations. Russia accused Ukraine of violating it, which could not be verified, and Rostov-region officials said a Ukrainian drone killed one person, though it was unclear whether that was before or after the truce began.",
+                                        "Ukraine and its allies want it to continue. A joint declaration by the UK, France, Germany, Italy, Poland, the European Commission and the European Council calls it \u0027a unique opportunity to move towards a more permanent peace\u0027 and asks for a \u0027full and continuous ceasefire, on land, in the sky and at sea\u0027. Prime Minister Andy Burnham and leaders including Emmanuel Macron, Friedrich Merz, Giorgia Meloni and Donald Tusk called for a continuous ceasefire from 24 December to 8 January. UN Secretary-General Antonio Guterres said: \u0027Pauses in the coming days must not be followed by yet more and more killing.\u0027",
+                                        "The Kremlin\u0027s spokesman Dmitry Peskov said \u0027There have been no discussions\u0027 on prolonging it, and that Moscow assumes only three ceasefires were agreed: Catholic Christmas, New Year\u0027s Day and Orthodox Christmas. \u0027No other decisions have been made,\u0027 he said. The next pauses are 31 December to 2 January and 6 to 8 January.",
+                                        "In a related development, Ukraine said it received the bodies of 251 presumed soldiers in an exchange, while Russian media said Russia received 22. A Kyiv pensioner, Sergiy Alchynsky, told AFP: \u0027I don\u0027t believe in anything anymore... only in God.\u0027"
+                                    ],
+                        "context":  "The war is nearly five years old. Short holiday ceasefires have been agreed before and have usually broken down, though thousands of prisoners and war dead have been exchanged between the sides since 2022.",
+                        "perspectives":  "Ukraine and its European allies say a longer ceasefire would give a chance to talk about lasting peace and want the strikes on civilians to stop. Russia says it agreed only three short pauses and accuses Ukraine of breaches, which neither side\u0027s claims can be independently verified from the reports. The US, which brokered the truce, presents it as a step towards peace.",
+                        "image":  {
+                                      "caption":  "Ukrainian President Volodymyr Zelensky (official portrait).",
+                                      "alt":  "Official portrait of Volodymyr Zelensky",
+                                      "url":  "images/2026-12-24-midday/truce.jpg",
+                                      "credit":  "Press Service of the President of Ukraine, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Kremlin spokesman Dmitry Peskov (file portrait).",
+                                       "alt":  "Portrait of Dmitry Peskov",
+                                       "url":  "images/2026-12-24-midday/truce-2.jpg",
+                                       "credit":  "The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+                                        },
+                                        {
+                                            "name":  "ITV News (via Yahoo News UK)",
+                                            "url":  "https://uk.news.yahoo.com/two-day-ukraine-russia-ceasefire-070359756.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "lrd",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "jwst",
+                                     "galaxies",
+                                     "black holes"
+                                 ],
+                        "headline":  "Webb Confirms the Most Distant \u0027Little Red Dot\u0027 Yet, Just 400 Million Years After the Big Bang",
+                        "deck":  "The object, CW-LRD-z10, is older than any previously known example of the mysterious compact red sources",
+                        "body":  [
+                                     "A team led by University of Tokyo graduate student Takumi Tanaka has confirmed a \u0027Little Red Dot\u0027 at redshift 10.36, about 400 to 500 million years after the Big Bang.",
+                                     "Every previously known Little Red Dot dates to 600 million to 1.5 billion years after the Big Bang. These sources are thought to harbour growing black holes."
+                                 ],
+                        "article":  [
+                                        "Astronomers using the James Webb Space Telescope have confirmed the most distant example yet of a \u0027Little Red Dot\u0027, a class of compact, red objects first spotted by Webb. The object, named CW-LRD-z10, lies at a redshift of 10.36, which corresponds to about 400 to 500 million years after the Big Bang.",
+                                        "The team was led by Takumi Tanaka, a graduate student at the University of Tokyo and the Kavli Institute for the Physics and Mathematics of the Universe. According to the ScienceDaily report, every Little Red Dot known before this one dates to between 600 million and 1.5 billion years after the Big Bang.",
+                                        "The researchers combined near-infrared data from Webb\u0027s NIRCam with mid-infrared data from its MIRI instrument, taken as part of the COSMOS-Web programme. The candidate was first reported in The Astrophysical Journal on 2 December 2025, and the new work confirmed its distance with spectroscopy. The results are published in The Astrophysical Journal Letters.",
+                                        "Little Red Dots are thought to harbour growing black holes. That matters because astronomers already see supermassive black holes at 700 to 800 million years after the Big Bang, which is hard to explain if they grew from ordinary stellar remnants at the usual rates. Finding such objects earlier gives clues to the \u0027seeds\u0027 from which they grew.",
+                                        "The team says its next step is to study the object\u0027s hydrogen emission lines in more detail. The nature of Little Red Dots remains debated, and a confirmed example at this distance adds to the data that models of black hole growth must explain."
+                                    ],
+                        "context":  "Webb, launched in December 2021, can see light that has travelled for more than 13 billion years. Little Red Dots were among its most unexpected finds, and astronomers are still working out whether they are growing black holes, dense star clusters or something else.",
+                        "image":  {
+                                      "caption":  "A Little Red Dot galaxy seen by Webb, J1148-18404 (file photo of a different object).",
+                                      "alt":  "Webb image of a Little Red Dot galaxy",
+                                      "url":  "images/2026-12-24-midday/lrd.jpg",
+                                      "credit":  "Jorryt Matthee, Rohan P. Naidu, Gabriel Brammer, John Chisholm, Anna-C..., CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A model of the James Webb Space Telescope, whose instruments made the observations (file photo).",
+                                       "alt":  "Model of the James Webb Space Telescope",
+                                       "url":  "images/2026-12-24-midday/lrd-2.png",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261214013820.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "antidrone",
+                        "topic":  "UK",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "defence",
+                                     "drones",
+                                     "uk politics",
+                                     "security"
+                                 ],
+                        "headline":  "155 More Defence Sites Become \u0027Anti-Drone Zones\u0027 With Powers to Destroy Intruders",
+                        "deck":  "Restricted airspace took effect on Christmas Eve, backed by £470 million over four years",
+                        "body":  [
+                                     "Restricted airspace came into force on 24 December over 155 further Ministry of Defence and defence-industry sites, building on 44 sites covered in February.",
+                                     "Any drone entering without permission commits an offence, and personnel can act immediately, including destroying it \u0027with force, if necessary\u0027."
+                                 ],
+                        "article":  [
+                                        "The Ministry of Defence says restricted airspace came into force on 24 December over 155 further defence sites across the UK, after 44 sites were covered in February. The sites include Aldershot Garrison, RAF Brize Norton, RAF Lossiemouth, Sandhurst, Sheffield Forgemasters and the Royal Citadel, as well as many RAF, Royal Navy and Army bases.",
+                                        "Under the National Security Act, any drone that enters the zones without permission commits an offence. The MoD says personnel may take immediate action, \u0027including destroying the drone with force, if necessary\u0027. Regular personnel guarding sites at all sensitivity levels can act without asking for police support, under Armed Forces Act powers that became law in December. They cover land and underwater drones as well as aerial ones.",
+                                        "The government is paying for it. The release says an extra £470 million over four years is being provided through the Defence Investment Plan, including £240 million for the counter-drone system known as Project Presagium, plus directed-energy weapons and short-range systems.",
+                                        "Armed Forces Minister Louise Sandher-Jones said rogue and hostile drones pose \u0027an increasing threat\u0027 and that the measures give personnel clarity and the power to act rapidly. The release adds, lightheartedly, that Santa Claus has been granted a special exemption to transit freely.",
+                                        "The MoD says all of Defence\u0027s most sensitive sites now have such zones, and that planning is under way to extend restricted airspace across the wider defence estate in 2027. Specialist units such as the RAF Regiment already use systems like Rapid Sentry, and police hold separate powers to deal with drones used for crime."
+                                    ],
+                        "context":  "Drone sightings near military bases and airports have alarmed European governments in recent years. Britain is moving from relying on police powers to giving the armed forces their own legal authority to respond.",
+                        "image":  {
+                                      "caption":  "An A400M Atlas at RAF Brize Norton, one of the sites covered (file photo).",
+                                      "alt":  "A400M Atlas aircraft at RAF Brize Norton",
+                                      "url":  "images/2026-12-24-midday/antidrone.jpg",
+                                      "credit":  "Paul Crouch, OGL 2, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Royal Military Academy Sandhurst, another of the listed sites (file photo).",
+                                       "alt":  "Royal Military Academy Sandhurst building",
+                                       "url":  "images/2026-12-24-midday/antidrone-2.jpg",
+                                       "credit":  "Antony McCallum, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "GOV.UK",
+                                            "url":  "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "darts",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "darts",
+                                     "world darts championship",
+                                     "alexandra palace"
+                                 ],
+                        "headline":  "Van Gerwen Survives a Fightback From Keane Barry as Four More Seeds Fall at Alexandra Palace",
+                        "deck":  "Nine of the top 16 have now failed to reach round three of the World Darts Championship",
+                        "body":  [
+                                     "Michael van Gerwen beat Keane Barry 3-1 at Alexandra Palace and will face Ryan Joyce in round three. Four seeds went out on Thursday.",
+                                     "Fifteen seeds have gone in the tournament so far, and nine of the top 16 are out."
+                                 ],
+                        "article":  [
+                                        "Michael van Gerwen beat Ireland\u0027s Keane Barry 3-1 at the World Darts Championship on Thursday, Sky Sports reports. He led 2-0 in sets before Barry hit four finishes of more than a hundred, including 150, 118 and 112, to pull a set back. Van Gerwen sealed the match with a 92 on double 16 after Barry missed from 82 in the deciding leg.",
+                                        "\u0027We all know Keane Barry can play darts... I had to dig deep, but who cares now, I won,\u0027 Van Gerwen said. He plays Ryan Joyce in round three.",
+                                        "It was another day of upsets. Max Hopp beat 11th seed Wessel Nijman in straight sets. Cam Crabtree beat 14th seed Ryan Searle 3-1, finishing on an 81 bullseye checkout. Dave Chisnall beat Damon Heta 3-1 despite missing four match darts. Man Lok Leung knocked out world number 19 Luke Woodhouse, and Alan Soutar beat Raymond Smith, who had earlier beaten Gerwyn Price. Ryan Joyce beat Nitin Kumar in straight sets, and Niko Springer beat Ryuta Arihara 3-1 with a 135 finish.",
+                                        "Four seeds went out on the day and 15 in the tournament, with nine of the top 16 failing to reach round three. Sky pundit Mark Webster has examined the \u0027mass exodus of star names\u0027, while another Sky piece called it the \u0027weirdest World Championship ever\u0027.",
+                                        "Round three starts on Sunday 27 December, with sessions at 12.30pm and 7pm. Defending champion Luke Littler plays Scott Williams, and Beau Greaves plays Jack Drayton. The final is on 3 January."
+                                    ],
+                        "context":  "The tournament is played at Alexandra Palace in north London and is the PDC\u0027s biggest event. A large number of early exits is unusual and has opened the field for the remaining favourites.",
+                        "image":  {
+                                      "caption":  "Michael van Gerwen (file photo from an earlier tournament).",
+                                      "alt":  "Michael van Gerwen throwing darts",
+                                      "url":  "images/2026-12-24-midday/darts.jpg",
+                                      "credit":  "Sven Mandel, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Alexandra Palace in London, the tournament venue (file photo).",
+                                       "alt":  "Alexandra Palace in north London",
+                                       "url":  "images/2026-12-24-midday/darts-2.jpg",
+                                       "credit":  "Jack Rose, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/darts/news/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "apollo17",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "space",
+                                     "moon",
+                                     "apollo",
+                                     "geology"
+                                 ],
+                        "headline":  "Moon Rock Sealed Since 1972 Shows a Sulphur Signature Unlike Anything on Earth",
+                        "deck":  "Apollo 17 volcanic fragments opened by NASA\u0027s sample programme have unexpectedly low sulphur-33",
+                        "body":  [
+                                     "Brown University\u0027s James Dottin analysed Apollo 17 volcanic fragments from a core tube NASA kept sealed under helium, and found unusually low levels of sulphur-33.",
+                                     "Earth and the Moon were expected to match, as they do for oxygen. Dottin\u0027s first reaction was: \u0027Holy shmolies, that can\u0027t be right.\u0027"
+                                 ],
+                        "article":  [
+                                        "Researchers have found that lunar volcanic material brought back by Apollo 17 carries a sulphur signature that does not match anything measured on Earth. The work was led by James Dottin of Brown University and was reported by ScienceDaily on 22 December, though the underlying study dates from 2025 and is published in JGR: Planets.",
+                                        "The fragments came from a double drive tube pushed about 60 cm into the lunar soil. NASA kept it sealed in helium for decades under its Apollo Next Generation Sample Analysis programme, so the material was far less contaminated than samples opened in the 1970s. The team measured it by secondary ion mass spectrometry.",
+                                        "They found unusually low levels of sulphur-33. Earth and the Moon were expected to match, as they do for oxygen isotopes, because the Moon is widely thought to have formed from debris after a giant impact on the early Earth. Dottin said his first reaction was: \u0027Holy shmolies, that can\u0027t be right.\u0027",
+                                        "The paper offers two explanations. One is ultraviolet chemistry in a thin early lunar atmosphere, which would have left the sulphur signature on the surface, followed by material being carried down into the mantle. That would imply surface-to-mantle exchange on the Moon. The other is that the signature is a leftover chemical trace of Theia, the body that struck the early Earth in the giant-impact model.",
+                                        "The result does not settle which explanation is right, and the two predict different things that future samples could test. It also shows the value of keeping some Apollo material untouched for later, better instruments."
+                                    ],
+                        "context":  "Apollo 17 in December 1972 was the last crewed Moon landing. NASA deliberately kept some samples sealed so that future scientists could study them with techniques not yet invented.",
+                        "image":  {
+                                      "caption":  "Apollo 17 commander Eugene Cernan at the lunar module in 1972 (file photo).",
+                                      "alt":  "Astronaut Eugene Cernan beside the Apollo 17 lunar module",
+                                      "url":  "images/2026-12-24-midday/apollo17.jpg",
+                                      "credit":  "Harrison Schmitt / Apollo 17, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Geologist Harrison Schmitt, who collected samples on Apollo 17 (file photo).",
+                                       "alt":  "Portrait of Apollo 17 astronaut Harrison Schmitt",
+                                       "url":  "images/2026-12-24-midday/apollo17-2.jpg",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "hormuz",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "iran",
+                                     "strait of hormuz",
+                                     "oil",
+                                     "iraq"
+                                 ],
+                        "headline":  "Iran Says Four More Tankers Hit Mines in Hormuz as Drone Attacks Halt Iraq\u0027s Oil Exports",
+                        "deck":  "Iran\u0027s total for two days is 11 vessels; Iraq says tankers off Basra were hit by drones that did not come from Iraqi territory",
+                        "body":  [
+                                     "Iran\u0027s army says four more oil tankers caught fire in the eastern Strait of Hormuz after hitting sea mines, taking its two-day total to 11 vessels. The claims are unverified.",
+                                     "Separately, three tankers were hit by drones near Basra on Wednesday and Iraq could not export oil that day."
+                                 ],
+                        "article":  [
+                                        "Iran says four more oil tankers caught fire in the eastern Strait of Hormuz after \u0027collisions with sea mines\u0027 between Wednesday evening and Thursday morning, Euronews reports. The Iranian army says the vessels were in a \u0027prohibited zone\u0027, had switched off tracking systems and \u0027ignored\u0027 Iran\u0027s passage rules, and calls them \u0027non-compliant tankers\u0027. Iran\u0027s total for the past two days is 11 vessels hit in the eastern strait and western Gulf of Oman. Euronews could not verify the claims or footage.",
+                                        "Al Jazeera\u0027s live blog says the Islamic Revolutionary Guard Corps (IRGC) reported three tankers with \u0027explosions and severe fires\u0027, one east of the strait and two to its west. The UK Maritime Trade Operations centre reported a tanker struck by an \u0027unknown projectile\u0027 off Oman\u0027s Sohar, with \u0027multiple casualties\u0027. The IRGC also said it destroyed an autonomous US surface vessel and shot down a US MQ-9 drone south of Jask. US Central Command had not responded.",
+                                        "In Iraq, an Iraqi security official said three tankers were hit by drones near Basra on Wednesday and that Iraq could not export oil that day. The Basra Provincial Council said a committee set up by Prime Minister Ali al-Zaidi found the attacks did not originate from Iraqi territory. Al-Zaidi has set up two committees, one headed by Badr\u0027s Hadi al-Amiri that is travelling to Iran to examine \u0027causes and motives\u0027. Tankers named in the attacks include the Floria, MT Wildbeast and Stella.",
+                                        "Oil accounts for about 90 per cent of the Iraqi government\u0027s revenue and most of its exports go through Basra. Earlier incidents include three tankers hit on 15 and 16 December. The surge followed Monday\u0027s killing of IRGC members in Iraq, which Iran blamed on the US. The Institute for the Study of War says Iran threatened to keep attacking ships carrying Iraqi oil if Al-Zaidi keeps curbing its influence; no perpetrator has been named by Iraqi officials.",
+                                        "Kpler data show traffic through Hormuz is better than in June but still below the January baseline. Oil prices fell on Thursday after Donald Trump said there is \u0027no immediate plan\u0027 for action against Iran, with Brent around $80.84 a barrel."
+                                    ],
+                        "context":  "About a fifth of the world\u0027s oil normally passes through the Strait of Hormuz. Disruption there affects fuel prices worldwide, including in the UK.",
+                        "perspectives":  "Iran says the ships ignored its rules for passage and hit mines in a prohibited zone. The US and Gulf states have not accepted that account, and US Central Command has not commented on the claimed drone and vessel losses. Iraq says the attacks on its tankers came from outside its territory and is investigating.",
+                        "image":  {
+                                      "caption":  "A naval mine of an old type (file photo; not from the incident).",
+                                      "alt":  "A moored naval mine",
+                                      "url":  "images/2026-12-24-midday/hormuz.jpg",
+                                      "credit":  "Unknown author, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Al Basra Oil Terminal off Iraq, through which most of Iraq\u0027s exports flow (file photo).",
+                                       "alt":  "Al Basra Oil Terminal in the Gulf",
+                                       "url":  "images/2026-12-24-midday/hormuz-2.jpg",
+                                       "credit":  "US Army Specialist Darryl L. Montgomery, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "farage",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "reform uk",
+                                     "uk politics",
+                                     "nigel farage",
+                                     "security"
+                                 ],
+                        "headline":  "Farage to Get Taxpayer-Funded Armed Protection as Questions Over a £5 Million Gift Continue",
+                        "deck":  "It is the first time the Reform UK leader will receive state armed protection; he also said tax authorities are \u0027all over\u0027 him",
+                        "body":  [
+                                     "Nigel Farage will receive taxpayer-funded armed protection for the first time, after meetings between senior Reform figures and Home Office officials, the Guardian reports.",
+                                     "Separately, he told a US podcast \u0027I\u0027ve got tax authorities all over me\u0027; a Reform source told the BBC his tax affairs are not under investigation."
+                                 ],
+                        "article":  [
+                                        "The Guardian reports that Reform UK leader Nigel Farage is to be given taxpayer-funded armed protection for the first time, following meetings between senior Reform figures and Home Office officials. The party\u0027s Richard Tice said in October that Farage had \u0027not been listened to\u0027 and now sees a \u0027very significant shift\u0027 by the authorities.",
+                                        "The reported background includes the case of a man accused of murdering a Reform politician in July. The accused has been charged with preparing terrorism acts, including against Farage, and has pleaded not guilty. Reform says it has recorded 1,577 threats since February, 597 of them death threats, and Farage has been assaulted three times while campaigning.",
+                                        "A government spokesperson said the protective system is \u0027rigorous and proportionate\u0027 and that details are not disclosed. Decisions are overseen by Ravec, a committee of Home Office, Cabinet Office and Foreign Office officials. Taxpayer protection for Farage had been reduced after a 2025 review, and the party has since paid for a team and two cars.",
+                                        "That sits alongside an undisclosed £5 million gift from Christopher Harborne, who said it was meant to support Farage\u0027s security \u0027for the rest of his life\u0027. Parliament\u0027s standards watchdog is investigating, and Farage denies wrongdoing.",
+                                        "In a separate report, the Guardian says Farage told Joe Lonsdale\u0027s US podcast: \u0027I\u0027ve got tax authorities all over me.\u0027 That prompted speculation about an HMRC inquiry. A Reform source told the BBC his tax affairs are not under investigation, and HMRC declined to comment. Tax expert Dan Neidle said in July the gift is \u0027probably taxable\u0027 if it compensated lost earnings; Farage\u0027s spokesperson says it was a \u0027personal, unconditional gift\u0027 and no tax is owed.",
+                                        "Reform is down about nine points over 12 months in the polling cited. A severe sanction from the parliamentary commissioner, Daniel Greenberg, could force a Clacton by-election, and Labour chair Bridget Phillipson has attacked Farage over \u0027sleaze\u0027."
+                                    ],
+                        "context":  "Armed protection for politicians is decided by Ravec on the basis of threat assessments, not party affiliation. The use of a private gift for security costs is the subject of the standards investigation.",
+                        "perspectives":  "Reform and its supporters say the threat level justifies state protection and that the gift was a personal matter. Critics, including Labour, say the gift raises questions of transparency. The government says protection decisions are made independently and in line with risk. Farage\u0027s spokesperson says no tax is owed.",
+                        "image":  {
+                                      "caption":  "Nigel Farage MP (official portrait).",
+                                      "alt":  "Portrait of Nigel Farage MP",
+                                      "url":  "images/2026-12-24-midday/farage.jpg",
+                                      "credit":  "Laurie Noble, CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Clacton-on-Sea, the seat Farage holds (file photo).",
+                                       "alt":  "The seafront at Clacton-on-Sea",
+                                       "url":  "images/2026-12-24-midday/farage-2.jpg",
+                                       "credit":  "Sannse at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian (via Yahoo News UK)",
+                                            "url":  "https://uk.news.yahoo.com/nigel-farage-given-taxpayer-funded-120241461.html"
+                                        },
+                                        {
+                                            "name":  "The Guardian (via Yahoo News UK)",
+                                            "url":  "https://uk.news.yahoo.com/farage-says-tax-authorities-over-200041510.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "meddiet",
+                        "topic":  "Health",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "diabetes",
+                                     "nutrition",
+                                     "diet",
+                                     "public health"
+                                 ],
+                        "headline":  "Mediterranean Diet Plus Exercise Cut Type 2 Diabetes Risk by 31 Per Cent in Six-Year Trial",
+                        "deck":  "The PREDIMED-Plus results, first published in 2025, are being re-reported; diabetes was a secondary outcome",
+                        "body":  [
+                                     "In the PREDIMED-Plus trial of 4,746 older adults with overweight and metabolic syndrome, a calorie-reduced Mediterranean diet with exercise cut type 2 diabetes risk by 31 per cent over six years.",
+                                     "The research was first published in 2025 and has been re-reported this week; diabetes was a secondary outcome."
+                                 ],
+                        "article":  [
+                                        "A large Spanish nutrition trial found that a weight-loss version of the Mediterranean diet, with exercise, reduced the risk of developing type 2 diabetes. ScienceDaily carried the University of Navarra\u0027s report on 23 December. It is worth noting that the study appeared in Annals of Internal Medicine in 2025 and that ScienceDaily has run the same story several times since, so this is a re-run rather than new research.",
+                                        "PREDIMED-Plus, Europe\u0027s largest nutrition trial, was led by the University of Navarra with 22 other Spanish institutions, more than 100 primary care centres and Harvard\u0027s T.H. Chan School of Public Health. It ran from 2013 to 2024 and enrolled 4,746 adults aged 55 to 75 with overweight or obesity and metabolic syndrome. None had diabetes or cardiovascular disease at the start.",
+                                        "One group followed a Mediterranean diet with about 600 fewer calories a day, plus moderate exercise and professional weight-management support. The comparison group received advice on a traditional Mediterranean diet with no calorie limit or exercise targets.",
+                                        "After six years, type 2 diabetes had developed in 9.5 per cent of the intervention group against 12 per cent of the comparison group, a 31 per cent relative reduction, or roughly three fewer cases per 100 people. Average weight loss was 3.3 kg against 0.6 kg, and waists shrank by 3.6 cm against 0.3 cm.",
+                                        "Miguel Angel Martinez-Gonzalez said diabetes was the first solid clinical outcome showing the approach \u0027is a highly effective preventive tool\u0027, adding that at scale it \u0027could prevent thousands of new diagnoses every year\u0027.",
+                                        "There are limits. Diabetes was a secondary outcome, diet adherence was self-reported and the volunteers were older adults at raised metabolic risk. An accompanying editorial from Temple University said wider rollout, including in the US, would face unequal food access, unwalkable environments and limited professional support."
+                                    ],
+                        "context":  "The International Diabetes Federation estimates 589 million adults live with diabetes worldwide. The earlier PREDIMED trial, from 2003 to 2010, found about a 30 per cent cut in cardiovascular risk from a Mediterranean diet.",
+                        "image":  {
+                                      "caption":  "Mediterranean diet foods (file photo).",
+                                      "alt":  "Table of Mediterranean diet foods",
+                                      "url":  "images/2026-12-24-midday/meddiet.jpg",
+                                      "credit":  "G.steph.rocket, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Pamplona, home of the University of Navarra which led the trial (file photo).",
+                                       "alt":  "Monument in Pamplona, Spain",
+                                       "url":  "images/2026-12-24-midday/meddiet-2.jpg",
+                                       "credit":  "José Luis Filpo Cabana, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "mieza",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "ancient greece",
+                                     "mosaics",
+                                     "alexander the great"
+                                 ],
+                        "headline":  "Huge Mosaic Found at the School Where Aristotle Taught Alexander the Great",
+                        "deck":  "The 150 square metre floor at Mieza, Greece, is described by the culture minister as the largest of its kind by a considerable margin",
+                        "body":  [
+                                     "Archaeologists at the Royal Gymnasium of Mieza in northern Greece have uncovered a mosaic of about 150 square metres from the mid-4th century BC.",
+                                     "It lies in a banqueting hall with room for 24 couches and is about three times larger than a similar design at the palace of Aigai."
+                                 ],
+                        "article":  [
+                                        "Greek archaeologists have uncovered a monumental mosaic at Mieza, the site associated with the school where Aristotle taught the young Alexander the Great. The find was reported by HeritageDaily on 21 December, based on Finestre sull\u0027Arte and the Greek Ministry of Culture.",
+                                        "The mosaic covers about 150 square metres of a banqueting hall of roughly 240 square metres. The hall dates to the reign of Philip II and has a raised platform around the edge that held 24 couches for symposia, the drinking parties of the Greek elite. Excavation is led by Angeliki Kottaridi.",
+                                        "The design is a double meander around a large circle, with a central floral composition of lilies, roses, crocuses, irises and daffodils, picked out with gold-coloured details. Four female figures in the corners merge into vegetation and are read as nymphs. A similar design exists in a vestibule of the palace at Aigai but the Mieza version is about three times larger, and the two may be by the same designer with different crews laying them.",
+                                        "The hall faces three rooms with pebble-mosaic floors that archaeologists identify as the Didaskaleion, the school. The mosaic had been buried under soil and rubble, and a thin crust of ash and salts has so far been mechanically removed from about half of the decorated surface.",
+                                        "Culture Minister Lina Mendoni, as paraphrased in the report, described it as the largest of its kind by a considerable margin and among the finest of the rare surviving mosaics of this type. Excavation and conservation will continue in the next campaign as part of a programme agreed in August 2024 between the ministry and the municipality of Naoussa."
+                                    ],
+                        "context":  "Philip II of Macedon is said to have invited Aristotle to Mieza around 343 BC to tutor his son Alexander. The mosaic is a reminder of the wealth of the Macedonian court that Alexander inherited.",
+                        "image":  {
+                                      "caption":  "A Roman copy of a portrait of Philip II of Macedon, in whose reign the hall was built (file photo).",
+                                      "alt":  "Marble bust of Philip II of Macedon",
+                                      "url":  "images/2026-12-24-midday/mieza.jpg",
+                                      "credit":  "Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Aristotle, who tradition says taught Alexander at Mieza (file photo of a Roman copy).",
+                                       "alt":  "Marble bust of Aristotle",
+                                       "url":  "images/2026-12-24-midday/mieza-2.jpg",
+                                       "credit":  "After Lysippos, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pakistan",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "pakistan",
+                                     "terrorism",
+                                     "afghanistan",
+                                     "khyber pakhtunkhwa"
+                                 ],
+                        "headline":  "Suicide Bomber Kills at Least 27 at a Funeral in Pakistan\u0027s Khyber Pakhtunkhwa",
+                        "deck":  "No group has claimed the Bara attack, which comes amid fighting between Pakistan and Afghanistan\u0027s Taliban government",
+                        "body":  [
+                                     "A suicide bomber killed at least 27 people and wounded dozens at a funeral in Qambar Khel village, Bara, in north-western Pakistan on Thursday, a provincial official said.",
+                                     "No one has claimed responsibility. Police blamed the Pakistani Taliban, known as the TTP, citing \u0027credible evidence\u0027."
+                                 ],
+                        "article":  [
+                                        "A suicide bomber attacked a funeral in Qambar Khel village, in the Bara area of Khyber Pakhtunkhwa province, on Thursday, killing at least 27 people, according to a provincial official quoted by Al Jazeera. Dozens were wounded and taken to hospitals in Peshawar, including Hayatabad Medical Complex and a military hospital. The toll rose during the day: an early Al Jazeera headline said at least 10.",
+                                        "The blast came during funeral prayers. President Asif Ali Zardari called it an \u0027extremely cowardly and inhumane act\u0027 and Prime Minister Shehbaz Sharif said the perpetrators \u0027deserve no leniency\u0027. No one has claimed responsibility. Provincial police blamed \u0027khawarij\u0027, the government\u0027s term for the Pakistani Taliban (TTP) and other groups, and cited \u0027credible evidence\u0027 of TTP hallmarks.",
+                                        "The attack comes amid heightened tension between Pakistan and Afghanistan. Pakistan says its Wednesday air raids killed 19 TTP fighters. The Taliban government in Kabul says the strikes killed civilians: Afghan officials gave a toll of 12 or 13, and the UN says at least eight civilians were killed and 19 injured. Kabul says it retaliated in North Waziristan, which Islamabad denies. Al Jazeera\u0027s Kamal Hyder said there was no sign of restraint.",
+                                        "Former defence minister Khurram Dastgir said the attacks originate in Afghanistan and are backed by India. Kabul and New Delhi deny backing the TTP. No official has outlined a response to the funeral bombing, though Pakistani retaliation is possible."
+                                    ],
+                        "context":  "Militant violence has risen in Khyber Pakhtunkhwa in recent years, and relations between Islamabad and Kabul have deteriorated since the Taliban returned to power in 2021.",
+                        "perspectives":  "Pakistan says militants based in Afghanistan, which it accuses the Taliban government of harbouring, are behind a wave of attacks. Afghanistan\u0027s Taliban government denies sheltering them and says Pakistani air strikes kill civilians. India denies any role.",
+                        "image":  {
+                                      "caption":  "A gateway at the Khyber Pass, Khyber Pakhtunkhwa province (file photo).",
+                                      "alt":  "Gateway at the Khyber Pass in Pakistan",
+                                      "url":  "images/2026-12-24-midday/pakistan.jpg",
+                                      "credit":  "Its Ali Ahmed, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Pakistan\u0027s Prime Minister Shehbaz Sharif (file photo).",
+                                       "alt":  "Portrait of Shehbaz Sharif",
+                                       "url":  "images/2026-12-24-midday/pakistan-2.jpg",
+                                       "credit":  "Press Service of the President of the Republic of Azerbaijan, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "schools",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "education",
+                                     "private schools",
+                                     "uk politics",
+                                     "vat"
+                                 ],
+                        "headline":  "Pupils Affected by Private School Closures in England Have Doubled in Two Years",
+                        "deck":  "Government data show 56 mainstream schools closed or merged in 2025/26; heads and ministers disagree on the cause",
+                        "body":  [
+                                     "Department for Education data show 56 mainstream private schools in England closed or merged in 2025/26, in line with the previous two years, but pupils affected rose from about 2,500 to more than 5,100.",
+                                     "Heads blame VAT on fees; ministers say the predicted exodus has not happened."
+                                 ],
+                        "article":  [
+                                        "The Independent has compiled the private schools that closed in England in 2026, drawing on Department for Education data. It shows 56 mainstream private schools closed or merged in 2025/26, broadly in line with the previous two years, with a further seven recorded so far in 2026/27. The number of pupils affected roughly doubled, from about 2,500 in 2023/24 to more than 5,100 in 2025/26. Independent-school pupil numbers fell 3.8 per cent to 560,300 in January 2026.",
+                                        "Heads and sector groups blame Labour\u0027s 20 per cent VAT on fees, introduced in January 2025, together with the loss of charitable business-rates relief and higher employer National Insurance contributions. Others point to falling pupil numbers and years of above-inflation fee rises.",
+                                        "The government rejects the claim of an exodus. Education Secretary Bridget Phillipson said in June that \u0027the predicted exodus from private schools... simply hasn\u0027t happened\u0027. Ministers say the tax changes help fund state education, which serves 94 per cent of pupils.",
+                                        "Among the closures are Leweston School in Dorset, 135 years old, which closed on 27 October with 577 pupils; St Lawrence College in Ramsgate, which went into administration in April and closed on 31 August with 274 pupils; St Joseph\u0027s College in Reading, with 523 pupils; Rendcomb College, with 320; and Alderley Edge School for Girls, with 332. Greenfield in Woking, Chafyn Grove in Salisbury and Wakefield Girls\u0027 High School merged with other schools.",
+                                        "The report does not offer a forecast for 2027."
+                                    ],
+                        "context":  "Private schools educate about 6 per cent of pupils in England. Removing their VAT exemption was a Labour manifesto pledge, and its effect on closures is one of the most contested education-policy questions.",
+                        "image":  {
+                                      "caption":  "Playing fields at Merchant Taylors\u0027 School, an independent school (file photo; the school is not among those named).",
+                                      "alt":  "Playing fields at an independent school",
+                                      "url":  "images/2026-12-24-midday/schools.jpg",
+                                      "credit":  "Blrw81, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Education Secretary Bridget Phillipson (official portrait).",
+                                       "alt":  "Portrait of Bridget Phillipson MP",
+                                       "url":  "images/2026-12-24-midday/schools-2.jpg",
+                                       "credit":  "©House of Commons, CC BY 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Independent (via Yahoo News UK)",
+                                            "url":  "https://uk.news.yahoo.com/every-private-school-shut-england-104422506.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "catfish",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "biology",
+                                     "cancer",
+                                     "wildlife",
+                                     "genetics"
+                                 ],
+                        "headline":  "A Contagious Cancer Is Spreading Between Catfish in a Vermont Lake",
+                        "deck":  "The melanoma passes between brown bullhead as living tumour cells, a first for a freshwater animal",
+                        "body":  [
+                                     "Brown bullhead catfish in Lake Memphremagog, on the Vermont-Quebec border, carry a melanoma that spreads as living tumour cells from fish to fish.",
+                                     "It is the first transmissible cancer found in a freshwater animal and only the fourth in any animal, the researchers say."
+                                 ],
+                        "article":  [
+                                        "Scientists at the University of Vermont have reported a transmissible cancer in brown bullhead catfish living in Lake Memphremagog, which straddles Vermont and Quebec. The study was published in Nature, and ScienceDaily reported it on 22 December.",
+                                        "The cancer is a melanoma that spreads as living tumour cells passing between fish. It is the first transmissible cancer found in a freshwater animal and only the fourth in any animal. The others are Tasmanian devil facial tumours, canine venereal tumours and leukaemias in bivalves such as clams.",
+                                        "By 2014 almost a third of the fish in the lake had black lesions. Whole-genome sequencing showed that tumours from different fish were more alike one another than they were to their own hosts, the sign of a single cancer lineage moving between animals. Mark Henderson estimates about 30 per cent of the lake\u0027s bullhead are affected.",
+                                        "Naturally high arsenic in the area is under investigation as a possible factor, and the team found no link to the Coventry Landfill. The researchers say the disease poses no known risk to humans. Henderson said he \u0027wouldn\u0027t eat the ones with tumors\u0027.",
+                                        "The report notes that Henry David Thoreau\u0027s 1852 journals describe black-spotted \u0027pouts\u0027 in the region, which may hint at an old problem, though that is not proven."
+                                    ],
+                        "context":  "Cancer is normally confined to the animal it arises in. A handful of cancers have evolved the ability to spread between individuals, which makes them useful for studying how cancers adapt and escape the immune system.",
+                        "image":  {
+                                      "caption":  "A brown bullhead catfish (file photo).",
+                                      "alt":  "Brown bullhead catfish",
+                                      "url":  "images/2026-12-24-midday/catfish.jpg",
+                                      "credit":  "Unknown author, CC BY-SA 2.5, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Lake Memphremagog, where the affected fish live (file photo).",
+                                       "alt":  "Lake Memphremagog",
+                                       "url":  "images/2026-12-24-midday/catfish-2.jpg",
+                                       "credit":  "Ascended Dreamer, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rosebank",
+                        "topic":  "Politics",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "energy",
+                                     "north sea",
+                                     "climate",
+                                     "uk politics"
+                                 ],
+                        "headline":  "Rosebank Oil Field Decision Is Delayed Until the New Year as Labour MPs Voice Opposition",
+                        "deck":  "Britain\u0027s largest undeveloped oil field could yield more than 430 million barrels but faces climate challenges",
+                        "body":  [
+                                     "The government has delayed its decision on the Rosebank oil field, about 170 miles north of Scotland, until the new year, according to the BBC as cited by CNBC.",
+                                     "Nearly 100 Labour MPs wrote in opposition in November, while supporters cite jobs, tax income and energy security."
+                                 ],
+                        "article":  [
+                                        "Rosebank, Britain\u0027s largest undeveloped oil field, lies about 170 miles north of Scotland and could yield more than 430 million barrels of oil, worth about $39 billion, and about 10 billion cubic metres of gas, CNBC reports.",
+                                        "Approved in 2023 under the Conservatives, the licence was ruled unlawful by a Scottish court in 2025 after Greenpeace and Uplift challenged it, because it did not consider emissions from burning the oil. Developer Adura, a joint venture between Shell and Equinor, has filed new environmental information, which is in consultation. Prime Minister Andy Burnham\u0027s government has delayed the decision until the new year, according to the BBC.",
+                                        "Opponents include nearly 100 Labour MPs who wrote to oppose it in November, and some are reportedly considering resigning if it is approved. Unions have also objected. Tessa Khan of Uplift says the climate impact would be \u0027enormous\u0027 and that the project does nothing meaningful for energy bills.",
+                                        "Supporters include the Conservatives, who cite jobs, tax income and energy security. President Donald Trump told Burnham in October to \u0027open up\u0027 the North Sea, saying the UK would be a \u0027wealthy country again\u0027.",
+                                        "Analysts are divided in emphasis. RBC\u0027s Biraj Borkhataria said the decision \u0027should not be controversial\u0027 and that a rejection would signal the UK is closed for business. INEOS pulled investment in 2025 and EnQuest agreed in November to sell its UK business. Wood Mackenzie\u0027s Gail Anderson said that rejecting Rosebank would leave demand unchanged and shrink supply; she estimates $3.7 billion has been spent and up to £6 billion of lifetime tax is at stake, and thinks approval is \u0027probably\u0027 coming."
+                                    ],
+                        "context":  "The 2025 Scottish ruling means developers must now assess the emissions from burning extracted oil, not just from producing it, which has changed how North Sea projects are assessed.",
+                        "perspectives":  "Environmental groups and many Labour MPs argue the emissions are incompatible with climate goals and that the oil would be sold on world markets rather than lowering UK bills. Supporters argue that domestic production supports jobs and tax revenue and reduces reliance on imports, and that stopping it does not reduce demand.",
+                        "image":  {
+                                      "caption":  "The Statfjord A platform in the North Sea (file photo, not Rosebank).",
+                                      "alt":  "Oil platform in the North Sea",
+                                      "url":  "images/2026-12-24-midday/rosebank.jpg",
+                                      "credit":  "User:Jarvin Jarle Vines, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Map of North Sea oil and gas fields (file image).",
+                                       "alt":  "Map of North Sea fields",
+                                       "url":  "images/2026-12-24-midday/rosebank-2.jpg",
+                                       "credit":  "Gautier, D.L., Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "cricket",
+                        "topic":  "Sport",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "cricket",
+                                     "england cricket",
+                                     "test cricket",
+                                     "south africa"
+                                 ],
+                        "headline":  "Ollie Robinson, the Bowler Who Nearly Quit, Is World No 1 Before the Boxing Day Test",
+                        "deck":  "England face South Africa at Centurion from 26 December on what the hosts call a \u0027green mamba\u0027 pitch",
+                        "body":  [
+                                     "Ollie Robinson, 33, is the top-ranked ICC Test bowler, and with Joe Root back on top of the batting list it is England\u0027s first pair of No 1s since June 1959.",
+                                     "Robinson admitted \u0027dark conversations about finishing the game\u0027 during two years out of the England team."
+                                 ],
+                        "article":  [
+                                        "England seamer Ollie Robinson says reaching world number one in the Test bowling rankings feels \u0027really surreal\u0027 after almost quitting the game, Sky Sports reports. At 33, he tops the ICC rankings, and with Joe Root back at the top of the batting list, it is England\u0027s first pair of No 1s in both lists since June 1959.",
+                                        "Robinson was recalled in January after more than two years out of the side, having last played in early 2024 and been left out over fitness. He has 33 wickets in five Tests this year at an average of 11, including five in the 218-run first-Test win in Johannesburg. He also moved from Sussex to Nottinghamshire on a three-year deal. He admitted there were \u0027dark conversations about finishing the game\u0027 and said: \u0027I never thought I could play for England again.\u0027 England have a new Test head coach, Stephen Fleming. Robinson said the bowlers want to be \u0027basic and boring\u0027, patient and sticking to plans.",
+                                        "The second Test starts at Centurion on 26 December, with first ball at 8am UK time, and the third is at Cape Town from 3 January. South Africa captain Temba Bavuma expects a seamer-friendly \u0027green mamba\u0027 pitch and possible rain, though he said it is a quick-scoring ground where batters can \u0027fill your boots\u0027 once set.",
+                                        "The hosts have won 25 and lost three of 31 Tests at Centurion, and England\u0027s only win there came in January 2000. South Africa have injury problems: Lungi Ngidi is out for the rest of the series after a viral infection, and batter Lhuan-dre Pretorius has a broken right thumb, with Tony de Zorzi or Corbin Bosch likely to replace him.",
+                                        "There is more at stake for South Africa. They lose the No 1 Test team ranking if they lose and Australia beat New Zealand in Melbourne. Bavuma said they have \u0027our backs against the wall\u0027."
+                                    ],
+                        "context":  "England\u0027s Test fortunes have swung since the \u0027Bazball\u0027 era began; winning in South Africa would add to a strong year. The ODI series follows on 10, 13 and 15 January.",
+                        "image":  {
+                                      "caption":  "Ollie Robinson bowling for Sussex (file photo).",
+                                      "alt":  "Ollie Robinson bowling",
+                                      "url":  "images/2026-12-24-midday/cricket.jpg",
+                                      "credit":  "Dave Morton, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "SuperSport Park in Centurion, venue of the second Test (file photo).",
+                                       "alt":  "SuperSport Park cricket ground at Centurion",
+                                       "url":  "images/2026-12-24-midday/cricket-2.jpg",
+                                       "credit":  "shodan, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/cricket/news/13627075/ollie-robinson-nearly-quit-cricket-after-being-frozen-out-from-england-but-admits-becoming-top-ranked-bowler-is-surreal"
+                                        },
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/cricket/news/13627207/south-africa-warn-of-green-mamba-pitch-for-second-england-test-as-home-side-suffer-lungi-ngidi-injury-blow"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wren",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "new species",
+                                     "birds",
+                                     "china",
+                                     "conservation"
+                                 ],
+                        "headline":  "Long-Overlooked Chinese Bird Is a Distinct Species, the Huanjiang Wren-Babbler",
+                        "deck":  "Genome data suggest it split from its relatives about 8 million years ago, and the authors urge a Vulnerable listing",
+                        "body":  [
+                                     "A bird population in Guangxi, China, long ranked as a subspecies of the streaked wren-babbler is now classed as a species, Gypsophila huanjiangensis.",
+                                     "Whole-genome data suggest it split from its relatives about 8.16 million years ago and show low genetic diversity, so the authors recommend an IUCN \u0027Vulnerable\u0027 assessment."
+                                 ],
+                        "article":  [
+                                        "Researchers have recognised a bird from Guangxi in southern China as a full species, the Huanjiang wren-babbler, Gypsophila huanjiangensis. The study, by Zhou and colleagues, was published in Avian Research and reported by Sci.News on 23 December.",
+                                        "The birds were collected in 1994 and described in 1999 but had been treated as a subspecies of the streaked wren-babbler. The team analysed whole-genome data from 12 birds, three of them from Huanjiang, along with mitochondrial DNA. The results suggest the lineage split from its relatives about 8.16 million years ago, in the Late Miocene.",
+                                        "The bird differs in appearance. It lacks white wing spots, has a yellow lower mandible and a darker grey chin. The authors say karst valleys, the steep limestone landscape typical of the region, isolated it.",
+                                        "The genomes also show elevated inbreeding and low genetic diversity. On that basis the authors recommend that the species be assessed as \u0027Vulnerable\u0027 by the International Union for Conservation of Nature.",
+                                        "Aiwu Jiang, one of the authors, said recognising the species gives \u0027a clearer reason to protect the ancient karst forests\u0027. Whether the IUCN and other bird authorities accept the new species is a separate process that the paper does not decide."
+                                    ],
+                        "context":  "Genetic methods are increasingly splitting familiar birds into several species. Because conservation rules usually protect species rather than subspecies, such splits can change how much attention a population receives.",
+                        "image":  {
+                                      "caption":  "A related species, the Gypsophila wren-babbler group (file photo of another bird).",
+                                      "alt":  "A wren-babbler perched in forest",
+                                      "url":  "images/2026-12-24-midday/wren.jpg",
+                                      "credit":  "Forest Botial-Jarvis, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The karst landscape of Guangxi, home of the new species (file photo).",
+                                       "alt":  "Karst peaks along the Li River in Guangxi",
+                                       "url":  "images/2026-12-24-midday/wren-2.jpg",
+                                       "credit":  "chensiyuan, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/biology/gypsophila-huanjiangensis-15288.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "un",
+                        "topic":  "World",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "united nations",
+                                     "diplomacy",
+                                     "guterres"
+                                 ],
+                        "headline":  "Catherine Pollard Sworn In as Interim UN Secretary-General as Guterres\u0027s Term Ends",
+                        "deck":  "She will be the first woman to lead the UN, after 11 failed Security Council votes on a permanent successor",
+                        "body":  [
+                                     "Guyanese diplomat Catherine Pollard, 66, was sworn in on Wednesday as interim UN secretary-general for a two-month term from 1 January, the first woman to lead the organisation in its 81 years.",
+                                     "Antonio Guterres\u0027s second term ends on 31 December."
+                                 ],
+                        "article":  [
+                                        "The UN General Assembly has appointed Catherine Pollard as interim secretary-general, Euronews reports. The 66-year-old Guyanese diplomat was sworn in on Wednesday and takes up a two-month term from 1 January, making her the first woman to lead the United Nations in its 81 years.",
+                                        "The caretaker role follows a deadlock in choosing a permanent successor to Antonio Guterres. The Security Council has held 11 unsuccessful votes since July, and none of the seven remaining candidates won the backing of all five veto-holding members. It is unclear whether those candidates will stay in the race or new ones will enter. The last comparable failure, according to Euronews, came in 1961 after Dag Hammarskjold\u0027s death.",
+                                        "Pollard has worked at the UN since 1989 and is under-secretary-general for management strategy, policy and compliance, a post Guterres appointed her to in 2019. The Council\u0027s resolution did not set out her responsibilities and says she is not a candidate for the permanent post. She said: \u0027it cannot be a period of interruption in our work\u0027. Guterres said he \u0027couldn\u0027t have a better impression\u0027.",
+                                        "Guterres, 76, leaves after a decade. Born in Lisbon in 1949, he was prime minister of Portugal from 1995 to 2002 and UN refugee chief for ten years before becoming secretary-general in January 2017. Euronews\u0027s retrospective notes he brokered the 2022 Black Sea grain deal but that the UN was sidelined in Ukraine, Gaza and Sudan. In an interview in August he said the Security Council is virtually paralysed and the secretary-general has \u0027no powers, only a voice and some convening capacity\u0027 (as paraphrased by Euronews). He has named the lack of climate progress as his biggest regret.",
+                                        "The Trump administration has cut UN funding, adding to financial pressure on the organisation."
+                                    ],
+                        "context":  "The secretary-general is formally appointed by the General Assembly on the Security Council\u0027s recommendation, so any of its five permanent members can block a candidate by veto.",
+                        "image":  {
+                                      "caption":  "Catherine Pollard, the interim secretary-general (file photo).",
+                                      "alt":  "Portrait of Catherine Pollard",
+                                      "url":  "images/2026-12-24-midday/un.jpg",
+                                      "credit":  "Dean Calma / IAEA, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Outgoing UN Secretary-General Antonio Guterres (file photo).",
+                                       "alt":  "Portrait of Antonio Guterres",
+                                       "url":  "images/2026-12-24-midday/un-2.jpg",
+                                       "credit":  "The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+                                        },
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "travel",
+                        "topic":  "UK",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "travel",
+                                     "christmas travel",
+                                     "rail",
+                                     "transport"
+                                 ],
+                        "headline":  "22 Million Cars Expected on Roads on Christmas Eve as Birmingham New Street Closes to Trains",
+                        "deck":  "The AA expects 21.9 million journeys, while Paddington has no Great Western trains until 3 January",
+                        "body":  [
+                                     "The AA estimates 21.9 million cars will be on UK roads on Christmas Eve, with delays expected around last-minute shopping. Inrix names the M5, M1, M25 and A303 as hotspots.",
+                                     "Birmingham New Street is shut to trains for five days from Christmas Eve for overhead-line work."
+                                 ],
+                        "article":  [
+                                        "The Telegraph reports that about 21.9 million cars are expected on UK roads on Christmas Eve, according to AA estimates, with delays likely around last-minute shopping. Traffic data firm Inrix expects trouble on the M5 northbound between Cheltenham and the M6 near Birmingham, the M1 southbound between Northampton and Watford, the M25 clockwise between the M4 and Watford, and the A303 westbound past Stonehenge.",
+                                        "The RAC\u0027s Sean Kimberlin said commuter traffic will be \u0027much lighter than normal\u0027, so jams are more likely to be localised around city centres and retail parks. The RAC urged drivers to set off early and carry out basic vehicle checks.",
+                                        "At the border, travellers queued for 90 minutes at Dover on Wednesday after an IT failure at French border controls.",
+                                        "On the railways, Birmingham New Street station is closed to trains for five days from Christmas Eve for overhead-line replacement. The station building stays open but no trains run. Avanti West Coast, CrossCountry, London Northwestern Railway, Transport for Wales and West Midlands Railway are affected, with replacement buses provided.",
+                                        "Network Rail\u0027s Mark Goodall said it is the first phase of a three-year, £13 million programme and that much of the equipment dates to the 1960s. He apologised for the disruption, and further work is planned for Christmas 2027 and 2028. No Great Western Railway trains serve London Paddington from Christmas Day to 3 January because of engineering work.",
+                                        "Services stop early on Christmas Eve, none run on Christmas Day, and Boxing Day services are limited."
+                                    ],
+                        "context":  "Rail operators schedule major engineering work over Christmas because it is the quietest period for passenger travel, though that leaves fewer options for people travelling to see family.",
+                        "image":  {
+                                      "caption":  "The Port of Dover, where travellers queued on Wednesday (file photo).",
+                                      "alt":  "Port of Dover seen from the White Cliffs",
+                                      "url":  "images/2026-12-24-midday/travel.jpg",
+                                      "credit":  "Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Birmingham New Street station, closed to trains for five days (file photo).",
+                                       "alt":  "Birmingham New Street station concourse",
+                                       "url":  "images/2026-12-24-midday/travel-2.jpg",
+                                       "credit":  "Bs0u10e01, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Telegraph (via Yahoo News UK)",
+                                            "url":  "https://uk.news.yahoo.com/christmas-travel-chaos-expected-22-104044037.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "greenland",
+                        "topic":  "Environment",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "climate",
+                                     "greenland",
+                                     "ice sheet",
+                                     "geology"
+                                 ],
+                        "headline":  "Sediment Under Greenland\u0027s Camp Century Shows the Ice Retreated 416,000 Years Ago at 4.7C Warmer",
+                        "deck":  "Cold War base cores, rediscovered in a Copenhagen freezer, give the first numerical summer temperature for the period",
+                        "body":  [
+                                     "Sediment drilled beneath the Cold War base at Camp Century shows Greenland summers were 4.7C warmer than today about 416,000 years ago, when the ice sheet retreated more than 60 miles.",
+                                     "Researchers say today\u0027s human-caused warming is more intense than that ancient warm period."
+                                 ],
+                        "article":  [
+                                        "Researchers at the University at Buffalo have used sediment from beneath Greenland\u0027s ice to estimate how warm the island was about 416,000 years ago. The study, led by John Michael Aguilar and published in Climate of the Past, was reported by ScienceDaily on 20 December from an October release.",
+                                        "The sediment came from the Cold War \u0027Project Iceworm\u0027 base at Camp Century, where drillers went through the ice sheet in the 1960s. The cores were rediscovered in a Copenhagen freezer clean-out in 2018.",
+                                        "Using bacterial lipid molecules whose proportions track temperature, the team found summers were 4.7C (8.5F) warmer than today. The ice sheet retreated more than 60 miles. The researchers say this is the first numerical estimate of summer temperature on Greenland land from that interval.",
+                                        "Similar temperatures 5,000 to 10,000 years ago did not clear the site of ice, so the duration of warming probably matters as much as its size.",
+                                        "Elizabeth Thomas said: \u0027Today\u0027s human-caused warming is more intense than the warm period 400,000 years ago.\u0027 The study does not predict how fast today\u0027s ice will retreat, but gives a benchmark for models of how much of the ice sheet could be lost under sustained warmth."
+                                    ],
+                        "context":  "Greenland\u0027s ice sheet holds enough water to raise global sea levels by about seven metres if it melted fully. Estimating how it behaved in past warm periods helps test climate models.",
+                        "image":  {
+                                      "caption":  "Layout of the Camp Century base beneath the ice (diagram, file image).",
+                                      "alt":  "Diagram of the Camp Century base layout",
+                                      "url":  "images/2026-12-24-midday/greenland.png",
+                                      "credit":  "Zygerth, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The Ilulissat Icefjord in Greenland (file photo).",
+                                       "alt":  "Icebergs in the Ilulissat Icefjord",
+                                       "url":  "images/2026-12-24-midday/greenland-2.jpg",
+                                       "credit":  "Quintin Soloviev, CC BY 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "ScienceDaily",
+                                            "url":  "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "pce",
+                        "topic":  "Business",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "markets",
+                                     "interest rates",
+                                     "inflation",
+                                     "federal reserve"
+                                 ],
+                        "headline":  "US Inflation Measure Rises to 3.8 Per Cent, Cementing Expectations of a January Rate Rise",
+                        "deck":  "Core PCE at 3.4 per cent is a three-year high; the Fed has raised rates twice this year",
+                        "body":  [
+                                     "The Federal Reserve\u0027s preferred inflation gauge, PCE, rose 3.8 per cent in November against forecasts of 3.7 per cent, with the core measure at 3.4 per cent, the highest since November 2023.",
+                                     "Investors expect the Fed to raise rates in January after two increases this year."
+                                 ],
+                        "article":  [
+                                        "US inflation remains well above target. Headline personal consumption expenditures (PCE) prices rose 3.8 per cent over the year to November, above the 3.7 per cent economists expected and unchanged from October, Yahoo Finance reports. The core measure, excluding food and energy, rose 3.4 per cent, against 3.3 per cent forecast and its highest since November 2023. Month on month, core PCE rose 0.2 per cent.",
+                                        "The Federal Reserve raised interest rates two weeks ago, its second increase this year, and officials project two to three more in 2027. Inflation has been above the Fed\u0027s 2 per cent goal for nearly six years. Investors now expect a rise in January.",
+                                        "Capital Economics\u0027 Thomas Ryan said officials are unlikely to see the figures as a reason to \u0027ease off the gas\u0027. RSM\u0027s Joseph Brusuelas expects back-to-back increases in January and March at a minimum. Northlight\u0027s Chris Zaccarelli pointed to strong economic growth and low unemployment.",
+                                        "There is a debate over the role of artificial intelligence. New York Fed president John Williams told CNBC that AI spending is creating a persistent demand-driven inflation shock. Wellington-Altus\u0027s James Thorne disagrees: he notes information-processing equipment prices fell 1.14 per cent, PCs and tablets fell 2.54 per cent and software fell 0.49 per cent, while hotels (up about 5 per cent), legal services (over 3 per cent) and airfares (over 2 per cent) drove core inflation and housing cooled.",
+                                        "Fed governor Michelle Bowman said lower energy prices or a slowdown in the AI build-out could change her outlook. The Fed\u0027s next decision is expected in January. Other data this week showed US growth of 4.3 per cent annualised in the third quarter and weekly jobless claims of 181,000."
+                                    ],
+                        "context":  "US interest rates influence mortgage costs and the dollar worldwide, which feeds into UK borrowing costs and the pound. The Fed is raising rates in an economy that is growing quickly, which is unusual by recent standards.",
+                        "image":  {
+                                      "caption":  "The Federal Reserve\u0027s Eccles Building in Washington (file photo).",
+                                      "alt":  "Federal Reserve Eccles Building in Washington",
+                                      "url":  "images/2026-12-24-midday/pce.jpg",
+                                      "credit":  "Federalreserve, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Fed governor Michelle Bowman (file photo).",
+                                       "alt":  "Portrait of Michelle Bowman",
+                                       "url":  "images/2026-12-24-midday/pce-2.jpg",
+                                       "credit":  "US Federal Reserve, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Yahoo Finance",
+                                            "url":  "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "helveticosaurus",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "marine reptiles",
+                                     "triassic",
+                                     "fossils"
+                                 ],
+                        "headline":  "Scans Show a 242-Million-Year-Old Marine Reptile Looked Less Fearsome Than Thought",
+                        "deck":  "New 3D scans of Helveticosaurus find twice as many skull bones and suggest fleshy lips hid most of its teeth",
+                        "body":  [
+                                     "Swiss-led researchers have rescanned the crushed skulls of Helveticosaurus zollingeri, a predatory marine reptile from about 242 million years ago, and identified more than twice as many skull bones as before.",
+                                     "The skull was tall and box-shaped, with fleshy lips probably hiding most teeth, rather than the toothy look of older reconstructions."
+                                 ],
+                        "article":  [
+                                        "A team led by Torsten Scheyer of the University of Zurich has published a new description of the skull of Helveticosaurus zollingeri, an unusual Triassic marine reptile. The work appears in Earth and Environmental Science Transactions of the Royal Society of Edinburgh and was reported by Sci.News on 23 December.",
+                                        "The animal lived about 242 million years ago and is known from the Monte San Giorgio area on the Swiss-Italian border. It was more than 2.5 m long, with an incomplete tail, and is known from only four skeletons and one tooth.",
+                                        "The team made high-resolution 3D scans of the crushed skulls and compared them with CT models of related animals, Eusaurosphargis and Palatodonta. They identified more than twice as many skull bones as earlier studies. A bone once labelled as part of the upper jaw turned out to be the jugal, and what had been called the prefrontals were quadrates.",
+                                        "The skull was tall and box-shaped. It had a large front fang, smaller recurved teeth and bulbous, cup-crowned lower teeth, and fleshy lips probably covered most of the teeth. Scheyer said the \u0027Alien\u0027-like toothy appearance seen in older reconstructions \u0027can now be discarded\u0027. The animal resembles a modern leopard seal in some respects, but its nostrils sat on the sides of the skull and it had no large lower fangs.",
+                                        "Where Helveticosaurus belongs in the reptile family tree is still unresolved, because it combines ancestral and specialised features."
+                                    ],
+                        "context":  "Monte San Giorgio is a UNESCO World Heritage fossil site famed for Triassic marine life. The Triassic followed the largest mass extinction on record and saw reptiles return to the seas in new forms.",
+                        "image":  {
+                                      "caption":  "The fossil holotype of Helveticosaurus zollingeri (file photo).",
+                                      "alt":  "Fossil skeleton of Helveticosaurus",
+                                      "url":  "images/2026-12-24-midday/helveticosaurus.png",
+                                      "credit":  "S. N. F. Spiekman \u0026amp; M. D. Ezcurra, CC BY 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Lake Lugano, beside Monte San Giorgio where the fossils were found (file photo).",
+                                       "alt":  "Lake Lugano with mountains",
+                                       "url":  "images/2026-12-24-midday/helveticosaurus-2.jpg",
+                                       "credit":  "MadGeographer, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/paleontology/helveticosaurus-zollingeri-15289.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "peru",
+                        "topic":  "World",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "peru",
+                                     "landslides",
+                                     "el nino",
+                                     "south america"
+                                 ],
+                        "headline":  "Peru Landslide Death Toll Reaches 61 With 60 Missing as El Nino Rains Hit South America",
+                        "deck":  "Buses and cars carrying people home for Christmas were swept away on the Interoceanic Highway in Puno",
+                        "body":  [
+                                     "A landslide near San Gaban in Peru\u0027s Puno region has killed 61 people, with 60 missing, according to civil defence figures reported by Euronews.",
+                                     "Paraguay has declared a 120-day climate catastrophe and 34 miners were trapped in Bolivia as record El Nino rains fall across the region."
+                                 ],
+                        "article":  [
+                                        "Rescuers in Peru are searching for 60 people missing after a landslide near San Gaban, in the southern Puno region, killed 61, according to civil defence figures. The toll rose from 54 to 56 on Wednesday and then to 61, as reported by Euronews and Al Jazeera.",
+                                        "The slide hit the Interoceanic Highway late on Monday and swept away two interprovincial buses, five cars and a minivan, many carrying people home for Christmas. About 2 km of the road is blocked, and 19 homes and about 10 hectares of crops were destroyed. Some 60 people are injured. Rescue teams include 115 military personnel, three helicopters and an aircraft. President Keiko Fujimori cancelled a trip to the United States.",
+                                        "A landslide in Huancavelica five days earlier killed at least 25, according to Al Jazeera. Fujimori has announced a state of emergency for the power grid from 1 January, to last four to five months, and Peru also faces a dengue outbreak.",
+                                        "The rain is part of a wider pattern. Al Jazeera reports that a record El Nino is bringing deadly floods to South America before the climate event\u0027s expected peak. Paraguay\u0027s President Pedro Alliana declared a 120-day nationwide climate catastrophe, with about 70,000 displaced in Asuncion and more than 200,000 nationwide having left or facing evacuation, and at least 25 dead. In Bolivia, 34 gold miners were trapped for more than 30 hours in a mine near Sorata; officials say two died, and at least seven have died in related flooding. The worst-hit areas are Bolivia, Peru, Paraguay and southern Brazil.",
+                                        "The UN\u0027s weather agency said earlier this week that the El Nino would peak in January and remain strong for about three months, so more rain is expected."
+                                    ],
+                        "context":  "El Nino warms the eastern Pacific and tends to bring heavy rain to the western coast of South America. The Andes\u0027 steep slopes make landslides common when soils are saturated.",
+                        "image":  {
+                                      "caption":  "Map of the Interoceanic Highway route through Peru, the road affected by the landslide (file image).",
+                                      "alt":  "Map of the Interoceanic Highway in Peru",
+                                      "url":  "images/2026-12-24-midday/peru.jpg",
+                                      "credit":  "Gaban, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The city of Puno, capital of the region where the landslide struck (file photo).",
+                                       "alt":  "Cityscape of Puno, Peru",
+                                       "url":  "images/2026-12-24-midday/peru-2.jpg",
+                                       "credit":  "Tydence Davis from Las Vegas, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Euronews",
+                                            "url":  "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61"
+                                        },
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wells",
+                        "topic":  "UK",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "hampshire",
+                                     "iron age",
+                                     "roman britain"
+                                 ],
+                        "headline":  "Five Wooden Wells Up to 2,700 Years Old Found on a Hampshire Pipeline Route",
+                        "deck":  "Waterlogged soil preserved axe marks on hollowed oak trunks near Otterbourne",
+                        "body":  [
+                                     "Archaeology South-East has found five well-preserved wooden wells, from the Iron Age and Roman periods, ahead of a £100 million water pipeline between Otterbourne and Southampton.",
+                                     "Radiocarbon dating of one well gives 719 to 396 BC."
+                                 ],
+                        "article":  [
+                                        "Archaeologists working on a major Hampshire pipeline have found five wooden wells from the Iron Age and Roman periods. Archaeology South-East, part of the UCL Institute of Archaeology, made the discovery ahead of construction of the £100 million, 19 km Southampton Link Main between Otterbourne and Southampton, HeritageDaily reported on 23 December.",
+                                        "Radiocarbon dating of one well gives 719 to 396 BC, in the Early Iron Age. Pottery shows the spring was still being used into the Roman period.",
+                                        "Four of the wells were made from hollowed-out oak trunks set in pits, the largest about 70 cm across. One had a ring of stakes for support, and another had been repaired using a wooden shovel blade. The fifth, a Roman well, used a shallow rectangular pit lined with planks and stakes, mostly oak.",
+                                        "Waterlogged, oxygen-poor soil kept the wood intact, and axe marks are still visible. Excavation lead Rachael Geoghegan said it was \u0027rare and exciting to find wooden structures from this time period\u0027. Waterlogged-wood specialist Hannah Street said the wells show how technology developed from the Iron Age to the Roman period.",
+                                        "Dendrochronology, or tree-ring dating, is planned for the Roman well. Pollen, plant remains and soil samples are being analysed to learn about the environment, the activity around the spring and why the wells fell out of use."
+                                    ],
+                        "context":  "Wood normally rots away within years, so structures this old survive only where waterlogging shuts out oxygen. Large infrastructure projects now routinely fund archaeology ahead of construction.",
+                        "image":  {
+                                      "caption":  "A reconstructed Iron Age enclosure at Butser Ancient Farm, Hampshire (file photo, not the excavation).",
+                                      "alt":  "Reconstructed Iron Age enclosure at sunset",
+                                      "url":  "images/2026-12-24-midday/wells.jpg",
+                                      "credit":  "RHB2002, CC BY-SA 4.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "St Matthew\u0027s Church, Otterbourne, in the village where the pipeline starts (file photo).",
+                                       "alt":  "St Matthew\u0027s Church in Otterbourne",
+                                       "url":  "images/2026-12-24-midday/wells-2.jpg",
+                                       "credit":  "Hassocks5489, CC0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "HeritageDaily",
+                                            "url":  "https://www.heritagedaily.com/2026/12/2700-year-old-wooden-wells-unearthed-during-hampshire-pipeline-project/160463"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "paul",
+                        "topic":  "Sport",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "boxing",
+                                     "jake paul",
+                                     "dubai"
+                                 ],
+                        "headline":  "Jake Paul and Cedric Doumbe Separated by Security at Weigh-In Before Christmas Eve Fight in Dubai",
+                        "deck":  "The eight-round cruiserweight bout is topped on the undercard by Chantelle Cameron\u0027s world title rematch against Mikaela Mayer",
+                        "body":  [
+                                     "Jake Paul shoved Cedric Doumbe at the final face-off on Wednesday and security separated the pair before their eight-round cruiserweight fight on Christmas Eve at the Coca-Cola Arena in Dubai.",
+                                     "Paul weighed 200 lb and Doumbe 197.6 lb."
+                                 ],
+                        "article":  [
+                                        "Jake Paul and French kickboxing star Cedric Doumbe had to be separated by security at their weigh-in on Wednesday, Sky Sports reports, ahead of their fight on Thursday 24 December at the Coca-Cola Arena in Dubai. Paul weighed 200 lb and Doumbe 197.6 lb for the eight-round cruiserweight bout, which is on DAZN.",
+                                        "The pair pressed foreheads at the final face-off. Paul then shoved Doumbe back across the stage, and Doumbe charged in before security stepped between them. Doumbe returned and tried to rush Paul again before security pulled him away.",
+                                        "Paul said: \u0027You got handled easy\u0027 and \u0027The talking is done. I didn\u0027t come here to talk, I came here to bang it out.\u0027 Doumbe said: \u0027I\u0027m very calm, I\u0027m very cool\u0027 and, \u0027Don\u0027t be scared, kid, don\u0027t be scared.\u0027",
+                                        "On the undercard, Chantelle Cameron (148.6 lb) fights Mikaela Mayer (149.2 lb) in a 10-round rematch of three-minute rounds. Cameron\u0027s WBO and WBA super-welterweight titles are on the line, and she won the first fight in August. Mayer said she aims to give \u0027the absolute best version of Mikaela Mayer\u0027.",
+                                        "This report was written before the fights took place, so the results are not covered here."
+                                    ],
+                        "context":  "Paul has built a boxing career after becoming a social media star, and fights are often against opponents from other combat sports. Doumbe is a former world kickboxing and bare-knuckle champion.",
+                        "image":  {
+                                      "caption":  "Jake Paul (file photo).",
+                                      "alt":  "Portrait of Jake Paul",
+                                      "url":  "images/2026-12-24-midday/paul.jpg",
+                                      "credit":  "The White House, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Cedric Doumbe (file photo from 2017).",
+                                       "alt":  "Portrait of Cedric Doumbe",
+                                       "url":  "images/2026-12-24-midday/paul-2.jpg",
+                                       "credit":  "Paulblank http://www.postproduktie.nl, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sky Sports",
+                                            "url":  "https://www.skysports.com/boxing/news/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "palintrop",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "palaeontology",
+                                     "birds",
+                                     "dinosaurs",
+                                     "fossils"
+                                 ],
+                        "headline":  "Fossils Reveal a Lost Line of Ground Birds From the Age of Dinosaurs",
+                        "deck":  "A group called the Palintropiformes spread across Asia and North America before dying out 66 million years ago",
+                        "body":  [
+                                     "Fossils from Alberta and Montana show a widespread Late Cretaceous group of land-dwelling birds, the Palintropiformes, which ranged from about 355 g to 4.4 kg in weight.",
+                                     "The group died out in the mass extinction 66 million years ago, and why they vanished while the ancestors of modern birds survived is unknown."
+                                 ],
+                        "article":  [
+                                        "Palaeontologists have identified a previously unrecognised group of Cretaceous birds that lived on the ground across Asia and North America. The study, led by Lauren Wilson of Princeton with Jacob Gardner of the University of Reading, was published in PNAS and reported by Sci.News on 22 December.",
+                                        "The researchers studied fossils from Alberta and Montana, including shoulder, lower-leg, hip-spine and foot bones, along with earlier finds including some from Wyoming. They share features with Apsaravis ukhaana from Mongolia. Together they show a widespread Late Cretaceous group, named the Palintropiformes.",
+                                        "Adult body mass ranged from about 355 g to 4.4 kg, roughly twelvefold. Two or three species may have shared Alberta\u0027s Dinosaur Park Formation. Unlike many close relatives that were tied to shores and seas, these birds lived on land. Unusual shoulders suggest limited flight, and barrel-shaped ankles have no living match.",
+                                        "Gardner said: \u0027These fossils show that this was not an obscure group of prehistoric birds\u0027. The group died out in the mass extinction 66 million years ago. Why they vanished while the ancestors of modern birds survived remains unknown, and the authors call for further research."
+                                    ],
+                        "context":  "Birds are living dinosaurs, and the Late Cretaceous held a much wider variety of birds than survives today. Only a few lineages came through the extinction that ended the age of the dinosaurs.",
+                        "image":  {
+                                      "caption":  "A Cretaceous ground bird, Patagopteryx, from Argentina, a distant relative (file photo).",
+                                      "alt":  "Skeleton of the Cretaceous bird Patagopteryx",
+                                      "url":  "images/2026-12-24-midday/palintrop.jpg",
+                                      "credit":  "FunkMonk, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Dinosaur Provincial Park in Alberta, where some of the fossils come from (file photo).",
+                                       "alt":  "Rock formations in Dinosaur Provincial Park",
+                                       "url":  "images/2026-12-24-midday/palintrop-2.jpg",
+                                       "credit":  "Aacounthingy, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Sci.News",
+                                            "url":  "https://www.sci.news/paleontology/palintropiformes-15285.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "chinatruce",
+                        "topic":  "Business",
+                        "tone":  "neutral",
+                        "tags":  [
+                                     "trade",
+                                     "china",
+                                     "tariffs",
+                                     "us politics"
+                                 ],
+                        "headline":  "US and China Extend Their Trade Truce by Six Months to 10 July",
+                        "deck":  "Beijing pauses rare-earth export controls in return for lower US tariffs, but a chip export bill threatens to reopen the dispute",
+                        "body":  [
+                                     "Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced that the US-China tariff truce, due to expire on 10 January, now runs through 10 July 2027.",
+                                     "The extension \u0027avoids unnecessary disruption to the economy\u0027, their joint statement said."
+                                 ],
+                        "article":  [
+                                        "The United States and China have extended their trade truce by six months. CNBC reports that Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced that the truce, which was due to expire on 10 January, now runs through 10 July. Their joint statement said the extension \u0027avoids unnecessary disruption to the economy\u0027.",
+                                        "President Donald Trump, speaking at a bill signing at Mar-a-Lago, said \u0027both sides will avoid further escalation\u0027 on tariffs and hinted at more trade developments without giving detail. Bessent said Beijing pauses its rare-earth export controls in return for reduced US tariffs.",
+                                        "The original truce was struck by Trump and Chinese President Xi Jinping in October 2025, in the Busan deal, after US tariffs on Chinese goods reached up to 145 per cent. This is the second extension since September.",
+                                        "A complication is a bipartisan export-control bill that has passed Congress. It would limit approvals of advanced AI chip sales to China and press allies on chipmaking equipment. Trump has not committed to signing it and told the Wall Street Journal it could \u0027likely cause a large-scale trade war\u0027. China\u0027s Commerce Ministry has threatened retaliation, and Reuters reports Beijing is weighing broader rare-earth export curbs.",
+                                        "Markets reacted unevenly. Nvidia closed up 4.4 per cent, while rare-earth miners fell: MP Materials ended lower and USA Rare Earth dropped almost 9 per cent. CNBC also reports a dispute inside the administration, with Commerce Secretary Howard Lutnick telling the Senate that Bessent and Greer blocked blacklisting Chinese firms, and Bessent replying that Commerce \u0027has the pen\u0027. It is unclear whether a suspension of a related subsidiary rule, which also expires on 10 January, will be extended."
+                                    ],
+                        "context":  "The US and China are the world\u0027s two largest economies, and tariffs and rare-earth controls have become central bargaining tools. Rare earths are essential for electronics, electric vehicles and defence equipment.",
+                        "image":  {
+                                      "caption":  "US Treasury Secretary Scott Bessent (official portrait).",
+                                      "alt":  "Portrait of Scott Bessent",
+                                      "url":  "images/2026-12-24-midday/chinatruce.jpg",
+                                      "credit":  "U.S. Department of the Treasury, Public domain, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "US Trade Representative Jamieson Greer (official portrait).",
+                                       "alt":  "Portrait of Jamieson Greer",
+                                       "url":  "images/2026-12-24-midday/chinatruce-2.jpg",
+                                       "credit":  "Office of the United States Trade Representative, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "CNBC",
+                                            "url":  "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "lagarma",
+                        "topic":  "Science \u0026 Tech",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "prehistory",
+                                     "ice age",
+                                     "spain"
+                                 ],
+                        "headline":  "Ice Age Cave Home in Spain Was Kept Tidy Around a Hearth, 3D Mapping Shows",
+                        "deck":  "Researchers recorded the positions of more than 4,600 bones, tools and ornaments at La Garma without digging",
+                        "body":  [
+                                     "Researchers mapped the 3D position of more than 4,600 bones, tools and ornaments in a roughly 5 square metre Magdalenian dwelling in La Garma cave, northern Spain, used about 17,800 years ago.",
+                                     "Heat maps show butchery clustered around the fire, with bulky debris pushed to the edges."
+                                 ],
+                        "article":  [
+                                        "A study in PLOS One has reconstructed daily life in an Ice Age dwelling in La Garma cave in Cantabria, Spain, without excavating it. The work, by Portero and colleagues, was reported by Phys.org on 23 December.",
+                                        "The dwelling, called Structure I-A in the cave\u0027s Lower Gallery, covers roughly 5 square metres. It was used between about 15,800 and 15,200 BC, in the Magdalenian period, and was sealed when the cave entrance collapsed, which preserved the floor. The researchers recorded the 3D position of more than 4,600 bones, tools and ornaments in place.",
+                                        "Red deer made up nearly 68 per cent of identified bone fragments. Mammals were about 95 per cent of the 4,057 identifiable remains. Whole red deer were brought into the cave, but of horses only the meat- and marrow-rich parts were carried in.",
+                                        "Heat maps show butchery and marrow-cracking clustered around the fire, with bulky debris pushed to the edges. The authors infer that the south-eastern part of the floor was kept clear, suggesting people organised the space deliberately.",
+                                        "Ornaments included beads made from perforated wild-dog and ibex teeth and notched marine shells. Working without excavation also leaves the site available for future researchers using better methods."
+                                    ],
+                        "context":  "The Magdalenian culture produced some of Europe\u0027s best-known cave art, including Altamira, not far from La Garma. Living floors that survive intact are rare, so they give an unusually direct picture of how people used space.",
+                        "image":  {
+                                      "caption":  "The hillside at La Garma, Cantabria, site of the cave (file photo).",
+                                      "alt":  "Wooded hillside at La Garma in Cantabria",
+                                      "url":  "images/2026-12-24-midday/lagarma.jpg",
+                                      "credit":  "Mario modesto, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "A Magdalenian-era polychrome bison from the nearby Altamira cave (file photo).",
+                                       "alt":  "Painted bison on the ceiling of Altamira cave",
+                                       "url":  "images/2026-12-24-midday/lagarma-2.jpg",
+                                       "credit":  "Museo de Altamira y D. Rodríguez, CC BY-SA 3.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-ice-age-reveal-life-la.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "wallace",
+                        "topic":  "Politics",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "russia",
+                                     "uk politics",
+                                     "ben wallace",
+                                     "defence"
+                                 ],
+                        "headline":  "Russia Puts Former UK Defence Secretary Sir Ben Wallace on Trial in His Absence",
+                        "deck":  "A Moscow military court heard a charge of \u0027assisting terrorist activity\u0027; Wallace calls it intimidation",
+                        "body":  [
+                                     "The Telegraph reports that Sir Ben Wallace was put on trial in absentia at Moscow\u0027s 2nd Western District Military Court on 24 December on a charge of \u0027assisting terrorist activity\u0027.",
+                                     "Wallace said: \u0027I won\u0027t be turning up in court in Moscow tomorrow for this nonsense.\u0027"
+                                 ],
+                        "article":  [
+                                        "Sir Ben Wallace, who was UK defence secretary from 2019 to 2023, has been summoned to a Russian court on a terrorism charge. The Telegraph understands the hearing was set for 10am Moscow time on Thursday 24 December at Moscow\u0027s 2nd Western District Military Court, with the trial held in his absence. The outcome of the hearing was not reported.",
+                                        "The charge is \u0027assisting terrorist activity\u0027 under article 205.1 of the Russian criminal code, which carries a penalty of 8 to 15 years, with or without a fine, or life. Wallace is not named in the papers but says he understands they refer to him, and the papers do not say which part of the offence applies.",
+                                        "It follows an in-absentia arrest warrant issued in May for \u0027justifying terrorism\u0027, linked to remarks he made at the Warsaw Security Forum last September about \u0027choke the life out of\u0027 Crimea and smashing the Kerch Bridge. Russia has issued warrants for nearly 200 Western politicians and officials.",
+                                        "Wallace called it a \u0027desperate attempt\u0027 to escalate a war Russia is losing. He said: \u0027I won\u0027t be turning up in court in Moscow tomorrow for this nonsense.\u0027 On Radio 4 he called it \u0027intimidation\u0027. He supports the calls for a ceasefire but says Vladimir Putin shows no sign of compromise.",
+                                        "The Telegraph links the timing to the war: Ukraine has hit the rail section of the Kerch Bridge more than 20 times in the last week, and Russia has suspended long-distance rail traffic over it. Prime Minister Andy Burnham has been criticised by some for telling the G20 that Britain did not seek a \u0027strategic defeat\u0027 for Russia."
+                                    ],
+                        "context":  "Russia has increasingly used in-absentia prosecutions against foreign critics of the war. Such cases have no practical effect on people outside Russia but can lead to travel and extradition constraints.",
+                        "perspectives":  "Russia treats statements supporting Ukrainian strikes on Crimea as justifying terrorism. Wallace and the UK press say the charge is political intimidation. The UK government\u0027s position is that Russia is the aggressor in a war that began with its 2022 invasion.",
+                        "image":  {
+                                      "caption":  "The Ministry of Defence building in London, which Wallace led as Defence Secretary (file photo).",
+                                      "alt":  "Ministry of Defence main building in London",
+                                      "url":  "images/2026-12-24-midday/wallace.jpg",
+                                      "credit":  "Harland Quarrington, OGL v1.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Satellite image of the Kerch Strait, crossed by the Kerch Bridge named in the case (file photo).",
+                                       "alt":  "Satellite image of the Kerch Strait",
+                                       "url":  "images/2026-12-24-midday/wallace-2.jpg",
+                                       "credit":  "NASA, Public domain, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Telegraph (via Yahoo News UK)",
+                                            "url":  "https://uk.news.yahoo.com/russia-charges-wallace-terrorism-224644677.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "devon",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "nature",
+                                     "rewilding",
+                                     "devon",
+                                     "woodland"
+                                 ],
+                        "headline":  "Devon Wildlife Trust Plans 39,000 Trees to Restore Rainforest on Exmoor",
+                        "deck":  "The charity has first option on 50 hectares at Muxworthy and is trying to raise £150,000",
+                        "body":  [
+                                     "Devon Wildlife Trust has first option on 50 hectares at Muxworthy in Exmoor national park and is trying to raise £150,000 to buy it.",
+                                     "If it succeeds it would plant about 39,000 native trees on half the site and leave the other half to develop naturally."
+                                 ],
+                        "article":  [
+                                        "A Devon conservation charity wants to turn a patch of Exmoor into temperate rainforest. Devon Wildlife Trust has first option on 50 hectares (123 acres) at Muxworthy, 11 miles east of Barnstaple, and is trying to raise £150,000 to buy the site and avoid what it calls \u0027unsympathetic management\u0027, according to the Guardian.",
+                                        "If the purchase goes ahead, the trust would plant about 39,000 native oak, birch, rowan, willow and hazel trees on half of the land. The other half would be left to \u0027decide its own course\u0027, developing meadows, scrub and wet moorland. The site already hosts barn owls, butterflies, wildflowers and songbirds.",
+                                        "The trust says the UK has lost 95 per cent of its temperate rainforest. What remains is found mainly in the south-west of England, west Wales, Cumbria, western Scotland and parts of Ireland. A recent study found that restoring such forests in the uplands could cut downstream flood risk by intercepting rainwater and releasing it slowly.",
+                                        "The trust\u0027s appeal says: \u0027Together we can turn Muxworthy into a vital haven where wildlife doesn\u0027t just survive but thrives.\u0027 It points to a precedent at Bowden Pillars near Totnes, where it planted 17,000 trees with Aviva, communities and volunteers. Separately, the Dartmoor Nature Alliance has called for the temperate rainforest in that national park to be doubled.",
+                                        "The project depends on the fundraising succeeding, and the report gives no deadline."
+                                    ],
+                        "context":  "Temperate rainforest, sometimes called Atlantic or Celtic rainforest, thrives where the climate is mild and wet, and is rich in mosses, lichens and ferns. It is one of Britain\u0027s rarest habitats.",
+                        "image":  {
+                                      "caption":  "Exmoor, where the Muxworthy site lies (file photo).",
+                                      "alt":  "Hillside landscape on Exmoor",
+                                      "url":  "images/2026-12-24-midday/devon.jpg",
+                                      "credit":  "Kevin Young, CC BY-SA 2.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Temperate rainforest in Windy Bay (file photo of a comparable habitat).",
+                                       "alt":  "Temperate rainforest with moss-covered trees",
+                                       "url":  "images/2026-12-24-midday/devon-2.jpg",
+                                       "credit":  "Sam Beebe, CC BY 2.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "The Guardian (via Yahoo News UK)",
+                                            "url":  "https://uk.news.yahoo.com/charity-plans-restore-devon-rainforest-110004372.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "moche",
+                        "topic":  "Culture",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "archaeology",
+                                     "peru",
+                                     "moche",
+                                     "history"
+                                 ],
+                        "headline":  "Moche Pottery Shows a Ritual Figure Changing From Male Warrior to Female Priestess",
+                        "deck":  "A study of all 18 known \u0027Burial Ceremony\u0027 vessels points to a rise in women\u0027s power in Peru around AD 650",
+                        "body":  [
+                                     "Two archaeologists studied all 18 known Moche vessels showing the \u0027Burial Ceremony\u0027 and found the central figure, the Kneeler, shifts from a male warrior to a woman in a net shirt.",
+                                     "They link the change to the rise of women in rich Late Moche tombs at San Jose de Moro."
+                                 ],
+                        "article":  [
+                                        "A new study in Latin American Antiquity argues that a key figure on ancient Peruvian pottery changed gender over time. Luis Jaime Castillo Butters of the Pontifical Catholic University of Peru and Luis Armando Muro Ynonan of the Field Museum in Chicago examined all 18 known Moche vessels showing the \u0027Burial Ceremony\u0027. Phys.org reported the work on 23 December.",
+                                        "Earlier studies had concentrated on the same seven vessels and ignored 11 more found in the past 50 years. The ritual figure called the Kneeler had long been assumed to be male. Three vessels are in the South Moche style, about AD 640 to 790, and 15 are Late Moche, about AD 655 to 855. Most come from San Jose de Moro, an elite cemetery in the Jequetepeque Valley.",
+                                        "On the early vessels the Kneeler sits cross-legged in a crescent-and-bird headdress, a male symbol. On later ones the figure has a curved posture and wears a feminine net shirt.",
+                                        "The ceremony has four scenes whose order is uncertain: a woman being sacrificed to vultures, conch shells being presented to the Kneeler, an assembly of women and animal-like creatures watching a coffin lowered into a tomb, and a masked coffin. The authors suggest it may depict a rite of becoming an ancestor.",
+                                        "They say the shift mirrors the growing importance of women in Late Moche society, noting that most of the richest tombs at the site are female. In their words, \u0027a shift had happened toward female power\u0027. They stress limits: it is not known how or why women gained power, only about 10 per cent of the site has been excavated after 30 years, and much has been looted."
+                                    ],
+                        "context":  "The Moche civilisation flourished on Peru\u0027s north coast from roughly AD 100 to 800 and left detailed ceramics that serve as a visual record of ritual and warfare, since it had no known writing.",
+                        "image":  {
+                                      "caption":  "A Moche warrior pot in the British Museum (file photo).",
+                                      "alt":  "Moche ceramic warrior vessel",
+                                      "url":  "images/2026-12-24-midday/moche.jpg",
+                                      "credit":  "BabelStone, CC BY-SA 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Huaca de la Luna, a major Moche temple in Peru (file photo).",
+                                       "alt":  "Huaca de la Luna Moche temple",
+                                       "url":  "images/2026-12-24-midday/moche-2.jpg",
+                                       "credit":  "Joel Takv, CC BY-SA 2.5, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-ancient-moche-pottery-ritual-figure.html"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "eurovision",
+                        "topic":  "Culture",
+                        "tone":  "negative",
+                        "tags":  [
+                                     "eurovision",
+                                     "music",
+                                     "gaza",
+                                     "spain"
+                                 ],
+                        "headline":  "Spain Withdraws From Eurovision 2027 Over Israel\u0027s Participation, Joining Ireland and the Netherlands",
+                        "deck":  "Broadcaster RTVE says the decision is over Gaza; Israel\u0027s president says Israel deserves to be represented on every stage",
+                        "body":  [
+                                     "Spanish broadcaster RTVE says Spain will skip Eurovision 2027, in Bulgaria in May, for a second year over Israel\u0027s participation.",
+                                     "Spain is the third country to boycott next year\u0027s contest, after Ireland and the Netherlands."
+                                 ],
+                        "article":  [
+                                        "Spain will not take part in Eurovision for a second consecutive year, its broadcaster RTVE has announced, according to Al Jazeera. RTVE head Jose Pablo Lopez called Israel\u0027s participation \u0027deeply painful\u0027. Al Jazeera frames the move as a protest against Israel\u0027s war in Gaza.",
+                                        "Spain is the third country to boycott the 2027 contest, after Ireland, which announced its withdrawal in September, and the Netherlands, which reversed an earlier decision in October. Iceland and Slovenia, which boycotted the 2026 contest, have not yet said whether they will take part in 2027. The contest is due in Bulgaria in May. Amnesty International Spain welcomed the Spanish decision.",
+                                        "Israel\u0027s President Isaac Herzog said Israel \u0027deserves to be represented on every stage\u0027. According to Al Jazeera, Foreign Minister Yair Lapid wants a diplomatic reset with Europe and said boycotts end today.",
+                                        "The decision comes during a period of political change in Spain. Pedro Sanchez is a caretaker prime minister after last month\u0027s snap election, which the conservative People\u0027s Party won with 134 seats, to the Socialists\u0027 116 and Vox\u0027s 52. Vox says it will back the PP\u0027s Alberto Nunez Feijoo as prime minister, though a coalition is undecided, and Feijoo is expected to take over in the new year.",
+                                        "Al Jazeera\u0027s article describes the siege of Gaza as being in its fourth year and cites a UN commission that concluded genocide in September 2025; Israel rejects that characterisation, and Netanyahu faces an International Criminal Court warrant."
+                                    ],
+                        "context":  "Eurovision is run by the European Broadcasting Union, whose members choose whether to compete. Spain is one of the contest\u0027s \u0027Big Five\u0027 main funders, so its absence has financial as well as cultural impact.",
+                        "perspectives":  "Broadcasters that have withdrawn say they cannot take part while Israel competes during the war in Gaza. The European Broadcasting Union and Israel say the contest should remain apolitical and that Israel should not be excluded. Israel\u0027s government says it deserves representation.",
+                        "image":  {
+                                      "caption":  "The St Jakobshalle in Basel, venue of Eurovision 2025 (file photo).",
+                                      "alt":  "St Jakobshalle arena in Basel, Eurovision 2025 venue",
+                                      "url":  "images/2026-12-24-midday/eurovision.jpg",
+                                      "credit":  "MrSilesian, CC0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "The TVE building in Madrid, part of broadcaster RTVE (file photo).",
+                                       "alt":  "RTVE television building",
+                                       "url":  "images/2026-12-24-midday/eurovision-2.jpg",
+                                       "credit":  "Robert, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Al Jazeera",
+                                            "url":  "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "rockdust",
+                        "topic":  "Environment",
+                        "tone":  "positive",
+                        "tags":  [
+                                     "climate",
+                                     "farming",
+                                     "carbon capture",
+                                     "geology"
+                                 ],
+                        "headline":  "Spreading Rock Dust on Farm Fields Can Still Remove CO2 Despite Acid Fertilisers, Study Finds",
+                        "deck":  "Penn State stream measurements show acids cut uptake by 12 to 22 per cent, but there was no net release of carbon",
+                        "body":  [
+                                     "Penn State researchers found that enhanced rock weathering still drew down carbon dioxide even where acid fertilisers and acid rain reduced its effect.",
+                                     "Acids cut the drawdown by 12 per cent for limestone and 22 per cent for silicate rocks, with no evidence of net release."
+                                 ],
+                        "article":  [
+                                        "A Penn State study suggests that adding crushed rock to farmland can still remove carbon dioxide from the atmosphere even when fertilisers are acidic. The work, led by Susan Brantley, was published in the Journal of Geophysical Research: Biogeosciences and reported by Phys.org on 23 December.",
+                                        "Enhanced rock weathering involves spreading crushed rock, such as limestone or silicate rock, on fields so that it reacts with rainwater and carbon dioxide, locking carbon into dissolved form that washes to the sea. One concern has been that strong acids from nitrogen fertilisers and acid rain could release the carbon again.",
+                                        "The team tested this by measuring stream chemistry across the 65 square mile Shaver\u0027s Creek watershed, sampling on seven dates. They found acids cut CO2 drawdown by 12 per cent for limestone and 22 per cent for silicate rocks compared with natural conditions. They found no evidence of net CO2 release.",
+                                        "One sample showed limestone reprecipitating downstream, which could cancel some of the uptake from limestone, though the extent is unproven. Jason Kaye said strong acids \u0027didn\u0027t turn these systems into a source of CO2\u0027.",
+                                        "The study is a measurement of one watershed rather than a full carbon audit of the technique, and it does not address cost or the energy needed to crush and transport rock."
+                                    ],
+                        "context":  "Enhanced weathering is one of several proposed ways to remove carbon dioxide from the air. Researchers are still testing how much it can deliver in the real world, outside laboratory conditions.",
+                        "image":  {
+                                      "caption":  "Agricultural lime being spread on a farm (file photo).",
+                                      "alt":  "Farm equipment spreading lime on a field",
+                                      "url":  "images/2026-12-24-midday/rockdust.jpg",
+                                      "credit":  "Ronald Charles Blackmore, CC BY 3.0, via Wikimedia Commons"
+                                  },
+                        "image2":  {
+                                       "caption":  "Limestone landscape at El Torcal, Spain (file photo).",
+                                       "alt":  "Limestone formations at El Torcal",
+                                       "url":  "images/2026-12-24-midday/rockdust-2.jpg",
+                                       "credit":  "Fernando Domínguez Cerejido, CC BY-SA 4.0, via Wikimedia Commons"
+                                   },
+                        "sources":  [
+                                        {
+                                            "name":  "Phys.org",
+                                            "url":  "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+                                        }
+                                    ]
+                    }
+                ],
+    "briefs":  [
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "Labour MP Al Carns Says Theft of His Medals Days Before Christmas \u0027Looks Like a Targeted Job\u0027",
+                       "text":  "Al Carns said the burglary of his home, in which his military medals were taken, appears targeted. A Tory peer has offered a £50,000 reward for their return.",
+                       "source":  {
+                                      "name":  "Evening Standard (via Yahoo News UK)",
+                                      "url":  "https://uk.news.yahoo.com/al-carns-says-theft-medals-101822130.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "negative",
+                       "headline":  "New Year\u0027s Eve Tube Strike Goes Ahead as TfL Warns of \u0027Significant Disruption\u0027",
+                       "text":  "The TSSA union\u0027s 24-hour walkout on 31 December will disrupt two lines, according to Transport for London. Business leaders have criticised the timing.",
+                       "source":  {
+                                      "name":  "Evening Standard (via Yahoo News UK)",
+                                      "url":  "https://uk.news.yahoo.com/why-tube-strike-eve-shock-125315389.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "Thieves Jailed After Using AirTags to Track and Steal Luxury Cars",
+                       "text":  "A gang that placed tracking tags on high-value vehicles and then stole them has been jailed, the Telegraph reports.",
+                       "source":  {
+                                      "name":  "The Telegraph (via Yahoo News UK)",
+                                      "url":  "https://uk.news.yahoo.com/thieves-jailed-using-airtags-steal-135025220.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "neutral",
+                       "headline":  "More Than 100 MPs Earn a Total of £8 Million From Second Jobs",
+                       "text":  "The Guardian reports that over 100 MPs have outside earnings totalling about £8 million, according to a review of the register of interests.",
+                       "source":  {
+                                      "name":  "The Guardian (via Yahoo News UK)",
+                                      "url":  "https://uk.news.yahoo.com/more-100-mps-earn-total-180038912.html"
+                                  }
+                   },
+                   {
+                       "topic":  "UK",
+                       "tone":  "positive",
+                       "headline":  "Christmas Supermoon Is the Biggest in Nine Years, Evening Standard Says",
+                       "text":  "The Cold Moon will appear as the largest supermoon in nine years over London on Christmas night, according to the Evening Standard.",
+                       "source":  {
+                                      "name":  "Evening Standard (via Yahoo News UK)",
+                                      "url":  "https://uk.news.yahoo.com/christmas-supermoon-best-time-see-174526641.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Environment",
+                       "tone":  "positive",
+                       "headline":  "Severn Trent Water to Fund £1.3 Million of West Midlands River Restoration",
+                       "text":  "The Environment Agency says its investigations into two sewage discharge incidents have resulted in £1.3 million for river work.",
+                       "source":  {
+                                      "name":  "GOV.UK",
+                                      "url":  "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Finland Shoots Down an Unidentified Drone and Investigates Suspected Airspace Violation",
+                       "text":  "A Finnish Air Force F/A-18 Hornet downed an unmanned aerial vehicle near Pihtipudas in Central Finland, Al Jazeera reports. The country is investigating the incident.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Chile Shuts Anglo American\u0027s Los Bronces Copper Mine After Repeated Acid Discharges",
+                       "text":  "Chile\u0027s Ministry of Mining ordered the mine closed until it meets four safety requirements. Repeated discharges into a Mapocho River tributary contaminated Santiago\u0027s drinking water, Al Jazeera reports.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "negative",
+                       "headline":  "Runaway Bus Hits at Least 45 Vehicles on Singapore Expressways",
+                       "text":  "Police fatally shot the driver about two hours after the crashes on the CTE and BKE, and at least 20 people were injured. The Straits Times reports no evidence of a terror act.",
+                       "source":  {
+                                      "name":  "The Straits Times",
+                                      "url":  "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Kenya Declares Its Ebola Outbreak Over After a 42-Day Countdown",
+                       "text":  "The Ministry of Health made the declaration after 42 days with no new infections, according to Reuters and DW.",
+                       "source":  {
+                                      "name":  "Reuters",
+                                      "url":  "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "Malaysia\u0027s Anwar Keeps a Majority After UMNO\u0027s Barisan Nasional Quits His Government",
+                       "text":  "About 126 of 218 MPs back Anwar Ibrahim after Barisan Nasional withdrew. King Sultan Ibrahim told resigning ministers to stay on, and UMNO holds a special assembly on 9 January.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead"
+                                  }
+                   },
+                   {
+                       "topic":  "World",
+                       "tone":  "neutral",
+                       "headline":  "International Stabilisation Force to Deploy in Gaza by February, Board of Peace Official Says",
+                       "text":  "Senior adviser Gruenbaum said Hamas must demilitarise and that the diplomatic pathway has a \u0027concrete timeline\u0027, Al Jazeera reports.",
+                       "source":  {
+                                      "name":  "Al Jazeera",
+                                      "url":  "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "positive",
+                       "headline":  "Costco Cuts Prices After a $489 Million Tariff Refund",
+                       "text":  "The retailer says it is lowering prices after receiving a $489 million refund of tariffs, according to Yahoo Finance.",
+                       "source":  {
+                                      "name":  "Yahoo Finance",
+                                      "url":  "https://finance.yahoo.com/economy/policy/articles/costco-says-lowering-prices-489-101401783.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Business",
+                       "tone":  "negative",
+                       "headline":  "Bitcoin Rebounds Above $48,000 but Is Down Nearly 50 Per Cent for the Year",
+                       "text":  "The cryptocurrency rose between 2.6 and 4 per cent on Thursday, according to Yahoo Finance and CNBC.",
+                       "source":  {
+                                      "name":  "Yahoo Finance",
+                                      "url":  "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-48-000-111344547.html"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "neutral",
+                       "headline":  "Tomasson Named Norwich Boss as Ipswich Talks With Anthony Barry Collapse",
+                       "text":  "Jon Dahl Tomasson was appointed Norwich City head coach until the end of the season. Ipswich failed to agree terms with England assistant Anthony Barry as they look for a successor to Gary O\u0027Neil.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/football/news/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor"
+                                  }
+                   },
+                   {
+                       "topic":  "Sport",
+                       "tone":  "positive",
+                       "headline":  "Jake Fraser-McGurk Hits the Fastest Big Bash Century",
+                       "text":  "The Australian batter set the record on 22 December, and Ben Stokes took his first Big Bash wicket for Adelaide Strikers the next day, Sky Sports reports.",
+                       "source":  {
+                                      "name":  "Sky Sports",
+                                      "url":  "https://www.skysports.com/cricket/video/13627023/big-bash-ben-stokes-claims-first-wicket-for-adelaide-strikers-and-its-cameron-bancroft"
+                                  }
+                   },
+                   {
+                       "topic":  "Health",
+                       "tone":  "positive",
+                       "headline":  "Statins Linked to Fewer Heart Events in High-Risk Adults Under 40",
+                       "text":  "A study of nearly 20,000 high-risk adults under 40 found regular statin use was linked to fewer major cardiovascular events over five years.",
+                       "source":  {
+                                      "name":  "ScienceDaily",
+                                      "url":  "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+                                  }
+                   },
+                   {
+                       "topic":  "Science \u0026 Tech",
+                       "tone":  "positive",
+                       "headline":  "Chinese Team Develops an Edible Battery Shaped Like a Noodle",
+                       "text":  "The researchers say it could one day power devices such as pacemakers and gastric stimulators, according to Tech Xplore.",
+                       "source":  {
+                                      "name":  "Tech Xplore",
+                                      "url":  "https://techxplore.com/news/2026-12-swallowing-edible-battery-noodle-day.html"
+                                  }
+                   }
+               ]
+}
