@@ -1,893 +1,964 @@
 {
-    "date":  "2026-12-23",
+    "date":  "2026-12-24",
     "facts":  [
                   {
-                      "id":  "godwit-nonstop-flight",
-                      "category":  "Nature",
-                      "title":  "A four-month-old bird flew about 13,500 km non-stop from Alaska to Tasmania",
-                      "fact":  "In October 2022 a juvenile bar-tailed godwit, tracked by satellite tag, flew from Alaska to Tasmania in roughly 11 days without landing, the longest non-stop flight ever recorded for a bird.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Bar-tailed godwits breed in Alaska and spend the southern summer in New Zealand and Australia. Rather than hop along the coast of Asia, they fly straight across the Pacific. In 2022, researchers tracking a young bird, tagged B6, saw it leave the Yukon-Kuskokwim Delta on 13 October and reach Tasmania on 24 October, covering about 13,500 km. Reports vary slightly on the distance, and the figure had not been peer reviewed when announced, so it is best treated as a provisional record.",
-                                                              "Before this, the best documented flight was around 12,000 km, also by a godwit. The birds do not eat, drink or sleep in the usual way on the journey."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Before departure the godwits fatten up massively and even shrink their digestive organs to save weight, turning themselves into flying fuel tanks. They also appear to sleep with one half of the brain at a time. The flight shows how far biology can be pushed, and it warns conservationists that these birds depend on a few key refuelling sites. If the mudflats where they feed are lost, there is no stopping place along the way to fall back on."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "ABC News: godwit flies from Alaska to Tasmania",
-                                          "url":  "https://www.abc.net.au/news/2022-10-27/bar-tailed-godwit-breaking-world-record-longest-nonstop-flight/101583748"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Bar-tailed godwit",
-                                          "url":  "https://en.wikipedia.org/wiki/Bar-tailed_godwit"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "slime-mould-tokyo-rail",
-                      "category":  "Nature",
-                      "title":  "A brainless slime mould designed a rail network almost as efficient as Tokyo\u0027s",
-                      "fact":  "In a 2010 experiment, the yellow slime mould Physarum polycephalum, set loose on a map with oat flakes marking the cities around Tokyo, grew a network of tubes comparable to the real rail system.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Japanese researchers led by Atsushi Tero placed oat flakes on a damp surface in positions matching the cities of the Tokyo area, then placed the slime mould on the spot for Tokyo. Slime moulds are single, giant cells with no brain or nerves. Over about a day the organism spread out, found the food, and then thinned away the weaker connections while thickening the busiest ones.",
-                                                              "The result was published in the journal Science in 2010. The mould\u0027s network matched the real railway in efficiency, cost and resilience to broken links."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The mould follows a simple rule: tubes that carry more flow grow thicker, and those that carry little shrink. That feedback is a type of computing that engineers can copy. The team turned it into an algorithm for designing networks, with possible uses in transport, power grids and communications. It is also a reminder that intelligent-looking behaviour does not always need a brain. A caveat: the mould did not beat human planners on every measure, it simply came close with no planning at all."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Physarum polycephalum",
-                                          "url":  "https://en.wikipedia.org/wiki/Physarum_polycephalum"
-                                      },
-                                      {
-                                          "name":  "Science (2010): Rules for biologically inspired adaptive network design",
-                                          "url":  "https://www.science.org/doi/10.1126/science.1177894"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "radium-girls-workplace-safety",
-                      "category":  "History",
-                      "title":  "Factory women who licked glowing paint brushes changed workplace safety law",
-                      "fact":  "In the 1910s and 20s, young women painting watch dials with radium paint in the US were told to point their brushes with their lips, and many fell fatally ill; their court cases helped establish workers\u0027 rights.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "Radium-based paint glowed in the dark, so it was used on watch and clock dials and, during the First World War, on military instruments. At firms such as the United States Radium Corporation in New Jersey, women were told the paint was harmless and shaped the tips of their brushes with their lips. Many swallowed radium daily. Over the following years numerous workers developed anaemia, jaw and bone disease and cancers.",
-                                                              "Companies denied responsibility for years, and some delayed legal cases by pointing to technicalities."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "A group of women in Orange, New Jersey sued in 1927 and received a settlement. Later cases, including that of Catherine Wolfe Donohue in the 1930s, helped establish that employers could be held responsible for occupational illness. The affair fed into stronger radiation safety standards, and the studies of the women are still used by scientists to understand radiation\u0027s effects on the body. It is a landmark in the history of occupational health."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Radium Girls",
-                                          "url":  "https://en.wikipedia.org/wiki/Radium_Girls"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "first-folio-saved-plays",
-                      "category":  "Culture",
-                      "title":  "Without the First Folio, half of Shakespeare\u0027s plays might have been lost",
-                      "fact":  "About 18 of Shakespeare\u0027s 36 plays in the 1623 First Folio, including Macbeth and The Tempest, had never been printed before it appeared.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Shakespeare died in 1616. During his lifetime about half of his plays appeared in cheap single-play editions known as quartos, often of variable quality. Plays were seen as performance scripts rather than literature. Seven years after his death, two fellow actors and friends from his company, John Heminges and Henry Condell, gathered 36 plays into one large volume, the First Folio.",
-                                                              "It is thought that around 750 copies were printed, and some 230 or so survive today."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Roughly 18 plays appear in print for the first time in the Folio, including Macbeth, Twelfth Night, Julius Caesar, As You Like It and The Tempest. Had the manuscripts stayed in the theatre, fire, damage or neglect could have claimed them; the Globe itself burned down in 1613. The Folio also shaped Shakespeare\u0027s reputation as a serious author. One caveat is that scholars still debate how closely the printed texts match what was performed."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: First Folio",
-                                          "url":  "https://en.wikipedia.org/wiki/First_Folio"
-                                      },
-                                      {
-                                          "name":  "British Library: Shakespeare\u0027s First Folio",
-                                          "url":  "https://www.bl.uk/collection-items/shakespeares-first-folio"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "lunar-laser-ranging",
+                      "id":  "earthrise-christmas-eve-1968",
                       "category":  "Space",
-                      "title":  "Scientists still bounce lasers off mirrors left on the Moon by Apollo astronauts",
-                      "fact":  "Reflectors placed on the Moon by Apollo 11, 14 and 15 are still used to measure the Earth-Moon distance to within millimetres.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "The retroreflectors are panels of small corner-cube prisms that send light straight back to where it came from. Observatories on Earth fire short laser pulses at them and time the round trip. Because light\u0027s speed is known, the time gives the distance. Very few photons return, perhaps one in many billions, but modern equipment can detect them. Soviet Lunokhod rovers also carried reflectors.",
-                                                              "Dust and wear have reduced the returns over the decades, but the Apollo arrays still work."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Decades of measurements show the Moon is moving away from us at about 3.8 cm a year, and they have helped test Einstein\u0027s general relativity to a high degree of precision. They also reveal that the Moon has a partly liquid interior. It is rare for equipment from the 1960s to remain at the cutting edge of research for more than half a century."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Lunar Laser Ranging experiment",
-                                          "url":  "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment"
-                                      },
-                                      {
-                                          "name":  "NASA: Lunar Laser Ranging",
-                                          "url":  "https://www.nasa.gov/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "hedy-lamarr-patent",
-                      "category":  "History",
-                      "title":  "Hollywood star Hedy Lamarr co-patented a frequency-hopping radio system in 1942",
-                      "fact":  "Actress Hedy Lamarr and composer George Antheil patented a \u0027secret communication system\u0027 that switched radio frequencies to avoid jamming, though the claim that it gave us Wi-Fi is an exaggeration.",
+                      "title":  "On Christmas Eve 1968, an unplanned photo of Earth changed how we see our planet",
+                      "fact":  "The famous \u0027Earthrise\u0027 photograph was taken on 24 December 1968 by the Apollo 8 crew as they came round the Moon. It was not on the mission schedule.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Lamarr, an Austrian-born film star, was also a keen inventor. During the Second World War she worked with Antheil on a way of guiding torpedoes by radio without enemy jamming. Their idea was for transmitter and receiver to hop between frequencies in a synchronised pattern, controlled by punched paper rolls like those in a player piano. The US granted the patent in 1942.",
-                                                              "The navy did not adopt it at the time."
+                                                              "Apollo 8 was the first crewed mission to leave Earth orbit and circle the Moon. On 24 December 1968, on the fourth lunar orbit, Frank Borman, Jim Lovell and William Anders came round from the far side and saw Earth rising above the grey horizon. Nobody had planned a photograph of it: the crew were meant to be photographing the lunar surface for future landing sites.",
+                                                              "The astronauts scrambled for a camera and a colour film magazine. The best-known colour frame is catalogued by NASA as AS08-14-2383 and is usually credited to Anders, although Borman always claimed he took the first, black-and-white frame himself, so even the authorship has a small dispute attached."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Frequency hopping later became an important military technique, and the same broad family of ideas, spread spectrum, appears in some modern wireless systems such as Bluetooth. It is often claimed that Lamarr invented Wi-Fi, and that goes too far: Wi-Fi was developed by many people, and later engineers worked from other ideas. Still, she and Antheil were honoured late in life for their foresight, and Lamarr entered the National Inventors Hall of Fame in 2014."
+                                                              "Until then, most people had never seen their planet as a small, fragile-looking world hanging in black space. The image is widely credited with feeding the environmental movement of the early 1970s, and it has been called one of the most influential environmental photographs ever taken.",
+                                                              "That same evening the crew read from the Book of Genesis in a live broadcast watched by one of the largest television audiences of the time. It is a fitting story for Christmas Eve: a mission to look at the Moon ended up being remembered for what it showed us about home."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Hedy Lamarr",
-                                          "url":  "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+                                          "name":  "NASA Science: Apollo 8\u0027s Iconic Earthrise",
+                                          "url":  "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/"
                                       },
                                       {
-                                          "name":  "Wikipedia: Frequency-hopping spread spectrum",
-                                          "url":  "https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum"
+                                          "name":  "Smithsonian National Air and Space Museum: Earthrise from Apollo 8",
+                                          "url":  "https://airandspace.si.edu/multimedia-gallery/image/earthrisejpg"
                                       }
                                   ]
                   },
                   {
-                      "id":  "caffeine-six-hours-sleep",
-                      "category":  "Life Pro Tip",
-                      "title":  "Coffee six hours before bed can still cost you about an hour of sleep",
-                      "fact":  "A small 2013 sleep-lab study found that a strong dose of caffeine taken six hours before bedtime measurably cut sleep, so a late-afternoon coffee may be affecting your night.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why the tip works",
-                                           "paragraphs":  [
-                                                              "Caffeine blocks adenosine, a chemical that builds up while you are awake and makes you sleepy. Its half-life in an average adult is around five to six hours, so half of an afternoon dose is still in your system at bedtime. In the study, published in the Journal of Clinical Sleep Medicine, volunteers took 400 mg of caffeine (several cups of coffee) either at bedtime, three hours before or six hours before. Even the six-hour dose cut objectively measured sleep by about an hour.",
-                                                              "So the tip is to stop caffeine at least six hours before bed, earlier if you are sensitive."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Caveats",
-                                           "paragraphs":  [
-                                                              "The study was small and used a high dose, and people differ a lot, partly due to genes, age, medicines and habit. Many people also feel they sleep fine on late coffee while their sleep is lighter. Remember that tea, cola, energy drinks and chocolate contain caffeine too. Try a two-week experiment: move your last caffeinated drink to midday and see whether you fall asleep faster or wake less."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Journal of Clinical Sleep Medicine (2013): Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed",
-                                          "url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/"
-                                      },
-                                      {
-                                          "name":  "ScienceDaily: Late afternoon caffeine can disrupt sleep",
-                                          "url":  "https://www.sciencedaily.com/releases/2013/11/131114155838.htm"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "mushrooms-closer-to-animals",
-                      "category":  "Nature",
-                      "title":  "Mushrooms are more closely related to you than to any plant",
-                      "fact":  "Fungi are in the same major group as animals, called the opisthokonts, and share a more recent common ancestor with us than they do with plants.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "For a long time fungi were classed with plants because they stay put and grow from soil. DNA comparisons changed that picture. Animals and fungi split from a shared ancestor, roughly a billion years ago, while the line that led to plants had already branched off. Together they form the opisthokonts.",
-                                                              "Fungi also have traits that are closer to ours: they cannot make food from sunlight, they eat by absorbing digested food, they store energy as glycogen, as we do, and their cell walls contain chitin, the same material found in insect shells."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The link explains why fungal infections are hard to treat: fungal cells resemble ours enough that many drugs which harm fungi also harm us, so there are fewer safe antifungal medicines than antibiotics. It is also a good example of how modern genetics has rearranged the family tree of life, often against appearances. The mushroom you eat is just the fruiting body of a much larger underground network."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Opisthokont",
-                                          "url":  "https://en.wikipedia.org/wiki/Opisthokont"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Fungus",
-                                          "url":  "https://en.wikipedia.org/wiki/Fungus"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "bolivia-two-capitals",
-                      "category":  "Geography",
-                      "title":  "Bolivia has two capitals, and neither is the whole story",
-                      "fact":  "Sucre is Bolivia\u0027s constitutional capital and seat of the judiciary, while La Paz is the seat of government and the country\u0027s biggest metropolitan area.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "Sucre was the capital after independence in 1825 and was named in honour of Antonio José de Sucre, an independence leader. By the late nineteenth century La Paz was the economic centre, thanks to tin and silver wealth and a growing population. In the Federal War of 1898 to 1899, the conflict between Sucre\u0027s elite and La Paz\u0027s ended with La Paz winning, and the government moved there.",
-                                                              "Sucre kept its constitutional status and the Supreme Court."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The split remains a source of friction. Sucre\u0027s people have at times campaigned for the full return of government functions. La Paz sits at around 3,600 m, and is often called the highest administrative capital in the world, though the answer depends on how one defines \u0027capital\u0027. Bolivia is not unique: South Africa has three capitals, and the Netherlands separates its official capital, Amsterdam, from its seat of government, The Hague."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Capital of Bolivia",
-                                          "url":  "https://en.wikipedia.org/wiki/List_of_national_capitals"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Sucre",
-                                          "url":  "https://en.wikipedia.org/wiki/Sucre"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "icefish-clear-blood",
-                      "category":  "Nature",
-                      "title":  "Antarctic icefish have clear blood because they lack haemoglobin",
-                      "fact":  "Icefish are the only known vertebrates as adults to have no red blood cells carrying haemoglobin, and their blood is nearly colourless.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "In most vertebrates, haemoglobin in red blood cells carries oxygen and turns blood red. Icefish of the family Channichthyidae, living in the freezing waters around Antarctica, lost the working genes for it. Their blood is pale and carries oxygen simply dissolved in the plasma.",
-                                                              "That works because cold water holds more dissolved oxygen, and because the fish compensate with larger hearts, bigger blood vessels, a greater blood volume and scaleless skin that absorbs some oxygen directly."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Scientists think the loss may have been a quirk of evolution rather than an advantage, surviving only because the stable, oxygen-rich polar sea made it tolerable. That makes icefish a worrying indicator: as the Southern Ocean warms and holds less oxygen, such specialised animals could struggle. They are also studied for clues about how hearts and blood vessels adapt to extreme conditions."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Crocodile icefish",
-                                          "url":  "https://en.wikipedia.org/wiki/Channichthyidae"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "velcro-burrs-dog-walk",
+                      "id":  "first-sms-merry-christmas",
                       "category":  "Business",
-                      "title":  "Velcro was invented after a Swiss engineer got burrs stuck to his dog",
-                      "fact":  "George de Mestral studied the burrs on his clothes and dog after a walk in the Alps in 1941, and spent years turning them into the hook-and-loop fastener.",
+                      "title":  "The world\u0027s first text message said \u0027Merry Christmas\u0027, and the recipient couldn\u0027t reply",
+                      "fact":  "On 3 December 1992, engineer Neil Papworth sent \u0027Merry Christmas\u0027 from a computer to a Vodafone director\u0027s phone. Handsets of the day could not send texts back.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Back from a walk, de Mestral wondered why the burrs clung so tightly. Under a microscope he saw tiny hooks on the burrs catching in the loops of fabric and fur. He then spent roughly a decade perfecting a way to make two strips, one with hooks and one with loops, that could be produced reliably. Nylon proved the best material, and he patented the invention in the 1950s.",
-                                                              "The name blends the French words velours, for velvet, and crochet, for hook."
+                                                              "Neil Papworth, then 22, was working for Sema Group, the company building a text-messaging system for Vodafone in Britain. On 3 December 1992 he typed \u0027Merry Christmas\u0027 on a PC and sent it over the Vodafone network to Richard Jarvis, who was at a company Christmas party. It arrived on an Orbitel 901 handset, a chunky device weighing around two kilograms.",
+                                                              "Short Message Service was not a grand invention for consumers. It grew out of spare capacity in the signalling channels that mobile networks already used to manage calls, and engineers saw it mainly as a way to send short notices to users."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Velcro found fans in space programmes, where it held objects down in zero gravity, and later in children\u0027s shoes, sports gear and medical devices. It is a famous example of biomimicry, learning from nature\u0027s designs. It is often said NASA invented it; in fact it arrived long before the space age, though NASA helped to popularise it."
+                                                              "Jarvis could read the message but could not answer it, because phones then had no practical way to compose and send texts. Commercial text messaging followed in the mid-1990s, and Vodafone UK dates its commercial launch to 1994.",
+                                                              "From a seasonal test message, texting grew into one of the most used services in history, and it still underpins everything from delivery alerts to bank security codes. Some accounts differ over Jarvis\u0027s exact job title, but the date, the message and the sender are well documented."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: George de Mestral",
-                                          "url":  "https://en.wikipedia.org/wiki/George_de_Mestral"
+                                          "name":  "Wikipedia: Neil Papworth",
+                                          "url":  "https://en.wikipedia.org/wiki/Neil_Papworth"
                                       },
                                       {
-                                          "name":  "Wikipedia: Velcro",
-                                          "url":  "https://en.wikipedia.org/wiki/Velcro"
+                                          "name":  "Wikipedia: SMS",
+                                          "url":  "https://en.wikipedia.org/wiki/SMS"
                                       }
                                   ]
                   },
                   {
-                      "id":  "teflon-accident-1938",
+                      "id":  "mpemba-hot-water-freeze-faster",
                       "category":  "Science",
-                      "title":  "Non-stick Teflon was discovered by accident in a cylinder of \u0027empty\u0027 gas",
-                      "fact":  "In 1938 chemist Roy Plunkett found that a cylinder of refrigerant gas had turned into a waxy white powder, which turned out to be the slipperiest solid then known.",
+                      "title":  "Can hot water freeze faster than cold? Scientists still argue about it",
+                      "fact":  "A Tanzanian schoolboy named Erasto Mpemba noticed in the 1960s that hot ice-cream mix froze before cold mix. Whether the \u0027Mpemba effect\u0027 is real remains disputed.",
                       "sections":  [
                                        {
                                            "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Plunkett, working for DuPont in New Jersey, was looking for new refrigerants. A pressurised cylinder of tetrafluoroethylene seemed to have run out because it had stopped releasing gas, yet it weighed the same as before. When he cut it open he found a slippery white solid. The gas had polymerised, forming polytetrafluoroethylene (PTFE).",
-                                                              "DuPont tested its properties and found it was extremely resistant to heat and chemicals."
+                                                              "In 1963 Erasto Mpemba, a schoolboy in Tanzania, made ice cream by putting hot mixture in the freezer and noticed it set before his classmates\u0027 cooled mixture. His teacher mocked him, but a visiting physicist, Denis Osborne, took the question seriously and they published together in 1969.",
+                                                              "The idea itself is far older: Aristotle and later Francis Bacon and Descartes all made remarks that sound like it."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Why it matters",
+                                           "heading":  "Is it real?",
                                            "paragraphs":  [
-                                                              "Its first major use was not in frying pans but in the wartime Manhattan Project, where it resisted corrosive uranium hexafluoride. Non-stick cookware followed in the 1950s. PTFE now appears in cables, medical devices and weatherproof clothing. A modern caveat: some older non-stick coatings were made with a chemical called PFOA, which has been phased out, and overheating any non-stick pan can give off fumes, which can harm pet birds in particular."
+                                                              "This is genuinely contested. Some experiments have found warm samples freezing first, and proposed explanations include evaporation, convection currents, dissolved gases and supercooling, where cooler water stays liquid below freezing for longer.",
+                                                              "Other researchers, including a 2016 study by Henry Burridge and Paul Linden, found that results depended on vessel size and where the thermometer sat, and that the effect vanished when measured carefully. Critics reply that the studies define the effect differently. A later study did find a form of the effect, but only under particular conditions.",
+                                                              "So the honest answer is: sometimes, in some set-ups, possibly. Do not rely on it to speed up your ice cube tray."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Polytetrafluoroethylene",
-                                          "url":  "https://en.wikipedia.org/wiki/Polytetrafluoroethylene"
+                                          "name":  "Wikipedia: Mpemba effect",
+                                          "url":  "https://en.wikipedia.org/wiki/Mpemba_effect"
                                       },
                                       {
-                                          "name":  "Wikipedia: Roy J. Plunkett",
-                                          "url":  "https://en.wikipedia.org/wiki/Roy_J._Plunkett"
+                                          "name":  "Quanta Magazine: Does Hot Water Freeze Faster Than Cold?",
+                                          "url":  "https://www.quantamagazine.org/does-hot-water-freeze-faster-than-cold-physicists-keep-asking-20220629/"
                                       }
                                   ]
                   },
                   {
-                      "id":  "slinky-naval-accident",
-                      "category":  "Business",
-                      "title":  "The Slinky was born when a ship\u0027s spring fell off a shelf and \u0027walked\u0027",
-                      "fact":  "Naval engineer Richard James saw a tension spring tumble across his desk in 1943, and turned the idea into a toy that has sold hundreds of millions of copies.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "James was working in Philadelphia on springs to stabilise ship instruments. When one fell, it stepped down in a series of graceful movements. He took some home, tried different wire sizes, and with his wife Betty came up with the name Slinky, meaning sleek and graceful.",
-                                                              "In 1945 they borrowed money to make 400 and put them on sale at a department store, Gimbels. The story goes that the stock sold out within about 90 minutes."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The toy cost little, had no batteries and relied on physics: when released, a wave of motion travels along the coil and carries the spring down a staircase. In later years it became a classic in physics classes for demonstrating waves. A well-known twist: Richard left the business and the family, and Betty ran the company and rescued it from debt, turning it into a household name."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Slinky",
-                                          "url":  "https://en.wikipedia.org/wiki/Slinky"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "hollywoodland-sign",
-                      "category":  "Culture",
-                      "title":  "The Hollywood sign was a property advert that originally read \u0027Hollywoodland\u0027",
-                      "fact":  "The famous hillside letters were erected in 1923 to advertise a housing development, and the final four letters were removed in 1949.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "The sign was put up in 1923 to promote a new housing estate called Hollywoodland, and it was meant to last only about a year and a half. It was lit with thousands of bulbs and flashed in sections. The film industry was growing nearby, and the sign soon became linked with it.",
-                                                              "By the 1940s it was in a bad state. In 1949 the Hollywood Chamber of Commerce agreed to repair it and to drop the word \u0027land\u0027."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The sign became an icon of the film industry. By the 1970s it had deteriorated again, and in 1978 a campaign led by Hugh Hefner and others funded a rebuild, with donors sponsoring letters. It shows how something temporary and commercial can turn into a landmark. One note: the sign has been altered by pranksters on numerous occasions, famously to read \u0027Hollyweed\u0027 in 1976."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Hollywood Sign",
-                                          "url":  "https://en.wikipedia.org/wiki/Hollywood_Sign"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "windsor-name-1917",
-                      "category":  "History",
-                      "title":  "The royal family changed its name to Windsor in 1917 to sound less German",
-                      "fact":  "On 17 July 1917, in the middle of the First World War, King George V declared that the royal house would be known as Windsor rather than Saxe-Coburg and Gotha.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "The royal house had borne the German name Saxe-Coburg and Gotha since Queen Victoria married Prince Albert. By 1917 anti-German feeling in Britain was strong. Bombing raids by German airships and aircraft, and the sinking of ships, had increased resentment. Some members of the royal family were targets of public criticism over their German ties.",
-                                                              "The king\u0027s advisers suggested a name that sounded thoroughly English, and Windsor, after the castle, was chosen."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "George V also asked relatives to give up German titles, and relatives such as the Battenbergs became Mountbatten. The name has lasted through to today, with King Charles III\u0027s line still the House of Windsor. It is a reminder that the monarchy survives partly by adapting to public mood. The change did not remove the family\u0027s real German ancestry, which goes back to the Hanoverians."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: House of Windsor",
-                                          "url":  "https://en.wikipedia.org/wiki/House_of_Windsor"
-                                      },
-                                      {
-                                          "name":  "Royal.uk: The House of Windsor",
-                                          "url":  "https://www.royal.uk/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "new-zealand-votes-for-women",
-                      "category":  "History",
-                      "title":  "In 1893 New Zealand became the first self-governing country where women could vote",
-                      "fact":  "After a huge petition led by Kate Sheppard, New Zealand\u0027s Electoral Act of 1893 gave women the right to vote in national elections, decades before Britain did.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Campaigners including Kate Sheppard and the Women\u0027s Christian Temperance Union gathered petitions over several years. The largest, in 1893, had about 32,000 signatures, a large share of the adult women of the colony, and was pasted into a long roll. Parliament passed the Electoral Act in September 1893 after a tense debate, and women voted in that year\u0027s general election.",
-                                                              "Women could vote, but could not stand for Parliament until 1919."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The phrase \u0027first\u0027 needs care. Some places, such as the Pitcairn Islands and certain US territories, had earlier limited forms of female voting, but New Zealand is generally credited as the first self-governing country. Britain gave votes to some women aged over 30 in 1918 and to all women over 21 in 1928. Māori women were included from the start in 1893. The campaign inspired suffrage movements overseas."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "NZ History: Women and the vote",
-                                          "url":  "https://nzhistory.govt.nz/politics/womens-suffrage"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Women\u0027s suffrage in New Zealand",
-                                          "url":  "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "sound-faster-in-water",
-                      "category":  "Science",
-                      "title":  "Sound travels more than four times faster in water than in air",
-                      "fact":  "Sound moves at about 343 metres per second in air but around 1,480 metres per second in seawater, which is why underwater sound seems to come from everywhere.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Sound is a vibration passed from molecule to molecule. In water the molecules are far closer together than in air, and water is much harder to compress, so the vibration is passed on faster. The speed depends on the temperature, depth and salinity, with typical values in the sea of 1,450 to 1,550 m/s.",
-                                                              "In steel it is faster still, at around 5,000 m/s."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Our brains find where sound is coming from by comparing tiny differences in arrival times between our two ears. Because underwater the sound arrives so quickly, those differences shrink, which makes it very hard for divers to tell direction. Sonar, whales and dolphins all exploit how well sound carries in water, and some whale calls can travel for many kilometres. It also means that ships\u0027 noise can interfere with marine animals over a wide area."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Speed of sound",
-                                          "url":  "https://en.wikipedia.org/wiki/Speed_of_sound"
-                                      },
-                                      {
-                                          "name":  "Discovery of Sound in the Sea (University of Rhode Island)",
-                                          "url":  "https://dosits.org/science/sound/how-does-sound-speed-vary-in-the-sea/"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "rubber-band-heats-up",
-                      "category":  "Science",
-                      "title":  "A stretched rubber band warms up, and cools down when you let go",
-                      "fact":  "Stretch a rubber band quickly and hold it to your lip: it feels slightly warmer, and as it relaxes it cools, an effect first described in 1805.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it works",
-                                           "paragraphs":  [
-                                                              "Rubber is made of long, tangled polymer chains. When you pull it, the chains line up and become more orderly. For rubber, an ordered state has lower entropy, and if the stretching happens fast there is no time for heat to escape, so the energy appears as a rise in temperature. Let go, and the chains tangle again and the band cools.",
-                                                              "The effect is small, a degree or two at most, but your lip is sensitive enough to detect it."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Physicist John Gough noticed the effect in 1805, and it was later studied by Lord Kelvin and James Joule. It is an example of rubber being unlike most solids: a metal wire cools slightly when stretched, rubber does the opposite. Modern researchers are exploring \u0027elastocaloric\u0027 cooling, which uses stretching and relaxing materials to make fridges that avoid harmful refrigerant gases."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Gough-Joule effect",
-                                          "url":  "https://en.wikipedia.org/wiki/Gough%E2%80%93Joule_effect"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "moon-far-side-not-dark",
+                      "id":  "space-raspberries-rum",
                       "category":  "Space",
-                      "title":  "The far side of the Moon gets as much sunlight as the near side",
-                      "fact":  "The side we never see is not \u0027dark\u0027: it has day and night like the near side, and it was first photographed in 1959 by the Soviet probe Luna 3.",
+                      "title":  "A giant cloud near the centre of our galaxy contains the chemical behind raspberry flavour",
+                      "fact":  "In 2009 astronomers detected ethyl formate in the Sagittarius B2 dust cloud. It is the compound partly responsible for raspberry flavour and the smell of rum.",
                       "sections":  [
                                        {
-                                           "heading":  "How it works",
+                                           "heading":  "How it was found",
                                            "paragraphs":  [
-                                                              "The Moon is tidally locked, so it spins once for every orbit of Earth and always shows us the same face. But it still turns relative to the Sun, so each part of the surface sees the Sun rise and set over a lunar day of about 29.5 Earth days. When we see a new Moon, the far side is in full sunshine.",
-                                                              "Luna 3 flew round the Moon in October 1959 and sent back blurry pictures that showed a landscape with few of the dark plains seen on our side."
+                                                              "Sagittarius B2 is a vast star-forming cloud of gas and dust near the centre of the Milky Way. A team led by Arnaud Belloche at the Max Planck Institute for Radio Astronomy used the IRAM 30-metre telescope in Spain to scan it for radio signals, which act like fingerprints for individual molecules.",
+                                                              "In 2009 they reported the first detection in space of ethyl formate and n-propyl cyanide. Ethyl formate is an ester found in some fruit and is partly responsible for the flavour of raspberries and the smell of rum."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "The far side has a thicker crust and fewer lava plains, a puzzle scientists are still working to explain. In 2019 China\u0027s Chang\u0027e 4 made the first soft landing there, and it has shown rocks and layers beneath the surface. Because the Moon blocks radio noise from Earth there, it is a prime spot for future radio telescopes. The nickname \u0027dark side\u0027 is a poetic one, meaning unknown, not unlit."
+                                                              "The headlines said the galaxy tastes of raspberries and smells of rum, which is catchy but misleading. Belloche himself noted that many other molecules are needed to make a real raspberry, and the cloud is mostly hydrogen at extremely low density. You would not want to breathe it.",
+                                                              "The real significance is chemical. The cloud holds well over a hundred molecules, including alcohol and other carbon-based compounds. Finding complex organic molecules in space suggests that the ingredients of chemistry associated with life can form far from any planet."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Far side of the Moon",
-                                          "url":  "https://en.wikipedia.org/wiki/Far_side_of_the_Moon"
+                                          "name":  "Wikipedia: Ethyl formate",
+                                          "url":  "https://en.wikipedia.org/wiki/Ethyl_formate"
                                       },
                                       {
-                                          "name":  "Wikipedia: Luna 3",
-                                          "url":  "https://en.wikipedia.org/wiki/Luna_3"
+                                          "name":  "Belloche et al., arXiv: Detection of ethyl formate and n-propyl cyanide in Sgr B2(N)",
+                                          "url":  "https://arxiv.org/pdf/0902.4694"
                                       }
                                   ]
                   },
                   {
-                      "id":  "loftus-smashed-word-memory",
-                      "category":  "Mind",
-                      "title":  "Changing one verb in a question altered what witnesses \u0027remembered\u0027 about a crash",
-                      "fact":  "In a 1974 experiment, people asked how fast cars \u0027smashed\u0027 into each other gave higher speed estimates than those asked about cars that \u0027hit\u0027, and were more likely to recall broken glass that was never there.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Psychologists Elizabeth Loftus and John Palmer showed volunteers films of traffic accidents and then asked how fast the cars were going when they \u0027smashed\u0027, \u0027collided\u0027, \u0027bumped\u0027, \u0027hit\u0027 or \u0027contacted\u0027 each other. The wording changed the average estimate by about 8 mph. A week later, those who had heard \u0027smashed\u0027 were more likely to say they had seen broken glass, though the film showed none.",
-                                                              "The study used small groups of students, but its findings have been repeated in many forms."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Memory is not a video recording. Each time we recall something, we rebuild it, and later information can slip into the reconstruction. This has had a major influence on how police interview witnesses, encouraging neutral, open questions. It is also a warning for everyday life: your confident memory of an argument or event may have been shaped by how others later described it."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Elizabeth Loftus",
-                                          "url":  "https://en.wikipedia.org/wiki/Elizabeth_Loftus"
-                                      },
-                                      {
-                                          "name":  "Wikipedia: Eyewitness memory",
-                                          "url":  "https://en.wikipedia.org/wiki/Eyewitness_memory"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "anchoring-wheel-of-fortune",
-                      "category":  "Mind",
-                      "title":  "A rigged wheel of fortune changed people\u0027s guesses about African countries",
-                      "fact":  "In a famous 1974 study, people who had just seen a random high number from a spinning wheel gave much higher estimates of a factual quantity than those who saw a low number.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Psychologists Amos Tversky and Daniel Kahneman spun a wheel marked 0 to 100 that was rigged to stop at either 10 or 65. They asked volunteers whether the percentage of African countries in the United Nations was higher or lower than that number, then to give their own estimate. The median answers were around 25 per cent after seeing 10 and about 45 per cent after seeing 65.",
-                                                              "The number was plainly random, yet it pulled estimates towards it."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "This is called anchoring. Shops show a \u0027was\u0027 price next to the sale price, estate agents list high asking prices, and negotiators who make the first offer often get a result nearer their figure. A caveat is that later research found the strength of the effect varies. A defence is to form your own estimate before you see someone else\u0027s number, and to ask what a fair price is without reference to the first one."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Anchoring effect",
-                                          "url":  "https://en.wikipedia.org/wiki/Anchoring_(cognitive_bias)"
-                                      },
-                                      {
-                                          "name":  "Science (1974): Judgment under Uncertainty",
-                                          "url":  "https://www.science.org/doi/10.1126/science.185.4157.1124"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "malaria-bad-air",
-                      "category":  "Language",
-                      "title":  "\u0027Malaria\u0027 literally means \u0027bad air\u0027, from a time before the mosquito link was known",
-                      "fact":  "The word comes from the Italian mala aria, \u0027bad air\u0027, because people long believed the disease came from foul air around marshes.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "The disease was common in the marshy areas around Rome and elsewhere, and people noticed that it was found in swampy, smelly places. They blamed the \u0027miasma\u0027, or bad air. The Italian phrase mala aria passed into English in the eighteenth century.",
-                                                              "The real cause was only revealed in stages: in 1880 Alphonse Laveran saw the parasite in blood, and in 1897 Ronald Ross showed that mosquitoes carry it."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "The old theory was wrong about the cause but half right about the place: marshes breed mosquitoes. Draining swamps cut malaria in many regions. The disease still causes hundreds of thousands of deaths each year, mainly of children in Africa, according to the World Health Organization. New vaccines were approved in recent years. The word is a lasting fossil of an older medical idea."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Malaria",
-                                          "url":  "https://en.wikipedia.org/wiki/Malaria"
-                                      },
-                                      {
-                                          "name":  "Online Etymology Dictionary: malaria",
-                                          "url":  "https://www.etymonline.com/word/malaria"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "whisky-water-of-life",
-                      "category":  "Language",
-                      "title":  "\u0027Whisky\u0027 comes from the Gaelic for \u0027water of life\u0027",
-                      "fact":  "The word is a shortened form of uisge beatha, Scottish Gaelic for \u0027water of life\u0027, itself echoing the Latin aqua vitae.",
-                      "sections":  [
-                                       {
-                                           "heading":  "How it came about",
-                                           "paragraphs":  [
-                                                              "Distilled spirits were often called aqua vitae, \u0027water of life\u0027, in medieval Europe, partly because they were used as medicine. Gaelic speakers in Scotland and Ireland rendered that as uisge beatha. Over time English speakers wore it down, first to forms such as \u0027usquebaugh\u0027 and then to \u0027whisky\u0027.",
-                                                              "The earliest known Scottish record of distilling is in the Exchequer Rolls of 1494, which mention malt for making aqua vitae."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Related words appear across Europe: French eau-de-vie and Scandinavian aquavit have the same meaning. The spelling differs by place, with \u0027whisky\u0027 typical for Scotland and Canada and \u0027whiskey\u0027 for Ireland and the US, though there are exceptions. The word hints at how alcohol was seen for centuries: as a healing tonic, rather than just a drink."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Whisky",
-                                          "url":  "https://en.wikipedia.org/wiki/Whisky"
-                                      },
-                                      {
-                                          "name":  "Online Etymology Dictionary: whiskey",
-                                          "url":  "https://www.etymonline.com/word/whiskey"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "worcestershire-sauce-anchovies",
-                      "category":  "Food",
-                      "title":  "Worcestershire sauce is made from fermented anchovies, and matured for months",
-                      "fact":  "The original Lea \u0026 Perrins recipe contains anchovies, alongside malt vinegar, molasses, tamarind and onions, and the mixture is aged in casks for around 18 months.",
-                      "sections":  [
-                                       {
-                                           "heading":  "The history",
-                                           "paragraphs":  [
-                                                              "The sauce was first sold in Worcester in the 1830s by chemists John Lea and William Perrins. Legend says a nobleman back from India asked them to copy a recipe, and that their first batch tasted so bad they put it in the cellar and forgot about it. When rediscovered years later, it had mellowed into something delicious. That tale is a company legend and cannot be verified.",
-                                                              "Whether or not the story is true, the principle is real: aging makes the flavour blend."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Why it matters",
-                                           "paragraphs":  [
-                                                              "Anchovies give a savoury, umami flavour, which is why a few drops lift stews, cheese on toast and a Bloody Mary. It matters for people who avoid fish, because the sauce is not vegetarian; vegetarian and vegan versions exist, so check the label. Fish is also an allergen that must be declared on UK labels."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Wikipedia: Worcestershire sauce",
-                                          "url":  "https://en.wikipedia.org/wiki/Worcestershire_sauce"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "goosebumps-vestigial-reflex",
+                      "id":  "microchimerism-baby-cells",
                       "category":  "Body",
-                      "title":  "Goosebumps are a leftover from when our ancestors had fur to fluff up",
-                      "fact":  "Each goosebump is a tiny muscle, the arrector pili, pulling a hair upright, a reflex that in furry mammals traps warm air or makes the animal look bigger.",
+                      "title":  "Mothers can carry some of their baby\u0027s cells for decades after birth",
+                      "fact":  "Fetal cells cross the placenta and can persist in a mother\u0027s body, with male cells detected in women up to 27 years after pregnancy. This is called fetal microchimerism.",
                       "sections":  [
                                        {
                                            "heading":  "How it works",
                                            "paragraphs":  [
-                                                              "When you are cold, frightened or moved by music, your sympathetic nervous system signals the arrector pili muscles attached to each hair follicle. They contract, pulling the hair upright and dimpling the skin. The medical term is piloerection.",
-                                                              "In a cat or dog the raised fur traps an insulating layer of air, or makes the animal look bigger when threatened."
+                                                              "During pregnancy a small number of cells cross the placenta in both directions. Those from the baby can settle in the mother\u0027s blood and tissues. Because a male baby\u0027s cells carry a Y chromosome, they are easy to spot in a mother\u0027s samples, which is how the phenomenon was tracked.",
+                                                              "A study published in 1996 led by Diana Bianchi reported male fetal cells in women\u0027s blood as long as 27 years after a pregnancy. Later work has found such cells in organs including the liver, spleen, heart and brain."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What it means",
+                                           "paragraphs":  [
+                                                              "Nobody yet knows exactly what these cells do. Some studies link them to autoimmune conditions, others suggest they may help repair damaged tissue or play a protective role against some cancers, and it is possible they are simply harmless bystanders.",
+                                                              "The research is mostly small observational studies, and popular articles often overstate the certainty. What is solid is the basic finding: pregnancy can leave a lasting biological trace, and a mother can genuinely contain a few cells of her children. The reverse also happens, as mothers\u0027 cells can persist in their children."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Microchimerism",
+                                          "url":  "https://en.wikipedia.org/wiki/Microchimerism"
+                                      },
+                                      {
+                                          "name":  "The Scientist: A Stranger to Oneself, the Mystery of Fetal Microchimerism",
+                                          "url":  "https://www.the-scientist.com/a-stranger-to-oneself-the-mystery-of-fetal-microchimerism-72022"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "zeigarnik-effect-disputed",
+                      "category":  "Mind",
+                      "title":  "\u0027Unfinished tasks nag at your memory\u0027 is a famous idea, and the evidence is shaky",
+                      "fact":  "The Zeigarnik effect claims we remember interrupted tasks better than finished ones. A 2025 meta-analysis found no reliable memory advantage, though the urge to resume is better supported.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The history",
+                                           "paragraphs":  [
+                                                              "In the 1920s, Soviet psychologist Bluma Zeigarnik, working in Kurt Lewin\u0027s lab in Berlin, ran experiments in which people did tasks and were interrupted partway. She reported they later recalled the interrupted ones better. A popular story says the idea came from Lewin noticing a waiter who remembered unpaid orders but forgot them once settled, though that anecdote is more legend than record.",
+                                                              "The idea became a staple of popular psychology, used to explain cliffhangers, to-do lists that haunt you and why starting a task makes it easier to finish."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What the evidence says",
+                                           "paragraphs":  [
+                                                              "Later attempts to reproduce the memory result often failed. A 2025 meta-analysis by Romain Ghibellini and Beat Meier, covering dozens of studies, found that interrupted tasks made up about 49 per cent of recalled tasks, which is essentially no advantage, and concluded the effect is not universal.",
+                                                              "A related finding from Zeigarnik\u0027s colleague Maria Ovsiankina fares better: people tend to want to go back to an interrupted task. So the lasting lesson is not that unfinished work lodges in memory, but that it can pull at your attention. Writing down what is left, so your mind can let go, remains sensible advice."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Humanities and Social Sciences Communications: Interruption, recall and resumption, a meta-analysis",
+                                          "url":  "https://www.nature.com/articles/s41599-025-05000-w"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Zeigarnik effect",
+                                          "url":  "https://en.wikipedia.org/wiki/Zeigarnik_effect"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "salary-salt-disputed",
+                      "category":  "Language",
+                      "title":  "Were Roman soldiers paid in salt? The word \u0027salary\u0027 hints at it, but historians disagree",
+                      "fact":  "\u0027Salary\u0027 comes from the Latin \u0027salarium\u0027, linked to \u0027sal\u0027, salt. The popular claim that soldiers were paid in salt is not supported by ancient evidence.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The word",
+                                           "paragraphs":  [
+                                                              "English \u0027salary\u0027 comes through Anglo-Norman French from the Latin salarium. The Roman writer Pliny the Elder connected the word to sal, the Latin for salt, and the link is generally accepted by dictionaries. The big question is what the salarium was.",
+                                                              "One theory is that it was money given to soldiers to buy salt. Another is that it was an allowance for salt itself, or a payment linked to the Via Salaria, the road along which salt was carried to Rome."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The myth",
+                                           "paragraphs":  [
+                                                              "The tidy story that Roman legionaries were paid directly in salt, so that a worker was \u0027worth his salt\u0027, is not backed by Roman sources. Roman soldiers were paid in coin, and the real meaning of salarium was disputed even in antiquity.",
+                                                              "Salt was certainly valuable in the ancient world, essential for preserving food and heavily traded. So the word remembers something real, but it is a clue about a cost rather than proof of a payment method. Treat \u0027worth your salt\u0027 tales with caution."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Salary",
+                                          "url":  "https://en.wikipedia.org/wiki/Salary"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Via Salaria",
+                                          "url":  "https://en.wikipedia.org/wiki/Via_Salaria"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "fish-and-chips-never-rationed",
+                      "category":  "Food",
+                      "title":  "Fish and chips were never rationed in Britain during the Second World War",
+                      "fact":  "Despite strict food rationing, the government kept fish and chip shops supplied during the war, seeing them as vital for morale and a cheap, filling meal.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Fish and chips had become Britain\u0027s great working-class meal by the early twentieth century, with thousands of shops across the country. When food rationing began in 1940, many items such as meat, butter, sugar and bacon were tightly controlled. Fish and potatoes, however, were not rationed in the same way.",
+                                                              "The Minister of Food, Lord Woolton, regarded fish and chips as important for keeping people fed and cheerful, and the government made efforts to keep supplies flowing."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How it worked",
+                                           "paragraphs":  [
+                                                              "Keeping the shops open was not easy. Fishing boats faced danger from mines and enemy aircraft, many fishermen had gone to war, and supplies were sometimes short, so queues were common and shops could close when stocks ran out. Prices were also controlled in some periods.",
+                                                              "Being unrationed did not mean being plentiful, but it did mean that a hot, filling meal was available without coupons. That helps explain why fish and chips became bound up with British wartime memory, and why the dish is still seen as a national comfort food."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Fish and chips",
+                                          "url":  "https://en.wikipedia.org/wiki/Fish_and_chips"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Rationing in the United Kingdom",
+                                          "url":  "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "royal-mail-santa-letters",
+                      "category":  "Culture",
+                      "title":  "Royal Mail has answered letters to Santa for over 60 years, from a postcode that spells Xmas",
+                      "fact":  "Letters to Santa go to Santa\u0027s Grotto, Reindeerland, XM4 5HQ. Royal Mail sends a reply, though the child\u0027s letter still needs a stamp.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Royal Mail has operated a Santa letter service for more than six decades. Children can write to Santa or Father Christmas at Santa\u0027s Grotto, Reindeerland, XM4 5HQ. The postcode is widely said to be a play on \u0027Xmas HQ\u0027, which fits.",
+                                                              "Replies are free, but the letter to Santa needs a stamp, and the sender\u0027s full address must be included or there is nowhere to send the answer. There is a cut-off date in early December, so this year\u0027s deadline has passed, which is worth remembering for next year."
                                                           ]
                                        },
                                        {
                                            "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "In humans, with our thin body hair, the response does little to keep us warm, so it is generally seen as a vestigial trait. Researchers have also found that muscle contraction in the same tiny system helps to activate stem cells in hair follicles in mice, so the muscles are not entirely without purpose. Goosebumps from music are linked to emotional reward in the brain, which makes them a neat example of an ancient reflex responding to a modern pleasure."
+                                                              "Behind the postcode is a seasonal operation involving staff and volunteers who read and answer hundreds of thousands of letters. Replies come in English and Welsh, and there are braille, large-print and British Sign Language versions for children who need them.",
+                                                              "It is a small example of how an everyday public service can carry a tradition, and a reminder that the Christmas myth is partly maintained by ordinary workers in sorting offices."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Wikipedia: Goose bumps",
-                                          "url":  "https://en.wikipedia.org/wiki/Goose_bumps"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-check-unit-price",
-                      "category":  "Life Pro Tip",
-                      "title":  "Compare the \u0027price per kilo\u0027 on shelf labels, not the sticker price",
-                      "fact":  "UK shops must display a unit price, such as pence per 100g or per litre, on most pre-packed goods, and a bigger pack is not always cheaper per gram.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why the tip works",
-                                           "paragraphs":  [
-                                                              "Packs vary in size, so the headline price tells you little. The small unit price, usually in the corner of the shelf label, puts all products on the same scale. Rules under the Price Marking Order require it for most goods sold by weight or volume. Comparing it makes it easy to spot, for example, that two small packs on offer can beat a big one, or that a \u0027premium\u0027 tin is cheaper than the standard one.",
-                                                              "Shrinkflation, where the pack gets smaller and the price stays the same, shows up straight away in the unit price."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Caveats",
-                                           "paragraphs":  [
-                                                              "Check that the units match, since one product may be priced per 100g and another per kilo. A cheaper unit price only helps if you will use it all; food thrown away costs more than any saving. Loyalty-card prices and multibuy deals may not appear in the unit price, so work those out yourself. Supermarket apps and price comparison tools can help."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "GOV.UK: Price marking guidance for traders",
-                                          "url":  "https://www.gov.uk/government/publications/the-price-marking-order-2004-guidance"
+                                          "name":  "Selectra: Writing to Santa, Royal Mail free reply",
+                                          "url":  "https://selectra.co.uk/money/news/writing-to-santa-royal-mail-free-reply-letter-needs-stamp"
                                       },
                                       {
-                                          "name":  "Which?: Unit pricing",
-                                          "url":  "https://www.which.co.uk/"
+                                          "name":  "Wikipedia: Santa\u0027s workshop",
+                                          "url":  "https://en.wikipedia.org/wiki/Santa%27s_workshop"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-check-mot-history",
-                      "category":  "Life Pro Tip",
-                      "title":  "Check any car\u0027s MOT history online, free, before you buy it",
-                      "fact":  "GOV.UK lets you enter a registration number to see a vehicle\u0027s past MOT results, advisories and recorded mileage, which can expose clocked or neglected cars.",
+                      "id":  "pepsi-soviet-ships",
+                      "category":  "Business",
+                      "title":  "In 1989 Pepsi swapped cola syrup for a fleet of Soviet warships",
+                      "fact":  "A barter deal reportedly gave PepsiCo 17 Soviet submarines plus a cruiser, a frigate and a destroyer, which it passed on for scrap.",
                       "sections":  [
                                        {
-                                           "heading":  "Why the tip works",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Every MOT test result is stored in a national database, and the service is free. A listing shows passes and fails, the reasons for failure and \u0027advisory\u0027 warnings about parts that are wearing out. It also shows the mileage at each test. If the mileage jumps around, or goes down, that is a warning sign of clocking, and a string of advisories about corrosion or brakes suggests the car has had little care.",
-                                                              "You need only the registration number, which any seller should give you."
+                                                              "The Soviet rouble could not be freely exchanged, so foreign firms selling in the USSR often had to take payment in goods. Pepsi had been in the Soviet market since the 1970s and had already been paid in Stolichnaya vodka, which it sold in the United States.",
+                                                              "By 1989 the Soviet Union had little hard currency to pay for more syrup, so it offered older ships instead. The fleet is usually described as 17 submarines, a cruiser, a frigate and a destroyer."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Caveats",
+                                           "heading":  "What happened next",
                                            "paragraphs":  [
-                                                              "A good history does not guarantee a good car, since an MOT is only a snapshot of safety items on the day of the test. Combine it with a vehicle history check for finance owed or insurance write-offs, and ask to see the service history. Some vehicles, such as those under three years old, will not yet have a record, and the same site lets you check tax and MOT status for your own car, which helps you avoid fines."
+                                                              "Pepsi had no use for a navy, so it passed the vessels to a Norwegian shipping firm for scrapping. Some accounts say the ships were still being broken up when the Soviet Union collapsed in 1991.",
+                                                              "Details vary between sources, and the popular claim that Pepsi briefly had the \u0027sixth-largest navy in the world\u0027 is a joke rather than a fact, since the ships were decommissioned and never operated. Still, the underlying deal is well documented, and it shows how Cold War trade could involve some very odd currencies."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "GOV.UK: Check the MOT history of a vehicle",
-                                          "url":  "https://www.gov.uk/check-mot-history"
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "tip-submit-meter-readings",
-                      "category":  "Life Pro Tip",
-                      "title":  "Send your energy supplier regular meter readings to avoid inflated estimated bills",
-                      "fact":  "If your supplier has to estimate your usage, you may be billed for more or less than you really use, and a regular reading keeps your bill accurate.",
-                      "sections":  [
-                                       {
-                                           "heading":  "Why the tip works",
-                                           "paragraphs":  [
-                                                              "Without a recent reading, suppliers estimate your use from past patterns. In winter, when you use more, the estimate may fall short, leading to a large catch-up bill later; in other months you may overpay and be owed credit. Giving your readings every month, or whenever asked, means the supplier bills what you actually used. Ofgem, the energy regulator, advises customers to provide readings regularly.",
-                                                              "Photographing the meter on the same day each month takes seconds."
-                                                          ]
-                                       },
-                                       {
-                                           "heading":  "Caveats",
-                                           "paragraphs":  [
-                                                              "If you have a smart meter that is working, it should send readings itself, but it is worth checking occasionally that the figures on your bill match the meter. Be sure to read the numbers correctly: ignore digits in red or after a decimal point on some meters. If a bill looks wrong, you can complain to your supplier, and then escalate to the Energy Ombudsman if it is not sorted out."
-                                                          ]
-                                       }
-                                   ],
-                      "sources":  [
-                                      {
-                                          "name":  "Ofgem: Check your energy bill",
-                                          "url":  "https://www.ofgem.gov.uk/information-consumers/energy-advice-households"
+                                          "name":  "HISTORY: Pepsi\u0027s Cold War Trade With the USSR",
+                                          "url":  "https://www.history.com/articles/pepsi-navy-soviet-submarines"
                                       },
                                       {
-                                          "name":  "Citizens Advice: Meter readings",
-                                          "url":  "https://www.citizensadvice.org.uk/"
+                                          "name":  "Wikipedia: Soviet submarine B-39",
+                                          "url":  "https://en.wikipedia.org/wiki/Soviet_submarine_B-39"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-curtains-at-dusk",
-                      "category":  "Life Pro Tip",
-                      "title":  "Close your curtains at dusk to keep the heat in, and open them in winter sunshine",
-                      "fact":  "Windows lose far more heat than walls, and drawing curtains once it gets dark adds a layer of trapped air that helps to cut heat loss for free.",
+                      "id":  "singapore-grown-by-land-reclamation",
+                      "category":  "Geography",
+                      "title":  "Singapore has grown by about a quarter, built on sand dredged and imported from elsewhere",
+                      "fact":  "Land reclamation has expanded Singapore from roughly 580 square kilometres in the 1960s to about 730 today.",
                       "sections":  [
                                        {
-                                           "heading":  "Why the tip works",
+                                           "heading":  "How it came about",
                                            "paragraphs":  [
-                                                              "Even double glazing lets heat through faster than an insulated wall. A curtain, especially lined or thermal, traps a layer of still air between itself and the glass, which slows the loss. The Energy Saving Trust advises closing curtains at dusk and notes that thick or lined curtains help reduce heat loss.",
-                                                              "By day, the reverse applies: on sunny winter days, open them so the sun can warm the room for free."
+                                                              "Singapore is a small island state with a large population, and since independence in 1965 it has steadily created new land by pumping sand and soil into the sea. Reclaimed land now hosts parts of the port, Changi Airport, Marina Bay and the Gardens by the Bay.",
+                                                              "Its land area has risen from around 580 square kilometres in the 1960s to about 730, an increase of roughly a quarter."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Caveats",
+                                           "heading":  "Why it matters",
                                            "paragraphs":  [
-                                                              "Do not let curtains hang over a radiator, since that traps the heat behind the fabric and pushes it out through the window. Tuck short curtains behind the radiator or use ones ending above it. Condensation can form on cold glass behind closed curtains, so air the room briefly each day. The savings are modest, not dramatic, but the tip costs nothing."
+                                                              "Sand is the catch. Singapore has imported huge quantities from neighbouring countries, and the trade became so controversial that Indonesia, Malaysia and Cambodia have restricted or banned exports at different times. Singapore has also turned to polders, which are low-lying areas enclosed by sea walls, and to using more sand-saving methods.",
+                                                              "The story shows a wider truth: ordinary sand is a major global resource, used for concrete, glass and land creation, and supplies are not unlimited. It also shows how a country with no room can literally make some."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "Energy Saving Trust: Home energy saving tips",
-                                          "url":  "https://energysavingtrust.org.uk/"
+                                          "name":  "Wikipedia: Land reclamation in Singapore",
+                                          "url":  "https://en.wikipedia.org/wiki/Land_reclamation_in_Singapore"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Geography of Singapore",
+                                          "url":  "https://en.wikipedia.org/wiki/Geography_of_Singapore"
                                       }
                                   ]
                   },
                   {
-                      "id":  "tip-short-bursts-of-activity",
-                      "category":  "Life Pro Tip",
-                      "title":  "Short bursts of activity count towards your weekly exercise target",
-                      "fact":  "UK guidance suggests adults aim for 150 minutes of moderate activity a week, and says that any amount counts, so a brisk ten-minute walk is a genuine contribution.",
+                      "id":  "vomitorium-not-for-vomiting",
+                      "category":  "History",
+                      "title":  "A Roman \u0027vomitorium\u0027 was an exit passage, not a room for being sick after a feast",
+                      "fact":  "The vomitoria were passages in amphitheatres and theatres through which crowds poured out. The idea of a room for vomiting between courses is a myth.",
                       "sections":  [
                                        {
-                                           "heading":  "Why the tip works",
+                                           "heading":  "The word",
                                            "paragraphs":  [
-                                                              "The UK Chief Medical Officers\u0027 guidelines advise adults to do at least 150 minutes of moderate-intensity activity a week, or 75 minutes of vigorous activity, plus strength work on two days. The guidelines stress that every minute counts, and earlier advice that exercise must come in blocks of ten minutes was dropped.",
-                                                              "Brisk means that your breathing quickens and you feel warmer, but you can still talk."
+                                                              "The Latin \u0027vomere\u0027 means to spew forth, and a vomitorium was an entrance or exit passage in a large Roman theatre or amphitheatre that disgorged the crowd into the seating area or out into the streets. The Colosseum is built with many such passages so that tens of thousands of spectators could be emptied quickly.",
+                                                              "The Roman writer Macrobius used the word for these passages, and the meaning is architectural."
                                                           ]
                                        },
                                        {
-                                           "heading":  "Caveats",
+                                           "heading":  "The myth",
                                            "paragraphs":  [
-                                                              "Targets are minimums for health, not ceilings, and more brings further benefit. Short bursts will not necessarily train endurance as well as longer sessions. If you have a health condition, are pregnant or have been inactive for a long time, build up gradually and seek advice from a GP. Simple ways to add bursts include walking one stop further, taking stairs and walking during phone calls."
+                                                              "The belief that Romans ate until full, then went to a special room to make themselves sick and eat more is a modern invention. No ancient source describes a room built for that purpose, though Roman authors such as Seneca did criticise excessive eating and drinking, which may have given the story its seed.",
+                                                              "It is a good example of a word doing the work for a myth: the sound of \u0027vomitorium\u0027 suggests one thing and the history says quite another."
                                                           ]
                                        }
                                    ],
                       "sources":  [
                                       {
-                                          "name":  "NHS: Physical activity guidelines for adults aged 19 to 64",
-                                          "url":  "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+                                          "name":  "Wikipedia: Vomitorium",
+                                          "url":  "https://en.wikipedia.org/wiki/Vomitorium"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Colosseum",
+                                          "url":  "https://en.wikipedia.org/wiki/Colosseum"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "jumbo-the-elephant",
+                      "category":  "Language",
+                      "title":  "\u0027Jumbo\u0027 meaning huge comes from a real elephant at London Zoo",
+                      "fact":  "Jumbo the African elephant was a star at London Zoo until he was sold to the showman P. T. Barnum in 1882. His name became a word for anything enormous.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The elephant",
+                                           "paragraphs":  [
+                                                              "Jumbo was captured as a calf in East Africa and ended up at London Zoo in 1865, where he gave rides to children, including Queen Victoria\u0027s. He grew to be some three metres tall at the shoulder, enormous for the time. His name probably derives from a Swahili word.",
+                                                              "In 1882 the zoo sold him to the American showman P. T. Barnum, to public outrage. Thousands of children wrote letters and the sale was even challenged in court, but Jumbo sailed to New York."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The word",
+                                           "paragraphs":  [
+                                                              "Jumbo became an enormous draw in Barnum\u0027s circus, and his name was used as a word for anything large, such as jumbo jets, jumbo prawns and jumbo sausages. Barnum\u0027s marketing helped make the word stick on both sides of the Atlantic.",
+                                                              "Jumbo died in 1885 in Ontario, Canada, after being struck by a train. Whatever the exact cause of the incident, his name had already left the circus and entered the dictionary."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Jumbo",
+                                          "url":  "https://en.wikipedia.org/wiki/Jumbo"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: P. T. Barnum",
+                                          "url":  "https://en.wikipedia.org/wiki/P._T._Barnum"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "bumblebees-roll-balls",
+                      "category":  "Nature",
+                      "title":  "Bumblebees can be taught to roll a ball into a goal, and may even do it for fun",
+                      "fact":  "A 2017 study in Science showed bumblebees learning to push a ball for a sugary reward. Later research suggests they also roll balls without reward, as a kind of play.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Researchers led by Olli Loukola and Lars Chittka at Queen Mary University of London trained bumblebees to roll a small ball to a marked spot to get a sugar reward. This is a task bees would never meet in nature. Bees that watched a trained bee demonstrate learned faster than those left to work it out.",
+                                                              "The bees also improved on what they saw. When shown a demonstrator moving a distant ball, some bees chose the nearest ball instead, which is more efficient, so they were not mere copycats."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Do bees play?",
+                                           "paragraphs":  [
+                                                              "A later study by Samadi Galpayage Dona and Chittka, published in Animal Behaviour, gave bumblebees mobile balls with no reward at all. Bees rolled the balls repeatedly and seemed to prefer the area with balls in it. The authors suggested this resembles play. Younger bees did it more, and males did it a little more than females.",
+                                                              "Whether insects really experience play is debated. Even so, tiny brains of around a million neurons can learn flexible new behaviours, which has changed how scientists think about insect intelligence."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Science Daily/Phys.org: Ball-rolling bees reveal complex learning",
+                                          "url":  "https://phys.org/news/2017-02-ball-rolling-bees-reveal-complex.html"
+                                      },
+                                      {
+                                          "name":  "Scientific American: Ball-Rolling Bumble Bees Just Wanna Have Fun",
+                                          "url":  "https://www.scientificamerican.com/article/ball-rolling-bumble-bees-just-wanna-have-fun/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "honeybee-twelfth-teaspoon",
+                      "category":  "Nature",
+                      "title":  "One honeybee makes only about a twelfth of a teaspoon of honey in her lifetime",
+                      "fact":  "Estimates suggest a worker honeybee produces roughly 1/12th of a teaspoon of honey in her short working life, so a jar represents the work of hundreds of bees.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Worker bees spend their first weeks inside the hive, then become foragers. A forager collects nectar in a special honey stomach, carries it home and passes it to other bees, who dry it into honey by repeated mouthing and by fanning with their wings.",
+                                                              "A forager\u0027s career lasts only a couple of weeks in summer. PBS\u0027s NOVA put the lifetime output at about 1/12th of a teaspoon, which is roughly half a gram."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A caution about the number",
+                                           "paragraphs":  [
+                                                              "This is an average estimate rather than a measurement, because nobody can track the honey made by one bee. It rests on assumptions about trips per day, flowers visited and how full each load is. Beekeepers also point out that bees live longer in winter, when they do not forage.",
+                                                              "Whatever the precise figure, the point holds. A jar of honey of around 340 grams represents the work of hundreds of bees over many thousands of foraging trips. It is a good argument for spreading it thinly on your toast."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "PBS NOVA: Honeybee facts",
+                                          "url":  "https://www.pbs.org/wgbh/nova/bees/buzz.html"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Honey bee",
+                                          "url":  "https://en.wikipedia.org/wiki/Honey_bee"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "owl-neck-vertebrae",
+                      "category":  "Nature",
+                      "title":  "An owl can turn its head about 270 degrees because it has twice as many neck bones as you",
+                      "fact":  "Owls have 14 neck vertebrae to our 7, plus blood-vessel adaptations that stop the blood supply to the brain being cut off as the head twists.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "An owl\u0027s eyes are shaped like tubes and fixed in their sockets, so it cannot look sideways by moving its eyes as we do. Instead it turns the whole head. Owls can rotate their heads about 270 degrees in either direction, which lets them look directly behind without moving their bodies.",
+                                                              "To manage this they have 14 neck vertebrae, double the seven found in humans and most mammals, including giraffes."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The safety system",
+                                           "paragraphs":  [
+                                                              "Twisting the neck that far should in theory pinch the arteries and cut off blood to the brain, as a similar twist could seriously injure a person. A study from Johns Hopkins in 2020 found several adaptations, including the artery at the base of the skull being larger than expected and having air-filled spaces that act as reservoirs, so the brain keeps getting blood while the neck rotates.",
+                                                              "Owls\u0027 flexible necks matter because they help the birds hunt silently from a perch, tracking prey by sound and sight."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Owl",
+                                          "url":  "https://en.wikipedia.org/wiki/Owl"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Owl (anatomy)",
+                                          "url":  "https://en.wikipedia.org/wiki/Owl#Anatomy"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "all-the-gold-fits-in-a-cube",
+                      "category":  "Science",
+                      "title":  "All the gold ever mined would fit into a cube about 22 metres on each side",
+                      "fact":  "The World Gold Council estimates that about 220,000 tonnes of gold had been mined by the end of 2025, which would form a cube roughly the size of a seven-storey building.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The number",
+                                           "paragraphs":  [
+                                                              "Gold is very dense, about 19 times denser than water, and very rare. The World Gold Council puts the total above ground at around 220,000 tonnes at the end of 2025, and newer estimates run a little higher. A cube of gold of that mass would measure roughly 22 metres along each edge.",
+                                                              "Close to half is jewellery, and the rest is split between investment bars and coins, central bank reserves and industrial use such as electronics."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Why it matters",
+                                           "paragraphs":  [
+                                                              "Exact figures cannot be pinned down, because records of ancient mining are patchy and estimates differ between sources. Gold is also almost indestructible and endlessly recycled, so much of what exists has been melted and reused many times. Some of the gold in a modern ring may once have been in a Roman coin.",
+                                                              "The cube helps explain why gold behaves as it does. It is hard to mine, so new supply grows slowly, at only around 1 or 2 per cent of the existing stock each year, which is part of why it has been valued across so many cultures."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "World Gold Council: Gold Market Primer, market size and structure",
+                                          "url":  "https://www.gold.org/goldhub/research/market-primer/gold-market-primer-market-size-and-structure"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Gold holdings",
+                                          "url":  "https://en.wikipedia.org/wiki/Gold_holdings"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "why-we-yawn-oxygen-myth",
+                      "category":  "Body",
+                      "title":  "Yawning is not mainly about getting more oxygen, and nobody is certain why we do it",
+                      "fact":  "A 2007 experiment found that breathing air rich in oxygen or carbon dioxide did not change how much people yawned, undermining the old oxygen theory.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The old theory",
+                                           "paragraphs":  [
+                                                              "For generations people assumed we yawn to take in more oxygen or expel carbon dioxide when tired or bored. It sounds logical, and the idea goes back to ancient medical writers.",
+                                                              "In 2007 psychologist Robert Provine and colleagues tested it by having volunteers breathe different mixtures of air. Extra oxygen did not reduce yawning and extra carbon dioxide did not increase it, and exercise, which raises breathing, did not make people yawn more."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What we know now",
+                                           "paragraphs":  [
+                                                              "A popular alternative is that yawning helps cool the brain, as a big intake of cool air and a stretch of the jaw may increase blood flow. This idea has some support, including studies linking yawning frequency to temperature, but it is still debated.",
+                                                              "Yawning is also strongly contagious. Seeing, hearing or even reading about a yawn can set one off, and it may be linked to empathy and social bonding, though the evidence is mixed. Yawns are seen in many other animals and in babies before birth. The honest summary is that we know a lot about when we yawn and rather little about why."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Yawn",
+                                          "url":  "https://en.wikipedia.org/wiki/Yawn"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Robert R. Provine",
+                                          "url":  "https://en.wikipedia.org/wiki/Robert_R._Provine"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "salting-of-carthage-myth",
+                      "category":  "History",
+                      "title":  "Romans destroyed Carthage, but the story that they salted its fields is probably a myth",
+                      "fact":  "Carthage was razed in 146 BC. The tale that Rome sowed its land with salt does not appear in ancient sources and seems to date from the nineteenth century.",
+                      "sections":  [
+                                       {
+                                           "heading":  "What happened",
+                                           "paragraphs":  [
+                                                              "Carthage was a rival power to Rome around the Mediterranean, and the two fought three Punic Wars. In 146 BC, at the end of the third, Roman forces under Scipio Aemilianus besieged and destroyed the city. Much of its population was killed or enslaved, and the city was burned.",
+                                                              "The destruction is very well attested. The later salt story is not."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "The salt story",
+                                           "paragraphs":  [
+                                                              "The idea that Romans ploughed salt into the soil so that nothing would grow again is repeated in many books. No ancient writer describes it. Modern scholars, notably R. T. Ridley who traced the story in 1986, found that it first appears in much later writing, and it seems to have been popularised in the 19th and 20th centuries.",
+                                                              "Sowing a large area with enough salt to ruin it would also have been a huge task. Carthage was later refounded by Rome as a colony, and became one of the great cities of Roman Africa. The ruin was real, and the salt was a legend that grew with the telling."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Salting the earth",
+                                          "url":  "https://en.wikipedia.org/wiki/Salting_the_earth"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Third Punic War",
+                                          "url":  "https://en.wikipedia.org/wiki/Third_Punic_War"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "gibraltar-runway-crosses-road",
+                      "category":  "Geography",
+                      "title":  "In Gibraltar, a main road crosses the airport runway, and the barriers close for planes",
+                      "fact":  "Winston Churchill Avenue runs across Gibraltar\u0027s runway, so traffic and pedestrians are stopped whenever an aircraft takes off or lands.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Gibraltar is a tiny British territory of about six square kilometres, with mountainous terrain and little flat ground. The runway was laid during the Second World War, partly on reclaimed land, and it was built across the narrow isthmus that is the only land link to Spain.",
+                                                              "The only practical road into and out of the town from the border therefore has to cross the runway, which is why drivers and pedestrians can find themselves stopped at barriers waiting for a plane."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How it works today",
+                                           "paragraphs":  [
+                                                              "When a flight is due, barriers come down and traffic waits. It is one of the few places in the world where a public road crosses an active runway, and this has made it a favourite of aviation enthusiasts.",
+                                                              "Gibraltar has also built a new terminal and a tunnel scheme in recent years, so arrangements around the crossing may change. Check current travel information before relying on the road."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Gibraltar International Airport",
+                                          "url":  "https://en.wikipedia.org/wiki/Gibraltar_International_Airport"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Winston Churchill Avenue",
+                                          "url":  "https://en.wikipedia.org/wiki/Winston_Churchill_Avenue"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "icelandic-christmas-book-flood",
+                      "category":  "Culture",
+                      "title":  "In Iceland, people give each other books on Christmas Eve, then stay up reading",
+                      "fact":  "The Icelandic tradition of Jolabokaflod, or \u0027Christmas book flood\u0027, sees books exchanged on 24 December. Many families then read with chocolate that evening.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it came about",
+                                           "paragraphs":  [
+                                                              "Iceland has a very strong reading and publishing culture. Most new books are released in the months before Christmas, and a catalogue of new titles is traditionally sent to every household in the country.",
+                                                              "The usual explanation for the habit is the Second World War, when imports were limited but restrictions on paper were looser than on other goods, so books became the gift of choice. Some sources say the habit stuck and has become a national custom."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A caution on the story",
+                                           "paragraphs":  [
+                                                              "The wartime explanation is repeated everywhere, but it is not the whole story. The word \u0027jolabokaflod\u0027 is recorded in print as early as 1936, before the war, which suggests the custom was already forming. Icelandic sources also point to the strong growth of the Christmas book market in the years after the war.",
+                                                              "Whatever the exact cause, the result is a tradition many people enjoy: books exchanged on Christmas Eve, a quiet evening of reading, and a flood of new publications every autumn. Happy Christmas Eve, and perhaps keep a book handy tonight."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Icelandic Christmas book flood",
+                                          "url":  "https://en.wikipedia.org/wiki/Icelandic_Christmas_book_flood"
+                                      },
+                                      {
+                                          "name":  "Mental Floss: The Christmas Book Flood",
+                                          "url":  "https://www.mentalfloss.com/article/566643/christmas-book-flood-icelands-literature-loving-holiday-tradition"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "why-stars-twinkle-planets-dont",
+                      "category":  "Science",
+                      "title":  "Stars twinkle because of our air, and planets usually don\u0027t because they are discs",
+                      "fact":  "Starlight is a single point that Earth\u0027s turbulent atmosphere bends and shifts, so it flickers. Planets appear as tiny discs, so the effect largely averages out.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "Stars are so far away that, even through a telescope, they appear as single points of light. As that light passes through the atmosphere, pockets of air at different temperatures and densities bend it slightly and unpredictably. The star\u0027s apparent brightness and position flicker many times a second. Astronomers call it scintillation.",
+                                                              "From space, stars do not twinkle at all, which is one reason telescopes such as Hubble have such crisp images."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A handy test",
+                                           "paragraphs":  [
+                                                              "Planets are much closer and appear as tiny discs rather than points. Light from different parts of the disc is distorted differently, so the flickering tends to average out and the planet shines with a steadier light. Planets can twinkle when they are very low on the horizon, because the light then passes through more air.",
+                                                              "So on a clear night, a bright \u0027star\u0027 that shines steadily is often a planet, such as Venus or Jupiter. Twinkling is also stronger when the air is turbulent, and a very twinkly sky can mean poor \u0027seeing\u0027 for astronomers."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Twinkling",
+                                          "url":  "https://en.wikipedia.org/wiki/Twinkling"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Astronomical seeing",
+                                          "url":  "https://en.wikipedia.org/wiki/Astronomical_seeing"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "facial-feedback-smile-debate",
+                      "category":  "Mind",
+                      "title":  "Does forcing a smile make you happier? Science says a little, at best",
+                      "fact":  "The facial feedback hypothesis says expressions can shape emotions. A big 2022 multi-lab project found effects that were small and depended on how people were asked to pose.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The famous study",
+                                           "paragraphs":  [
+                                                              "In 1988 Fritz Strack and colleagues reported that people holding a pen between their teeth, which forces a smile-like shape, found cartoons funnier than those holding it with their lips. It became a classic of psychology textbooks and led to many self-help claims.",
+                                                              "In 2016 a large coordinated attempt to repeat the experiment in 17 labs failed to reproduce the result, and the idea was drawn into the \u0027replication crisis\u0027."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What is the position now?",
+                                           "paragraphs":  [
+                                                              "In 2022 the Many Smiles Collaboration, published in Nature Human Behaviour, tested several ways of posing smiles and frowns across many labs and countries. It reported that facial expressions have a modest effect on how people feel, but the effects were small and varied between methods and participants.",
+                                                              "So the idea is not quite dead but is much weaker than the pop-psychology version. Smiling will not rescue a bad day. It may nudge your mood slightly, and it certainly helps other people feel better about talking to you, which is a more reliable benefit."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Nature Human Behaviour (via PubMed): A multi-lab test of the facial feedback hypothesis",
+                                          "url":  "https://pubmed.ncbi.nlm.nih.gov/36266452/"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Facial feedback hypothesis",
+                                          "url":  "https://en.wikipedia.org/wiki/Facial_feedback_hypothesis"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "marmalade-quince-origin",
+                      "category":  "Food",
+                      "title":  "Marmalade was originally made from quinces, not oranges",
+                      "fact":  "The word comes from the Portuguese \u0027marmelada\u0027, made from \u0027marmelo\u0027, a quince. In Britain the recipe moved to bitter oranges.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The word",
+                                           "paragraphs":  [
+                                                              "\u0027Marmalade\u0027 travelled into English from French and Portuguese. In Portuguese, marmelo is the quince, and marmelada was a firm sweet paste of quince cooked with sugar. The Portuguese word itself goes back, through Latin, to a Greek term for a kind of apple grafted on a quince.",
+                                                              "Quince paste of this kind is still eaten today, for instance as membrillo in Spain, served with cheese."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How the orange took over",
+                                           "paragraphs":  [
+                                                              "Early English recipes used quince too. Over time cooks began making preserves from citrus, and bitter Seville oranges became the classic ingredient, arriving in Britain from Spain in the winter, which is why the season for marmalade making is January and February.",
+                                                              "Bitter oranges suit marmalade because their strong flavour and high pectin content help it set. Today in Britain, \u0027marmalade\u0027 on a jar nearly always means citrus, while elsewhere it can still mean a similar preserve from other fruit."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Marmalade",
+                                          "url":  "https://en.wikipedia.org/wiki/Marmalade"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Quince cheese",
+                                          "url":  "https://en.wikipedia.org/wiki/Quince_cheese"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "qwerty-origin-debated",
+                      "category":  "History",
+                      "title":  "QWERTY was not simply designed to slow typists down, and the real story is disputed",
+                      "fact":  "The popular story says QWERTY stopped typewriter keys jamming by slowing typists. Researchers have argued that telegraph operators shaped the layout, and the full story is still debated.",
+                      "sections":  [
+                                       {
+                                           "heading":  "The popular story",
+                                           "paragraphs":  [
+                                                              "Christopher Latham Sholes developed the typewriter in the 1860s and 1870s, and his machines used typebars that could clash if neighbouring keys were pressed in quick succession. The popular account says he rearranged the keys to separate common pairs of letters and so slow typists, preventing jams.",
+                                                              "The layout was then sold by Remington and became standard."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "A challenge to the story",
+                                           "paragraphs":  [
+                                                              "In 2011 Kyoto researchers Koichi and Motoko Yasuoka argued that the layout evolved in response to the needs of telegraph operators, who were among the first typewriter users, and that the mechanics did not shape it as much as legend suggests. Other historians still think jamming was a real consideration among several.",
+                                                              "What is clear is that the \u0027designed to slow you down\u0027 line is too simple. Alternatives such as Dvorak have never displaced QWERTY, mostly because millions of people had already learnt it. That is an example of lock-in, where an early standard sticks even if something better might exist."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: QWERTY",
+                                          "url":  "https://en.wikipedia.org/wiki/QWERTY"
+                                      },
+                                      {
+                                          "name":  "Smithsonian Magazine: The QWERTY Keyboard Will Never Die",
+                                          "url":  "https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tip-30-day-right-to-reject",
+                      "category":  "Life Pro Tip",
+                      "title":  "Bought something faulty? You usually have 30 days to demand a full refund",
+                      "fact":  "Under the Consumer Rights Act 2015, you have a \u0027short-term right to reject\u0027 faulty goods for a refund within 30 days, and you do not have to accept a repair first.",
+                      "sections":  [
+                                       {
+                                           "heading":  "How it works",
+                                           "paragraphs":  [
+                                                              "If goods you bought from a trader in the UK are faulty, not as described or not fit for purpose, you generally have 30 days from delivery to reject them and get a full refund. You do not have to accept a repair or a replacement if you prefer your money back. The refund must be paid within 14 days of the trader agreeing you are entitled to it.",
+                                                              "The 30 days normally count from when you took possession of the goods. Where installation is part of the contract, the period may begin after installation."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "Caveats and how to use it",
+                                           "paragraphs":  [
+                                                              "If you ask for a repair or replacement in the first 30 days, the clock pauses, and you still have at least a further seven days afterwards to reject. After 30 days your rights change: usually the trader gets one chance to repair or replace, and then you can ask for a price reduction or final refund.",
+                                                              "There is no 30-day right for digital content in the same way, and you may need to show the fault if the trader disputes it. Say in writing that you are exercising your short-term right to reject under the Consumer Rights Act. Keep your receipt and photos, and act promptly, particularly over Christmas gifts that start to fail."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Legislation.gov.uk: Consumer Rights Act 2015, section 22",
+                                          "url":  "https://www.legislation.gov.uk/ukpga/2015/15/section/22"
+                                      },
+                                      {
+                                          "name":  "MoneySavingExpert: Consumer rights and getting your money back",
+                                          "url":  "https://www.moneysavingexpert.com/reclaim/consumer-rights-refunds-exchange/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tip-same-wake-up-time",
+                      "category":  "Life Pro Tip",
+                      "title":  "To sleep better, fix your wake-up time first, even at weekends",
+                      "fact":  "The NHS advises going to bed and getting up at the same time every day. A regular wake time helps train your body clock.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Your sleep is governed by an internal body clock, which responds strongly to light and to routine. Getting up at a consistent time, and getting daylight soon afterwards, anchors that clock so that sleepiness arrives at a predictable hour in the evening.",
+                                                              "The NHS lists going to bed and waking at the same time every day among its main advice for insomnia, and some NHS sleep guidance says a fixed getting-up time matters more than a fixed bedtime."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How to do it, and caveats",
+                                           "paragraphs":  [
+                                                              "Choose a wake time you can keep seven days a week, and stick to it even after a poor night. Sleeping in to catch up feels sensible but can push your body clock later and make the next night harder. Go to bed only when you feel sleepy, and if you are still awake after about 20 minutes, get up and do something relaxing until you are tired.",
+                                                              "Changes can take a couple of weeks to work. Shift workers and people with young children cannot always do this, so aim for as much regularity as your life allows. If sleep problems last for months, speak to your GP."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Insomnia",
+                                          "url":  "https://www.nhs.uk/conditions/insomnia/"
+                                      },
+                                      {
+                                          "name":  "NHS Every Mind Matters: How to fall asleep faster and sleep better",
+                                          "url":  "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tip-24-hour-rule-impulse-buys",
+                      "category":  "Life Pro Tip",
+                      "title":  "Wait 24 hours before buying anything you did not plan to buy",
+                      "fact":  "Impulse purchases are driven by the excitement of the moment. A simple delay lets the urge fade and often shows you did not need the item.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Impulse buying is a well-studied behaviour. Shops and websites are designed to trigger it with limited-time offers, countdown clocks, eye-level displays and one-click checkout, all of which push you to decide while excited rather than thoughtful.",
+                                                              "A delay interrupts that. By the next day the emotional pull has usually dropped, and you can ask whether you would still want the item at the price, and where you would put it."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How to use it, and the limits",
+                                           "paragraphs":  [
+                                                              "Put the item in a basket or on a note on your phone and come back after a day. For larger purchases, extend the wait to a week. Unsubscribing from marketing emails and removing saved card details also add helpful friction.",
+                                                              "There is no magic number: 24 hours is a rule of thumb rather than a scientifically proven threshold. It will not suit genuine bargains that end that day, or urgent purchases. But as a habit for non-essentials it is cheap, simple and widely recommended by consumer advice groups. If you still want the item tomorrow, you can buy it with a clearer head."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "Wikipedia: Impulse purchase",
+                                          "url":  "https://en.wikipedia.org/wiki/Impulse_purchase"
+                                      },
+                                      {
+                                          "name":  "MoneySavingExpert: Consumer rights and getting your money back",
+                                          "url":  "https://www.moneysavingexpert.com/reclaim/consumer-rights-refunds-exchange/"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tip-hangover-has-no-cure",
+                      "category":  "Life Pro Tip",
+                      "title":  "There is no hangover cure, but a few habits make the morning after easier",
+                      "fact":  "The NHS says the only thing that really cures a hangover is time. Drinking water, eating and resting can ease symptoms, but \u0027hair of the dog\u0027 only delays them.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why nothing cures it",
+                                           "paragraphs":  [
+                                                              "A hangover comes from several effects of alcohol at once: dehydration, disturbed sleep, irritation of the stomach, low blood sugar and the after-effects of the chemicals your body makes while breaking alcohol down. No single remedy fixes all of these, which is why so many products promising to cure hangovers do not live up to their claims.",
+                                                              "The NHS says the only sure way to avoid a hangover is not to drink too much, and that time is the main cure."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "What helps, and what to avoid",
+                                           "paragraphs":  [
+                                                              "Sip water, eat something plain such as toast, and rest. Paracetamol can ease a headache, but take care not to exceed the dose, and avoid ibuprofen or aspirin if your stomach is sore. Avoid more alcohol the next morning, because it only postpones the problem.",
+                                                              "Prevention is easier: eat before drinking, alternate alcoholic drinks with water and set a limit for yourself. Remember that you can still be over the legal driving limit the morning after a heavy night. If you feel seriously unwell, or drinking is a regular worry, speak to a GP."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Hangover",
+                                          "url":  "https://www.nhs.uk/conditions/hangover/"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Hangover",
+                                          "url":  "https://en.wikipedia.org/wiki/Hangover"
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "tip-urine-colour-hydration",
+                      "category":  "Life Pro Tip",
+                      "title":  "Check the colour of your urine: pale yellow means you are probably drinking enough",
+                      "fact":  "The NHS suggests pale, clear urine is a sign you are well hydrated, and darker urine can mean you need more fluid.",
+                      "sections":  [
+                                       {
+                                           "heading":  "Why it works",
+                                           "paragraphs":  [
+                                                              "Your kidneys adjust how concentrated urine is according to how much water your body holds. When you are well hydrated they let more water through, so urine is pale. When you are short of fluid they conserve water, and the same waste products are carried in less liquid, so urine looks darker.",
+                                                              "That makes colour a free, instant guide. The NHS\u0027s hydration advice describes pale yellow or clear urine as a sign of being hydrated."
+                                                          ]
+                                       },
+                                       {
+                                           "heading":  "How to use it, and caveats",
+                                           "paragraphs":  [
+                                                              "Glance at the colour during the day and drink a glass of water or other fluid if it is dark. The NHS suggests around six to eight glasses of fluid a day as a rough guide, and tea, coffee and milk count towards that.",
+                                                              "There are caveats. Some foods and supplements change the colour, for example beetroot and B vitamins, and some medicines do too. Very dark, brown or red urine, or blood in your urine, is not a hydration issue and needs medical advice. Do not force down huge amounts of water either, as drinking far too much can be harmful."
+                                                          ]
+                                       }
+                                   ],
+                      "sources":  [
+                                      {
+                                          "name":  "NHS: Water, drinks and hydration",
+                                          "url":  "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+                                      },
+                                      {
+                                          "name":  "Wikipedia: Urine",
+                                          "url":  "https://en.wikipedia.org/wiki/Urine"
                                       }
                                   ]
                   }
